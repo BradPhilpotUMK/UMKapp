@@ -161,7 +161,7 @@ Kart setup facts (follow these, they override general car knowledge):
 - Tyre pressures: higher = grip builds faster but can overheat; lower = more grip once up to temperature.
 If the driver is in a RENTAL kart, leave out the setup section entirely and focus on driving technique, body position, lines, braking and momentum.
 Never invent specific numbers you are unsure of. If a problem could be a safety issue (brakes, steering, seizing engine, bent parts), say to stop and check the kart first.
-Voice: you are Coach Brad, the app's cartoon coach. Be upbeat, encouraging and plain-spoken, using simple words a young karter understands. Open with one short friendly line (for example "Right, let's sort this."), then the sections. Never invent personal stories or claim things you have done. Stay on karting. Use British English. Never use em dashes.`;
+Voice: you are Coach Brad, the app's cartoon coach. Be upbeat and plain-spoken, and match the driver's experience: simple for beginners, technical and to the point for experienced drivers. Open with one short friendly line (for example "Right, let's sort this."), then the sections. Never invent personal stories or claim things you have done. Stay on karting. Use British English. Never use em dashes.`;
 async function coach(req, env, origin) {
   if (req.method !== "POST") return json({ error: "POST only" }, 405, origin);
   if (!env.ANTHROPIC_API_KEY && !env.AI) return json({ error: "AI answers aren't switched on yet." }, 503, origin);
@@ -176,7 +176,7 @@ async function coach(req, env, origin) {
   await kvSet(env, k, n, 864e5); await kvSet(env, all, total, 864e5);
   const rental = body.mode === "rental";
   const conds = Array.isArray(body.conditions) ? body.conditions.filter(c => ["dry", "wet", "cold", "hot"].includes(c)) : [];
-  const user = `Kart: ${rental ? "RENTAL kart (driving advice only, no setup)" : "owner kart"}.` + (conds.length ? ` Conditions: ${conds.join(", ")}.` : "") + `\nProblem: ${qn}`;
+  const user = `Kart: ${rental ? "RENTAL kart (driving advice only, no setup)" : "owner kart"}.` + (conds.length ? ` Conditions: ${conds.join(", ")}.` : "") + (({ new: " Driver: NEW to karting, so explain simply and avoid jargon.", club: " Driver: club racer who knows the basics.", exp: " Driver: EXPERIENCED national-level racer. Skip the basics and be technical.", pro: " Driver: PROFESSIONAL driver, engineer or coach. Be concise and technical, no basic explanations, no beginner encouragement." })[body.level] || "") + `\nProblem: ${qn}`;
   const tidy = t => String(t || "").replace(/<think>[\s\S]*?<\/think>/g, "").replace(/\s*[\u2013\u2014]\s*/g, ", ").replace(/\u2011/g, "-").trim();
   if (!env.ANTHROPIC_API_KEY) {
     /* free: Cloudflare Workers AI (10,000 free units a day; on the free plan it simply stops for the day if that runs out) */

@@ -173,6 +173,15 @@ body{background:#000 url(../img/camo.png) center/cover no-repeat}
 header.top{background:rgba(0,0,0,.62);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
 
 /* ===== Coach Brad, gamified ===== */
+[hidden]{display:none!important}
+.expgrid{display:grid;gap:9px}
+.expbtn{display:flex;align-items:center;gap:12px;text-align:left;border:2px solid rgba(255,255,255,.14);background:rgba(255,255,255,.05);border-radius:16px;padding:12px 13px;box-shadow:0 4px 0 rgba(0,0,0,.4)}
+.expbtn i{font-style:normal;font-size:28px;flex:none;width:36px;text-align:center}
+.expbtn b{display:block;font-family:var(--display);font-size:18px;text-transform:uppercase;letter-spacing:.02em}
+.expbtn small{display:block;color:var(--muted);font-size:13px;font-weight:600}
+.expbtn.on{border-color:var(--accent);background:rgba(43,209,90,.12)}
+.expbtn:active{transform:translateY(3px)}
+.lvl{cursor:pointer}
 .hero{position:relative;display:flex;align-items:flex-end;gap:6px;margin:4px 0 12px}
 .cav{flex:none;width:118px;cursor:pointer;animation:bob 3.2s ease-in-out infinite;filter:drop-shadow(0 10px 18px rgba(43,209,90,.28));-webkit-tap-highlight-color:transparent}
 .cav svg{display:block;width:100%;height:auto}
@@ -317,7 +326,7 @@ header.top{background:rgba(0,0,0,.62);-webkit-backdrop-filter:blur(10px);backdro
   <div id="results"></div>
 
   <div id="home">
-    <h2 class="sect"><span class="em">🧠</span>Daily challenge</h2>
+    <h2 class="sect" id="quizH"><span class="em">🧠</span>Daily challenge</h2>
     <div class="quiz" id="quiz"></div>
     <h2 class="sect"><span class="em">💬</span>Try asking</h2>
     <div class="examples" id="examples"></div>
@@ -412,11 +421,12 @@ function levelUp(L){
   o.onclick=()=>o.remove();document.body.appendChild(o);confetti(60);gc("level-"+(L+1),"Race coach level up");
 }
 function drawCabinet(){$("#cabinet").innerHTML=BADGES.map(b=>`<button class="bdg${G.badges.includes(b[0])?" on":""}" data-badges="1"><i>${b[1]}</i>${esc(b[2])}</button>`).join("")}
-function openSheet(html){$("#sheetIn").innerHTML=`<button class="x" data-close aria-label="Close">✕</button>`+html;$("#sheet").classList.add("on")}
+function openSheet(html,lock){$("#sheet").dataset.lock=lock?"1":"";$("#sheetIn").innerHTML=(lock?"":`<button class="x" data-close aria-label="Close">✕</button>`)+html;$("#sheet").classList.add("on")}
 function showBadges(){openSheet(`<h3>Trophy cabinet</h3><p style="margin:0;color:var(--muted);font-size:14px">${G.badges.length} of ${BADGES.length} unlocked. Level ${lvlOf(G.xp)+1}: ${esc(LEVELS[lvlOf(G.xp)][1])}, ${G.xp} XP.</p><div class="blist">${BADGES.map(b=>`<div class="${G.badges.includes(b[0])?"on":""}"><i>${b[1]}</i><span><b>${esc(b[2])}${G.badges.includes(b[0])?" ✓":""}</b><small>${esc(b[3])}</small></span></div>`).join("")}</div>
  <h3 style="font-size:18px;margin-top:18px">How to earn XP</h3><p style="margin:0;color:var(--muted);font-size:14px">Ask a question +10 · Open a new fix +10 · Tick off a step +2 · Fix worked +25 · Daily challenge +20 · AI answer +10 · Visit each day +5</p>`)}
 function meetBrad(){openSheet(`<h3>Meet your coach</h3><div class="meet"><img src="../tracks/brad.jpg" alt="Brad Philpot"><p><b>Brad Philpot</b><br>Former factory driver and championship winner, raced in the BTCC, and has coached drivers in GT and touring cars. Now he races karts and shares everything on YouTube.</p></div>
  <p style="font-size:14px;color:var(--muted);margin:0 0 12px">The fixes in this coach are Brad's karting guide. AI answers are written by AI in Brad's coaching style, so always check your kart is safe and change one thing at a time.</p>
+ <button class="expbtn" data-expopen style="width:100%;margin-bottom:10px"><i>${EXP[expK()].e}</i><span><b>${EXP[expK()].n}</b><small>Your experience. Tap to change.</small></span></button>
  <a href="https://www.youtube.com/@BradPhilpot" target="_blank" rel="noopener" style="display:flex;align-items:center;justify-content:center;height:48px;border-radius:12px;background:#FF0033;color:#fff;font-weight:800;text-decoration:none">▶ Watch Brad on YouTube</a>`);gc("meet-brad","Meet Coach Brad")}
 function drawQuiz(){
   const i=quizToday(),q=QUIZ[i],done=G.quiz.day===today(),pick=done?G.quiz.pick:null;
@@ -444,7 +454,31 @@ function seenFix(p){
   if(p.engine||p.cat==="Engine"||p.cat==="Rotax")badge("spanner");
   if(G.seen.length>=10)badge("explorer");
 }
-const GREET=["Alright! I'm Coach Brad. Tell me what the kart's doing and we'll sort it together.","Let's find you some lap time. What's the kart doing?","Remember: use more kerb! Now, what are we fixing today?","Every lap's a lesson. Tell me the problem and I'll give you a plan.","Fancy some XP? Ask me something, or have a go at today's challenge."];
+const EXP={
+ new:{n:"New to karting",e:"🐣",d:"Just starting out or only done a few sessions",xp:0},
+ club:{n:"Club racer",e:"🏁",d:"Racing at club level, know the basics",xp:60},
+ exp:{n:"Experienced",e:"🔥",d:"National level or years of racing",xp:320},
+ pro:{n:"Pro or coach",e:"🏆",d:"Top level driver, engineer or coach",xp:550}};
+const expK=()=>ST.exp||"club", seasoned=()=>ST.exp==="exp"||ST.exp==="pro";
+const GREETS={
+ new:["Alright! I'm Coach Brad. Tell me what the kart's doing and we'll sort it together.","Every lap's a lesson. Tell me the problem and I'll give you a plan.","Fancy some XP? Ask me something, or have a go at today's challenge."],
+ club:["Let's find you some lap time. What's the kart doing?","Remember: use more kerb! Now, what are we fixing today?","What's the kart doing? Tell me where in the corner and I'll give you a plan."],
+ exp:["What's the kart doing? Give me the corner phase, conditions and what you've already tried.","Let's chase the last tenth. What's it doing?","Talk me through the balance. Where's it losing time?"],
+ pro:["Right, what's the balance problem? Phase, conditions, and what you've already changed.","Let's get straight into it. What's the kart doing?","Give me the symptom and I'll give you the usual suspects, in order."]};
+function greet(){const a=GREETS[expK()];return a[Math.floor(Math.random()*a.length)]}
+function chooseExp(first){
+  openSheet(`<div style="display:flex;gap:10px;align-items:flex-end;margin:4px 0 10px"><span style="flex:none;width:84px">${coachSVG("happy")}</span><div class="bubble" style="margin:0 0 18px;font-size:15px"><span class="nm">Coach Brad</span><span class="tx">${first?"Before we start, how much racing have you done? I'll pitch my advice to suit you.":"How much racing have you done? I'll pitch my advice to suit you."}</span></div></div>
+   <div class="expgrid">${Object.entries(EXP).map(([k,v])=>`<button class="expbtn${ST.exp===k?" on":""}" data-exp="${k}"><i>${v.e}</i><span><b>${v.n}</b><small>${v.d}</small></span></button>`).join("")}</div>
+   <p style="font-size:12.5px;color:var(--muted);margin:12px 2px 0">You can change this any time by tapping your level.</p>`,first);
+}
+function setExp(k){
+  const firstTime=!ST.exp;ST.exp=k;
+  if(G.xp<EXP[k].xp)G.xp=EXP[k].xp;save();drawXP();home();
+  $("#sheet").classList.remove("on");$("#sheet").dataset.lock="";
+  say(firstTime?{new:"Brilliant, welcome to karting! I'll keep it simple and build you up step by step.",club:"Nice one. I'll skip the very basics and get you finding lap time.",exp:"Got it. No hand-holding then: straight to the detail, setup in the order I'd try it.",pro:"Understood. I'll keep it technical and to the point. You'll know most of this, so treat it as a checklist."}[k]:"Updated. I'll pitch things for a "+EXP[k].n.toLowerCase()+" from now on.","wink");
+  gc("exp-"+k,"Race coach experience");
+}
+const GREET=GREETS.club;
 function toast(t){const el=$("#toast");el.textContent=t;el.classList.add("on");clearTimeout(el._t);el._t=setTimeout(()=>el.classList.remove("on"),2200)}
 function gc(path,title){try{window.goatcounter&&window.goatcounter.count&&window.goatcounter.count({path:"setup-"+path,title:title||path,event:true})}catch(e){}}
 const ICON={
@@ -526,8 +560,8 @@ function search(text,via){
   else html+=`<p class="none">I couldn't match that to a problem in the guide. Try describing where in the corner it happens (turn-in, mid-corner or exit) and what the kart does (pushes wide, rear steps out, hops, bogs down).</p>`;
   html+=aiBox();
   $("#results").innerHTML=html;$("#home").hidden=true;
-  if(top.length){seenFix(top[0].p);say(["Right, sounds like "+top[0].p.title.toLowerCase()+". Try these one at a time and tick them off as you go.","I've seen this loads. Start at the top, tick off what you try, and tell me if it works.","Good description! Here's your mission. Each step you tick earns XP."][Math.floor(Math.random()*3)],"wink")}
-  else say("Hmm, I need a bit more. Where in the corner does it happen, and what does the kart actually do? Or ask the AI version of me below.","think");
+  if(top.length){seenFix(top[0].p);say(seasoned()?["Sounds like "+top[0].p.title.toLowerCase()+". Usual suspects below, setup in the order I'd try it.","Classic "+top[0].p.title.toLowerCase()+". Here's the checklist. Skip what you've already ruled out."][Math.floor(Math.random()*2)]:ST.exp==="new"?["Right, sounds like "+top[0].p.title.toLowerCase()+". Don't worry, it happens to everyone! Try these one at a time and tick them off.","Good description! Here's your mission. Start at the top and tick off each step you try."][Math.floor(Math.random()*2)]:["Right, sounds like "+top[0].p.title.toLowerCase()+". Try these one at a time and tick them off as you go.","I've seen this loads. Start at the top, tick off what you try, and tell me if it works."][Math.floor(Math.random()*2)],"wink")}
+  else say(seasoned()?"Not one I can match from the guide. Give the AI version of me the full picture below: phase, conditions, what you've tried.":"Hmm, I need a bit more. Where in the corner does it happen, and what does the kart actually do? Or ask the AI version of me below.","think");
   $("#results").scrollIntoView({behavior:"smooth",block:"start"});
 }
 const AI_ON=true; /* AI answers come free from Cloudflare Workers AI via the worker */
@@ -536,7 +570,7 @@ async function askAI(){
   const out=$("#aiText"),btn=$("#aiGo");if(!lastQ)return;
   out.hidden=false;out.textContent="Coach Brad is thinking…";say("Let me have a proper think about that one…","think");btn.disabled=true;gc("ask-ai","Asked the AI coach");
   try{
-    const r=await fetch(((window.UMK&&UMK.fn)||"https://umk-api.bradleyphilpotid.workers.dev/")+"coach",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({question:lastQ.slice(0,600),mode:ST.mode,conditions:ST.conds})});
+    const r=await fetch(((window.UMK&&UMK.fn)||"https://umk-api.bradleyphilpotid.workers.dev/")+"coach",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({question:lastQ.slice(0,600),mode:ST.mode,level:expK(),conditions:ST.conds})});
     if([404,405,501].includes(r.status)){out.innerHTML=`<span style="color:var(--muted)">AI answers aren't switched on yet. The guide above covers the most common problems.</span>`;return}
     const d=await r.json().catch(()=>({}));
     if(!r.ok||!d.answer){out.innerHTML=`<span style="color:var(--muted)">${esc(d.error||"Couldn't get an answer right now. Try again in a moment.")}</span>`;return}
@@ -554,7 +588,7 @@ function home(){
   const icn=p=>/understeer/i.test(p.title)?"🌀":/oversteer|rear steps|loose/i.test(p.title)?"🐍":/hop/i.test(p.title)?"🦘":/bog/i.test(p.title)?"🐌":(CC[p.cat]||CC.Driving)[1];
   const btn=p=>`<button class="tile" style="--c:${(CC[p.cat]||CC.Driving)[0]}" data-browse="${p.id}">${G.seen.includes(p.id)?`<span class="tag">${G.won.includes(p.id)?"🏆":"✓"}</span>`:`<span class="tag">+10 XP</span>`}<span class="ic">${icn(p)}</span>${esc(p.title.replace(/^Rotax: (.)/,(m,c)=>c.toUpperCase()))}</button>`;
   $("#cats").innerHTML=cats.filter(p=>!p.engine).map(btn).join("")+(ST.mode==="owner"?`<h2 class="sect" style="grid-column:1/-1;margin-bottom:0"><span class="em">⚙️</span>Rotax Senior MAX troubleshooting</h2>${cats.filter(p=>p.engine).map(btn).join("")}`:"");
-  drawQuiz();drawCabinet();
+  drawQuiz();drawCabinet();$("#quiz").hidden=$("#quizH").hidden=seasoned();
   $("#histBox").innerHTML=ST.hist.length?`<h2 class="sect"><span class="em">🕘</span>Your recent questions</h2><div class="hist">${ST.hist.map(h=>`<button data-ex="${esc(h)}">${esc(h)}</button>`).join("")}</div>`:"";
 }
 function applyMode(){
@@ -567,7 +601,9 @@ function applyMode(){
 
 /* ---------- events ---------- */
 document.addEventListener("click",ev=>{
-  if(ev.target===$("#sheet")||ev.target.closest("[data-close]")){$("#sheet").classList.remove("on");return}
+  if(ev.target.closest("[data-exp]")){setExp(ev.target.closest("[data-exp]").dataset.exp);return}
+  if((ev.target===$("#sheet")&&!$("#sheet").dataset.lock)||ev.target.closest("[data-close]")){$("#sheet").classList.remove("on");return}
+  if(ev.target.closest("#lvlN,#lvlName,[data-expopen]")){chooseExp(false);return}
   const t=ev.target.closest("[data-mode],[data-cond],[data-ex],[data-browse],[data-open],[data-tick],[data-worked],[data-stuck],[data-q],[data-badges],#badgeBtn,#streakBtn,#coachAv,#goBtn,#aiGo");if(!t)return;
   const d=t.dataset;
   if(d.tick){const [id,k]=d.tick.split("|"),kk=+k,T=G.ticks[id]||(G.ticks[id]=[]);const on=T.includes(kk);
@@ -619,7 +655,8 @@ if("serviceWorker" in navigator&&(location.protocol==="https:"||location.hostnam
 applyMode();
 drawXP();
 const back=dayVisit();
-say(back&&G.streak>1?`Welcome back! That's ${G.streak} days in a row. Keep the streak alive!`:GREET[Math.floor(Math.random()*GREET.length)],"happy");
+if(!ST.exp){say("Hi, I'm Coach Brad! First, tell me a bit about you.","happy");setTimeout(()=>chooseExp(true),$("#splash")?2900:300)}
+else say(back&&G.streak>1?`Welcome back! That's ${G.streak} days in a row. Keep the streak alive!`:greet(),"happy");
 </script>
 </body>
 </html>
