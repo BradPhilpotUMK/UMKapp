@@ -171,15 +171,116 @@ html.rental .setuponly{display:none!important}
 html{background:#000}
 body{background:#000 url(../img/camo.png) center/cover no-repeat}
 header.top{background:rgba(0,0,0,.62);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+
+/* ===== Coach Brad, gamified ===== */
+.hero{position:relative;display:flex;align-items:flex-end;gap:6px;margin:4px 0 12px}
+.cav{flex:none;width:118px;cursor:pointer;animation:bob 3.2s ease-in-out infinite;filter:drop-shadow(0 10px 18px rgba(43,209,90,.28));-webkit-tap-highlight-color:transparent}
+.cav svg{display:block;width:100%;height:auto}
+.cav .rec{animation:recb 1.2s steps(2) infinite}
+@keyframes recb{50%{opacity:0}}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-5px) rotate(1.5deg)}}
+.cav.hop{animation:hop .6s cubic-bezier(.3,1.6,.5,1)}
+@keyframes hop{0%{transform:scale(1)}30%{transform:translateY(-14px) scale(1.06) rotate(-4deg)}100%{transform:none}}
+.bubble{position:relative;flex:1;min-width:0;background:#fff;color:#111;border-radius:18px 18px 18px 6px;padding:11px 13px 12px;margin-bottom:34px;font-weight:600;font-size:15.5px;line-height:1.35;box-shadow:0 6px 0 rgba(0,0,0,.35)}
+.bubble::before{content:"";position:absolute;left:-9px;bottom:10px;border:10px solid transparent;border-right-color:#fff;border-left:0}
+.bubble .nm{display:inline-block;font-family:var(--display);font-size:12px;letter-spacing:.12em;text-transform:uppercase;background:#111;color:var(--accent);border-radius:6px;padding:2px 7px 1px;margin-bottom:5px;transform:skewX(-8deg)}
+.bubble .tx{display:block;min-height:2.7em}
+.bubble.pop{animation:bpop .35s cubic-bezier(.2,1.5,.4,1)}
+@keyframes bpop{from{transform:scale(.9);opacity:.4}to{transform:none;opacity:1}}
+.xp{display:flex;align-items:center;gap:9px;background:linear-gradient(90deg,rgba(43,209,90,.14),rgba(224,64,200,.12));border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:9px 11px;margin:-4px 0 14px;position:relative}
+.lvl{flex:none;width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:var(--accent);color:#06140b;font-family:var(--display);font-weight:800;font-size:20px;line-height:1;transform:skewX(-6deg);box-shadow:0 3px 0 #0e7a33}
+.lvl>div{display:flex;flex-direction:column;align-items:center;gap:1px}.lvl small{display:block;font-size:9px;letter-spacing:.12em;font-weight:800;font-family:var(--body)}
+.xpm{flex:1;min-width:0}
+.xpm b{display:flex;justify-content:space-between;gap:6px;font-family:var(--display);font-size:15px;letter-spacing:.02em}
+.xpm b span{color:var(--muted);font-family:var(--body);font-size:12px;font-weight:600;white-space:nowrap}
+.bar{height:11px;border-radius:99px;background:rgba(255,255,255,.1);overflow:hidden;margin-top:5px}
+.bar i{display:block;height:100%;width:0;border-radius:99px;background:repeating-linear-gradient(-45deg,var(--accent) 0 8px,#5BE98A 8px 16px);transition:width .8s cubic-bezier(.2,.9,.2,1)}
+.stat{flex:none;display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:42px;height:44px;border-radius:12px;border:1px solid rgba(255,255,255,.14);background:rgba(0,0,0,.35);font-weight:800;font-size:15px;line-height:1.05;padding:0 6px}
+.stat small{font-size:9.5px;letter-spacing:.06em;color:var(--muted);text-transform:uppercase;font-weight:700}
+.xpfloat{position:fixed;z-index:90;pointer-events:none;font-family:var(--display);font-weight:800;font-size:22px;color:var(--gold);text-shadow:0 2px 0 #000;animation:xpf 1.1s ease-out forwards}
+@keyframes xpf{0%{opacity:0;transform:translateY(8px) scale(.8)}20%{opacity:1;transform:translateY(0) scale(1.15)}100%{opacity:0;transform:translateY(-46px)}}
+.ask{border:2px solid rgba(43,209,90,.45);background:rgba(18,22,20,.92);box-shadow:0 5px 0 rgba(43,209,90,.18)}
+.ask label{font-size:20px;text-transform:uppercase;letter-spacing:.02em}
+.mic{width:56px;height:56px;box-shadow:0 4px 0 #0e7a33}
+.gobtn.big{width:100%;height:54px;border:none;border-radius:14px;background:var(--accent);color:#06140b;font-family:var(--display);font-size:21px;letter-spacing:.04em;text-transform:uppercase;box-shadow:0 5px 0 #0e7a33;transition:transform .08s}
+.gobtn.big:active{transform:translateY(4px);box-shadow:0 1px 0 #0e7a33}
+.sect{display:flex;align-items:center;gap:8px;text-transform:uppercase;letter-spacing:.03em;font-size:19px}
+.sect .em{font-size:20px}
+.tiles{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}
+.tile{position:relative;text-align:left;border:none;border-radius:16px;padding:12px 12px 13px;min-height:92px;color:#fff;font-weight:700;font-size:14.5px;line-height:1.2;display:flex;flex-direction:column;justify-content:space-between;gap:8px;background:var(--c);box-shadow:0 5px 0 color-mix(in srgb,var(--c) 55%,#000);overflow:hidden;transition:transform .08s}
+.tile::after{content:"";position:absolute;right:-18px;top:-18px;width:70px;height:70px;border-radius:50%;background:rgba(255,255,255,.14)}
+.tile:active{transform:translateY(4px);box-shadow:0 1px 0 color-mix(in srgb,var(--c) 55%,#000)}
+.tile .ic{font-size:26px;line-height:1}
+.tile .tag{position:absolute;right:9px;top:9px;z-index:1;font-size:10.5px;font-weight:800;letter-spacing:.06em;background:rgba(0,0,0,.35);border-radius:99px;padding:3px 7px}
+.tile.dark{color:#111}
+.quiz{background:linear-gradient(135deg,#2a1240,#12091c);border:2px solid #9B3FE0;border-radius:18px;padding:13px;box-shadow:0 5px 0 #4a1c70}
+.quiz .qh{display:flex;align-items:center;justify-content:space-between;gap:8px;font-family:var(--display);font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#d9a8ff}
+.quiz .qh span{background:var(--gold);color:#111;border-radius:99px;padding:3px 9px;letter-spacing:.04em;font-size:12px}
+.quiz p{font-weight:700;font-size:16.5px;margin:8px 0 10px;line-height:1.3}
+.qo{display:grid;gap:7px}
+.qo button{text-align:left;border:2px solid rgba(255,255,255,.16);background:rgba(255,255,255,.06);border-radius:12px;padding:10px 12px;font-weight:600;font-size:15px}
+.qo button.ok{background:var(--accent);border-color:var(--accent);color:#06140b}
+.qo button.bad{background:#5a1420;border-color:var(--kerb)}
+.qo button:disabled{opacity:1}
+.quiz .qx{font-size:14px;color:#e6d6f5;margin:10px 2px 0}
+.cabinet{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.bdg{display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center;border:none;background:none;padding:0;font-size:11px;font-weight:700;color:var(--muted);line-height:1.15}
+.bdg i{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-size:26px;background:rgba(255,255,255,.06);border:2px dashed rgba(255,255,255,.18);filter:grayscale(1);opacity:.55}
+.bdg.on{color:var(--text)}
+.bdg.on i{filter:none;opacity:1;border:3px solid var(--gold);background:radial-gradient(circle at 35% 30%,#3a3320,#14120b);box-shadow:0 0 16px rgba(245,197,66,.35)}
+.ans{border-radius:18px;border:2px solid var(--line);background:rgba(20,24,22,.95)}
+.ans.top{border-color:var(--accent);box-shadow:0 5px 0 rgba(43,209,90,.25)}
+.mis{display:block;font-family:var(--display);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:12px 14px -6px}
+.blk li[data-tick]{list-style:none;position:relative;margin:7px 0 7px -20px;padding:8px 10px 8px 40px;border-radius:11px;background:rgba(255,255,255,.04);cursor:pointer;transition:background .15s}
+.blk li[data-tick]::before{content:"";position:absolute;left:10px;top:9px;width:20px;height:20px;border-radius:6px;border:2px solid rgba(255,255,255,.35)}
+.blk li[data-tick].done{background:rgba(43,209,90,.13)}
+.blk li[data-tick].done::before{background:var(--accent) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 12l5 5 9-10' fill='none' stroke='%2306140b' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/15px no-repeat;border-color:var(--accent)}
+.blk li[data-tick].done{color:#cfe9d7}
+.prog{display:flex;align-items:center;gap:8px;padding:0 14px 8px;font-size:12px;color:var(--muted);font-weight:700}
+.prog .bar{flex:1;margin:0;height:7px}
+.mfoot{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:12px 14px 14px;border-top:1px solid var(--line);background:rgba(0,0,0,.25)}
+.mfoot span{flex:1 1 100%;font-family:var(--display);font-size:16px;text-transform:uppercase;letter-spacing:.03em}
+.mfoot button{flex:1;border:none;border-radius:12px;height:46px;font-weight:800;font-size:15px}
+.mfoot .yes{background:var(--gold);color:#111;box-shadow:0 4px 0 #a37f1c}
+.mfoot .no{background:var(--surface2);border:1px solid var(--line)}
+.mfoot.won{flex-wrap:nowrap;gap:10px}.mfoot.won .mini{flex:none;width:58px}.mfoot.won .mini svg{display:block;width:100%;height:auto}.mfoot.won span{flex:1;font-size:17px;line-height:1.15}.mfoot.won small{display:block;font-family:var(--body);text-transform:none;letter-spacing:0;font-size:13px;color:var(--muted);font-weight:600;margin-top:3px}
+.ai{border-radius:18px;border-width:2px}
+.ai .row .mini{flex:none;width:46px}
+.ai .row .mini svg{display:block;width:100%;height:auto}
+.ai .lab{display:inline-block;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.sheet{position:fixed;inset:0;z-index:80;display:none;align-items:flex-end;justify-content:center;background:rgba(0,0,0,.6)}
+.sheet.on{display:flex}
+.sheet .in{width:100%;max-width:560px;max-height:85vh;overflow:auto;background:#141816;border:1px solid var(--line);border-radius:22px 22px 0 0;padding:18px 16px calc(22px + env(safe-area-inset-bottom));animation:sup .3s cubic-bezier(.2,.9,.2,1)}
+@keyframes sup{from{transform:translateY(40px);opacity:0}}
+.sheet h3{font-family:var(--display);font-size:24px;margin:0 0 4px;text-transform:uppercase}
+.sheet .x{float:right;border:none;background:var(--surface2);border-radius:99px;width:34px;height:34px;font-size:18px}
+.meet{display:flex;gap:12px;align-items:center;margin:12px 0}
+.meet img{width:92px;height:92px;border-radius:18px;object-fit:cover;border:3px solid var(--accent)}
+.meet p{margin:0;font-size:14.5px}
+.blist{display:grid;gap:8px;margin-top:12px}
+.blist div{display:flex;align-items:center;gap:11px;padding:9px 11px;border-radius:12px;background:rgba(255,255,255,.04)}
+.blist div i{font-style:normal;font-size:24px;filter:grayscale(1);opacity:.5}
+.blist div.on i{filter:none;opacity:1}
+.blist b{display:block;font-size:14.5px}.blist small{color:var(--muted);font-size:12.5px}
+.lvlup{position:fixed;inset:0;z-index:95;display:grid;place-items:center;background:rgba(0,0,0,.72);animation:fade .2s forwards}
+.lvlup .card{text-align:center;padding:20px 26px;max-width:320px}
+.lvlup .card .cav{width:150px;margin:0 auto}
+.lvlup h3{font-family:var(--display);font-size:16px;letter-spacing:.2em;color:var(--gold);margin:6px 0 0;text-transform:uppercase}
+.lvlup h2{font-family:var(--display);font-size:38px;line-height:1;margin:4px 0 10px;text-transform:uppercase;transform:skewX(-8deg)}
+.lvlup button{border:none;border-radius:14px;height:50px;padding:0 26px;background:var(--accent);color:#06140b;font-family:var(--display);font-size:19px;text-transform:uppercase;box-shadow:0 4px 0 #0e7a33}
+.conf{position:fixed;top:-12px;width:9px;height:14px;z-index:96;pointer-events:none;animation:cfall linear forwards}
+@keyframes cfall{to{transform:translateY(105vh) rotate(720deg)}}
+#splash .coachpop{width:150px;margin:0 auto 6px;opacity:0;animation:pop .6s .15s cubic-bezier(.2,1.4,.4,1) forwards}
+@media (prefers-reduced-motion: reduce){.cav,.cav .rec{animation:none}}
 </style>
 <script data-goatcounter="https://usemorekerb.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
 <body>
 <div id="splash" aria-hidden="true"><div class="grid"></div><div class="shade"></div>
-  <div class="lock"><img src="../team/stack.png" alt=""><div class="wr"><svg viewBox="0 0 40 40"><path d="M26.5 5.5a8 8 0 0 0-9.8 10.2L5.6 26.8a3.6 3.6 0 0 0 5.1 5.1l11.1-11.1A8 8 0 0 0 32 11l-4.8 4.8-4.4-1.2-1.2-4.4z" fill="#3BD16F"/><circle cx="8.2" cy="29.3" r="1.5" fill="#0b0d0c"/></svg></div>
-  <span class="ttl"><span class="w w1">Setup</span> <span class="w w2">Coach</span></span>
+  <div class="lock"><div class="coachpop" id="spCoach"></div>
+  <span class="ttl"><span class="w w1">Race</span> <span class="w w2">Coach</span></span>
   <svg class="trace" viewBox="0 0 280 34"><path d="M0 26 L40 26 L58 8 L80 28 L104 16 L130 22 L150 6 L172 26 L200 18 L226 24 L250 10 L280 10"/></svg>
-  <span class="sub">Driving · Setup · Fixes</span></div>
+  <span class="sub">With Coach Brad</span></div>
   <div class="spons"><span>With thanks to</span><img src="../logos/sponsors/helmet28.png" alt="Helmet28" onerror="this.parentNode.remove()"></div>
 </div>
 
@@ -189,6 +290,16 @@ header.top{background:rgba(0,0,0,.62);-webkit-backdrop-filter:blur(10px);backdro
     <div class="mode" role="group" aria-label="Kart type"><button data-mode="owner" class="on">Owner</button><button data-mode="rental">Rental</button></div>
   </header>
 
+  <div class="hero">
+    <div class="cav" id="coachAv" role="button" tabindex="0" aria-label="Meet Coach Brad"></div>
+    <div class="bubble" id="bubble" aria-live="polite"><span class="nm">Coach Brad</span><span class="tx" id="btx"></span></div>
+  </div>
+  <div class="xp" id="xpBox">
+    <div class="lvl" id="lvlN"><div><small>LVL</small>1</div></div>
+    <div class="xpm"><b><em id="lvlName" style="font-style:normal">Rookie</em><span id="xpTxt">0 XP</span></b><div class="bar"><i id="xpBar"></i></div></div>
+    <button class="stat" id="streakBtn" style="color:inherit"><span id="streakN">🔥1</span><small>Days</small></button>
+    <button class="stat" id="badgeBtn" style="color:inherit"><span id="badgeN">🏅0</span><small>Badges</small></button>
+  </div>
   <div class="ask">
     <label for="q">What's the kart doing?</label>
     <div class="askrow">
@@ -200,16 +311,20 @@ header.top{background:rgba(0,0,0,.62);-webkit-backdrop-filter:blur(10px);backdro
       <button class="chip" data-cond="dry">Dry</button><button class="chip" data-cond="wet">Wet</button>
       <button class="chip" data-cond="cold">Cold track</button><button class="chip" data-cond="hot">Hot track</button>
     </div>
-    <div class="row" style="display:flex;justify-content:flex-end;margin-top:10px"><button class="gobtn" id="goBtn">Find the fix</button></div>
+    <div style="margin-top:12px"><button class="gobtn big" id="goBtn">Find the fix ›</button></div>
   </div>
 
   <div id="results"></div>
 
   <div id="home">
-    <h2 class="sect">Try asking</h2>
+    <h2 class="sect"><span class="em">🧠</span>Daily challenge</h2>
+    <div class="quiz" id="quiz"></div>
+    <h2 class="sect"><span class="em">💬</span>Try asking</h2>
     <div class="examples" id="examples"></div>
-    <h2 class="sect">Browse problems</h2>
-    <div class="cats" id="cats"></div>
+    <h2 class="sect"><span class="em">🎯</span>Pick a problem</h2>
+    <div class="tiles" id="cats"></div>
+    <h2 class="sect"><span class="em">🏆</span>Trophy cabinet</h2>
+    <div class="cabinet" id="cabinet"></div>
     <div id="histBox"></div>
   </div>
 
@@ -217,8 +332,10 @@ header.top{background:rgba(0,0,0,.62);-webkit-backdrop-filter:blur(10px);backdro
   <a class="back" href="../">‹ Use More Kerb home</a>
 </div></div>
 <div class="toast" id="toast"></div>
+<div class="sheet" id="sheet"><div class="in" id="sheetIn"></div></div>
 
 <script src="guide.js"></script>
+<script src="coach.js"></script>
 <script>
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -226,6 +343,108 @@ const LS="umk-setup-coach-v1";
 let ST={mode:"owner",conds:[],hist:[]};
 try{const r=localStorage.getItem(LS);if(r)Object.assign(ST,JSON.parse(r))}catch(e){}
 const save=()=>{try{localStorage.setItem(LS,JSON.stringify(ST))}catch(e){}};
+
+/* ---------- Coach Brad game layer: XP, levels, badges, streak, daily quiz ---------- */
+if(!ST.game)ST.game={xp:0,badges:[],seen:[],ticks:{},won:[],quiz:{},qRight:0,last:"",streak:0};
+const G=ST.game;
+const LEVELS=[[0,"Rookie"],[60,"Club Racer"],[160,"Regional Racer"],[320,"National Contender"],[550,"Factory Driver"],[900,"Champion"],[1400,"Legend"],[2200,"Kerb Master"]];
+function lvlOf(x){let i=0;LEVELS.forEach((l,j)=>{if(x>=l[0])i=j});return i}
+const BADGES=[
+ ["first","🏁","First question","Ask Coach Brad anything"],
+ ["voice","🎙️","Radio check","Ask a question with your voice"],
+ ["solved","🏆","Problem solved","Tell Brad a fix worked"],
+ ["under","🌀","Understeer slayer","Open an understeer fix"],
+ ["over","🐍","Tail tamer","Open an oversteer fix"],
+ ["wet","🌧️","Rain master","Check a wet weather fix"],
+ ["spanner","🔧","Spanner hands","Open an engine fix"],
+ ["brain","🤖","Brain picker","Get an AI answer from Brad"],
+ ["quiz","🧠","Quiz whizz","Get 3 daily challenges right"],
+ ["streak","🔥","On a roll","Visit 3 days in a row"],
+ ["mission","✅","Mission complete","Tick off every step on a fix"],
+ ["explorer","🗺️","Explorer","Open 10 different problems"]];
+const QUIZ=[
+ ["What does trail braking mean?",["Braking only on the straights","Carrying a little brake into the turn-in","Braking with your left foot on the throttle"],1,"Keeping a bit of brake on as you turn in keeps weight on the front tyres so the kart turns."],
+ ["Where is the apex of a corner?",["The innermost point of your line","The braking point","The widest point on exit"],0,"The apex is where your line gets closest to the inside of the corner."],
+ ["Under braking, weight moves to the...",["Rear","Front","Nowhere, karts don't transfer weight"],1,"Braking throws weight forwards, loading up the front tyres."],
+ ["What does a waved yellow flag mean?",["Last lap","Danger ahead: slow down, no overtaking","Track is slippery"],1,"Yellow means danger. Slow down, be ready to stop and don't overtake."],
+ ["What does the blue flag tell you?",["A faster kart is behind, let it through","You've got a penalty","Pit this lap"],0,"Blue means a faster or lapping kart is coming. Hold your line and let it by."],
+ ["In the wet, the fastest line is usually...",["Exactly the dry racing line","Off the rubbered-in dry line","Right on the kerbs all the way round"],1,"Rubber laid down in the dry gets slippery in the rain, so you hunt for grip off-line."],
+ ["Rear steps out on the power. What should you do with the throttle?",["Stamp on it harder","Squeeze it on progressively","Lift completely and coast"],1,"Smooth, progressive throttle lets the rear tyres keep grip."],
+ ["Where should your eyes be through a corner?",["On the kerb right in front of you","Ahead, to where you want the kart to go","On your steering wheel"],1,"Look ahead: apex, then exit. The kart goes where you look."],
+ ["Why change only one setup thing at a time?",["It's against the rules to change two","So you know exactly what made the difference","Karts can only take one change a day"],1,"Change one thing, test it, write it down. Then you learn what each change does."],
+ ["On a kart, a WIDER rear track usually gives...",["More rear grip","Less rear grip","No change at all"],1,"Wider rear track means less rear grip, which can help a kart that's hopping or bogging."],
+ ["What does the chequered flag mean?",["Session or race is over","Two laps to go","Restart"],0,"Chequered flag: that's the end. Slow down and head in safely."],
+ ["Turning the steering wheel suddenly with a big input usually...",["Gives more grip","Scrubs the front tyres and slows you down","Makes the kart faster on exit"],1,"One smooth, progressive input keeps the front tyres gripping instead of scrubbing."],
+ ["A red flag means...",["Stop racing: slow down and follow the marshals","Overtake carefully","Fastest lap so far"],0,"Red stops the session. Slow down safely and follow the marshals' instructions."],
+ ["Slow in, fast out means...",["Brake late and turn in fast","Give up a little entry speed so you can get on the power earlier","Go slowly on every corner"],1,"A tidy entry lets you get the kart rotated and pointing out early, so you carry more speed onto the straight."]];
+const today=()=>{const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")};
+function quizToday(){const d=new Date(),n=Math.floor((d-new Date(d.getFullYear(),0,0))/864e5);return n%QUIZ.length}
+let bubbleT=0;
+function say(text,mood){
+  const av=$("#coachAv");if(av){av.innerHTML=coachSVG(mood||"happy");av.classList.remove("hop");void av.offsetWidth;av.classList.add("hop")}
+  const b=$("#bubble"),tx=$("#btx");if(!b)return;b.classList.remove("pop");void b.offsetWidth;b.classList.add("pop");
+  clearInterval(bubbleT);let i=0;const full=String(text);tx.textContent="";
+  if(matchMedia("(prefers-reduced-motion: reduce)").matches){tx.textContent=full;return}
+  bubbleT=setInterval(()=>{i+=2;tx.textContent=full.slice(0,i);if(i>=full.length)clearInterval(bubbleT)},18);
+}
+function xpFloat(n,el){const r=(el||$("#xpBox")).getBoundingClientRect();const f=document.createElement("div");f.className="xpfloat";f.textContent="+"+n+" XP";f.style.left=Math.max(10,Math.min(innerWidth-90,r.left+r.width/2-30))+"px";f.style.top=(r.top+4)+"px";document.body.appendChild(f);setTimeout(()=>f.remove(),1200)}
+function addXP(n,el){
+  const before=lvlOf(G.xp);G.xp+=n;save();drawXP();xpFloat(n,el);
+  const after=lvlOf(G.xp);if(after>before)setTimeout(()=>levelUp(after),700);
+}
+function badge(id){
+  if(G.badges.includes(id))return;G.badges.push(id);save();drawXP();
+  const b=BADGES.find(x=>x[0]===id);if(!b)return;
+  setTimeout(()=>{toast(b[1]+" Badge unlocked: "+b[2]);confetti(24)},400);
+  if($("#cabinet"))drawCabinet();
+}
+function drawXP(){
+  const L=lvlOf(G.xp),lo=LEVELS[L][0],hi=LEVELS[L+1]?LEVELS[L+1][0]:lo+1000;
+  $("#lvlN").innerHTML=`<div><small>LVL</small>${L+1}</div>`;$("#lvlName").textContent=LEVELS[L][1];
+  $("#xpTxt").textContent=LEVELS[L+1]?`${G.xp-lo} / ${hi-lo} XP`:`${G.xp} XP`;
+  requestAnimationFrame(()=>{$("#xpBar").style.width=Math.min(100,(G.xp-lo)/(hi-lo)*100)+"%"});
+  $("#streakN").textContent="🔥"+Math.max(1,G.streak||1);$("#badgeN").textContent="🏅"+G.badges.length;
+}
+function confetti(n){const cs=["#2BD15A","#E040C8","#F5C542","#3A6BFF","#fff"];for(let i=0;i<n;i++){const c=document.createElement("i");c.className="conf";c.style.left=Math.random()*100+"vw";c.style.background=cs[i%cs.length];c.style.animationDuration=(1.4+Math.random()*1.4)+"s";c.style.animationDelay=(Math.random()*.4)+"s";document.body.appendChild(c);setTimeout(()=>c.remove(),3400)}}
+function levelUp(L){
+  const o=document.createElement("div");o.className="lvlup";
+  o.innerHTML=`<div class="card"><div class="cav">${coachSVG("cheer")}</div><h3>Level up! Level ${L+1}</h3><h2>${esc(LEVELS[L][1])}</h2><button>Get in!</button></div>`;
+  o.onclick=()=>o.remove();document.body.appendChild(o);confetti(60);gc("level-"+(L+1),"Race coach level up");
+}
+function drawCabinet(){$("#cabinet").innerHTML=BADGES.map(b=>`<button class="bdg${G.badges.includes(b[0])?" on":""}" data-badges="1"><i>${b[1]}</i>${esc(b[2])}</button>`).join("")}
+function openSheet(html){$("#sheetIn").innerHTML=`<button class="x" data-close aria-label="Close">✕</button>`+html;$("#sheet").classList.add("on")}
+function showBadges(){openSheet(`<h3>Trophy cabinet</h3><p style="margin:0;color:var(--muted);font-size:14px">${G.badges.length} of ${BADGES.length} unlocked. Level ${lvlOf(G.xp)+1}: ${esc(LEVELS[lvlOf(G.xp)][1])}, ${G.xp} XP.</p><div class="blist">${BADGES.map(b=>`<div class="${G.badges.includes(b[0])?"on":""}"><i>${b[1]}</i><span><b>${esc(b[2])}${G.badges.includes(b[0])?" ✓":""}</b><small>${esc(b[3])}</small></span></div>`).join("")}</div>
+ <h3 style="font-size:18px;margin-top:18px">How to earn XP</h3><p style="margin:0;color:var(--muted);font-size:14px">Ask a question +10 · Open a new fix +10 · Tick off a step +2 · Fix worked +25 · Daily challenge +20 · AI answer +10 · Visit each day +5</p>`)}
+function meetBrad(){openSheet(`<h3>Meet your coach</h3><div class="meet"><img src="../tracks/brad.jpg" alt="Brad Philpot"><p><b>Brad Philpot</b><br>Former factory driver and championship winner, raced in the BTCC, and has coached drivers in GT and touring cars. Now he races karts and shares everything on YouTube.</p></div>
+ <p style="font-size:14px;color:var(--muted);margin:0 0 12px">The fixes in this coach are Brad's karting guide. AI answers are written by AI in Brad's coaching style, so always check your kart is safe and change one thing at a time.</p>
+ <a href="https://www.youtube.com/@BradPhilpot" target="_blank" rel="noopener" style="display:flex;align-items:center;justify-content:center;height:48px;border-radius:12px;background:#FF0033;color:#fff;font-weight:800;text-decoration:none">▶ Watch Brad on YouTube</a>`);gc("meet-brad","Meet Coach Brad")}
+function drawQuiz(){
+  const i=quizToday(),q=QUIZ[i],done=G.quiz.day===today(),pick=done?G.quiz.pick:null;
+  $("#quiz").innerHTML=`<div class="qh">Coach Brad's question<span>${done?(pick===q[2]?"+20 XP ✓":"Done for today"):"+20 XP"}</span></div><p>${esc(q[0])}</p>
+   <div class="qo">${q[1].map((o,j)=>`<button data-q="${j}"${done?" disabled":""} class="${done?(j===q[2]?"ok":j===pick?"bad":""):""}">${esc(o)}</button>`).join("")}</div>
+   ${done?`<p class="qx">${esc(q[3])} New question tomorrow.</p>`:""}`;
+}
+function answerQuiz(j,el){
+  if(G.quiz.day===today())return;const q=QUIZ[quizToday()];G.quiz={day:today(),pick:j};
+  if(j===q[2]){G.qRight=(G.qRight||0)+1;save();addXP(20,el);say(["Spot on! That's 20 XP in the bag.","Mega. You know your stuff!","Get in! Nailed it."][G.qRight%3],"cheer");confetti(30);if(G.qRight>=3)badge("quiz")}
+  else{save();addXP(5,el);say("Not quite! The answer was: "+q[1][q[2]]+". Have 5 XP for trying.","wow")}
+  drawQuiz();gc("quiz-"+(j===q[2]?"right":"wrong"),"Race coach quiz");
+}
+function dayVisit(){
+  const t=today();if(G.last===t)return false;
+  const y=new Date();y.setDate(y.getDate()-1);const ys=y.getFullYear()+"-"+String(y.getMonth()+1).padStart(2,"0")+"-"+String(y.getDate()).padStart(2,"0");
+  G.streak=G.last===ys?(G.streak||0)+1:1;const first=!G.last;G.last=t;save();
+  if(!first)setTimeout(()=>addXP(5),900);if(G.streak>=3)badge("streak");return !first;
+}
+function seenFix(p){
+  if(!G.seen.includes(p.id)){G.seen.push(p.id);save();setTimeout(()=>addXP(10),500)}
+  if(/^under/.test(p.id)||/understeer/i.test(p.title))badge("under");
+  if(/^over/.test(p.id)||/oversteer/i.test(p.title))badge("over");
+  if(p.cat==="Wet"||ST.conds.includes("wet"))badge("wet");
+  if(p.engine||p.cat==="Engine"||p.cat==="Rotax")badge("spanner");
+  if(G.seen.length>=10)badge("explorer");
+}
+const GREET=["Alright! I'm Coach Brad. Tell me what the kart's doing and we'll sort it together.","Let's find you some lap time. What's the kart doing?","Remember: use more kerb! Now, what are we fixing today?","Every lap's a lesson. Tell me the problem and I'll give you a plan.","Fancy some XP? Ask me something, or have a go at today's challenge."];
 function toast(t){const el=$("#toast");el.textContent=t;el.classList.add("on");clearTimeout(el._t);el._t=setTimeout(()=>el.classList.remove("on"),2200)}
 function gc(path,title){try{window.goatcounter&&window.goatcounter.count&&window.goatcounter.count({path:"setup-"+path,title:title||path,event:true})}catch(e){}}
 const ICON={
@@ -271,15 +490,22 @@ function card(p,top,open){
   const drive=rental?(p.rental&&p.rental.length?p.rental.concat(p.drive.slice(0,2)):p.drive):p.drive;
   const conds=ST.conds.map(c=>p.cond&&p.cond[c]).filter(Boolean);
   const showAll=open||top;
-  return `<div class="ans${top?" top":""}" id="a-${p.id}">
+  const T=G.ticks[p.id]||[];let n=0;
+  const li=(html)=>{const k=n++;return `<li data-tick="${p.id}|${k}" class="${T.includes(k)?"done":""}">${html}</li>`};
+  const body=`${p.steps&&p.steps.length?`<div class="blk steps"><h4>${ICON.check}Work through these in order</h4><ol>${p.steps.map(d=>li(esc(d))).join("")}</ol></div>`:""}
+    ${drive.length?`<div class="blk drive"><h4>${ICON.drive}Fix it with your driving</h4><ol>${drive.map(d=>li(esc(d))).join("")}</ol></div>`:""}
+    ${showAll&&!rental&&p.setup&&p.setup.length?`<div class="blk setup setuponly"><h4>${ICON.setup}Fix it with setup <span style="color:var(--muted);letter-spacing:0;text-transform:none;font-weight:500">(one at a time, in this order)</span></h4><ol>${p.setup.map(x=>li(`${esc(x.do)}<small>${esc(x.why)}</small>`)).join("")}</ol></div>`:""}
+    ${showAll&&p.check&&p.check.length?`<div class="blk check"><h4>${ICON.check}Check first</h4><ul>${p.check.map(c=>li(esc(c))).join("")}</ul></div>`:""}`;
+  const total=n,done=T.filter(k=>k<total).length,won=G.won.includes(p.id);
+  return `<div class="ans${top?" top":""}" id="a-${p.id}" data-total="${total}">
+    <span class="mis">${won?"🏆 Mission complete":top?"🎯 Mission":"🎯 Side mission"}</span>
     <div class="ah"><b>${esc(p.title)}</b><span class="ph">${esc(PHASE[p.ph]||"")}</span></div>
     ${p.engine?`<span class="eng">${esc(p.engine)}</span>`:""}<p class="what">${esc(p.what)}</p>
+    ${total?`<div class="prog"><span>${done}/${total} tried</span><div class="bar"><i style="width:${total?done/total*100:0}%"></i></div></div>`:""}
     ${conds.length?`<div class="blk cond"><h4>${ICON.cond}In these conditions</h4><ul>${conds.map(c=>`<li>${esc(c)}</li>`).join("")}</ul></div>`:""}
-    ${p.steps&&p.steps.length?`<div class="blk steps"><h4>${ICON.check}Work through these in order</h4><ol>${p.steps.map(d=>`<li>${esc(d)}</li>`).join("")}</ol></div>`:""}
-    ${drive.length?`<div class="blk drive"><h4>${ICON.drive}Fix it with your driving</h4><ol>${drive.map(d=>`<li>${esc(d)}</li>`).join("")}</ol></div>`:""}
-    ${showAll?`${p.setup&&p.setup.length?`<div class="blk setup setuponly"><h4>${ICON.setup}Fix it with setup <span style="color:var(--muted);letter-spacing:0;text-transform:none;font-weight:500">(try one at a time, in this order)</span></h4><ol>${p.setup.map(x=>`<li>${esc(x.do)}<small>${esc(x.why)}</small></li>`).join("")}</ol></div>`:""}
-    ${p.check&&p.check.length?`<div class="blk check"><h4>${ICON.check}Check first</h4><ul>${p.check.map(c=>`<li>${esc(c)}</li>`).join("")}</ul></div>`:""}`
-    :((p.setup&&p.setup.length)||(p.check&&p.check.length))?`<button class="more" data-open="${p.id}">${rental?"More detail":(p.setup&&p.setup.length?"Show setup changes and checks":"Show checks")} ›</button>`:""}
+    ${body}
+    ${showAll?(won?`<div class="mfoot won"><span class="mini">${coachSVG("cheer")}</span><span>🏆 Sorted! Nice work.<small>Write down what you changed so you can use it again.</small></span></div>`:`<div class="mfoot"><span>Did it work?</span><button class="yes" data-worked="${p.id}">Sorted it! 🏆</button><button class="no" data-stuck="1">Still stuck</button></div>`)
+    :((p.setup&&p.setup.length&&!rental)||(p.check&&p.check.length))?`<button class="more" data-open="${p.id}">${rental?"More detail":(p.setup&&p.setup.length?"Show setup changes and checks":"Show checks")} ›</button>`:""}
   </div>`;
 }
 let lastQ="";
@@ -290,28 +516,32 @@ function search(text,via){
   const r=findFixes(text);
   ST.hist=[text].concat(ST.hist.filter(h=>h!==text)).slice(0,6);save();
   gc(via==="voice"?"ask-voice":"ask-text","Asked the race coach");
+  addXP(10);badge("first");if(via==="voice")badge("voice");
   const top=r.slice(0,1),rest=r.slice(1).filter(x=>x.s>=3&&x.s>=top[0].s*0.5).slice(0,3);
   let html="";
   if(top.length){
-    html+=`<h2 class="sect" style="margin-top:4px">Most likely</h2>`+card(top[0].p,true);
-    if(rest.length)html+=`<h2 class="sect">Could also be</h2>`+rest.map(x=>card(x.p,false)).join("");
+    html+=`<h2 class="sect" style="margin-top:4px"><span class="em">🎯</span>Most likely</h2>`+card(top[0].p,true);
+    if(rest.length)html+=`<h2 class="sect"><span class="em">🤔</span>Could also be</h2>`+rest.map(x=>card(x.p,false)).join("");
   }else if(ST.mode==="rental"&&/\b(engine|starter|crank|rotax|carb|spark|clutch|won'?t start)\b/i.test(text))html+=`<p class="none">Engine problems on a rental kart are for the track staff: tell a marshal or the pits. Switch to Owner for engine troubleshooting on your own kart.</p>`;
   else html+=`<p class="none">I couldn't match that to a problem in the guide. Try describing where in the corner it happens (turn-in, mid-corner or exit) and what the kart does (pushes wide, rear steps out, hops, bogs down).</p>`;
   html+=aiBox();
   $("#results").innerHTML=html;$("#home").hidden=true;
+  if(top.length){seenFix(top[0].p);say(["Right, sounds like "+top[0].p.title.toLowerCase()+". Try these one at a time and tick them off as you go.","I've seen this loads. Start at the top, tick off what you try, and tell me if it works.","Good description! Here's your mission. Each step you tick earns XP."][Math.floor(Math.random()*3)],"wink")}
+  else say("Hmm, I need a bit more. Where in the corner does it happen, and what does the kart actually do? Or ask the AI version of me below.","think");
   $("#results").scrollIntoView({behavior:"smooth",block:"start"});
 }
 const AI_ON=true; /* AI answers come free from Cloudflare Workers AI via the worker */
-function aiBox(){if(!AI_ON)return "";return `<div class="ai" id="aiBox"><div class="row"><b>Not quite right?<small>Ask the AI coach about your exact situation${ST.mode==="rental"?" (driving only)":""}.</small></b><button class="btn" id="aiGo">Ask the AI</button></div><div class="aitext" id="aiText" hidden></div></div>`}
+function aiBox(){if(!AI_ON)return "";return `<div class="ai" id="aiBox"><div class="row"><span class="mini">${coachSVG("think")}</span><b>Not quite right?<small>Ask AI Coach Brad about your exact situation${ST.mode==="rental"?" (driving only)":""}. +10 XP</small></b><button class="btn" id="aiGo">Ask Brad AI</button></div><div class="aitext" id="aiText" hidden></div></div>`}
 async function askAI(){
   const out=$("#aiText"),btn=$("#aiGo");if(!lastQ)return;
-  out.hidden=false;out.textContent="Thinking…";btn.disabled=true;gc("ask-ai","Asked the AI coach");
+  out.hidden=false;out.textContent="Coach Brad is thinking…";say("Let me have a proper think about that one…","think");btn.disabled=true;gc("ask-ai","Asked the AI coach");
   try{
     const r=await fetch(((window.UMK&&UMK.fn)||"https://umk-api.bradleyphilpotid.workers.dev/")+"coach",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({question:lastQ.slice(0,600),mode:ST.mode,conditions:ST.conds})});
     if([404,405,501].includes(r.status)){out.innerHTML=`<span style="color:var(--muted)">AI answers aren't switched on yet. The guide above covers the most common problems.</span>`;return}
     const d=await r.json().catch(()=>({}));
     if(!r.ok||!d.answer){out.innerHTML=`<span style="color:var(--muted)">${esc(d.error||"Couldn't get an answer right now. Try again in a moment.")}</span>`;return}
-    out.innerHTML=esc(d.answer).replace(/^#+\s*(.+)$/gm,"<h5>$1</h5>").replace(/\*\*(.+?)\*\*/g,"<b>$1</b>");
+    addXP(10,$("#aiBox"));badge("brain");say("Here's my take. Give it a go and see what the kart does!","wink");
+    out.innerHTML='<span class="lab">AI answer in Brad\'s coaching style</span>\n'+esc(d.answer).replace(/^#+\s*(.+)$/gm,"<h5>$1</h5>").replace(/\*\*(.+?)\*\*/g,"<b>$1</b>");
   }catch(e){out.innerHTML=`<span style="color:var(--muted)">No connection. The guide above works offline.</span>`}
   finally{btn.disabled=false}
 }
@@ -320,9 +550,12 @@ function home(){
     :["Pushes wide on the way into slow corners","Rear steps out on the power","Kart is hopping mid-corner","Bogs down out of hairpins","Grip drops off after five laps","Engine stutters out of corners"];
   $("#examples").innerHTML=ex.map(e=>`<button data-ex="${esc(e)}">${esc(e)}</button>`).join("");
   const cats=GUIDE.filter(p=>ST.mode==="owner"||!p.owner);
-  const btn=p=>`<button data-browse="${p.id}"><i style="background:${{Handling:"#3BD16F",Speed:"#4C8DFF",Brakes:"#FF6B6B",Tyres:"#F5A623",Wet:"#16C5D9",Engine:"#B36BFF",Driving:"#E040C8"}[p.cat]||"#F5A623"}"></i>${esc(p.title.replace(/^Rotax: (.)/,(m,c)=>c.toUpperCase()))}</button>`;
-  $("#cats").innerHTML=cats.filter(p=>!p.engine).map(btn).join("")+(ST.mode==="owner"?`<h2 class="sect" style="grid-column:1/-1;margin-bottom:0">Rotax Senior MAX troubleshooting</h2>${cats.filter(p=>p.engine).map(btn).join("")}`:"");
-  $("#histBox").innerHTML=ST.hist.length?`<h2 class="sect">Your recent questions</h2><div class="hist">${ST.hist.map(h=>`<button data-ex="${esc(h)}">${esc(h)}</button>`).join("")}</div>`:"";
+  const CC={Handling:["#1FA84D","🏎️"],Speed:["#2F6BFF","⚡"],Brakes:["#E3342F","🛑"],Tyres:["#E08A00","🛞"],Wet:["#0FA3B8","🌧️"],Engine:["#8A3FD1","🔧"],Rotax:["#8A3FD1","⚙️"],Driving:["#C42BAE","🎯"]};
+  const icn=p=>/understeer/i.test(p.title)?"🌀":/oversteer|rear steps|loose/i.test(p.title)?"🐍":/hop/i.test(p.title)?"🦘":/bog/i.test(p.title)?"🐌":(CC[p.cat]||CC.Driving)[1];
+  const btn=p=>`<button class="tile" style="--c:${(CC[p.cat]||CC.Driving)[0]}" data-browse="${p.id}">${G.seen.includes(p.id)?`<span class="tag">${G.won.includes(p.id)?"🏆":"✓"}</span>`:`<span class="tag">+10 XP</span>`}<span class="ic">${icn(p)}</span>${esc(p.title.replace(/^Rotax: (.)/,(m,c)=>c.toUpperCase()))}</button>`;
+  $("#cats").innerHTML=cats.filter(p=>!p.engine).map(btn).join("")+(ST.mode==="owner"?`<h2 class="sect" style="grid-column:1/-1;margin-bottom:0"><span class="em">⚙️</span>Rotax Senior MAX troubleshooting</h2>${cats.filter(p=>p.engine).map(btn).join("")}`:"");
+  drawQuiz();drawCabinet();
+  $("#histBox").innerHTML=ST.hist.length?`<h2 class="sect"><span class="em">🕘</span>Your recent questions</h2><div class="hist">${ST.hist.map(h=>`<button data-ex="${esc(h)}">${esc(h)}</button>`).join("")}</div>`:"";
 }
 function applyMode(){
   document.documentElement.classList.toggle("rental",ST.mode==="rental");
@@ -334,19 +567,31 @@ function applyMode(){
 
 /* ---------- events ---------- */
 document.addEventListener("click",ev=>{
-  const t=ev.target.closest("[data-mode],[data-cond],[data-ex],[data-browse],[data-open],#goBtn,#aiGo");if(!t)return;
+  if(ev.target===$("#sheet")||ev.target.closest("[data-close]")){$("#sheet").classList.remove("on");return}
+  const t=ev.target.closest("[data-mode],[data-cond],[data-ex],[data-browse],[data-open],[data-tick],[data-worked],[data-stuck],[data-q],[data-badges],#badgeBtn,#streakBtn,#coachAv,#goBtn,#aiGo");if(!t)return;
   const d=t.dataset;
+  if(d.tick){const [id,k]=d.tick.split("|"),kk=+k,T=G.ticks[id]||(G.ticks[id]=[]);const on=T.includes(kk);
+    if(on)T.splice(T.indexOf(kk),1);else{T.push(kk);addXP(2,t)}save();t.classList.toggle("done",!on);
+    const c=t.closest(".ans"),tot=+c.dataset.total,dn=T.filter(x=>x<tot).length;const pg=c.querySelector(".prog");if(pg)pg.innerHTML=`<span>${dn}/${tot} tried</span><div class="bar"><i style="width:${dn/tot*100}%"></i></div>`;
+    if(!on&&dn===tot&&tot){badge("mission");say("Every step ticked off! Did it sort the problem? Let me know below.","wow")}return}
+  if(d.worked){if(!G.won.includes(d.worked)){G.won.push(d.worked);save();addXP(25,t)}badge("solved");confetti(70);say(["Get in! That's what I like to hear. Go and use more kerb!","Mega! Problem solved. That's how you find lap time.","Boom! Write down what you changed so you can do it again."][Math.floor(Math.random()*3)],"cheer");
+    const p=GUIDE.find(x=>x.id===d.worked);const el=$("#a-"+p.id);if(el)el.outerHTML=card(p,el.classList.contains("top"),true);gc("fix-worked-"+d.worked,"Race coach fix worked");return}
+  if(d.stuck){say("No worries, karts can be tricky. Ask the AI version of me about your exact situation.","think");const a=$("#aiBox");if(a)a.scrollIntoView({behavior:"smooth",block:"center"});return}
+  if(d.q!==undefined){answerQuiz(+d.q,t);return}
+  if(d.badges||t.id==="badgeBtn"){showBadges();return}
+  if(t.id==="streakBtn"){say(`You've been here ${Math.max(1,G.streak)} day${G.streak>1?"s":""} in a row. Come back tomorrow to keep the streak going!`,"wink");return}
+  if(t.id==="coachAv"){meetBrad();return}
   if(d.mode){ST.mode=d.mode;save();applyMode();gc("mode-"+d.mode);if(lastQ&&$("#home").hidden)search(lastQ);toast(ST.mode==="rental"?"Rental kart: driving fixes only":"Owner kart: driving and setup");return}
   if(d.cond){const c=d.cond,on=ST.conds.includes(c);
     ST.conds=ST.conds.filter(x=>x!==c&&!((c==="dry"&&x==="wet")||(c==="wet"&&x==="dry")||(c==="hot"&&x==="cold")||(c==="cold"&&x==="hot")));if(!on)ST.conds.push(c);save();applyMode();if(lastQ&&$("#home").hidden)search(lastQ);return}
   if(d.ex!==undefined){$("#q").value=d.ex;search(d.ex);return}
-  if(d.browse){const p=GUIDE.find(x=>x.id===d.browse);lastQ=p.title;$("#results").innerHTML=card(p,true)+aiBox();$("#home").hidden=true;$("#results").scrollIntoView({behavior:"smooth"});return}
+  if(d.browse){const p=GUIDE.find(x=>x.id===d.browse);lastQ=p.title;seenFix(p);say("Good choice. Here's your mission: tick off each step as you try it.","wink");$("#results").innerHTML=card(p,true)+aiBox();$("#home").hidden=true;$("#results").scrollIntoView({behavior:"smooth"});return}
   if(d.open){const p=GUIDE.find(x=>x.id===d.open);const el=$("#a-"+p.id);el.outerHTML=card(p,false,true);return}
   if(t.id==="goBtn"){search($("#q").value);return}
   if(t.id==="aiGo"){askAI();return}
 });
 $("#q").addEventListener("keydown",e=>{if(e.key==="Enter"&&!e.shiftKey){e.preventDefault();search($("#q").value)}});
-$("#q").addEventListener("input",()=>{if(!$("#q").value.trim()){$("#results").innerHTML="";$("#home").hidden=false}});
+$("#q").addEventListener("input",()=>{if(!$("#q").value.trim()){$("#results").innerHTML="";$("#home").hidden=false;home()}});
 
 /* ---------- voice ---------- */
 const SR=window.SpeechRecognition||window.webkitSpeechRecognition;let rec=null,listening=false;
@@ -363,6 +608,7 @@ $("#mic").onclick=()=>{
 };
 
 /* ---------- opening screen ---------- */
+(function(){const sc=$("#spCoach");if(sc)sc.innerHTML=coachSVG("wink")})();
 (function(){const sp=$("#splash");let skip=false;try{skip=sessionStorage.getItem("umk-setup-splash")==="1";sessionStorage.setItem("umk-setup-splash","1")}catch(e){}
   const app=matchMedia("(display-mode: standalone)").matches||navigator.standalone===true;
   let hub=false;try{hub=sessionStorage.getItem("umk-hub")==="1"}catch(e){}
@@ -371,6 +617,9 @@ $("#mic").onclick=()=>{
   sp.onclick=hide;requestAnimationFrame(()=>requestAnimationFrame(()=>{sp.classList.add("go");setTimeout(hide,2600)}))})();
 if("serviceWorker" in navigator&&(location.protocol==="https:"||location.hostname==="localhost"))addEventListener("load",()=>navigator.serviceWorker.register("../sw.js").catch(()=>{}));
 applyMode();
+drawXP();
+const back=dayVisit();
+say(back&&G.streak>1?`Welcome back! That's ${G.streak} days in a row. Keep the streak alive!`:GREET[Math.floor(Math.random()*GREET.length)],"happy");
 </script>
 </body>
 </html>

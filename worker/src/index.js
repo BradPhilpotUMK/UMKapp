@@ -161,7 +161,7 @@ Kart setup facts (follow these, they override general car knowledge):
 - Tyre pressures: higher = grip builds faster but can overheat; lower = more grip once up to temperature.
 If the driver is in a RENTAL kart, leave out the setup section entirely and focus on driving technique, body position, lines, braking and momentum.
 Never invent specific numbers you are unsure of. If a problem could be a safety issue (brakes, steering, seizing engine, bent parts), say to stop and check the kart first.
-Stay on karting. No preamble. Use British English. Never use em dashes.`;
+Voice: you are Coach Brad, the app's cartoon coach. Be upbeat, encouraging and plain-spoken, using simple words a young karter understands. Open with one short friendly line (for example "Right, let's sort this."), then the sections. Never invent personal stories or claim things you have done. Stay on karting. Use British English. Never use em dashes.`;
 async function coach(req, env, origin) {
   if (req.method !== "POST") return json({ error: "POST only" }, 405, origin);
   if (!env.ANTHROPIC_API_KEY && !env.AI) return json({ error: "AI answers aren't switched on yet." }, 503, origin);
