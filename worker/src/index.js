@@ -181,7 +181,9 @@ async function coach(req, env, origin) {
   if (!env.ANTHROPIC_API_KEY) {
     /* free: Cloudflare Workers AI (10,000 free units a day; on the free plan it simply stops for the day if that runs out) */
     /* try each model in turn, so if Cloudflare retires one the next takes over */
-    const models = [env.COACH_FREE_MODEL, "@cf/deepseek-ai/deepseek-v4.1-flash-1017", "@cf/qwen/qwen3.8-27b", "@cf/google/gemma-4-26b-a4b-it", "@cf/openai/gpt-oss-120b"].filter(Boolean);
+    const LIST = ["@cf/deepseek-ai/deepseek-v4.1-flash-1017", "@cf/qwen/qwen3.8-27b", "@cf/google/gemma-4-26b-a4b-it", "@cf/openai/gpt-oss-120b", "@cf/openai/gpt-oss-20b", "@cf/zai-org/glm-5.3"];
+    const pick = LIST.includes(body.model) ? [body.model] : [];
+    const models = [...pick, env.COACH_FREE_MODEL, "@cf/deepseek-ai/deepseek-v4.1-flash-1017", "@cf/qwen/qwen3.8-27b", "@cf/google/gemma-4-26b-a4b-it", "@cf/openai/gpt-oss-120b"].filter(Boolean);
     let last = "";
     for (const model of models) {
       try {
