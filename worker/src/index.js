@@ -180,15 +180,21 @@ async function coach(req, env, origin) {
   const tidy = t => String(t || "").replace(/<think>[\s\S]*?<\/think>/g, "").replace(/\s*[\u2013\u2014]\s*/g, ", ").replace(/\u2011/g, "-").trim();
   if (!env.ANTHROPIC_API_KEY) {
     /* free: Cloudflare Workers AI (10,000 free units a day; on the free plan it simply stops for the day if that runs out) */
-    try {
-      const model = env.COACH_FREE_MODEL || "@cf/nvidia/nemotron-3-120b-a12b";
-      const out = await env.AI.run(model, { messages: [{ role: "system", content: COACH_SYSTEM }, { role: "user", content: user }], max_tokens: 900, temperature: 0.4 });
-      const msg = out && out.choices && out.choices[0] && out.choices[0].message;
-      let answer2 = ""; const answer = tidy(out && (typeof out.response === "string" ? out.response : (out.response && JSON.stringify(out.response))) || (msg && (msg.content || msg.reasoning_content)));
-      if (answer && /## Most likely cause/.test(answer)) { const i = answer.lastIndexOf("## Most likely cause"); if (i > 0) answer2 = answer.slice(i); }
-      if (!answer) return json({ error: "The AI coach is unavailable right now.", detail: JSON.stringify(out).slice(0, 300) }, 502, origin);
-      return json({ answer: answer2 || answer }, 200, origin);
-    } catch (e) { return json({ error: "The AI coach is busy right now. The guide still works.", detail: String(e && e.message || e).slice(0, 160) }, 502, origin); }
+    /* try each model in turn, so if Cloudflare retires one the next takes over */
+    const models = [env.COACH_FREE_MODEL, "@cf/deepseek-ai/deepseek-v4.1-flash-1017", "@cf/qwen/qwen3.8-27b", "@cf/google/gemma-4-26b-a4b-it", "@cf/openai/gpt-oss-120b"].filter(Boolean);
+    let last = "";
+    for (const model of models) {
+      try {
+        const out = await env.AI.run(model, { messages: [{ role: "system", content: COACH_SYSTEM }, { role: "user", content: user }], max_tokens: 1200, temperature: 0.4 });
+        const msg = out && out.choices && out.choices[0] && out.choices[0].message;
+        let answer = tidy(out && (typeof out.response === "string" ? out.response : (out.response && JSON.stringify(out.response))) || (msg && msg.content));
+        const i = answer.lastIndexOf("## Most likely cause");
+        if (i > 0) { const before = answer.slice(0, i).trim().split("\n").pop().trim(); answer = (before && before.length < 140 && !/^#/.test(before) ? before + "\n\n" : "") + answer.slice(i); }
+        if (answer && answer.length > 40) return json({ answer, model }, 200, origin);
+        last = "empty answer from " + model;
+      } catch (e) { last = String(e && e.message || e).slice(0, 160); }
+    }
+    return json({ error: "The AI coach is busy right now.", detail: last }, 502, origin);
   }
   try {
     const r = await fetch("https://api.anthropic.com/v1/messages", { method: "POST", headers: { "content-type": "application/json", "x-api-key": env.ANTHROPIC_API_KEY, "anthropic-version": "2023-06-01" },
