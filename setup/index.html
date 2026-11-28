@@ -173,6 +173,8 @@ body{background:#000 url(../img/camo.png) center/cover no-repeat}
 header.top{background:rgba(0,0,0,.62);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
 
 /* ===== Coach Brad, gamified ===== */
+.thinking{color:var(--muted)}.thinking i{font-style:normal;animation:tdot 1.2s infinite}.thinking i:nth-child(2){animation-delay:.2s}.thinking i:nth-child(3){animation-delay:.4s}
+@keyframes tdot{0%,60%,100%{opacity:.2}30%{opacity:1}}
 .dcbtn{display:flex;align-items:center;gap:11px;margin-top:12px;padding:11px 13px;border-radius:14px;background:#5865F2;color:#fff;text-decoration:none;box-shadow:0 4px 0 #3a43b0;transition:transform .08s}
 .dcbtn:active{transform:translateY(3px);box-shadow:0 1px 0 #3a43b0}
 .dcbtn span{flex:1;min-width:0}.dcbtn b{display:block;font-size:15.5px}.dcbtn small{display:block;font-size:12.5px;opacity:.85;font-weight:500}
@@ -575,18 +577,35 @@ const DISCORD_CHAT="https://discord.gg/DZDKW9fWmA"; /* the real motorsport chat 
 const DC_ICON='<svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M19.6 5.3A17 17 0 0 0 15.4 4l-.5 1.1a15.7 15.7 0 0 0-5.8 0L8.6 4a17 17 0 0 0-4.2 1.3C1.7 9.3 1 13.2 1.3 17a17 17 0 0 0 5.2 2.6l1.1-1.8a11 11 0 0 1-1.7-.8l.4-.3a12.2 12.2 0 0 0 11.4 0l.4.3c-.5.3-1.1.6-1.7.8l1.1 1.8a17 17 0 0 0 5.2-2.6c.4-4.4-.7-8.3-3.1-11.7zM8.5 14.7c-1 0-1.9-1-1.9-2.1s.8-2.1 1.9-2.1 1.9 1 1.9 2.1-.8 2.1-1.9 2.1zm7 0c-1 0-1.9-1-1.9-2.1s.8-2.1 1.9-2.1 1.9 1 1.9 2.1-.8 2.1-1.9 2.1z"/></svg>';
 function dcBtn(){return `<a class="dcbtn" href="${DISCORD_CHAT}" target="_blank" rel="noopener" data-dc>${DC_ICON}<span><b>Ask real racers</b><small>Real motorsport chat in the Use More Kerb Discord</small></span><em>›</em></a>`}
 function aiBox(){if(!AI_ON)return "";return `<div class="ai" id="aiBox"><div class="row"><span class="mini">${coachSVG("think")}</span><b>Not quite right?<small>Ask AI Coach Brad about your exact situation${ST.mode==="rental"?" (driving only)":""}. +10 XP</small></b><button class="btn" id="aiGo">Ask Brad AI</button></div><div class="aitext" id="aiText" hidden></div>${dcBtn()}</div>`}
+function fmtAI(raw,done){
+  let t=String(raw).replace(/​/g,"");
+  t=t.replace(/<think>[\s\S]*?<\/think>/g,"");const o=t.indexOf("<think>");if(o>=0)t=t.slice(0,o);
+  t=t.replace(/\s*[–—]\s*/g,", ").replace(/‑/g,"-").trim();
+  if(done){const i=t.lastIndexOf("## Most likely cause");if(i>0){const before=t.slice(0,i).trim().split("\n").pop().trim();t=(before&&before.length<140&&!/^#/.test(before)?before+"\n\n":"")+t.slice(i)}}
+  return t;
+}
+function showAI(out,t){out.innerHTML='<span class="lab">AI answer in Brad\'s coaching style</span>\n'+esc(t).replace(/^#+\s*(.+)$/gm,"<h5>$1</h5>").replace(/\*\*(.+?)\*\*/g,"<b>$1</b>")}
 async function askAI(){
   const out=$("#aiText"),btn=$("#aiGo");if(!lastQ)return;
-  out.hidden=false;out.textContent="Coach Brad is thinking…";say("Let me have a proper think about that one…","think");btn.disabled=true;gc("ask-ai","Asked the AI coach");
+  out.hidden=false;out.innerHTML='<span class="thinking">Coach Brad is thinking<i>.</i><i>.</i><i>.</i></span>';btn.disabled=true;gc("ask-ai","Asked the AI coach");
+  say("Let me have a proper think about that one…","think");
+  const fail=msg=>{out.innerHTML=`<span style="color:var(--muted)">${esc(msg)} Try again in a moment, or ask the community below.</span>`;say("My AI brain needs a breather! Ask the lads and lasses in the Discord instead, there's loads of experience in there.","wow");$("#aiBox").classList.add("dcfocus")};
+  const ctl=new AbortController(),kill=setTimeout(()=>ctl.abort(),150000);
+  let raw="",shown=false;
   try{
-    const r=await fetch(((window.UMK&&UMK.fn)||"https://umk-api.bradleyphilpotid.workers.dev/")+"coach",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({question:lastQ.slice(0,600),mode:ST.mode,level:expK(),conditions:ST.conds})});
-    if([404,405,501].includes(r.status)){out.innerHTML=`<span style="color:var(--muted)">AI answers aren't switched on yet. The guide above covers the most common problems.</span>`;return}
-    const d=await r.json().catch(()=>({}));
-    if(!r.ok||!d.answer){out.innerHTML=`<span style="color:var(--muted)">${esc(d.error||"Couldn't get an answer right now.")} Try again in a moment, or ask the community below.</span>`;say("My AI brain needs a breather! Ask the lads and lasses in the Discord instead, there's loads of experience in there.","wow");$("#aiBox").classList.add("dcfocus");return}
-    addXP(10,$("#aiBox"));badge("brain");say("Here's my take. Give it a go and see what the kart does!","wink");
-    out.innerHTML='<span class="lab">AI answer in Brad\'s coaching style</span>\n'+esc(d.answer).replace(/^#+\s*(.+)$/gm,"<h5>$1</h5>").replace(/\*\*(.+?)\*\*/g,"<b>$1</b>");
-  }catch(e){out.innerHTML=`<span style="color:var(--muted)">No connection. The guide above works offline.</span>`;$("#aiBox").classList.add("dcfocus")}
-  finally{btn.disabled=false}
+    const r=await fetch(((window.UMK&&UMK.fn)||"https://umk-api.bradleyphilpotid.workers.dev/")+"coach",{method:"POST",signal:ctl.signal,headers:{"Content-Type":"application/json"},body:JSON.stringify({question:lastQ.slice(0,600),mode:ST.mode,level:expK(),conditions:ST.conds,stream:true})});
+    const ct=r.headers.get("content-type")||"";
+    if(!r.ok||ct.includes("json")){const d=await r.json().catch(()=>({}));if(r.ok&&d.answer){raw=d.answer}else{fail(d.error||"Couldn't get an answer right now.");return}}
+    else if(r.body&&r.body.getReader){
+      const rd=r.body.getReader(),dec=new TextDecoder();
+      for(;;){const {value,done}=await rd.read();if(done)break;raw+=dec.decode(value,{stream:true});const t=fmtAI(raw,false);if(t){if(!shown){shown=true;say("Here's my take. Give it a go and see what the kart does!","wink")}showAI(out,t)}}
+    }else raw=await r.text();
+    const t=fmtAI(raw,true);
+    if(t.length<30){fail("Couldn't get an answer right now.");return}
+    showAI(out,t);if(!shown)say("Here's my take. Give it a go and see what the kart does!","wink");
+    addXP(10,$("#aiBox"));badge("brain");
+  }catch(e){if(raw&&fmtAI(raw,true).length>30){showAI(out,fmtAI(raw,true))}else fail(e&&e.name==="AbortError"?"That took too long.":navigator.onLine===false?"No connection.":"Couldn't reach Coach Brad.")}
+  finally{clearTimeout(kill);btn.disabled=false}
 }
 function home(){
   const ex=ST.mode==="rental"?["It won't turn into tight corners","I'm slow on the straights","The rear steps out under braking","How do I drive in the wet?","I'm losing time but don't know where"]

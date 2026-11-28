@@ -180,6 +180,35 @@ async function coach(req, env, origin) {
   const tidy = t => String(t || "").replace(/<think>[\s\S]*?<\/think>/g, "").replace(/\s*[\u2013\u2014]\s*/g, ", ").replace(/\u2011/g, "-").trim();
   if (!env.ANTHROPIC_API_KEY) {
     /* free: Cloudflare Workers AI (10,000 free units a day; on the free plan it simply stops for the day if that runs out) */
+    /* streaming: the phone sees words as they arrive, so slow answers never time out */
+    if (body.stream) {
+      const order = [env.COACH_FREE_MODEL, "@cf/deepseek-ai/deepseek-v4.1-flash-1017", "@cf/openai/gpt-oss-120b", "@cf/zai-org/glm-5.3", "@cf/qwen/qwen3.8-27b"].filter(Boolean);
+      let src = null, used = "", last = "";
+      for (const model of order) {
+        try { src = await env.AI.run(model, { messages: [{ role: "system", content: COACH_SYSTEM }, { role: "user", content: user }], max_tokens: 1400, temperature: 0.4, stream: true }); used = model; break; }
+        catch (e) { last = String(e && e.message || e).slice(0, 160); }
+      }
+      if (!src) return json({ error: "The AI coach is busy right now.", detail: last }, 502, origin);
+      const enc = new TextEncoder(), dec = new TextDecoder();
+      let buf = "";
+      const ts = new TransformStream({
+        transform(chunk, ctl) {
+          buf += dec.decode(chunk, { stream: true });
+          const lines = buf.split("\n"); buf = lines.pop();
+          for (const ln of lines) {
+            const t = ln.trim(); if (!t.startsWith("data:")) continue;
+            const d = t.slice(5).trim(); if (!d || d === "[DONE]") continue;
+            try {
+              const o = JSON.parse(d), dl = o.choices && o.choices[0] && (o.choices[0].delta || o.choices[0].message) || {};
+              const txt = typeof o.response === "string" ? o.response : (dl.content || "");
+              if (txt) ctl.enqueue(enc.encode(txt));
+              else if (dl.reasoning_content || dl.reasoning) ctl.enqueue(enc.encode("\u200b")); /* keep-alive while it thinks */
+            } catch (e) {}
+          }
+        }
+      });
+      return new Response(src.pipeThrough(ts), { status: 200, headers: { ...cors(origin), "Content-Type": "text/plain; charset=utf-8", "Cache-Control": "no-store", "X-Coach-Model": used } });
+    }
     /* try each model in turn, so if Cloudflare retires one the next takes over */
     const LIST = ["@cf/deepseek-ai/deepseek-v4.1-flash-1017", "@cf/qwen/qwen3.8-27b", "@cf/google/gemma-4-26b-a4b-it", "@cf/openai/gpt-oss-120b", "@cf/openai/gpt-oss-20b", "@cf/zai-org/glm-5.3"];
     const pick = LIST.includes(body.model) ? [body.model] : [];
