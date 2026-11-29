@@ -1220,6 +1220,17 @@
    "note": "2027 calendar from Daytona Motorsport",
    "book": "https://www.daytona.co.uk",
    "checked": 1795788995196
+  },
+  {
+   "id": "jesolo-supercup",
+   "name": "Jesolo Supercup",
+   "venue": "Pista Azzurra, Jesolo, Italy",
+   "kind": "rental",
+   "color": "#00A3E0",
+   "short": "JSC",
+   "checked": 1795957579081,
+   "note": "2027 date provisional, not confirmed yet",
+   "book": "https://pista-azzurra.com/en/eventi"
   }
  ],
  "events": [
@@ -6591,6 +6602,15 @@
    "kind": "race",
    "source": "https://www.kart.silverstone.co.uk/championships",
    "note": "Layout TBC"
+  },
+  {
+   "id": "jesolo-supercup-2027-04-09-jesolo-supercup",
+   "seriesId": "jesolo-supercup",
+   "title": "Jesolo Supercup (provisional)",
+   "start": "2027-04-09",
+   "end": "2027-04-11",
+   "location": "Pista Azzurra, Jesolo, Italy",
+   "kind": "race"
   }
  ],
  "restore": [
