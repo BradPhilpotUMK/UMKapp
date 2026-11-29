@@ -1231,6 +1231,16 @@
    "checked": 1795957579081,
    "note": "2027 date provisional, not confirmed yet",
    "book": "https://pista-azzurra.com/en/eventi"
+  },
+  {
+   "id": "garda-supercup",
+   "name": "Garda Supercup",
+   "venue": "South Garda Karting, Lonato del Garda, Italy",
+   "kind": "rental",
+   "color": "#E8B21C",
+   "short": "GSC",
+   "checked": 1795958011628,
+   "note": "2027 edition weekend of 19 Aug"
   }
  ],
  "events": [
@@ -6610,6 +6620,15 @@
    "start": "2027-04-09",
    "end": "2027-04-11",
    "location": "Pista Azzurra, Jesolo, Italy",
+   "kind": "race"
+  },
+  {
+   "id": "garda-supercup-2027-08-19-garda-supercup",
+   "seriesId": "garda-supercup",
+   "title": "Garda Supercup",
+   "start": "2027-08-19",
+   "end": "2027-08-22",
+   "location": "South Garda Karting, Lonato del Garda, Italy",
    "kind": "race"
   }
  ],
