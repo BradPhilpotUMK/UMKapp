@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26T10:52Z",
+ "updated": "2026-11-30T05:57Z",
  "series": [
   {
    "id": "access-karting",
@@ -7,9 +7,9 @@
    "venue": "UK, multiple venues",
    "kind": "national",
    "color": "#3BD16F",
-   "checked": 1795690146027,
+   "checked": 1796018236047,
    "logoUrl": "logos/access-karting.png",
-   "note": "2027 calendar out; stored dates not re-confirmed on public pages",
+   "note": "2027 calendar confirmed on AlphaTiming",
    "book": "https://accesskarting.alphatiming.co.uk/championships"
   },
   {
@@ -19,7 +19,7 @@
    "kind": "national",
    "color": "#F2A93B",
    "short": "NKC",
-   "checked": 1795690146027,
+   "checked": 1796018236047,
    "logoUrl": "logos/national-kart-cup.png",
    "book": "https://nkc.alphatiming.co.uk/register/events",
    "note": "2027 calendar published on kartcup.co.uk"
@@ -31,7 +31,7 @@
    "kind": "national",
    "color": "#3BB3E0",
    "short": "UKC",
-   "checked": 1795690146027,
+   "checked": 1796018236047,
    "note": "2027 calendar published (AlphaTiming)",
    "logoUrl": "logos/rmc-ukc.png",
    "book": "https://ukc.alphatiming.co.uk/championships"
@@ -43,7 +43,7 @@
    "kind": "club",
    "color": "#8B6CF0",
    "short": "RHPK",
-   "checked": 1795690146027,
+   "checked": 1796018236047,
    "note": "2027 dates not published yet",
    "logoUrl": "logos/rye-house-prokart-endurance.png",
    "book": "https://rhpk.co.uk/",
@@ -55,7 +55,7 @@
    "venue": "Whilton Mill, Northamptonshire",
    "kind": "club",
    "color": "#E040C8",
-   "checked": 1795690146027,
+   "checked": 1796018236047,
    "note": "2027 calendar published (AlphaTiming)",
    "book": "https://wmkc.alphatiming.co.uk/users/sign_in",
    "logoUrl": "logos/whilton-mill-kart-club.png"
@@ -66,7 +66,7 @@
    "venue": "Shenington, Oxfordshire",
    "kind": "club",
    "color": "#3BD16F",
-   "checked": 1795690146027,
+   "checked": 1796018236047,
    "note": "2027 club rounds plus other events at the track",
    "book": "http://sheningtonkrc.co.uk/",
    "logoUrl": "logos/shenington-kart-racing-club.png"
@@ -295,7 +295,7 @@
    "venue": "National championship",
    "kind": "national",
    "color": "#3D52E0",
-   "checked": 1795690146027,
+   "checked": 1796018236047,
    "note": "2027 calendar confirmed in Super One 2027 regulations",
    "logoUrl": "logos/super-one-series.png",
    "brand": "#3D52E0",
@@ -343,7 +343,7 @@
    "kind": "club",
    "color": "#2F6BFF",
    "short": "TWS",
-   "checked": 1795690146027,
+   "checked": 1796018236047,
    "note": "Bambino to Senior, two stroke and four stroke",
    "book": "https://teessidemotorsports.co.uk/the-winter-series-2026/",
    "phone": "01642 231117",
@@ -1171,7 +1171,7 @@
    "logoUrl": "logos/gx-uk-clubman.png",
    "note": "2027 calendar from the official GX-UK Clubman graphic (Junior and Senior)",
    "book": "https://accesskarting.alphatiming.co.uk/championships",
-   "checked": 1795690146027
+   "checked": 1796018236047
   },
   {
    "id": "british-superkart-club",
@@ -1183,7 +1183,7 @@
    "logoUrl": "logos/british-superkart-club.png",
    "note": "Provisional 2027 calendar from BSC (Silverstone GP date TBC)",
    "book": "https://www.britishsuperkart.club",
-   "checked": 1795690146027
+   "checked": 1796018236047
   },
   {
    "id": "daytona-endurance",
