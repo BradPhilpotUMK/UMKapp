@@ -667,7 +667,7 @@ function setRegion(c){if(!REGIONS[c]||c===REGION.code)return;try{localStorage.se
 const LS=REGION.ls;
 const SUGGEST=REGION.suggest;
 const WEB=true;
-const BUILD = 1795962478;
+const BUILD = 1796226479;
 /* Load the newest version: phones may keep an old saved copy of the page */
 (async()=>{try{const r=await fetch("version.json?t="+Date.now(),{cache:"no-store"});if(!r.ok)return;const v=(await r.json()).build;
   /* a newer version is out: swap to it quietly the next time the app goes into the background,
@@ -1081,7 +1081,11 @@ function weekends(){
   const C=computeClashes(),out=[];
   for(let i=0;i<53;i++,sat+=7){
     const sun=sat+1;
-    const evs=S.events.filter(e=>visible(e)&&e.kind!=="release"&&dn(e.start)<=sun&&dn(e.end||e.start)>=sat);
+    /* a weekend tile holds events touching its Sat or Sun, plus midweek-only events: Mon to Wed join the weekend before, Thu and Fri the weekend after */
+    const evs=S.events.filter(e=>{if(!visible(e)||e.kind==="release")return false;const a=dn(e.start),b=dn(e.end||e.start);
+      if(a<=sun&&b>=sat)return true;
+      for(let d=a;d<=b;d++){const w=new Date(d*864e5).getUTCDay();if(w===0||w===6)return false}
+      const w=new Date(a*864e5).getUTCDay();return w>=1&&w<=3?(a>sun&&a<=sun+3):(a<sat&&a>=sat-2)});
     const racing=evs.filter(isRacing),opts=evs.filter(e=>!isRacing(e)).sort((a,b)=>dn(a.start)-dn(b.start)||a.title.localeCompare(b.title));
     const clash=C.days.has(sat)||C.days.has(sun);
     out.push({i,sat,sun,racing,opts,clash});
@@ -1129,7 +1133,7 @@ function openSeason(){
       const sd=new Date(w.sat*864e5),ud=new Date(w.sun*864e5);
       const date=`${sd.getUTCDate()}-${ud.getUTCDate()}`;
       let body;
-      if(w.racing.length)body=w.racing.slice(0,3).map(e=>`<span class="wn" style="--c:${colorOf(e)}"><i></i><b>${esc(shortEvName(e))}</b></span>`).join("")+(w.racing.length>3?`<span class="wmo">+${w.racing.length-3} more</span>`:"");
+      if(w.racing.length)body=w.racing.slice(0,3).map(e=>{const a=dn(e.start),mid=a>w.sun||a<w.sat?" ("+fmt(e.start,{weekday:"short",day:"numeric"})+")":"";return `<span class="wn" style="--c:${colorOf(e)}"><i></i><b>${esc(shortEvName(e)+mid)}</b></span>`}).join("")+(w.racing.length>3?`<span class="wmo">+${w.racing.length-3} more</span>`:"");
       else if(w.opts.length)body=`<span class="wn">${w.opts.length} on</span>`;
       else body=`<span class="wx" aria-label="Nothing found">×</span>`;
       html+=`<button class="wt ${cls}" data-wfj="${w.i}" aria-label="${fmt(isoOf(w.sat),{day:"numeric",month:"short"})}"><span class="wd">${date}</span>${body}</button>`;
