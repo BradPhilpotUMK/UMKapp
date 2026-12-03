@@ -732,10 +732,10 @@
    "venue": "Various circuits, Portugal",
    "kind": "club",
    "short": "EKPT",
-   "note": "FPAK-sanctioned Easykart trophy; final 2026 round at Bombarral 8 Nov. 2027 not yet published.",
+   "note": "2027 dates not yet published.",
    "book": "https://www.fpak.pt/campeonatos/2026/karting/ekpt",
    "color": "#F5C542",
-   "checked": 1793599755234
+   "checked": 1796277891091
   },
   {
    "id": "pt-karting-madeira",
@@ -746,7 +746,7 @@
    "note": "Trofeu 2026 ended 1 Nov (Faial 5); Taca da Madeira 13 Dec 2026. 2027 not yet published.",
    "book": "https://www.fpak.pt/campeonatos/2026/karting/tfkm",
    "color": "#B36BFF",
-   "checked": 1793599755234
+   "checked": 1796277891091
   },
   {
    "id": "de-oakc",
@@ -754,10 +754,10 @@
    "venue": "Lohsa / Mülsen / Templin, Germany",
    "kind": "club",
    "short": "OAKC",
-   "note": "2026 final was 18 Oct at Lohsa; five 2027 events planned (start Mulsen, final Lohsa) but dates not yet published.",
+   "note": "2027 calendar published (Nov 2026): 5 events incl. Cheb (CZ).",
    "book": "https://www.oakc.de/",
    "color": "#FF6B6B",
-   "checked": 1793599755234
+   "checked": 1796277891091
   },
   {
    "id": "de-wakc",
@@ -765,10 +765,10 @@
    "venue": "Various circuits, western Germany",
    "kind": "club",
    "short": "WAKC",
-   "note": "2026 season over. 2027 dates not yet published.",
+   "note": "2027 calendar published (Nov 2026): 5 rounds.",
    "book": "https://www.adac-motorsport.de/adac-kart-clubsport",
    "color": "#9BD13B",
-   "checked": 1793599755234
+   "checked": 1796277891091
   },
   {
    "id": "de-nakc",
@@ -776,10 +776,10 @@
    "venue": "Various circuits, northern Germany",
    "kind": "club",
    "short": "NAKC",
-   "note": "2026 season over. 2027 dates not yet published.",
+   "note": "2027 dates not yet published.",
    "book": "https://www.nakc.de/",
    "color": "#22C3B0",
-   "checked": 1793599755234
+   "checked": 1796277891091
   },
   {
    "id": "de-eifel-erft-cup",
@@ -787,11 +787,11 @@
    "venue": "Erftlandring Kerpen / Dahlemer Binz, Germany",
    "kind": "club",
    "short": "EEC",
-   "note": "2026 final was 24-25 Oct at Kerpen. 2027 not yet published.",
+   "note": "Series continues in 2027 (start and finish at Kerpen); dates not seen yet.",
    "book": "https://www.kcbb.de/index.php/meisterschaften/eifel-erft-cup-info",
    "phone": "+49 2275 913214",
    "color": "#8B6CF0",
-   "checked": 1793599755234
+   "checked": 1796277891091
   },
   {
    "id": "nl-united-karting-series",
@@ -799,11 +799,11 @@
    "venue": "Various circuits, Netherlands / Belgium",
    "kind": "club",
    "short": "UKS",
-   "note": "2026 season ended with round 7 at Genk (31 Oct-1 Nov). 2027 calendar not yet published.",
+   "note": "2027 rounds 1-5 dated (Media-Kart calendar); later rounds not published.",
    "book": "https://www.chrono.nl/",
    "phone": "+31 6 53 81 44 37",
    "color": "#E3342F",
-   "checked": 1793599755234
+   "checked": 1796277891091
   },
   {
    "id": "nl-nk-4-takt-karting",
@@ -811,11 +811,11 @@
    "venue": "Various circuits, Netherlands",
    "kind": "club",
    "short": "NK4T",
-   "note": "Final 2026 round at Landsard 14-15 Nov. 2027 not yet published.",
+   "note": "2027 dates not yet published.",
    "book": "https://www.chrono.nl/nk-4-takt/",
    "phone": "+31 6 53 81 44 37",
    "color": "#3BD16F",
-   "checked": 1793599755234
+   "checked": 1796277891091
   },
   {
    "id": "nl-chrono-open-winter-serie",
@@ -827,7 +827,7 @@
    "book": "https://www.chrono.nl/nk-4-takt/winter-serie-4-takt/",
    "phone": "+31 6 53 81 44 37",
    "color": "#E040C8",
-   "checked": 1793599755234
+   "checked": 1796277891091
   },
   {
    "id": "be-gk4-kart-series",
@@ -835,10 +835,10 @@
    "venue": "Mariembourg / Genk / Kerpen / Spa-Francorchamps",
    "kind": "club",
    "short": "GK4",
-   "note": "2026 season finale at Genk 14-15 Nov. 2027 calendar not yet published.",
+   "note": "2027 dates not yet published.",
    "book": "https://www.gk4-kartseries.com/",
    "color": "#4C8DFF",
-   "checked": 1793599755234
+   "checked": 1796277891091
   },
   {
    "id": "be-bnl-karting-series",
@@ -6514,6 +6514,156 @@
    "location": "Layrac, France",
    "kind": "race",
    "source": "https://www.karting-sud.com/karting-occitanie-calendriers-resultats/calendrier-et-resultats-2027"
+  },
+  {
+   "id": "de-oakc-2027-04-10-round-1",
+   "seriesId": "de-oakc",
+   "title": "Round 1",
+   "start": "2027-04-10",
+   "end": "2027-04-11",
+   "location": "Arena E, Mulsen, Germany",
+   "kind": "race",
+   "source": "https://www.motorsport-xl.de/news/2026/OAKC/OAKC-2027-Fuenf-Rennwochenenden-und-Premiere-in-Tschechien-61672.html"
+  },
+  {
+   "id": "de-oakc-2027-05-23-round-2",
+   "seriesId": "de-oakc",
+   "title": "Round 2",
+   "start": "2027-05-23",
+   "end": "2027-05-23",
+   "location": "Lohsa, Germany",
+   "kind": "race",
+   "source": "https://www.motorsport-xl.de/news/2026/OAKC/OAKC-2027-Fuenf-Rennwochenenden-und-Premiere-in-Tschechien-61672.html"
+  },
+  {
+   "id": "de-oakc-2027-06-27-round-3",
+   "seriesId": "de-oakc",
+   "title": "Round 3",
+   "start": "2027-06-27",
+   "end": "2027-06-27",
+   "location": "Templin, Germany",
+   "kind": "race",
+   "source": "https://www.motorsport-xl.de/news/2026/OAKC/OAKC-2027-Fuenf-Rennwochenenden-und-Premiere-in-Tschechien-61672.html"
+  },
+  {
+   "id": "de-oakc-2027-08-22-round-4",
+   "seriesId": "de-oakc",
+   "title": "Round 4",
+   "start": "2027-08-22",
+   "end": "2027-08-22",
+   "location": "Kartarena Cheb, Cheb, Czech Republic",
+   "kind": "race",
+   "source": "https://www.motorsport-xl.de/news/2026/OAKC/OAKC-2027-Fuenf-Rennwochenenden-und-Premiere-in-Tschechien-61672.html"
+  },
+  {
+   "id": "de-oakc-2027-10-15-round-5--final-",
+   "seriesId": "de-oakc",
+   "title": "Round 5 (Final)",
+   "start": "2027-10-15",
+   "end": "2027-10-16",
+   "location": "Arena E, Mulsen, Germany",
+   "kind": "race",
+   "source": "https://www.motorsport-xl.de/news/2026/OAKC/OAKC-2027-Fuenf-Rennwochenenden-und-Premiere-in-Tschechien-61672.html"
+  },
+  {
+   "id": "de-wakc-2027-04-25-wakc-1",
+   "seriesId": "de-wakc",
+   "title": "WAKC 1",
+   "start": "2027-04-25",
+   "end": "2027-04-25",
+   "location": "Stefan-Bellof-Ring, Oppenrod, Germany",
+   "kind": "race",
+   "source": "http://www.motorsport-xl.de/news/2026/WAKC/Neue-Saison-neue-Moeglichkeiten-WAKC-praesentiert-die-Planungen-fuer-2027-61874.html"
+  },
+  {
+   "id": "de-wakc-2027-05-23-wakc-2",
+   "seriesId": "de-wakc",
+   "title": "WAKC 2",
+   "start": "2027-05-23",
+   "end": "2027-05-23",
+   "location": "Vogelsbergring, Wittgenborn, Germany",
+   "kind": "race",
+   "source": "http://www.motorsport-xl.de/news/2026/WAKC/Neue-Saison-neue-Moeglichkeiten-WAKC-praesentiert-die-Planungen-fuer-2027-61874.html"
+  },
+  {
+   "id": "de-wakc-2027-06-20-wakc-3",
+   "seriesId": "de-wakc",
+   "title": "WAKC 3",
+   "start": "2027-06-20",
+   "end": "2027-06-20",
+   "location": "Odenwaldring, Schaafheim, Germany",
+   "kind": "race",
+   "source": "http://www.motorsport-xl.de/news/2026/WAKC/Neue-Saison-neue-Moeglichkeiten-WAKC-praesentiert-die-Planungen-fuer-2027-61874.html"
+  },
+  {
+   "id": "de-wakc-2027-07-25-wakc-4",
+   "seriesId": "de-wakc",
+   "title": "WAKC 4",
+   "start": "2027-07-25",
+   "end": "2027-07-25",
+   "location": "Erftlandring, Kerpen, Germany",
+   "kind": "race",
+   "source": "http://www.motorsport-xl.de/news/2026/WAKC/Neue-Saison-neue-Moeglichkeiten-WAKC-praesentiert-die-Planungen-fuer-2027-61874.html"
+  },
+  {
+   "id": "de-wakc-2027-09-05-wakc-5",
+   "seriesId": "de-wakc",
+   "title": "WAKC 5",
+   "start": "2027-09-05",
+   "end": "2027-09-05",
+   "location": "Emstalstadion, Harsewinkel, Germany",
+   "kind": "race",
+   "source": "http://www.motorsport-xl.de/news/2026/WAKC/Neue-Saison-neue-Moeglichkeiten-WAKC-praesentiert-die-Planungen-fuer-2027-61874.html"
+  },
+  {
+   "id": "nl-united-karting-series-2027-03-27-round-1",
+   "seriesId": "nl-united-karting-series",
+   "title": "Round 1",
+   "start": "2027-03-27",
+   "end": "2027-03-28",
+   "location": "Karting Genk, Genk, Belgium",
+   "kind": "race",
+   "source": "https://media-kart.com/calendrier-2027-mois/"
+  },
+  {
+   "id": "nl-united-karting-series-2027-04-17-round-2",
+   "seriesId": "nl-united-karting-series",
+   "title": "Round 2",
+   "start": "2027-04-17",
+   "end": "2027-04-18",
+   "location": "Kartbaan Berghem, Berghem, Netherlands",
+   "kind": "race",
+   "source": "https://media-kart.com/calendrier-2027-mois/"
+  },
+  {
+   "id": "nl-united-karting-series-2027-06-26-round-3",
+   "seriesId": "nl-united-karting-series",
+   "title": "Round 3",
+   "start": "2027-06-26",
+   "end": "2027-06-27",
+   "location": "Erftlandring, Kerpen, Germany",
+   "kind": "race",
+   "source": "https://media-kart.com/calendrier-2027-mois/"
+  },
+  {
+   "id": "nl-united-karting-series-2027-08-21-round-4",
+   "seriesId": "nl-united-karting-series",
+   "title": "Round 4",
+   "start": "2027-08-21",
+   "end": "2027-08-22",
+   "location": "Karting des Fagnes, Mariembourg, Belgium",
+   "kind": "race",
+   "source": "https://media-kart.com/calendrier-2027-mois/"
+  },
+  {
+   "id": "nl-united-karting-series-2027-10-09-round-5",
+   "seriesId": "nl-united-karting-series",
+   "title": "Round 5",
+   "start": "2027-10-09",
+   "end": "2027-10-10",
+   "location": "Kartbaan Berghem, Berghem, Netherlands",
+   "kind": "race",
+   "source": "https://media-kart.com/calendrier-2027-mois/"
   }
  ]
 }
