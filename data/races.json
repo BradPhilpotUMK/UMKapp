@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T05:59Z",
+ "updated": "2026-12-03T05:57Z",
  "series": [
   {
    "id": "access-karting",
@@ -356,7 +356,7 @@
    "kind": "rental",
    "color": "#22C3B0",
    "short": "BRKC",
-   "checked": 1793599755234,
+   "checked": 1796277420183,
    "note": "BRKC 2027 26-28 Feb confirmed",
    "book": "https://brkc.co.uk/enter-brkc",
    "phone": "01908 904111",
@@ -369,8 +369,8 @@
    "kind": "rental",
    "color": "#D9D23A",
    "short": "BIKC",
-   "checked": 1793599755234,
-   "note": "National Finals 14-15 Nov 2026; 2027 not published",
+   "checked": 1796277420183,
+   "note": "2026 finished (National Finals 14-15 Nov); 2027 dates not published yet",
    "book": "https://www.team-sport.co.uk/go-kart-racing-events/bikc",
    "logoUrl": "logos/british-indoor-karting-championship.png"
   },
@@ -381,7 +381,7 @@
    "kind": "rental",
    "color": "#FF5C8A",
    "short": "C100",
-   "checked": 1793599755234,
+   "checked": 1796277420183,
    "note": "2027 Senior Sprint National calendar (10 rounds)",
    "book": "https://club100.co.uk/",
    "logoUrl": "logos/club100-sprint-championship.png"
@@ -393,8 +393,8 @@
    "kind": "rental",
    "color": "#4C7DFF",
    "short": "BUKC",
-   "checked": 1793599755234,
-   "note": "Qualifiers 13-15 Nov; rest of 2026-27 calendar not published in text",
+   "checked": 1796277420183,
+   "note": "2026-27 Mains, Inters and Drivers Championship dates published",
    "book": "https://bukc.co.uk/",
    "logoUrl": "logos/british-universities-karting-championship.png"
   },
@@ -405,7 +405,7 @@
    "kind": "rental",
    "color": "#E040C8",
    "short": "SWS",
-   "checked": 1793599755234,
+   "checked": 1796277420183,
    "note": "2027 UK dates not published yet",
    "book": "https://www.sodiwseries.com/en-gb",
    "logoUrl": "logos/sodi-world-series-uk.png"
@@ -417,8 +417,8 @@
    "kind": "rental",
    "color": "#3BD16F",
    "short": "SWS",
-   "checked": 1793599755234,
-   "note": "2027: 4 finals; E-Finals 29 Apr-1 May dated, other three not dated in text",
+   "checked": 1796277420183,
+   "note": "2027: all four International Finals dated",
    "book": "https://www.sodiwseries.com/en-gb",
    "logoUrl": "logos/sodi-world-finals.png"
   },
@@ -429,7 +429,7 @@
    "kind": "rental",
    "color": "#3BB3E0",
    "short": "24H",
-   "checked": 1793599755234,
+   "checked": 1796277420183,
    "note": "24H Karting Championship (Teesside Motorsports)",
    "book": "https://teessidemotorsports.co.uk/karting/24hr-karting/24hr-karts/",
    "phone": "01642 231117",
@@ -442,8 +442,8 @@
    "kind": "rental",
    "color": "#E10600",
    "short": "S25",
-   "checked": 1793599755234,
-   "note": "No dated 2026/2027 edition found"
+   "checked": 1796277420183,
+   "note": "No dated 2027 edition found"
   },
   {
    "id": "bulgaria-25-hours",
@@ -452,8 +452,8 @@
    "kind": "rental",
    "color": "#F5A623",
    "short": "BG25",
-   "checked": 1793599755234,
-   "note": "2027 date not published yet",
+   "checked": 1796277420183,
+   "note": "2027 edition 19-20 Jun",
    "book": "https://app.karting-events.com/season-reservations",
    "logoUrl": "logos/bulgaria-25-hours.png"
   },
@@ -1155,7 +1155,7 @@
    "kind": "rental",
    "color": "#29A8E0",
    "short": "TWE",
-   "checked": 1792995590857,
+   "checked": 1796277420183,
    "note": "Owner and hire Pro karts",
    "book": "https://teessidemotorsports.co.uk/winter-enduro-2026-27-race-all-winter-at-teesside-motorsports/",
    "phone": "01642 231117",
@@ -4774,16 +4774,6 @@
    "source": "https://systems.alphatiming.co.uk/bukc"
   },
   {
-   "id": "sodi-world-finals-2027-04-29-sws-international-e-",
-   "seriesId": "sodi-world-finals",
-   "title": "SWS International E-Finals 2027",
-   "start": "2027-04-29",
-   "end": "2027-05-01",
-   "location": "VM Karting Center, Vantaa, Finland",
-   "kind": "race",
-   "source": "https://www.sodiwseries.com/en-gb/news/annonce-des-dates-officielles-de-la-sws-international-e-finals-2027-194.html"
-  },
-  {
    "id": "dutch-24h-2027-04-10-dutch-24h-april-2027",
    "seriesId": "dutch-24h",
    "title": "Dutch 24H April 2027",
@@ -6640,6 +6630,146 @@
    "location": "Bayford Meadows, Sittingbourne",
    "kind": "race",
    "source": "https://www.alpharacehub.com/bmkr/event/433746"
+  },
+  {
+   "id": "british-universities-karting-championship-2027-01-28-mains-rounds-1---2",
+   "seriesId": "british-universities-karting-championship",
+   "title": "Mains Rounds 1 & 2",
+   "start": "2027-01-28",
+   "end": "2027-01-28",
+   "location": "Buckmore Park, Kent",
+   "kind": "race",
+   "source": "https://bukc.co.uk/championship/premier-class-2026"
+  },
+  {
+   "id": "british-universities-karting-championship-2027-01-29-inters-round-1",
+   "seriesId": "british-universities-karting-championship",
+   "title": "Inters Round 1",
+   "start": "2027-01-29",
+   "end": "2027-01-29",
+   "location": "Buckmore Park, Kent",
+   "kind": "race",
+   "source": "https://www.alpharacehub.com/bukc"
+  },
+  {
+   "id": "british-universities-karting-championship-2027-03-03-mains-rounds-3---4",
+   "seriesId": "british-universities-karting-championship",
+   "title": "Mains Rounds 3 & 4",
+   "start": "2027-03-03",
+   "end": "2027-03-03",
+   "location": "Warden Law, Sunderland",
+   "kind": "race",
+   "source": "https://bukc.co.uk/championship/premier-class-2026"
+  },
+  {
+   "id": "british-universities-karting-championship-2027-03-04-inters-round-2",
+   "seriesId": "british-universities-karting-championship",
+   "title": "Inters Round 2",
+   "start": "2027-03-04",
+   "end": "2027-03-04",
+   "location": "Warden Law, Sunderland",
+   "kind": "race",
+   "source": "https://www.alpharacehub.com/bukc"
+  },
+  {
+   "id": "british-universities-karting-championship-2027-03-24-mains-rounds-5---6",
+   "seriesId": "british-universities-karting-championship",
+   "title": "Mains Rounds 5 & 6",
+   "start": "2027-03-24",
+   "end": "2027-03-24",
+   "location": "Glan y Gors, Cerrigydrudion",
+   "kind": "race",
+   "source": "https://bukc.co.uk/championship/premier-class-2026"
+  },
+  {
+   "id": "british-universities-karting-championship-2027-03-25-inters-round-3",
+   "seriesId": "british-universities-karting-championship",
+   "title": "Inters Round 3",
+   "start": "2027-03-25",
+   "end": "2027-03-25",
+   "location": "Glan y Gors, Cerrigydrudion",
+   "kind": "race",
+   "source": "https://www.alpharacehub.com/bukc"
+  },
+  {
+   "id": "british-universities-karting-championship-2027-04-23-mains-rounds-7---8",
+   "seriesId": "british-universities-karting-championship",
+   "title": "Mains Rounds 7 & 8",
+   "start": "2027-04-23",
+   "end": "2027-04-23",
+   "location": "Llandow, Cowbridge",
+   "kind": "race",
+   "source": "https://bukc.co.uk/championship/premier-class-2026"
+  },
+  {
+   "id": "british-universities-karting-championship-2027-04-24-drivers-championship",
+   "seriesId": "british-universities-karting-championship",
+   "title": "Drivers Championship",
+   "start": "2027-04-24",
+   "end": "2027-04-24",
+   "location": "Llandow, Cowbridge",
+   "kind": "race",
+   "source": "https://bukc.co.uk/championships/drivers-championship"
+  },
+  {
+   "id": "british-universities-karting-championship-2027-04-25-inters-round-4",
+   "seriesId": "british-universities-karting-championship",
+   "title": "Inters Round 4",
+   "start": "2027-04-25",
+   "end": "2027-04-25",
+   "location": "Llandow, Cowbridge",
+   "kind": "race",
+   "source": "https://www.alpharacehub.com/bukc"
+  },
+  {
+   "id": "sodi-world-finals-2027-04-29-sws-international-e-",
+   "seriesId": "sodi-world-finals",
+   "title": "SWS International E-Finals 2027",
+   "start": "2027-04-29",
+   "end": "2027-05-01",
+   "location": "VM Karting Center, Vantaa, Finland",
+   "kind": "race",
+   "source": "https://www.sodiwseries.com/en-gb/news/annonce-des-dates-officielles-de-la-sws-international-e-finals-2027-194.html"
+  },
+  {
+   "id": "sodi-world-finals-2027-05-17-sws-international-r-",
+   "seriesId": "sodi-world-finals",
+   "title": "SWS International R-Finals 2027",
+   "start": "2027-05-17",
+   "end": "2027-05-19",
+   "location": "Circuit de l'Enclos, Septfontaines, France",
+   "kind": "race",
+   "source": "https://www.sodiwseries.com/en-gb/news/announcing-the-dates-for-the-2027-sws-international-r-finals-196.html"
+  },
+  {
+   "id": "sodi-world-finals-2027-05-26-sws-international-sp",
+   "seriesId": "sodi-world-finals",
+   "title": "SWS International Sprint Finals 2027",
+   "start": "2027-05-26",
+   "end": "2027-05-29",
+   "location": "Gran Karting Club, Gran Canaria, Spain",
+   "kind": "race",
+   "source": "https://www.sodiwseries.com/en-gb/news/announcing-the-dates-for-the-2027-sws-international-sprint-finals-195.html"
+  },
+  {
+   "id": "sodi-world-finals-2027-07-07-sws-international-en",
+   "seriesId": "sodi-world-finals",
+   "title": "SWS International Endurance Finals 2027",
+   "start": "2027-07-07",
+   "end": "2027-07-10",
+   "location": "Circuito di Pomposa, Italy",
+   "kind": "race",
+   "source": "https://www.sodiwseries.com/en-gb/news/announcement-of-the-dates-for-the-sws-international-endurance-finals-2027-197.html"
+  },
+  {
+   "id": "bulgaria-25-hours-2027-06-19-bulgaria-25-hours",
+   "seriesId": "bulgaria-25-hours",
+   "title": "Bulgaria 25 Hours",
+   "start": "2027-06-19",
+   "end": "2027-06-20",
+   "location": "Karting Track Pautalia, Kyustendil, Bulgaria",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/endurance-25h-2027-06-19-karting-track-pautalia"
   }
  ],
  "restore": [
