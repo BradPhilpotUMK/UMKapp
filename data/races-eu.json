@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T06:04Z",
+ "updated": "2026-12-03T06:05Z",
  "country": "eu",
  "series": [
   {
@@ -846,10 +846,10 @@
    "venue": "Karting Genk, Genk, Belgium",
    "kind": "club",
    "short": "BNL",
-   "note": "2026 season ended with BNL #4 at Genk (2-4 Oct). 2027 calendar not yet published.",
+   "note": "2027 BNL calendar published; listed under BNL Karting Series.",
    "book": "https://www.bnlkartingseries.com/",
    "color": "#F5A623",
-   "checked": 1793599755234
+   "checked": 1796277922045
   },
   {
    "id": "be-karting-des-fagnes-club",
@@ -868,10 +868,10 @@
    "venue": "Ikast / Grindsted / Rødby, Denmark",
    "kind": "club",
    "short": "DKL",
-   "note": "2026 DKL rounds were cancelled; 2027 dates not yet published.",
+   "note": "2027 dates not yet published.",
    "book": "https://danishkartingleague.dk",
    "color": "#F5C542",
-   "checked": 1793599755234
+   "checked": 1796277922045
   },
   {
    "id": "se-skcc",
@@ -879,10 +879,10 @@
    "venue": "Various circuits, southern Sweden",
    "kind": "club",
    "short": "SKCC",
-   "note": "2026 season over. 2027 dates not yet published.",
+   "note": "2027 calendar (7 rounds) listed on gokarting.no.",
    "book": "https://skcc.se/",
    "color": "#B36BFF",
-   "checked": 1793599755234
+   "checked": 1796277922045
   },
   {
    "id": "se-kart-cup-vast",
@@ -890,10 +890,10 @@
    "venue": "Various circuits, western Sweden",
    "kind": "club",
    "short": "KCV",
-   "note": "2026 season ended Sep. 2027 dates not yet published.",
+   "note": "2027 dates not yet published.",
    "book": "https://kcv.nu/",
    "color": "#FF6B6B",
-   "checked": 1793599755234
+   "checked": 1796277922045
   },
   {
    "id": "se-mkr",
@@ -901,10 +901,10 @@
    "venue": "Various circuits, central Sweden",
    "kind": "club",
    "short": "MKR",
-   "note": "2026 season ended (MKR 7 Katrineholm, Sep). 2027 dates not yet published.",
+   "note": "2027 dates not yet published.",
    "book": "https://mkr-karting.se/",
    "color": "#9BD13B",
-   "checked": 1793599755234
+   "checked": 1796277922045
   },
   {
    "id": "se-norrlandscupen",
@@ -912,10 +912,10 @@
    "venue": "Various circuits, northern Sweden",
    "kind": "club",
    "short": "NLC",
-   "note": "2026 final was 29 Aug at Umea. 2027 dates not yet published.",
+   "note": "2027 dates not yet published.",
    "book": "https://norrlandscup.se/",
    "color": "#22C3B0",
-   "checked": 1793599755234
+   "checked": 1796277922045
   },
   {
    "id": "no-vestlandsmesterskapet",
@@ -923,10 +923,10 @@
    "venue": "Various circuits, western Norway",
    "kind": "club",
    "short": "VLM",
-   "note": "2026 season over. 2027 dates not yet published.",
+   "note": "2027 dates not yet published.",
    "book": "https://gokarting.no/series/vestlandsmesterskapet.html",
    "color": "#8B6CF0",
-   "checked": 1793599755234
+   "checked": 1796277922045
   },
   {
    "id": "cz-moravsky-pohar",
@@ -967,10 +967,10 @@
    "venue": "Jesolo / Třinec / Bruck / Kecskemét",
    "kind": "club",
    "short": "RMCE",
-   "note": "2026 season ended with Mojo Cup, Jesolo (23-25 Oct). 2027 calendar not yet published.",
+   "note": "2027 calendar published; listed under Rotax MAX Challenge Central Europe.",
    "book": "https://rmc-ce.com/",
    "color": "#4C8DFF",
-   "checked": 1793599755234
+   "checked": 1796277922045
   },
   {
    "id": "ch-swiss-kart-championship",
@@ -978,10 +978,10 @@
    "venue": "Various circuits (IT/FR/CH)",
    "kind": "club",
    "short": "CSK",
-   "note": "2026 championship ended 10 Oct at Wohlen. 2027 calendar not yet published.",
+   "note": "2027 provisional calendar published; listed under Swiss Kart Championship.",
    "book": "https://motorsport.ch/fr/karting/championnat-suisse",
    "color": "#F5A623",
-   "checked": 1793599755234
+   "checked": 1796277922045
   },
   {
    "id": "pl-rotax-max-challenge-poland",
@@ -1000,10 +1000,10 @@
    "venue": "Europe, multiple venues",
    "kind": "rental",
    "short": "SWS",
-   "note": "2027: four separate finals. E-Finals (Vantaa) and R-Sprint Finals (Septfontaines) dated; Sprint Finals (Gran Karting Club, Gran Canaria) and Endurance Finals (Pomposa) dates not yet published.",
+   "note": "2027: four finals dated (E-Finals Vantaa, R-Finals Enclos, Sprint Gran Canaria, Endurance Pomposa).",
    "book": "https://www.sodiwseries.com/en-gb",
    "color": "#F5C542",
-   "checked": 1793599755234
+   "checked": 1796277922045
   },
   {
    "id": "kart-world-championship",
@@ -4616,16 +4616,6 @@
    "source": "https://www.mondial-karting.com/evenements2027/3MKEvents2027.pdf"
   },
   {
-   "id": "sws-international-finals-2027-04-29-sws-international-e-finals-2027",
-   "seriesId": "sws-international-finals",
-   "title": "SWS International E-Finals 2027",
-   "start": "2027-04-29",
-   "end": "2027-05-01",
-   "location": "VM Karting Center, Vantaa, Finland",
-   "kind": "race",
-   "source": "https://www.sodiwseries.com/zh-cn/news/annonce-des-dates-officielles-de-la-sws-international-e-finals-2027-194.html"
-  },
-  {
    "id": "adac-kart-masters-2027-05-01-schweppermannring",
    "seriesId": "adac-kart-masters",
    "title": "Round 1",
@@ -4914,16 +4904,6 @@
    "location": "Karting des Fagnes, Mariembourg, Belgium",
    "kind": "race",
    "source": "https://www.kartxpress.com/ReadMore/2027-iame-euro-series-calendar-revealed-five-events-three-countries-another-season-to-remember"
-  },
-  {
-   "id": "sws-international-finals-2027-06-17-sws-international-r-sprint-finals-2027",
-   "seriesId": "sws-international-finals",
-   "title": "SWS International R-Sprint Finals 2027",
-   "start": "2027-06-17",
-   "end": "2027-06-19",
-   "location": "Circuit de l'Enclos, Septfontaines, France",
-   "kind": "race",
-   "source": "https://www.facebook.com/sodiwseries/posts/%EF%B8%8F-%F0%9D%90%92%F0%9D%90%96%F0%9D%90%92-%F0%9D%90%88%F0%9D%90%8D%F0%9D%90%93%F0%9D%90%84%F0%9D%90%91%F0%9D%90%8D%F0%9D%90%80%F0%9D%90%93%F0%9D%90%88%F0%9D%90%8E%F0%9D%90%8D%F0%9D%90%80%F0%9D%90%8B-%F0%9D%90%91-%F0%9D%90%92%F0%9D%90%8F%F0%9D%90%91%F0%9D%90%88%F0%9D%90%8D%F0%9D%90%93-%F0%9D%90%85%F0%9D%90%88%F0%9D%90%8D%F0%9D%90%80%F0%9D%90%8B%F0%9D%90%92-%F0%9D%9F%90%F0%9D%9F%8E%F0%9D%9F%90%F0%9D%9F%95-%EF%B8%8F-here-are-the-official-quotas-for-the-/1384030393875973"
   },
   {
    "id": "dkm-2027-06-18-prokart-raceland",
@@ -6664,6 +6644,115 @@
    "location": "Kartbaan Berghem, Berghem, Netherlands",
    "kind": "race",
    "source": "https://media-kart.com/calendrier-2027-mois/"
+  },
+  {
+   "id": "se-skcc-2027-04-17-skcc-1",
+   "seriesId": "se-skcc",
+   "title": "SKCC 1",
+   "start": "2027-04-17",
+   "end": "2027-04-18",
+   "location": "Kalmar, Sweden",
+   "kind": "race",
+   "source": "https://gokarting.no/events"
+  },
+  {
+   "id": "se-skcc-2027-05-22-skcc-2",
+   "seriesId": "se-skcc",
+   "title": "SKCC 2",
+   "start": "2027-05-22",
+   "end": "2027-05-23",
+   "location": "Axamo, Jonkoping, Sweden",
+   "kind": "race",
+   "source": "https://gokarting.no/events"
+  },
+  {
+   "id": "se-skcc-2027-06-05-skcc-3",
+   "seriesId": "se-skcc",
+   "title": "SKCC 3",
+   "start": "2027-06-05",
+   "end": "2027-06-06",
+   "location": "Malmo, Sweden",
+   "kind": "race",
+   "source": "https://gokarting.no/events"
+  },
+  {
+   "id": "se-skcc-2027-06-19-skcc-4",
+   "seriesId": "se-skcc",
+   "title": "SKCC 4",
+   "start": "2027-06-19",
+   "end": "2027-06-20",
+   "location": "Kristianstad, Sweden",
+   "kind": "race",
+   "source": "https://gokarting.no/events"
+  },
+  {
+   "id": "se-skcc-2027-07-03-skcc-5",
+   "seriesId": "se-skcc",
+   "title": "SKCC 5",
+   "start": "2027-07-03",
+   "end": "2027-07-04",
+   "location": "Helsingborg, Sweden",
+   "kind": "race",
+   "source": "https://gokarting.no/events"
+  },
+  {
+   "id": "se-skcc-2027-08-28-skcc-6",
+   "seriesId": "se-skcc",
+   "title": "SKCC 6",
+   "start": "2027-08-28",
+   "end": "2027-08-29",
+   "location": "KS Klippan, Klippan, Sweden",
+   "kind": "race",
+   "source": "https://gokarting.no/events"
+  },
+  {
+   "id": "se-skcc-2027-09-18-skcc-7",
+   "seriesId": "se-skcc",
+   "title": "SKCC 7",
+   "start": "2027-09-18",
+   "end": "2027-09-19",
+   "location": "Hagaslattsbanan, Sweden",
+   "kind": "race",
+   "source": "https://gokarting.no/events"
+  },
+  {
+   "id": "sws-international-finals-2027-04-29-sws-international-e-",
+   "seriesId": "sws-international-finals",
+   "title": "SWS International E-Finals 2027",
+   "start": "2027-04-29",
+   "end": "2027-05-01",
+   "location": "VM Karting Center, Vantaa, Finland",
+   "kind": "race"
+  },
+  {
+   "id": "sws-international-finals-2027-05-17-sws-international-r-",
+   "seriesId": "sws-international-finals",
+   "title": "SWS International R-Finals 2027",
+   "start": "2027-05-17",
+   "end": "2027-05-19",
+   "location": "Circuit de l'Enclos, Septfontaines, France",
+   "kind": "race",
+   "source": "https://www.sodiwseries.com/en-gb/news/announcing-the-dates-for-the-2027-sws-international-r-finals-196.html"
+  },
+  {
+   "id": "sws-international-finals-2027-05-26-sws-international-sp",
+   "seriesId": "sws-international-finals",
+   "title": "SWS International Sprint Finals 2027",
+   "start": "2027-05-26",
+   "end": "2027-05-29",
+   "location": "Gran Karting Club, Gran Canaria, Spain",
+   "kind": "race",
+   "source": "https://www.sodiwseries.com/en-gb/news/announcing-the-dates-for-the-2027-sws-international-sprint-finals-195.html"
+  },
+  {
+   "id": "sws-international-finals-2027-07-07-sws-international-en",
+   "seriesId": "sws-international-finals",
+   "title": "SWS International Endurance Finals 2027",
+   "start": "2027-07-07",
+   "end": "2027-07-10",
+   "location": "Circuito di Pomposa, Italy",
+   "kind": "race",
+   "source": "https://www.sodiwseries.com/en-gb/news/announcement-of-the-dates-for-the-sws-international-endurance-finals-2027-197.html"
   }
  ]
 }
