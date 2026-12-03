@@ -207,10 +207,10 @@
    "venue": "South Garda Karting, Lonato del Garda, Italy",
    "kind": "national",
    "short": "IAMEFG",
-   "note": "IAME Final Games 7-8 Nov 2026 confirmed on IAME calendar.",
+   "note": "Not on the 2027 IAME calendar yet; 2027 date not published.",
    "book": "https://www.iame-motorsport.com/iame-series-italy",
    "color": "#B36BFF",
-   "checked": 1793599755234
+   "checked": 1796277778368
   },
   {
    "id": "champions-of-the-future-academy",
@@ -264,10 +264,10 @@
    "venue": "South Garda Karting, Lonato del Garda, Italy",
    "kind": "national",
    "short": "TDI",
-   "note": "54th edition 12-15 Nov 2026 confirmed (KZ2, OK-N, OK-NJ, Mini).",
+   "note": "54th edition held 12-15 Nov 2026; 2027 date not published yet.",
    "book": "https://www.trofeodelleindustrie.it/",
    "color": "#E3342F",
-   "checked": 1793599755234
+   "checked": 1796277778368
   },
   {
    "id": "trofeo-andrea-margutti",
@@ -278,7 +278,7 @@
    "note": "37th edition held 12-15 Mar 2026. 2027 date not published yet.",
    "book": "https://www.acisport.it/it/cik/home",
    "color": "#3BD16F",
-   "checked": 1793599755234
+   "checked": 1796277778368
   },
   {
    "id": "aci-karting-italian-championship",
@@ -286,10 +286,10 @@
    "venue": "Italy, multiple venues",
    "kind": "national",
    "short": "CIK",
-   "note": "2027 dates published by ACI (Oct 2026); circuits to be announced. Race-day dates.",
+   "note": "2027 dates and circuits approved by ACI (Nov 2026); Coppa dei Campioni circuit TBA.",
    "book": "https://www.acisport.it/en/cik/home",
    "color": "#E040C8",
-   "checked": 1793599755234
+   "checked": 1796277778368
   },
   {
    "id": "dkm",
@@ -300,7 +300,7 @@
    "note": "2027 calendar published by ADAC (Oct 2026), Germany + Czech Republic; subject to change.",
    "book": "https://www.adac-motorsport.de/en/deutsche-kart-meisterschaft/",
    "color": "#4C8DFF",
-   "checked": 1793599755234
+   "checked": 1796277778368
   },
   {
    "id": "adac-kart-masters",
@@ -311,7 +311,7 @@
    "note": "2027 dates published (Oct 2026); new ADAC Mini Academy class.",
    "book": "https://www.adac-motorsport.de/",
    "color": "#F5A623",
-   "checked": 1793599755234
+   "checked": 1796277778368
   },
   {
    "id": "sueddeutscher-adac-kart-cup",
@@ -333,7 +333,7 @@
    "note": "2027 calendar published (Oct 2026); Light and Pro merged into one series.",
    "book": "https://www.german-karting-series.de/",
    "color": "#F5C542",
-   "checked": 1793599755234
+   "checked": 1796277778368
   },
   {
    "id": "ffsa-championnat-de-france",
@@ -5686,66 +5686,6 @@
    "source": "https://www.motorsport-xl.de/news/2026/Champions-of-the-Future/Champions-of-the-Future-Vier-Stationen-fuer-die-Euro-Series-2027-61074.html"
   },
   {
-   "id": "aci-karting-italian-championship-2027-04-18-round-1",
-   "seriesId": "aci-karting-italian-championship",
-   "title": "Round 1",
-   "start": "2027-04-18",
-   "end": "2027-04-18",
-   "location": "Circuit TBA, Italy",
-   "kind": "race",
-   "source": "https://www.vroomkart.it/news/46745/le-date-del-campionato-italiano-aci-karting-2027-e-gare-titolate-aci"
-  },
-  {
-   "id": "aci-karting-italian-championship-2027-05-23-round-2",
-   "seriesId": "aci-karting-italian-championship",
-   "title": "Round 2",
-   "start": "2027-05-23",
-   "end": "2027-05-23",
-   "location": "Circuit TBA, Italy",
-   "kind": "race",
-   "source": "https://www.vroomkart.it/news/46745/le-date-del-campionato-italiano-aci-karting-2027-e-gare-titolate-aci"
-  },
-  {
-   "id": "aci-karting-italian-championship-2027-06-20-round-3",
-   "seriesId": "aci-karting-italian-championship",
-   "title": "Round 3",
-   "start": "2027-06-20",
-   "end": "2027-06-20",
-   "location": "Circuit TBA, Italy",
-   "kind": "race",
-   "source": "https://www.vroomkart.it/news/46745/le-date-del-campionato-italiano-aci-karting-2027-e-gare-titolate-aci"
-  },
-  {
-   "id": "aci-karting-italian-championship-2027-07-18-round-4",
-   "seriesId": "aci-karting-italian-championship",
-   "title": "Round 4",
-   "start": "2027-07-18",
-   "end": "2027-07-18",
-   "location": "Circuit TBA, Italy",
-   "kind": "race",
-   "source": "https://www.vroomkart.it/news/46745/le-date-del-campionato-italiano-aci-karting-2027-e-gare-titolate-aci"
-  },
-  {
-   "id": "aci-karting-italian-championship-2027-09-19-round-5",
-   "seriesId": "aci-karting-italian-championship",
-   "title": "Round 5",
-   "start": "2027-09-19",
-   "end": "2027-09-19",
-   "location": "Circuit TBA, Italy",
-   "kind": "race",
-   "source": "https://www.vroomkart.it/news/46745/le-date-del-campionato-italiano-aci-karting-2027-e-gare-titolate-aci"
-  },
-  {
-   "id": "aci-karting-italian-championship-2027-10-10-kzn---trofeo-naziona",
-   "seriesId": "aci-karting-italian-championship",
-   "title": "KZN + Trofeo Nazionale MINI Gr.3",
-   "start": "2027-10-10",
-   "end": "2027-10-10",
-   "location": "Circuit TBA, Italy",
-   "kind": "race",
-   "source": "https://www.vroomkart.it/news/46745/le-date-del-campionato-italiano-aci-karting-2027-e-gare-titolate-aci"
-  },
-  {
    "id": "nm-karting-norway-2027-06-25-nm-i-karting-2027",
    "seriesId": "nm-karting-norway",
    "title": "NM i karting 2027",
@@ -6364,6 +6304,76 @@
    "location": "South Garda Karting, Lonato del Garda, Italy",
    "kind": "race",
    "source": "https://www.vortex-rok.com/notizia_en.php?n=3257"
+  },
+  {
+   "id": "aci-karting-italian-championship-2027-04-16-round-1",
+   "seriesId": "aci-karting-italian-championship",
+   "title": "Round 1",
+   "start": "2027-04-16",
+   "end": "2027-04-18",
+   "location": "World Circuit La Conca, Muro Leccese, Italy",
+   "kind": "race",
+   "source": "https://www.acisport.it/it/CIK/notizie/2026/128670/le-date-e-i-circuiti-del-campionato-italiano-aci-karting-2027-e-gare-titolate-aci/mixed"
+  },
+  {
+   "id": "aci-karting-italian-championship-2027-05-21-round-2",
+   "seriesId": "aci-karting-italian-championship",
+   "title": "Round 2",
+   "start": "2027-05-21",
+   "end": "2027-05-23",
+   "location": "Circuito Internazionale Triscina, Triscina, Italy",
+   "kind": "race",
+   "source": "https://www.acisport.it/it/CIK/notizie/2026/128670/le-date-e-i-circuiti-del-campionato-italiano-aci-karting-2027-e-gare-titolate-aci/mixed"
+  },
+  {
+   "id": "aci-karting-italian-championship-2027-06-18-round-3",
+   "seriesId": "aci-karting-italian-championship",
+   "title": "Round 3",
+   "start": "2027-06-18",
+   "end": "2027-06-20",
+   "location": "Leopard Circuit Viterbo, Viterbo, Italy",
+   "kind": "race",
+   "source": "https://www.acisport.it/it/CIK/notizie/2026/128670/le-date-e-i-circuiti-del-campionato-italiano-aci-karting-2027-e-gare-titolate-aci/mixed"
+  },
+  {
+   "id": "aci-karting-italian-championship-2027-07-16-round-4",
+   "seriesId": "aci-karting-italian-championship",
+   "title": "Round 4",
+   "start": "2027-07-16",
+   "end": "2027-07-18",
+   "location": "Cremona Circuit, Cremona, Italy",
+   "kind": "race",
+   "source": "https://www.acisport.it/it/CIK/notizie/2026/128670/le-date-e-i-circuiti-del-campionato-italiano-aci-karting-2027-e-gare-titolate-aci/mixed"
+  },
+  {
+   "id": "aci-karting-italian-championship-2027-09-17-round-5",
+   "seriesId": "aci-karting-italian-championship",
+   "title": "Round 5",
+   "start": "2027-09-17",
+   "end": "2027-09-19",
+   "location": "Franciacorta Karting Track, Castrezzato, Italy",
+   "kind": "race",
+   "source": "https://www.acisport.it/it/CIK/notizie/2026/128670/le-date-e-i-circuiti-del-campionato-italiano-aci-karting-2027-e-gare-titolate-aci/mixed"
+  },
+  {
+   "id": "aci-karting-italian-championship-2027-10-09-coppa-dei-campioni-a",
+   "seriesId": "aci-karting-italian-championship",
+   "title": "Coppa dei Campioni ACI Sport",
+   "start": "2027-10-09",
+   "end": "2027-10-10",
+   "location": "Circuit TBA, Italy",
+   "kind": "race",
+   "source": "https://www.acisport.it/it/CIK/notizie/2026/128670/le-date-e-i-circuiti-del-campionato-italiano-aci-karting-2027-e-gare-titolate-aci/mixed"
+  },
+  {
+   "id": "aci-karting-italian-championship-2027-11-05-kzn---trofeo-naziona",
+   "seriesId": "aci-karting-italian-championship",
+   "title": "KZN + Trofeo Nazionale MINI Gr.3",
+   "start": "2027-11-05",
+   "end": "2027-11-07",
+   "location": "South Garda Karting, Lonato del Garda, Italy",
+   "kind": "race",
+   "source": "https://www.acisport.it/it/CIK/notizie/2026/128670/le-date-e-i-circuiti-del-campionato-italiano-aci-karting-2027-e-gare-titolate-aci/mixed"
   }
  ]
 }
