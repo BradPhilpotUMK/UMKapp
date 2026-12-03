@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-02T06:09Z",
+ "updated": "2026-12-03T06:06Z",
  "country": "us",
  "series": [
   {
@@ -8,11 +8,11 @@
    "venue": "Las Vegas, NV",
    "kind": "national",
    "short": "SNATS",
-   "note": "SuperNats 29 and 30 confirmed on SKUSA schedule.",
+   "note": "SuperNats 30 (10-14 Nov 2027) confirmed on SKUSA schedule.",
    "book": "https://www.superkartsusa.com/national/skusa-supernationals.html",
    "phone": "(951) 491-0808",
    "color": "#3BD16F",
-   "checked": 1793599755234
+   "checked": 1796277967814
   },
   {
    "id": "skusa-winter-series",
@@ -20,11 +20,11 @@
    "venue": "Orlando, FL",
    "kind": "national",
    "short": "SKWS",
-   "note": "2027 Winter Series confirmed at Orlando Kart Center (official schedule).",
+   "note": "2027 Winter Series at Orlando Kart Center (official schedule).",
    "book": "https://www.superkartsusa.com/national/skusa-winter-series.html",
    "phone": "(951) 491-0808",
    "color": "#E040C8",
-   "checked": 1793599755234
+   "checked": 1796277967814
   },
   {
    "id": "skusa-pro-tour",
@@ -32,11 +32,11 @@
    "venue": "US, multiple venues",
    "kind": "national",
    "short": "SKPT",
-   "note": "2027 dates published; venues still TBA.",
+   "note": "2027 venues confirmed: NOLA, MCC Cincinnati, New Castle.",
    "book": "https://www.superkartsusa.com/national/skusa-pro-tour.html",
    "phone": "(951) 491-0808",
    "color": "#4C8DFF",
-   "checked": 1793599755234
+   "checked": 1796277967814
   },
   {
    "id": "skusa-california-pkc",
@@ -44,11 +44,11 @@
    "venue": "US, multiple venues (CA/NV)",
    "kind": "national",
    "short": "PKC",
-   "note": "2027 dates published; venues still TBA.",
+   "note": "2027 venues confirmed (PKRA, Buttonwillow, Sonoma x2, Spring Mountain).",
    "book": "https://www.superkartsusa.com/regional/california-pkc.html",
    "phone": "(951) 491-0808",
    "color": "#F5A623",
-   "checked": 1793599755234
+   "checked": 1796277967814
   },
   {
    "id": "texas-sprint-racing-series",
@@ -56,10 +56,10 @@
    "venue": "US, multiple venues (TX/LA)",
    "kind": "national",
    "short": "TSRS",
-   "note": "2027 calendar published; Rounds 1-4 venues now confirmed, Round 5 TBA.",
+   "note": "2027 calendar published; all five venues confirmed.",
    "book": "https://raceselect.com/tsrs",
    "color": "#16C5D9",
-   "checked": 1793599755234
+   "checked": 1796277967814
   },
   {
    "id": "rok-florida-winter-tour",
@@ -67,11 +67,11 @@
    "venue": "US, multiple venues (FL)",
    "kind": "national",
    "short": "FWT",
-   "note": "2027 dates confirmed; Rounds 2 & 3 venues still TBA.",
+   "note": "2027 confirmed: Sebring, then Orlando Kart Center for Rounds 2 and 3.",
    "book": "https://fwt.rokcup.com/en",
    "phone": "(407) 476-5635",
    "color": "#F5C542",
-   "checked": 1793599755234
+   "checked": 1796277967814
   },
   {
    "id": "rok-vegas",
@@ -83,7 +83,7 @@
    "book": "https://rokcupusa.com/rok-vegas/",
    "phone": "(407) 476-5635",
    "color": "#B36BFF",
-   "checked": 1793599755234
+   "checked": 1796277967814
   },
   {
    "id": "rok-sonoma",
@@ -91,11 +91,11 @@
    "venue": "Sonoma, CA",
    "kind": "national",
    "short": "ROKS",
-   "note": "Kept dates from Aug 2026 schedule release; ROK calendar/Sonoma pages show conflicting TC1 dates (Mar 20-21, Apr 16-18, May 1-2, Fest West Jun 5-6).",
+   "note": "2027 dates per ROK Cup USA calendar page (Triple Crown 1 & 2, Fest West 5-6 Jun).",
    "book": "https://rokcupusa.com/rok-sonoma/",
    "phone": "(407) 476-5635",
    "color": "#FF6B6B",
-   "checked": 1793599755234
+   "checked": 1796277967814
   },
   {
    "id": "uspks",
@@ -107,7 +107,7 @@
    "book": "https://www.uspks.com/schedule/",
    "phone": "217-652-6275",
    "color": "#9BD13B",
-   "checked": 1793599755234
+   "checked": 1796277967814
   },
   {
    "id": "rotax-max-challenge-usa",
@@ -115,10 +115,10 @@
    "venue": "US, multiple venues",
    "kind": "national",
    "short": "RMC",
-   "note": "Oct 2026 Race Rotax update says April-announced 2027 dates unchanged; America's Trophy and US Trophy Final venues still TBA.",
+   "note": "2027 venues confirmed: Orlando (Winter Trophy), NOLA and MCC (America's Trophy), New Castle (US Trophy Final).",
    "book": "https://racerotax.com/",
    "color": "#22C3B0",
-   "checked": 1793599755234
+   "checked": 1796277967814
   },
   {
    "id": "wka-manufacturers-cup",
@@ -2094,16 +2094,6 @@
    "source": "https://pkra.com/racing-schedule/"
   },
   {
-   "id": "skusa-winter-series-2027-01-16-rounds-1-2",
-   "seriesId": "skusa-winter-series",
-   "title": "Rounds 1 & 2",
-   "start": "2027-01-16",
-   "end": "2027-01-17",
-   "location": "Orlando Kart Center, Orlando, FL",
-   "kind": "race",
-   "source": "https://www.superkartsusa.com/event-schedules.html"
-  },
-  {
    "id": "k1-canton-2027-01-17-endurance-championship-season-9-rd-2",
    "seriesId": "k1-canton",
    "title": "Endurance Championship Season 9 Rd 2",
@@ -2112,26 +2102,6 @@
    "location": "K1 Speed Canton, Canton, OH",
    "kind": "race",
    "source": "https://www.k1speed.com/canton-endurance-race-sign-up.html"
-  },
-  {
-   "id": "rok-florida-winter-tour-2027-01-22-round-1",
-   "seriesId": "rok-florida-winter-tour",
-   "title": "Round 1",
-   "start": "2027-01-22",
-   "end": "2027-01-24",
-   "location": "Sebring International Raceway (temporary circuit), Sebring, FL",
-   "kind": "race",
-   "source": "https://rokcupusa.com/rok-cup-usa-confirms-2027-florida-winter-tour-dates/"
-  },
-  {
-   "id": "rotax-max-challenge-usa-2027-01-22-rmc-winter-trophy-rounds-1-2",
-   "seriesId": "rotax-max-challenge-usa",
-   "title": "RMC Winter Trophy Rounds 1 & 2",
-   "start": "2027-01-22",
-   "end": "2027-01-24",
-   "location": "Orlando Kart Center, Orlando, FL",
-   "kind": "race",
-   "source": "https://racerotax.com/media/2027-rmc-season-update-winter-trophy-location-grand-finals-tickets-and-prizes/"
   },
   {
    "id": "tri-c-karters-2027-01-23-chill-challenge-blizzard-3",
@@ -2174,16 +2144,6 @@
    "source": "https://pkra.com/racing-schedule/"
   },
   {
-   "id": "skusa-winter-series-2027-02-12-rounds-3-4",
-   "seriesId": "skusa-winter-series",
-   "title": "Rounds 3 & 4",
-   "start": "2027-02-12",
-   "end": "2027-02-14",
-   "location": "Orlando Kart Center, Orlando, FL",
-   "kind": "race",
-   "source": "https://www.superkartsusa.com/event-schedules.html"
-  },
-  {
    "id": "cotf-america-2027-02-19-west-round-k1-circuit-winchester",
    "seriesId": "cotf-america",
    "title": "West Round - K1 Circuit Winchester",
@@ -2192,16 +2152,6 @@
    "location": "K1 Circuit, Winchester, CA",
    "kind": "race",
    "source": "https://www.championskartingamerica.com/2027-championship/"
-  },
-  {
-   "id": "rotax-max-challenge-usa-2027-02-19-rmc-winter-trophy-rounds-3-4",
-   "seriesId": "rotax-max-challenge-usa",
-   "title": "RMC Winter Trophy Rounds 3 & 4",
-   "start": "2027-02-19",
-   "end": "2027-02-21",
-   "location": "Orlando Kart Center, Orlando, FL",
-   "kind": "race",
-   "source": "https://racerotax.com/media/2027-rmc-season-update-winter-trophy-location-grand-finals-tickets-and-prizes/"
   },
   {
    "id": "k1-canton-2027-02-21-endurance-championship-season-9-rd-4",
@@ -2222,26 +2172,6 @@
    "location": "PKRA, Adobe Dam Regional Park, Glendale, AZ",
    "kind": "race",
    "source": "https://pkra.com/racing-schedule/"
-  },
-  {
-   "id": "rok-florida-winter-tour-2027-02-26-round-2",
-   "seriesId": "rok-florida-winter-tour",
-   "title": "Round 2",
-   "start": "2027-02-26",
-   "end": "2027-02-28",
-   "location": "Venue TBA, Florida",
-   "kind": "race",
-   "source": "https://rokcupusa.com/rok-cup-usa-confirms-2027-florida-winter-tour-dates/"
-  },
-  {
-   "id": "texas-sprint-racing-series-2027-02-26-round-1",
-   "seriesId": "texas-sprint-racing-series",
-   "title": "Round 1",
-   "start": "2027-02-26",
-   "end": "2027-02-28",
-   "location": "Speedsportz Racing Park, New Caney, TX",
-   "kind": "race",
-   "source": "https://www.texassprintseries.com/"
   },
   {
    "id": "lvgp-leagues-enduros-2027-02-27-junior-league-round-4",
@@ -2294,26 +2224,6 @@
    "source": "https://pkra.com/racing-schedule/"
   },
   {
-   "id": "rok-florida-winter-tour-2027-03-12-round-3",
-   "seriesId": "rok-florida-winter-tour",
-   "title": "Round 3",
-   "start": "2027-03-12",
-   "end": "2027-03-14",
-   "location": "Venue TBA, Florida",
-   "kind": "race",
-   "source": "https://rokcupusa.com/rok-cup-usa-confirms-2027-florida-winter-tour-dates/"
-  },
-  {
-   "id": "skusa-california-pkc-2027-03-12-rounds-1-2",
-   "seriesId": "skusa-california-pkc",
-   "title": "Rounds 1 & 2",
-   "start": "2027-03-12",
-   "end": "2027-03-14",
-   "location": "Venue TBA",
-   "kind": "race",
-   "source": "https://www.superkartsusa.com/event-schedules.html"
-  },
-  {
    "id": "pkra-2027-03-21-round-9-vintage-st-ccw",
    "seriesId": "pkra",
    "title": "Round 9 (Vintage-ST CCW)",
@@ -2334,16 +2244,6 @@
    "source": "https://www.championskartingamerica.com/2027-championship/"
   },
   {
-   "id": "texas-sprint-racing-series-2027-04-02-round-2",
-   "seriesId": "texas-sprint-racing-series",
-   "title": "Round 2",
-   "start": "2027-04-02",
-   "end": "2027-04-04",
-   "location": "North Texas Karters, Denton, TX",
-   "kind": "race",
-   "source": "https://www.texassprintseries.com/"
-  },
-  {
    "id": "tri-c-karters-2027-04-03-club-series-round-3",
    "seriesId": "tri-c-karters",
    "title": "Club Series Round 3",
@@ -2352,16 +2252,6 @@
    "location": "Apex Racing Center, Perris, CA",
    "kind": "race",
    "source": "https://www.tri-ckarters.org/"
-  },
-  {
-   "id": "skusa-pro-tour-2027-04-09-winternationals-rounds-1-2",
-   "seriesId": "skusa-pro-tour",
-   "title": "WinterNationals (Rounds 1 & 2)",
-   "start": "2027-04-09",
-   "end": "2027-04-11",
-   "location": "Venue TBA",
-   "kind": "race",
-   "source": "https://www.superkartsusa.com/event-schedules.html"
   },
   {
    "id": "lvgp-leagues-enduros-2027-04-10-junior-league-round-5",
@@ -2384,26 +2274,6 @@
    "source": "https://pkra.com/racing-schedule/"
   },
   {
-   "id": "rotax-max-challenge-usa-2027-04-16-rmc-america-s-trophy-rounds-1-2",
-   "seriesId": "rotax-max-challenge-usa",
-   "title": "RMC America's Trophy Rounds 1 & 2",
-   "start": "2027-04-16",
-   "end": "2027-04-18",
-   "location": "Venue TBA",
-   "kind": "race",
-   "source": "https://racerotax.com/media/2027-rmc-season-update-winter-trophy-location-grand-finals-tickets-and-prizes/"
-  },
-  {
-   "id": "rok-sonoma-2027-04-17-triple-crown-1-round-1",
-   "seriesId": "rok-sonoma",
-   "title": "Triple Crown 1 Round 1",
-   "start": "2027-04-17",
-   "end": "2027-04-18",
-   "location": "Sonoma Raceway Karting Center, Sonoma, CA",
-   "kind": "race",
-   "source": "https://rokcupusa.com/rok-sonoma-unveils-2027-schedule-featuring-dual-triple-crowns-and-the-return-of-rok-fest-west/"
-  },
-  {
    "id": "cascadia-karting-cup-2027-04-30-event-1",
    "seriesId": "cascadia-karting-cup",
    "title": "Event 1",
@@ -2422,26 +2292,6 @@
    "location": "New Castle Motorsports Park, New Castle, IN",
    "kind": "race",
    "source": "https://www.route66kartracing.com/documents/2026/08/event-timeline-ra26.pdf"
-  },
-  {
-   "id": "texas-sprint-racing-series-2027-04-30-round-3",
-   "seriesId": "texas-sprint-racing-series",
-   "title": "Round 3",
-   "start": "2027-04-30",
-   "end": "2027-05-02",
-   "location": "Amarillo Motorsports Park, Panhandle, TX",
-   "kind": "race",
-   "source": "https://www.texassprintseries.com/"
-  },
-  {
-   "id": "rok-sonoma-2027-05-01-triple-crown-1-round-2",
-   "seriesId": "rok-sonoma",
-   "title": "Triple Crown 1 Round 2",
-   "start": "2027-05-01",
-   "end": "2027-05-02",
-   "location": "Sonoma Raceway Karting Center, Sonoma, CA",
-   "kind": "race",
-   "source": "https://rokcupusa.com/rok-sonoma-unveils-2027-schedule-featuring-dual-triple-crowns-and-the-return-of-rok-fest-west/"
   },
   {
    "id": "tri-c-karters-2027-05-01-club-series-round-4",
@@ -2464,16 +2314,6 @@
    "source": "https://www.uspks.com/schedule/"
   },
   {
-   "id": "skusa-california-pkc-2027-05-22-round-3",
-   "seriesId": "skusa-california-pkc",
-   "title": "Round 3",
-   "start": "2027-05-22",
-   "end": "2027-05-23",
-   "location": "Venue TBA",
-   "kind": "race",
-   "source": "https://www.superkartsusa.com/event-schedules.html"
-  },
-  {
    "id": "cotf-america-2027-05-28-west-round-sonoma",
    "seriesId": "cotf-america",
    "title": "West Round - Sonoma",
@@ -2484,16 +2324,6 @@
    "source": "https://www.championskartingamerica.com/2027-championship/"
   },
   {
-   "id": "rok-sonoma-2027-06-05-triple-crown-1-round-3",
-   "seriesId": "rok-sonoma",
-   "title": "Triple Crown 1 Round 3",
-   "start": "2027-06-05",
-   "end": "2027-06-06",
-   "location": "Sonoma Raceway Karting Center, Sonoma, CA",
-   "kind": "race",
-   "source": "https://rokcupusa.com/rok-sonoma-unveils-2027-schedule-featuring-dual-triple-crowns-and-the-return-of-rok-fest-west/"
-  },
-  {
    "id": "tri-c-karters-2027-06-05-club-series-round-5",
    "seriesId": "tri-c-karters",
    "title": "Club Series Round 5",
@@ -2502,26 +2332,6 @@
    "location": "Apex Racing Center, Perris, CA",
    "kind": "race",
    "source": "https://www.tri-ckarters.org/"
-  },
-  {
-   "id": "skusa-pro-tour-2027-06-11-springnationals-rounds-3-4",
-   "seriesId": "skusa-pro-tour",
-   "title": "SpringNationals (Rounds 3 & 4)",
-   "start": "2027-06-11",
-   "end": "2027-06-13",
-   "location": "Venue TBA",
-   "kind": "race",
-   "source": "https://www.superkartsusa.com/event-schedules.html"
-  },
-  {
-   "id": "rotax-max-challenge-usa-2027-06-18-rmc-america-s-trophy-rounds-3-4",
-   "seriesId": "rotax-max-challenge-usa",
-   "title": "RMC America's Trophy Rounds 3 & 4",
-   "start": "2027-06-18",
-   "end": "2027-06-20",
-   "location": "Venue TBA",
-   "kind": "race",
-   "source": "https://racerotax.com/media/2027-rmc-season-update-winter-trophy-location-grand-finals-tickets-and-prizes/"
   },
   {
    "id": "route-66-sprint-series-2027-06-18-round-2",
@@ -2554,26 +2364,6 @@
    "source": "https://www.uspks.com/schedule/"
   },
   {
-   "id": "rok-sonoma-2027-06-26-triple-crown-2-round-4",
-   "seriesId": "rok-sonoma",
-   "title": "Triple Crown 2 Round 4",
-   "start": "2027-06-26",
-   "end": "2027-06-27",
-   "location": "Sonoma Raceway Karting Center, Sonoma, CA",
-   "kind": "race",
-   "source": "https://rokcupusa.com/rok-sonoma-unveils-2027-schedule-featuring-dual-triple-crowns-and-the-return-of-rok-fest-west/"
-  },
-  {
-   "id": "texas-sprint-racing-series-2027-07-09-round-4",
-   "seriesId": "texas-sprint-racing-series",
-   "title": "Round 4",
-   "start": "2027-07-09",
-   "end": "2027-07-11",
-   "location": "NOLA Motorsports Park, Avondale, LA",
-   "kind": "race",
-   "source": "https://www.texassprintseries.com/"
-  },
-  {
    "id": "cotf-america-2027-07-16-east-round-k1-circuit-whiteland",
    "seriesId": "cotf-america",
    "title": "East Round - K1 Circuit Whiteland",
@@ -2594,26 +2384,6 @@
    "source": "https://www.route66kartracing.com/documents/2026/08/event-timeline-ra26.pdf"
   },
   {
-   "id": "rok-sonoma-2027-07-17-rok-fest-west",
-   "seriesId": "rok-sonoma",
-   "title": "ROK Fest West",
-   "start": "2027-07-17",
-   "end": "2027-07-18",
-   "location": "Sonoma Raceway Karting Center, Sonoma, CA",
-   "kind": "race",
-   "source": "https://rokcupusa.com/rok-sonoma-unveils-2027-schedule-featuring-dual-triple-crowns-and-the-return-of-rok-fest-west/"
-  },
-  {
-   "id": "skusa-pro-tour-2027-07-23-summernationals-rounds-5-6",
-   "seriesId": "skusa-pro-tour",
-   "title": "SummerNationals (Rounds 5 & 6)",
-   "start": "2027-07-23",
-   "end": "2027-07-25",
-   "location": "Venue TBA",
-   "kind": "race",
-   "source": "https://www.superkartsusa.com/event-schedules.html"
-  },
-  {
    "id": "cotf-america-2027-07-30-west-round-utah-motorsports-campus",
    "seriesId": "cotf-america",
    "title": "West Round - Utah Motorsports Campus",
@@ -2622,16 +2392,6 @@
    "location": "Utah Motorsports Campus, Erda, UT",
    "kind": "race",
    "source": "https://www.championskartingamerica.com/2027-championship/"
-  },
-  {
-   "id": "rotax-max-challenge-usa-2027-07-30-rmc-us-trophy-final",
-   "seriesId": "rotax-max-challenge-usa",
-   "title": "RMC US Trophy Final",
-   "start": "2027-07-30",
-   "end": "2027-08-01",
-   "location": "Venue TBA",
-   "kind": "race",
-   "source": "https://racerotax.com/media/2027-rmc-season-update-winter-trophy-location-grand-finals-tickets-and-prizes/"
   },
   {
    "id": "tri-c-karters-2027-07-31-club-series-round-6",
@@ -2654,16 +2414,6 @@
    "source": "https://www.uspks.com/schedule/"
   },
   {
-   "id": "rok-sonoma-2027-08-07-triple-crown-2-round-5",
-   "seriesId": "rok-sonoma",
-   "title": "Triple Crown 2 Round 5",
-   "start": "2027-08-07",
-   "end": "2027-08-08",
-   "location": "Sonoma Raceway Karting Center, Sonoma, CA",
-   "kind": "race",
-   "source": "https://rokcupusa.com/rok-sonoma-unveils-2027-schedule-featuring-dual-triple-crowns-and-the-return-of-rok-fest-west/"
-  },
-  {
    "id": "route-66-sprint-series-2027-08-13-round-4",
    "seriesId": "route-66-sprint-series",
    "title": "Round 4",
@@ -2672,26 +2422,6 @@
    "location": "Briggs & Stratton Motorplex (Road America), Plymouth, WI",
    "kind": "race",
    "source": "https://www.route66kartracing.com/documents/2026/08/event-timeline-ra26.pdf"
-  },
-  {
-   "id": "skusa-california-pkc-2027-08-14-round-4",
-   "seriesId": "skusa-california-pkc",
-   "title": "Round 4",
-   "start": "2027-08-14",
-   "end": "2027-08-15",
-   "location": "Venue TBA",
-   "kind": "race",
-   "source": "https://www.superkartsusa.com/event-schedules.html"
-  },
-  {
-   "id": "texas-sprint-racing-series-2027-08-27-round-5",
-   "seriesId": "texas-sprint-racing-series",
-   "title": "Round 5",
-   "start": "2027-08-27",
-   "end": "2027-08-29",
-   "location": "Venue TBA, Texas",
-   "kind": "race",
-   "source": "https://www.texassprintseries.com/"
   },
   {
    "id": "cotf-america-2027-09-03-east-round-mcc-cincinnati",
@@ -2714,16 +2444,6 @@
    "source": "https://www.tri-ckarters.org/"
   },
   {
-   "id": "skusa-california-pkc-2027-09-11-round-5",
-   "seriesId": "skusa-california-pkc",
-   "title": "Round 5",
-   "start": "2027-09-11",
-   "end": "2027-09-12",
-   "location": "Venue TBA",
-   "kind": "race",
-   "source": "https://www.superkartsusa.com/event-schedules.html"
-  },
-  {
    "id": "cotf-america-2027-09-17-west-round-spring-mountain",
    "seriesId": "cotf-america",
    "title": "West Round - Spring Mountain",
@@ -2744,16 +2464,6 @@
    "source": "https://www.route66kartracing.com/documents/2026/08/event-timeline-ra26.pdf"
   },
   {
-   "id": "rok-sonoma-2027-09-18-triple-crown-2-round-6",
-   "seriesId": "rok-sonoma",
-   "title": "Triple Crown 2 Round 6",
-   "start": "2027-09-18",
-   "end": "2027-09-19",
-   "location": "Sonoma Raceway Karting Center, Sonoma, CA",
-   "kind": "race",
-   "source": "https://rokcupusa.com/rok-sonoma-unveils-2027-schedule-featuring-dual-triple-crowns-and-the-return-of-rok-fest-west/"
-  },
-  {
    "id": "cascadia-karting-cup-2027-10-01-event-3",
    "seriesId": "cascadia-karting-cup",
    "title": "Event 3",
@@ -2772,16 +2482,6 @@
    "location": "Apex Racing Center, Perris, CA",
    "kind": "race",
    "source": "https://www.tri-ckarters.org/"
-  },
-  {
-   "id": "skusa-california-pkc-2027-10-09-round-6",
-   "seriesId": "skusa-california-pkc",
-   "title": "Round 6",
-   "start": "2027-10-09",
-   "end": "2027-10-10",
-   "location": "Venue TBA",
-   "kind": "race",
-   "source": "https://www.superkartsusa.com/event-schedules.html"
   },
   {
    "id": "uspks-2027-10-20-rio-las-vegas-non-points",
@@ -2902,6 +2602,306 @@
    "location": "Music City Kartplex, Shelbyville, TN",
    "kind": "race",
    "source": "https://musiccitykartplex.com/"
+  },
+  {
+   "id": "skusa-winter-series-2027-01-15-rounds-1---2",
+   "seriesId": "skusa-winter-series",
+   "title": "Rounds 1 & 2",
+   "start": "2027-01-15",
+   "end": "2027-01-17",
+   "location": "Orlando Kart Center, Orlando, FL",
+   "kind": "race",
+   "source": "http://superkartsusa.com/event-schedules.html"
+  },
+  {
+   "id": "skusa-winter-series-2027-02-12-rounds-3---4",
+   "seriesId": "skusa-winter-series",
+   "title": "Rounds 3 & 4",
+   "start": "2027-02-12",
+   "end": "2027-02-14",
+   "location": "Orlando Kart Center, Orlando, FL",
+   "kind": "race",
+   "source": "http://superkartsusa.com/event-schedules.html"
+  },
+  {
+   "id": "skusa-pro-tour-2027-04-09-winternationals--rou",
+   "seriesId": "skusa-pro-tour",
+   "title": "WinterNationals (Rounds 1 & 2)",
+   "start": "2027-04-09",
+   "end": "2027-04-11",
+   "location": "NOLA Motorsports Park, Avondale, LA",
+   "kind": "race",
+   "source": "http://superkartsusa.com/event-schedules.html"
+  },
+  {
+   "id": "skusa-pro-tour-2027-06-11-springnationals--rou",
+   "seriesId": "skusa-pro-tour",
+   "title": "SpringNationals (Rounds 3 & 4)",
+   "start": "2027-06-11",
+   "end": "2027-06-13",
+   "location": "Motorsports Country Club of Cincinnati, Batavia, OH",
+   "kind": "race",
+   "source": "http://superkartsusa.com/event-schedules.html"
+  },
+  {
+   "id": "skusa-pro-tour-2027-07-23-summernationals--rou",
+   "seriesId": "skusa-pro-tour",
+   "title": "SummerNationals (Rounds 5 & 6)",
+   "start": "2027-07-23",
+   "end": "2027-07-25",
+   "location": "New Castle Motorsports Park, New Castle, IN",
+   "kind": "race",
+   "source": "http://superkartsusa.com/event-schedules.html"
+  },
+  {
+   "id": "skusa-california-pkc-2027-03-12-rounds-1---2",
+   "seriesId": "skusa-california-pkc",
+   "title": "Rounds 1 & 2",
+   "start": "2027-03-12",
+   "end": "2027-03-14",
+   "location": "PKRA, Adobe Dam Regional Park, Glendale, AZ",
+   "kind": "race",
+   "source": "http://superkartsusa.com/event-schedules.html"
+  },
+  {
+   "id": "skusa-california-pkc-2027-05-15-round-3",
+   "seriesId": "skusa-california-pkc",
+   "title": "Round 3",
+   "start": "2027-05-15",
+   "end": "2027-05-16",
+   "location": "Buttonwillow Raceway Kart Track, Buttonwillow, CA",
+   "kind": "race",
+   "source": "http://superkartsusa.com/event-schedules.html"
+  },
+  {
+   "id": "skusa-california-pkc-2027-08-14-round-4",
+   "seriesId": "skusa-california-pkc",
+   "title": "Round 4",
+   "start": "2027-08-14",
+   "end": "2027-08-15",
+   "location": "Sonoma Raceway Karting Center, Sonoma, CA",
+   "kind": "race",
+   "source": "http://superkartsusa.com/event-schedules.html"
+  },
+  {
+   "id": "skusa-california-pkc-2027-09-11-round-5",
+   "seriesId": "skusa-california-pkc",
+   "title": "Round 5",
+   "start": "2027-09-11",
+   "end": "2027-09-12",
+   "location": "Sonoma Raceway Karting Center, Sonoma, CA",
+   "kind": "race",
+   "source": "http://superkartsusa.com/event-schedules.html"
+  },
+  {
+   "id": "skusa-california-pkc-2027-10-09-round-6",
+   "seriesId": "skusa-california-pkc",
+   "title": "Round 6",
+   "start": "2027-10-09",
+   "end": "2027-10-10",
+   "location": "Spring Mountain Karting Complex, Pahrump, NV",
+   "kind": "race",
+   "source": "http://superkartsusa.com/event-schedules.html"
+  },
+  {
+   "id": "texas-sprint-racing-series-2027-02-26-round-1",
+   "seriesId": "texas-sprint-racing-series",
+   "title": "Round 1",
+   "start": "2027-02-26",
+   "end": "2027-02-28",
+   "location": "Speedsportz Racing Park, New Caney, TX",
+   "kind": "race",
+   "source": "http://superkartsusa.com/event-schedules.html"
+  },
+  {
+   "id": "texas-sprint-racing-series-2027-04-02-round-2",
+   "seriesId": "texas-sprint-racing-series",
+   "title": "Round 2",
+   "start": "2027-04-02",
+   "end": "2027-04-04",
+   "location": "North Texas Karters, Denton, TX",
+   "kind": "race",
+   "source": "http://superkartsusa.com/event-schedules.html"
+  },
+  {
+   "id": "texas-sprint-racing-series-2027-04-30-round-3",
+   "seriesId": "texas-sprint-racing-series",
+   "title": "Round 3",
+   "start": "2027-04-30",
+   "end": "2027-05-02",
+   "location": "Amarillo Motorsports Park, Panhandle, TX",
+   "kind": "race",
+   "source": "http://superkartsusa.com/event-schedules.html"
+  },
+  {
+   "id": "texas-sprint-racing-series-2027-07-09-round-4",
+   "seriesId": "texas-sprint-racing-series",
+   "title": "Round 4",
+   "start": "2027-07-09",
+   "end": "2027-07-11",
+   "location": "NOLA Motorsports Park, Avondale, LA",
+   "kind": "race",
+   "source": "http://superkartsusa.com/event-schedules.html"
+  },
+  {
+   "id": "texas-sprint-racing-series-2027-08-27-round-5",
+   "seriesId": "texas-sprint-racing-series",
+   "title": "Round 5",
+   "start": "2027-08-27",
+   "end": "2027-08-29",
+   "location": "Oklahoma Motorsports Complex, OK",
+   "kind": "race",
+   "source": "http://superkartsusa.com/event-schedules.html"
+  },
+  {
+   "id": "rok-florida-winter-tour-2027-01-22-round-1",
+   "seriesId": "rok-florida-winter-tour",
+   "title": "Round 1",
+   "start": "2027-01-22",
+   "end": "2027-01-24",
+   "location": "Sebring International Raceway (temporary circuit), Sebring, FL",
+   "kind": "race",
+   "source": "https://rokcupusa.com/rok-cup-usa-confirms-orlando-kart-center-for-rounds-2-and-3-of-the-2027-florida-winter-tour"
+  },
+  {
+   "id": "rok-florida-winter-tour-2027-02-26-round-2",
+   "seriesId": "rok-florida-winter-tour",
+   "title": "Round 2",
+   "start": "2027-02-26",
+   "end": "2027-02-28",
+   "location": "Orlando Kart Center, Orlando, FL",
+   "kind": "race",
+   "source": "https://rokcupusa.com/rok-cup-usa-confirms-orlando-kart-center-for-rounds-2-and-3-of-the-2027-florida-winter-tour"
+  },
+  {
+   "id": "rok-florida-winter-tour-2027-03-12-round-3",
+   "seriesId": "rok-florida-winter-tour",
+   "title": "Round 3",
+   "start": "2027-03-12",
+   "end": "2027-03-14",
+   "location": "Orlando Kart Center, Orlando, FL",
+   "kind": "race",
+   "source": "https://rokcupusa.com/rok-cup-usa-confirms-orlando-kart-center-for-rounds-2-and-3-of-the-2027-florida-winter-tour"
+  },
+  {
+   "id": "rok-sonoma-2027-03-20-triple-crown-1-round",
+   "seriesId": "rok-sonoma",
+   "title": "Triple Crown 1 Round 1",
+   "start": "2027-03-20",
+   "end": "2027-03-21",
+   "location": "Sonoma Raceway Karting Center, Sonoma, CA",
+   "kind": "race",
+   "source": "https://rokcupusa.com/calendar"
+  },
+  {
+   "id": "rok-sonoma-2027-04-17-triple-crown-1-round",
+   "seriesId": "rok-sonoma",
+   "title": "Triple Crown 1 Round 2",
+   "start": "2027-04-17",
+   "end": "2027-04-18",
+   "location": "Sonoma Raceway Karting Center, Sonoma, CA",
+   "kind": "race",
+   "source": "https://rokcupusa.com/calendar"
+  },
+  {
+   "id": "rok-sonoma-2027-05-01-triple-crown-1-round",
+   "seriesId": "rok-sonoma",
+   "title": "Triple Crown 1 Round 3",
+   "start": "2027-05-01",
+   "end": "2027-05-02",
+   "location": "Sonoma Raceway Karting Center, Sonoma, CA",
+   "kind": "race",
+   "source": "https://rokcupusa.com/calendar"
+  },
+  {
+   "id": "rok-sonoma-2027-06-05-rok-fest-west",
+   "seriesId": "rok-sonoma",
+   "title": "ROK Fest West",
+   "start": "2027-06-05",
+   "end": "2027-06-06",
+   "location": "Sonoma Raceway Karting Center, Sonoma, CA",
+   "kind": "race",
+   "source": "https://rokcupusa.com/calendar"
+  },
+  {
+   "id": "rok-sonoma-2027-06-26-triple-crown-2-round",
+   "seriesId": "rok-sonoma",
+   "title": "Triple Crown 2 Round 1",
+   "start": "2027-06-26",
+   "end": "2027-06-27",
+   "location": "Sonoma Raceway Karting Center, Sonoma, CA",
+   "kind": "race",
+   "source": "https://rokcupusa.com/calendar"
+  },
+  {
+   "id": "rok-sonoma-2027-08-07-triple-crown-2-round",
+   "seriesId": "rok-sonoma",
+   "title": "Triple Crown 2 Round 2",
+   "start": "2027-08-07",
+   "end": "2027-08-08",
+   "location": "Sonoma Raceway Karting Center, Sonoma, CA",
+   "kind": "race",
+   "source": "https://rokcupusa.com/calendar"
+  },
+  {
+   "id": "rok-sonoma-2027-09-18-triple-crown-2-round",
+   "seriesId": "rok-sonoma",
+   "title": "Triple Crown 2 Round 3",
+   "start": "2027-09-18",
+   "end": "2027-09-19",
+   "location": "Sonoma Raceway Karting Center, Sonoma, CA",
+   "kind": "race",
+   "source": "https://rokcupusa.com/calendar"
+  },
+  {
+   "id": "rotax-max-challenge-usa-2027-01-22-rmc-winter-trophy-ro",
+   "seriesId": "rotax-max-challenge-usa",
+   "title": "RMC Winter Trophy Rounds 1 & 2",
+   "start": "2027-01-22",
+   "end": "2027-01-24",
+   "location": "Orlando Kart Center, Orlando, FL",
+   "kind": "race",
+   "source": "http://superkartsusa.com/event-schedules.html"
+  },
+  {
+   "id": "rotax-max-challenge-usa-2027-02-19-rmc-winter-trophy-ro",
+   "seriesId": "rotax-max-challenge-usa",
+   "title": "RMC Winter Trophy Rounds 3 & 4",
+   "start": "2027-02-19",
+   "end": "2027-02-21",
+   "location": "Orlando Kart Center, Orlando, FL",
+   "kind": "race",
+   "source": "http://superkartsusa.com/event-schedules.html"
+  },
+  {
+   "id": "rotax-max-challenge-usa-2027-04-16-rmc-america-s-trophy",
+   "seriesId": "rotax-max-challenge-usa",
+   "title": "RMC America's Trophy Rounds 1 & 2",
+   "start": "2027-04-16",
+   "end": "2027-04-18",
+   "location": "NOLA Motorsports Park, Avondale, LA",
+   "kind": "race",
+   "source": "http://superkartsusa.com/event-schedules.html"
+  },
+  {
+   "id": "rotax-max-challenge-usa-2027-06-18-rmc-america-s-trophy",
+   "seriesId": "rotax-max-challenge-usa",
+   "title": "RMC America's Trophy Rounds 3 & 4",
+   "start": "2027-06-18",
+   "end": "2027-06-20",
+   "location": "Motorsports Country Club of Cincinnati, Batavia, OH",
+   "kind": "race",
+   "source": "http://superkartsusa.com/event-schedules.html"
+  },
+  {
+   "id": "rotax-max-challenge-usa-2027-07-30-rmc-us-trophy-final",
+   "seriesId": "rotax-max-challenge-usa",
+   "title": "RMC US Trophy Final",
+   "start": "2027-07-30",
+   "end": "2027-08-01",
+   "location": "New Castle Motorsports Park, New Castle, IN",
+   "kind": "race",
+   "source": "http://superkartsusa.com/event-schedules.html"
   }
  ]
 }
