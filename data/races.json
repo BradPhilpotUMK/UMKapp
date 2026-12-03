@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T05:59Z",
+ "updated": "2026-12-03T06:00Z",
  "series": [
   {
    "id": "access-karting",
@@ -601,8 +601,8 @@
    "kind": "rtrack",
    "color": "#F2A93B",
    "short": "KS",
-   "checked": 1795881854354,
-   "note": "2027 Weekend Championship: 8 Sunday rounds, layouts TBC",
+   "checked": 1796277620670,
+   "note": "2027 Weekend Championship (8 Sunday rounds) and GR63 Academy Championship dates published",
    "book": "https://www.kart.silverstone.co.uk/championships",
    "logoUrl": "logos/kart-silverstone.png"
   },
@@ -1094,8 +1094,8 @@
    "kind": "rental",
    "color": "#4C7DFF",
    "short": "C73",
-   "checked": 1793599755234,
-   "note": "2026 calendar only as images; 2027 dates not published yet",
+   "checked": 1796277620670,
+   "note": "2027 dates not published yet",
    "book": "https://www.club73karting.co.uk/book-now",
    "logoUrl": "logos/club73-karting-championships.png"
   },
@@ -1106,8 +1106,8 @@
    "kind": "rental",
    "color": "#E040C8",
    "short": "FAT",
-   "checked": 1793599755234,
-   "note": "2027 UK events said to be live but dates not readable (booking system); Nov/Dec Shenington dates are development/testing",
+   "checked": 1796277620670,
+   "note": "2027 Regional Championship (9 rounds) published",
    "book": "https://fat-kartingleague.com/hubs",
    "logoUrl": "logos/fat-karting-league-uk.png"
   },
@@ -1118,8 +1118,8 @@
    "kind": "rental",
    "color": "#3BB3E0",
    "short": "EKS",
-   "checked": 1793599755234,
-   "note": "2026 season ends 28 Nov; 2027 dates not published yet",
+   "checked": 1796277620670,
+   "note": "2027 rounds to be announced in December; dates not published yet",
    "book": "https://elitekartingseries.co.uk/",
    "logoUrl": "logos/elite-karting-series.png"
   },
@@ -1130,7 +1130,7 @@
    "kind": "rental",
    "color": "#FF5C8A",
    "short": "SRK",
-   "checked": 1793599755234,
+   "checked": 1796277620670,
    "note": "Round dates not published on site; 2027 not published",
    "book": "https://www.srkchampionship.com/",
    "logoUrl": "logos/southern-rental-kart-championship.png"
@@ -1142,8 +1142,8 @@
    "kind": "rental",
    "color": "#F5A623",
    "short": "DRS",
-   "checked": 1793599755234,
-   "note": "2026 season ended R8 Silverstone 1 Nov; 2027 calendar page up but dates not readable yet",
+   "checked": 1796277620670,
+   "note": "2027 DRS40 R1-R2 dated; rest of 2027 calendar not readable yet",
    "book": "https://drs.alphatiming.co.uk/register/events",
    "phone": "01527 889595",
    "logoUrl": "logos/daniel-ricciardo-series.png"
@@ -1195,7 +1195,7 @@
    "logoUrl": "logos/daytona.png",
    "note": "2027 calendar from Daytona Motorsport",
    "book": "https://www.daytona.co.uk",
-   "checked": 1795788995196
+   "checked": 1796277620670
   },
   {
    "id": "jamie-chadwick-series",
@@ -1207,7 +1207,7 @@
    "logoUrl": "logos/daytona.png",
    "note": "2027 calendar from Daytona Motorsport",
    "book": "https://www.daytona.co.uk",
-   "checked": 1795788995196
+   "checked": 1796277620670
   },
   {
    "id": "daytona-dmax-tour",
@@ -1219,7 +1219,7 @@
    "logoUrl": "logos/daytona.png",
    "note": "2027 calendar from Daytona Motorsport",
    "book": "https://www.daytona.co.uk",
-   "checked": 1795788995196
+   "checked": 1796277620670
   },
   {
    "id": "jesolo-supercup",
@@ -1228,7 +1228,7 @@
    "kind": "rental",
    "color": "#00A3E0",
    "short": "JSC",
-   "checked": 1795957579081,
+   "checked": 1796277620670,
    "note": "2027 date provisional, not confirmed yet",
    "book": "https://pista-azzurra.com/en/eventi"
   },
@@ -5197,46 +5197,6 @@
    "source": "https://www.shenington.co.uk"
   },
   {
-   "id": "fat-karting-league-uk-2027-03-27-regional-round-1",
-   "seriesId": "fat-karting-league-uk",
-   "title": "Regional Round 1",
-   "start": "2027-03-27",
-   "end": "2027-03-28",
-   "location": "Shenington Kart Club, Banbury",
-   "kind": "race",
-   "source": "https://www.shenington.co.uk"
-  },
-  {
-   "id": "fat-karting-league-uk-2027-05-08-regional-round-3",
-   "seriesId": "fat-karting-league-uk",
-   "title": "Regional Round 3",
-   "start": "2027-05-08",
-   "end": "2027-05-09",
-   "location": "Shenington Kart Club, Banbury",
-   "kind": "race",
-   "source": "https://www.shenington.co.uk"
-  },
-  {
-   "id": "fat-karting-league-uk-2027-06-12-regional-round-5",
-   "seriesId": "fat-karting-league-uk",
-   "title": "Regional Round 5",
-   "start": "2027-06-12",
-   "end": "2027-06-13",
-   "location": "Shenington Kart Club, Banbury",
-   "kind": "race",
-   "source": "https://www.shenington.co.uk"
-  },
-  {
-   "id": "fat-karting-league-uk-2027-10-23-regional-round-9",
-   "seriesId": "fat-karting-league-uk",
-   "title": "Regional Round 9",
-   "start": "2027-10-23",
-   "end": "2027-10-24",
-   "location": "Shenington Kart Club, Banbury",
-   "kind": "race",
-   "source": "https://www.shenington.co.uk"
-  },
-  {
    "id": "rmc-ukc-2027-03-06-winter-trophy",
    "seriesId": "rmc-ukc",
    "title": "Winter Trophy",
@@ -7431,6 +7391,206 @@
    "location": "Ancaster Leisure",
    "kind": "race",
    "source": "https://www.ancasterleisure.co.uk/things-to-do/events/karting/sunday-championships"
+  },
+  {
+   "id": "fat-karting-league-uk-2027-03-27-regional-round-1",
+   "seriesId": "fat-karting-league-uk",
+   "title": "Regional Round 1",
+   "start": "2027-03-27",
+   "end": "2027-03-28",
+   "location": "Shenington Kart Club, Banbury",
+   "kind": "race",
+   "source": "https://fat-kartingleague.com/hubs/uk/regional-championship"
+  },
+  {
+   "id": "fat-karting-league-uk-2027-04-10-regional-round-2",
+   "seriesId": "fat-karting-league-uk",
+   "title": "Regional Round 2",
+   "start": "2027-04-10",
+   "end": "2027-04-11",
+   "location": "Rissington, Cheltenham",
+   "kind": "race",
+   "source": "https://fat-kartingleague.com/hubs/uk/regional-championship"
+  },
+  {
+   "id": "fat-karting-league-uk-2027-05-08-regional-round-3",
+   "seriesId": "fat-karting-league-uk",
+   "title": "Regional Round 3",
+   "start": "2027-05-08",
+   "end": "2027-05-09",
+   "location": "Shenington Kart Club, Banbury",
+   "kind": "race",
+   "source": "https://fat-kartingleague.com/hubs/uk/regional-championship"
+  },
+  {
+   "id": "fat-karting-league-uk-2027-05-29-regional-round-4",
+   "seriesId": "fat-karting-league-uk",
+   "title": "Regional Round 4",
+   "start": "2027-05-29",
+   "end": "2027-05-30",
+   "location": "Rissington, Cheltenham",
+   "kind": "race",
+   "source": "https://fat-kartingleague.com/hubs/uk/regional-championship"
+  },
+  {
+   "id": "fat-karting-league-uk-2027-06-12-regional-round-5",
+   "seriesId": "fat-karting-league-uk",
+   "title": "Regional Round 5",
+   "start": "2027-06-12",
+   "end": "2027-06-13",
+   "location": "Shenington Kart Club, Banbury",
+   "kind": "race",
+   "source": "https://fat-kartingleague.com/hubs/uk/regional-championship"
+  },
+  {
+   "id": "fat-karting-league-uk-2027-07-10-regional-round-6",
+   "seriesId": "fat-karting-league-uk",
+   "title": "Regional Round 6",
+   "start": "2027-07-10",
+   "end": "2027-07-11",
+   "location": "Dunkeswell, Honiton",
+   "kind": "race",
+   "source": "https://fat-kartingleague.com/hubs/uk/regional-championship"
+  },
+  {
+   "id": "fat-karting-league-uk-2027-09-04-regional-round-7",
+   "seriesId": "fat-karting-league-uk",
+   "title": "Regional Round 7",
+   "start": "2027-09-04",
+   "end": "2027-09-05",
+   "location": "Fulbeck, Grantham",
+   "kind": "race",
+   "source": "https://fat-kartingleague.com/hubs/uk/regional-championship"
+  },
+  {
+   "id": "fat-karting-league-uk-2027-10-02-regional-round-8",
+   "seriesId": "fat-karting-league-uk",
+   "title": "Regional Round 8",
+   "start": "2027-10-02",
+   "end": "2027-10-03",
+   "location": "Rissington, Cheltenham",
+   "kind": "race",
+   "source": "https://fat-kartingleague.com/hubs/uk/regional-championship"
+  },
+  {
+   "id": "fat-karting-league-uk-2027-10-23-regional-round-9",
+   "seriesId": "fat-karting-league-uk",
+   "title": "Regional Round 9",
+   "start": "2027-10-23",
+   "end": "2027-10-24",
+   "location": "Shenington Kart Club, Banbury",
+   "kind": "race",
+   "source": "https://fat-kartingleague.com/hubs/uk/regional-championship"
+  },
+  {
+   "id": "daniel-ricciardo-series-2027-03-21-drs40-round-1",
+   "seriesId": "daniel-ricciardo-series",
+   "title": "DRS40 Round 1",
+   "start": "2027-03-21",
+   "end": "2027-03-21",
+   "location": "Three Sisters, Wigan",
+   "kind": "race",
+   "source": "https://danielricciardoseries.com/arrive-n-drive/shop"
+  },
+  {
+   "id": "daniel-ricciardo-series-2027-04-24-drs40-round-2",
+   "seriesId": "daniel-ricciardo-series",
+   "title": "DRS40 Round 2",
+   "start": "2027-04-24",
+   "end": "2027-04-24",
+   "location": "Shenington",
+   "kind": "race",
+   "source": "https://danielricciardoseries.com/arrive-n-drive/shop"
+  },
+  {
+   "id": "kart-silverstone-2027-01-31-gr63-academy-shootou",
+   "seriesId": "kart-silverstone",
+   "title": "GR63 Academy Shootout",
+   "start": "2027-01-31",
+   "end": "2027-01-31",
+   "location": "Kart Silverstone",
+   "kind": "race",
+   "source": "https://www.kart.silverstone.co.uk/gr63-academy"
+  },
+  {
+   "id": "kart-silverstone-2027-03-28-gr63-championship-r1",
+   "seriesId": "kart-silverstone",
+   "title": "GR63 Championship R1",
+   "start": "2027-03-28",
+   "end": "2027-03-28",
+   "location": "Kart Silverstone",
+   "kind": "race",
+   "source": "https://www.kart.silverstone.co.uk/gr63-academy"
+  },
+  {
+   "id": "kart-silverstone-2027-04-18-gr63-championship-r2",
+   "seriesId": "kart-silverstone",
+   "title": "GR63 Championship R2",
+   "start": "2027-04-18",
+   "end": "2027-04-18",
+   "location": "Kart Silverstone",
+   "kind": "race",
+   "source": "https://www.kart.silverstone.co.uk/gr63-academy"
+  },
+  {
+   "id": "kart-silverstone-2027-05-02-gr63-championship-r3",
+   "seriesId": "kart-silverstone",
+   "title": "GR63 Championship R3",
+   "start": "2027-05-02",
+   "end": "2027-05-02",
+   "location": "Kart Silverstone",
+   "kind": "race",
+   "source": "https://www.kart.silverstone.co.uk/gr63-academy"
+  },
+  {
+   "id": "kart-silverstone-2027-06-20-gr63-championship-r4",
+   "seriesId": "kart-silverstone",
+   "title": "GR63 Championship R4",
+   "start": "2027-06-20",
+   "end": "2027-06-20",
+   "location": "Kart Silverstone",
+   "kind": "race",
+   "source": "https://www.kart.silverstone.co.uk/gr63-academy"
+  },
+  {
+   "id": "kart-silverstone-2027-07-18-gr63-championship-r5",
+   "seriesId": "kart-silverstone",
+   "title": "GR63 Championship R5",
+   "start": "2027-07-18",
+   "end": "2027-07-18",
+   "location": "Kart Silverstone",
+   "kind": "race",
+   "source": "https://www.kart.silverstone.co.uk/gr63-academy"
+  },
+  {
+   "id": "kart-silverstone-2027-09-12-gr63-championship-r6",
+   "seriesId": "kart-silverstone",
+   "title": "GR63 Championship R6",
+   "start": "2027-09-12",
+   "end": "2027-09-12",
+   "location": "Kart Silverstone",
+   "kind": "race",
+   "source": "https://www.kart.silverstone.co.uk/gr63-academy"
+  },
+  {
+   "id": "kart-silverstone-2027-10-03-gr63-championship-r7",
+   "seriesId": "kart-silverstone",
+   "title": "GR63 Championship R7",
+   "start": "2027-10-03",
+   "end": "2027-10-03",
+   "location": "Kart Silverstone",
+   "kind": "race",
+   "source": "https://www.kart.silverstone.co.uk/gr63-academy"
+  },
+  {
+   "id": "kart-silverstone-2027-11-14-gr63-championship-r8",
+   "seriesId": "kart-silverstone",
+   "title": "GR63 Championship R8",
+   "start": "2027-11-14",
+   "end": "2027-11-14",
+   "location": "Kart Silverstone",
+   "kind": "race",
+   "source": "https://www.kart.silverstone.co.uk/gr63-academy"
   }
  ],
  "restore": [
