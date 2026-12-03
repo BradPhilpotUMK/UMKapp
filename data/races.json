@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T05:57Z",
+ "updated": "2026-12-03T05:58Z",
  "series": [
   {
    "id": "access-karting",
@@ -588,7 +588,7 @@
    "kind": "rtrack",
    "color": "#3BD16F",
    "short": "BP",
-   "checked": 1793599755234,
+   "checked": 1796277500278,
    "note": "24 Hours 2027 date TBA; no other dated race events published",
    "book": "https://booking.buckmore.co.uk/",
    "phone": "01634 201562",
@@ -613,8 +613,8 @@
    "kind": "rtrack",
    "color": "#3BB3E0",
    "short": "TA",
-   "checked": 1793599755234,
-   "note": "NRG Hire 2026 finished; 2027 hire dates not published (British 24H, Winter Enduro, Winter Series under own series)",
+   "checked": 1796277500278,
+   "note": "NRG Hire 2027 (7 rounds) published (British 24H, Winter Enduro, Winter Series under own series)",
    "book": "https://teessidemotorsports.co.uk/events-activities-calendar/",
    "phone": "01642 231117",
    "logoUrl": "logos/teesside-autodrome-rental.png"
@@ -626,8 +626,8 @@
    "kind": "rtrack",
    "color": "#F26B3A",
    "short": "TS",
-   "checked": 1793599755234,
-   "note": "Grid Series 2026 finished; 2027 dates not published (BIKC under its own series)",
+   "checked": 1796277500278,
+   "note": "Grid Series returns for 2027; round dates not clearly published (BIKC under its own series)",
    "book": "https://www.team-sport.co.uk/",
    "logoUrl": "logos/teamsport-go-karting-all-venues.png"
   },
@@ -638,8 +638,8 @@
    "kind": "rtrack",
    "color": "#22C3B0",
    "short": "THX",
-   "checked": 1793599755234,
-   "note": "Endurance races to Dec 2026; 2027 dates not published yet",
+   "checked": 1796277500278,
+   "note": "Team endurance 13 Dec 2026; 2027 endurance dates not published yet",
    "book": "https://www.thruxtonkarting.co.uk/",
    "logoUrl": "logos/thruxton-karting.png"
   },
@@ -650,7 +650,7 @@
    "kind": "rtrack",
    "color": "#FF5C8A",
    "short": "FE",
-   "checked": 1793599755234,
+   "checked": 1796277500278,
    "note": "No race events",
    "book": "https://fekc.co.uk/"
   },
@@ -661,8 +661,8 @@
    "kind": "rtrack",
    "color": "#4C7DFF",
    "short": "CP",
-   "checked": 1793599755234,
-   "note": "IKR R6 21 Nov, Turkey Trot 12-13 Dec; 2027 dates not published yet",
+   "checked": 1796277500278,
+   "note": "2027 IKR Winter and Main Series and Turkey Trot dates published",
    "book": "https://www.claypigeonraceway.com/enter-race-meeting",
    "logoUrl": "logos/clay-pigeon-rental.png"
   },
@@ -673,8 +673,8 @@
    "kind": "rtrack",
    "color": "#E040C8",
    "short": "EP",
-   "checked": 1793599755234,
-   "note": "League nights to Dec 2026; 2027 not published yet",
+   "checked": 1796277500278,
+   "note": "League nights to Dec 2026; 2027 league dates not published yet",
    "book": "https://flow.alphatiming.co.uk/elloughpark",
    "phone": "01502 717718",
    "logoUrl": "logos/ellough-park-rental.png"
@@ -686,7 +686,7 @@
    "kind": "rtrack",
    "color": "#3BD16F",
    "short": "WM",
-   "checked": 1793599755234,
+   "checked": 1796277500278,
    "note": "No dated rental race events (WMKC rounds listed under the club)",
    "book": "https://www.whiltonmill.co.uk/whats-on",
    "logoUrl": "logos/whilton-mill-rental.png"
@@ -698,8 +698,8 @@
    "kind": "rtrack",
    "color": "#F2A93B",
    "short": "RH",
-   "checked": 1793599755234,
-   "note": "2027 Junior Drivers Club cup dates published; adult cup rounds to Nov 2026",
+   "checked": 1796277500278,
+   "note": "2027 Junior and Adult Drivers Club cup dates and 12 Hour (26 Jun) published",
    "book": "https://www.rye-house.co.uk/",
    "phone": "01992 460895",
    "logoUrl": "logos/rye-house-rental.png"
@@ -711,7 +711,7 @@
    "kind": "rtrack",
    "color": "#3BB3E0",
    "short": "HP",
-   "checked": 1793599755234,
+   "checked": 1796277500278,
    "note": "No upcoming race events listed; 2027 not published",
    "book": "https://chkrc.alphatiming.co.uk/register/events"
   },
@@ -2821,16 +2821,6 @@
    "location": "Ellough Park",
    "kind": "race",
    "source": "https://flow.alphatiming.co.uk/elloughpark"
-  },
-  {
-   "id": "clay-pigeon-rental-2026-12-12-turkey-trot-2026",
-   "seriesId": "clay-pigeon-rental",
-   "title": "Turkey Trot 2026",
-   "start": "2026-12-12",
-   "end": "2026-12-13",
-   "location": "Clay Pigeon Raceway",
-   "kind": "race",
-   "source": "https://www.claypigeonraceway.com/ikr"
   },
   {
    "id": "dunkeswell-rental-2026-12-12-junior---women-s-win",
@@ -6791,6 +6781,516 @@
    "location": "Daytona Sandown Park, Esher",
    "kind": "race",
    "source": "https://www.daytona.co.uk/venues/sandown-park"
+  },
+  {
+   "id": "teesside-autodrome-rental-2027-03-07-nrg-hire-round-1",
+   "seriesId": "teesside-autodrome-rental",
+   "title": "NRG Hire Round 1",
+   "start": "2027-03-07",
+   "end": "2027-03-07",
+   "location": "Teesside Autodrome",
+   "kind": "race",
+   "source": "https://teessidemotorsports.co.uk/karting/public-hire/nrg-hire"
+  },
+  {
+   "id": "teesside-autodrome-rental-2027-05-02-nrg-hire-round-2",
+   "seriesId": "teesside-autodrome-rental",
+   "title": "NRG Hire Round 2",
+   "start": "2027-05-02",
+   "end": "2027-05-02",
+   "location": "Teesside Autodrome",
+   "kind": "race",
+   "source": "https://teessidemotorsports.co.uk/karting/public-hire/nrg-hire"
+  },
+  {
+   "id": "teesside-autodrome-rental-2027-06-06-nrg-hire-round-3",
+   "seriesId": "teesside-autodrome-rental",
+   "title": "NRG Hire Round 3",
+   "start": "2027-06-06",
+   "end": "2027-06-06",
+   "location": "Teesside Autodrome",
+   "kind": "race",
+   "source": "https://teessidemotorsports.co.uk/karting/public-hire/nrg-hire"
+  },
+  {
+   "id": "teesside-autodrome-rental-2027-07-04-nrg-hire-round-4",
+   "seriesId": "teesside-autodrome-rental",
+   "title": "NRG Hire Round 4",
+   "start": "2027-07-04",
+   "end": "2027-07-04",
+   "location": "Teesside Autodrome",
+   "kind": "race",
+   "source": "https://teessidemotorsports.co.uk/karting/public-hire/nrg-hire"
+  },
+  {
+   "id": "teesside-autodrome-rental-2027-08-01-nrg-hire-round-5",
+   "seriesId": "teesside-autodrome-rental",
+   "title": "NRG Hire Round 5",
+   "start": "2027-08-01",
+   "end": "2027-08-01",
+   "location": "Teesside Autodrome",
+   "kind": "race",
+   "source": "https://teessidemotorsports.co.uk/karting/public-hire/nrg-hire"
+  },
+  {
+   "id": "teesside-autodrome-rental-2027-10-03-nrg-hire-round-6",
+   "seriesId": "teesside-autodrome-rental",
+   "title": "NRG Hire Round 6",
+   "start": "2027-10-03",
+   "end": "2027-10-03",
+   "location": "Teesside Autodrome",
+   "kind": "race",
+   "source": "https://teessidemotorsports.co.uk/karting/public-hire/nrg-hire"
+  },
+  {
+   "id": "teesside-autodrome-rental-2027-11-07-nrg-hire-round-7",
+   "seriesId": "teesside-autodrome-rental",
+   "title": "NRG Hire Round 7",
+   "start": "2027-11-07",
+   "end": "2027-11-07",
+   "location": "Teesside Autodrome",
+   "kind": "race",
+   "source": "https://teessidemotorsports.co.uk/karting/public-hire/nrg-hire"
+  },
+  {
+   "id": "clay-pigeon-rental-2026-12-12-turkey-trot-2026",
+   "seriesId": "clay-pigeon-rental",
+   "title": "Turkey Trot 2026",
+   "start": "2026-12-12",
+   "end": "2026-12-13",
+   "location": "Clay Pigeon Raceway",
+   "kind": "race",
+   "source": "https://www.claypigeonraceway.com/ikr"
+  },
+  {
+   "id": "clay-pigeon-rental-2027-01-23-ikr-winter-series-ro",
+   "seriesId": "clay-pigeon-rental",
+   "title": "IKR Winter Series Round 1",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "location": "Clay Pigeon Raceway",
+   "kind": "race",
+   "source": "https://www.claypigeonraceway.com/ikr"
+  },
+  {
+   "id": "clay-pigeon-rental-2027-02-20-ikr-winter-series-ro",
+   "seriesId": "clay-pigeon-rental",
+   "title": "IKR Winter Series Round 2",
+   "start": "2027-02-20",
+   "end": "2027-02-20",
+   "location": "Clay Pigeon Raceway",
+   "kind": "race",
+   "source": "https://www.claypigeonraceway.com/ikr"
+  },
+  {
+   "id": "clay-pigeon-rental-2027-03-27-ikr-winter-series-ro",
+   "seriesId": "clay-pigeon-rental",
+   "title": "IKR Winter Series Round 3",
+   "start": "2027-03-27",
+   "end": "2027-03-27",
+   "location": "Clay Pigeon Raceway",
+   "kind": "race",
+   "source": "https://www.claypigeonraceway.com/ikr"
+  },
+  {
+   "id": "clay-pigeon-rental-2027-04-24-ikr-winter-series-ro",
+   "seriesId": "clay-pigeon-rental",
+   "title": "IKR Winter Series Round 4",
+   "start": "2027-04-24",
+   "end": "2027-04-24",
+   "location": "Clay Pigeon Raceway",
+   "kind": "race",
+   "source": "https://www.claypigeonraceway.com/ikr"
+  },
+  {
+   "id": "clay-pigeon-rental-2027-05-15-ikr-main-series-roun",
+   "seriesId": "clay-pigeon-rental",
+   "title": "IKR Main Series Round 1",
+   "start": "2027-05-15",
+   "end": "2027-05-15",
+   "location": "Clay Pigeon Raceway",
+   "kind": "race",
+   "source": "https://www.claypigeonraceway.com/ikr"
+  },
+  {
+   "id": "clay-pigeon-rental-2027-06-26-ikr-main-series-roun",
+   "seriesId": "clay-pigeon-rental",
+   "title": "IKR Main Series Round 2",
+   "start": "2027-06-26",
+   "end": "2027-06-26",
+   "location": "Clay Pigeon Raceway",
+   "kind": "race",
+   "source": "https://www.claypigeonraceway.com/ikr"
+  },
+  {
+   "id": "clay-pigeon-rental-2027-07-24-ikr-main-series-roun",
+   "seriesId": "clay-pigeon-rental",
+   "title": "IKR Main Series Round 3",
+   "start": "2027-07-24",
+   "end": "2027-07-24",
+   "location": "Clay Pigeon Raceway",
+   "kind": "race",
+   "source": "https://www.claypigeonraceway.com/ikr"
+  },
+  {
+   "id": "clay-pigeon-rental-2027-08-28-ikr-main-series-roun",
+   "seriesId": "clay-pigeon-rental",
+   "title": "IKR Main Series Round 4",
+   "start": "2027-08-28",
+   "end": "2027-08-28",
+   "location": "Clay Pigeon Raceway",
+   "kind": "race",
+   "source": "https://www.claypigeonraceway.com/ikr"
+  },
+  {
+   "id": "clay-pigeon-rental-2027-09-25-ikr-main-series-roun",
+   "seriesId": "clay-pigeon-rental",
+   "title": "IKR Main Series Round 5",
+   "start": "2027-09-25",
+   "end": "2027-09-25",
+   "location": "Clay Pigeon Raceway",
+   "kind": "race",
+   "source": "https://www.claypigeonraceway.com/ikr"
+  },
+  {
+   "id": "clay-pigeon-rental-2027-10-23-ikr-main-series-roun",
+   "seriesId": "clay-pigeon-rental",
+   "title": "IKR Main Series Round 6",
+   "start": "2027-10-23",
+   "end": "2027-10-23",
+   "location": "Clay Pigeon Raceway",
+   "kind": "race",
+   "source": "https://www.claypigeonraceway.com/ikr"
+  },
+  {
+   "id": "clay-pigeon-rental-2027-11-27-ikr-main-series-roun",
+   "seriesId": "clay-pigeon-rental",
+   "title": "IKR Main Series Round 7",
+   "start": "2027-11-27",
+   "end": "2027-11-27",
+   "location": "Clay Pigeon Raceway",
+   "kind": "race",
+   "source": "https://www.claypigeonraceway.com/ikr"
+  },
+  {
+   "id": "clay-pigeon-rental-2027-12-11-turkey-trot-2027",
+   "seriesId": "clay-pigeon-rental",
+   "title": "Turkey Trot 2027",
+   "start": "2027-12-11",
+   "end": "2027-12-12",
+   "location": "Clay Pigeon Raceway",
+   "kind": "race",
+   "source": "https://www.claypigeonraceway.com/ikr"
+  },
+  {
+   "id": "rye-house-rental-2027-02-06-senna-cup-winter-cup",
+   "seriesId": "rye-house-rental",
+   "title": "Senna Cup Winter Cup",
+   "start": "2027-02-06",
+   "end": "2027-02-06",
+   "location": "Rye House Kart Raceway",
+   "kind": "race",
+   "source": "https://www.rye-house.co.uk/pages/adult-rye-house-drivers-club-2027"
+  },
+  {
+   "id": "rye-house-rental-2027-03-06-senna-cup-r1",
+   "seriesId": "rye-house-rental",
+   "title": "Senna Cup R1",
+   "start": "2027-03-06",
+   "end": "2027-03-06",
+   "location": "Rye House Kart Raceway",
+   "kind": "race",
+   "source": "https://www.rye-house.co.uk/pages/adult-rye-house-drivers-club-2027"
+  },
+  {
+   "id": "rye-house-rental-2027-04-03-senna-cup-r2",
+   "seriesId": "rye-house-rental",
+   "title": "Senna Cup R2",
+   "start": "2027-04-03",
+   "end": "2027-04-03",
+   "location": "Rye House Kart Raceway",
+   "kind": "race",
+   "source": "https://www.rye-house.co.uk/pages/adult-rye-house-drivers-club-2027"
+  },
+  {
+   "id": "rye-house-rental-2027-05-01-senna-cup-r3",
+   "seriesId": "rye-house-rental",
+   "title": "Senna Cup R3",
+   "start": "2027-05-01",
+   "end": "2027-05-01",
+   "location": "Rye House Kart Raceway",
+   "kind": "race",
+   "source": "https://www.rye-house.co.uk/pages/adult-rye-house-drivers-club-2027"
+  },
+  {
+   "id": "rye-house-rental-2027-06-05-senna-cup-r4",
+   "seriesId": "rye-house-rental",
+   "title": "Senna Cup R4",
+   "start": "2027-06-05",
+   "end": "2027-06-05",
+   "location": "Rye House Kart Raceway",
+   "kind": "race",
+   "source": "https://www.rye-house.co.uk/pages/adult-rye-house-drivers-club-2027"
+  },
+  {
+   "id": "rye-house-rental-2027-07-03-senna-cup-r5",
+   "seriesId": "rye-house-rental",
+   "title": "Senna Cup R5",
+   "start": "2027-07-03",
+   "end": "2027-07-03",
+   "location": "Rye House Kart Raceway",
+   "kind": "race",
+   "source": "https://www.rye-house.co.uk/pages/adult-rye-house-drivers-club-2027"
+  },
+  {
+   "id": "rye-house-rental-2027-08-07-senna-cup-r6",
+   "seriesId": "rye-house-rental",
+   "title": "Senna Cup R6",
+   "start": "2027-08-07",
+   "end": "2027-08-07",
+   "location": "Rye House Kart Raceway",
+   "kind": "race",
+   "source": "https://www.rye-house.co.uk/pages/adult-rye-house-drivers-club-2027"
+  },
+  {
+   "id": "rye-house-rental-2027-09-04-senna-cup-r7",
+   "seriesId": "rye-house-rental",
+   "title": "Senna Cup R7",
+   "start": "2027-09-04",
+   "end": "2027-09-04",
+   "location": "Rye House Kart Raceway",
+   "kind": "race",
+   "source": "https://www.rye-house.co.uk/pages/adult-rye-house-drivers-club-2027"
+  },
+  {
+   "id": "rye-house-rental-2027-10-02-senna-cup-r8",
+   "seriesId": "rye-house-rental",
+   "title": "Senna Cup R8",
+   "start": "2027-10-02",
+   "end": "2027-10-02",
+   "location": "Rye House Kart Raceway",
+   "kind": "race",
+   "source": "https://www.rye-house.co.uk/pages/adult-rye-house-drivers-club-2027"
+  },
+  {
+   "id": "rye-house-rental-2027-11-06-senna-cup-r9",
+   "seriesId": "rye-house-rental",
+   "title": "Senna Cup R9",
+   "start": "2027-11-06",
+   "end": "2027-11-06",
+   "location": "Rye House Kart Raceway",
+   "kind": "race",
+   "source": "https://www.rye-house.co.uk/pages/adult-rye-house-drivers-club-2027"
+  },
+  {
+   "id": "rye-house-rental-2027-02-26-max-cup-winter-cup",
+   "seriesId": "rye-house-rental",
+   "title": "Max Cup Winter Cup",
+   "start": "2027-02-26",
+   "end": "2027-02-26",
+   "location": "Rye House Kart Raceway",
+   "kind": "race",
+   "source": "https://www.rye-house.co.uk/pages/adult-rye-house-drivers-club-2027"
+  },
+  {
+   "id": "rye-house-rental-2027-03-26-max-cup-r1",
+   "seriesId": "rye-house-rental",
+   "title": "Max Cup R1",
+   "start": "2027-03-26",
+   "end": "2027-03-26",
+   "location": "Rye House Kart Raceway",
+   "kind": "race",
+   "source": "https://www.rye-house.co.uk/pages/adult-rye-house-drivers-club-2027"
+  },
+  {
+   "id": "rye-house-rental-2027-04-28-max-cup-r2",
+   "seriesId": "rye-house-rental",
+   "title": "Max Cup R2",
+   "start": "2027-04-28",
+   "end": "2027-04-28",
+   "location": "Rye House Kart Raceway",
+   "kind": "race",
+   "source": "https://www.rye-house.co.uk/pages/adult-rye-house-drivers-club-2027"
+  },
+  {
+   "id": "rye-house-rental-2027-05-26-max-cup-r3",
+   "seriesId": "rye-house-rental",
+   "title": "Max Cup R3",
+   "start": "2027-05-26",
+   "end": "2027-05-26",
+   "location": "Rye House Kart Raceway",
+   "kind": "race",
+   "source": "https://www.rye-house.co.uk/pages/adult-rye-house-drivers-club-2027"
+  },
+  {
+   "id": "rye-house-rental-2027-06-25-max-cup-r4",
+   "seriesId": "rye-house-rental",
+   "title": "Max Cup R4",
+   "start": "2027-06-25",
+   "end": "2027-06-25",
+   "location": "Rye House Kart Raceway",
+   "kind": "race",
+   "source": "https://www.rye-house.co.uk/pages/adult-rye-house-drivers-club-2027"
+  },
+  {
+   "id": "rye-house-rental-2027-07-30-max-cup-r5",
+   "seriesId": "rye-house-rental",
+   "title": "Max Cup R5",
+   "start": "2027-07-30",
+   "end": "2027-07-30",
+   "location": "Rye House Kart Raceway",
+   "kind": "race",
+   "source": "https://www.rye-house.co.uk/pages/adult-rye-house-drivers-club-2027"
+  },
+  {
+   "id": "rye-house-rental-2027-08-27-max-cup-r6",
+   "seriesId": "rye-house-rental",
+   "title": "Max Cup R6",
+   "start": "2027-08-27",
+   "end": "2027-08-27",
+   "location": "Rye House Kart Raceway",
+   "kind": "race",
+   "source": "https://www.rye-house.co.uk/pages/adult-rye-house-drivers-club-2027"
+  },
+  {
+   "id": "rye-house-rental-2027-09-24-max-cup-r7",
+   "seriesId": "rye-house-rental",
+   "title": "Max Cup R7",
+   "start": "2027-09-24",
+   "end": "2027-09-24",
+   "location": "Rye House Kart Raceway",
+   "kind": "race",
+   "source": "https://www.rye-house.co.uk/pages/adult-rye-house-drivers-club-2027"
+  },
+  {
+   "id": "rye-house-rental-2027-10-29-max-cup-r8",
+   "seriesId": "rye-house-rental",
+   "title": "Max Cup R8",
+   "start": "2027-10-29",
+   "end": "2027-10-29",
+   "location": "Rye House Kart Raceway",
+   "kind": "race",
+   "source": "https://www.rye-house.co.uk/pages/adult-rye-house-drivers-club-2027"
+  },
+  {
+   "id": "rye-house-rental-2027-11-26-max-cup-r9",
+   "seriesId": "rye-house-rental",
+   "title": "Max Cup R9",
+   "start": "2027-11-26",
+   "end": "2027-11-26",
+   "location": "Rye House Kart Raceway",
+   "kind": "race",
+   "source": "https://www.rye-house.co.uk/pages/adult-rye-house-drivers-club-2027"
+  },
+  {
+   "id": "rye-house-rental-2027-02-24-hamilton-cup-winter-",
+   "seriesId": "rye-house-rental",
+   "title": "Hamilton Cup Winter Cup",
+   "start": "2027-02-24",
+   "end": "2027-02-24",
+   "location": "Rye House Kart Raceway",
+   "kind": "race",
+   "source": "https://www.rye-house.co.uk/pages/adult-rye-house-drivers-club-2027"
+  },
+  {
+   "id": "rye-house-rental-2027-03-31-hamilton-cup-r1",
+   "seriesId": "rye-house-rental",
+   "title": "Hamilton Cup R1",
+   "start": "2027-03-31",
+   "end": "2027-03-31",
+   "location": "Rye House Kart Raceway",
+   "kind": "race",
+   "source": "https://www.rye-house.co.uk/pages/adult-rye-house-drivers-club-2027"
+  },
+  {
+   "id": "rye-house-rental-2027-04-28-hamilton-cup-r2",
+   "seriesId": "rye-house-rental",
+   "title": "Hamilton Cup R2",
+   "start": "2027-04-28",
+   "end": "2027-04-28",
+   "location": "Rye House Kart Raceway",
+   "kind": "race",
+   "source": "https://www.rye-house.co.uk/pages/adult-rye-house-drivers-club-2027"
+  },
+  {
+   "id": "rye-house-rental-2027-05-26-hamilton-cup-r3",
+   "seriesId": "rye-house-rental",
+   "title": "Hamilton Cup R3",
+   "start": "2027-05-26",
+   "end": "2027-05-26",
+   "location": "Rye House Kart Raceway",
+   "kind": "race",
+   "source": "https://www.rye-house.co.uk/pages/adult-rye-house-drivers-club-2027"
+  },
+  {
+   "id": "rye-house-rental-2027-06-30-hamilton-cup-r4",
+   "seriesId": "rye-house-rental",
+   "title": "Hamilton Cup R4",
+   "start": "2027-06-30",
+   "end": "2027-06-30",
+   "location": "Rye House Kart Raceway",
+   "kind": "race",
+   "source": "https://www.rye-house.co.uk/pages/adult-rye-house-drivers-club-2027"
+  },
+  {
+   "id": "rye-house-rental-2027-07-28-hamilton-cup-r5",
+   "seriesId": "rye-house-rental",
+   "title": "Hamilton Cup R5",
+   "start": "2027-07-28",
+   "end": "2027-07-28",
+   "location": "Rye House Kart Raceway",
+   "kind": "race",
+   "source": "https://www.rye-house.co.uk/pages/adult-rye-house-drivers-club-2027"
+  },
+  {
+   "id": "rye-house-rental-2027-08-25-hamilton-cup-r6",
+   "seriesId": "rye-house-rental",
+   "title": "Hamilton Cup R6",
+   "start": "2027-08-25",
+   "end": "2027-08-25",
+   "location": "Rye House Kart Raceway",
+   "kind": "race",
+   "source": "https://www.rye-house.co.uk/pages/adult-rye-house-drivers-club-2027"
+  },
+  {
+   "id": "rye-house-rental-2027-09-29-hamilton-cup-r7",
+   "seriesId": "rye-house-rental",
+   "title": "Hamilton Cup R7",
+   "start": "2027-09-29",
+   "end": "2027-09-29",
+   "location": "Rye House Kart Raceway",
+   "kind": "race",
+   "source": "https://www.rye-house.co.uk/pages/adult-rye-house-drivers-club-2027"
+  },
+  {
+   "id": "rye-house-rental-2027-10-27-hamilton-cup-r8",
+   "seriesId": "rye-house-rental",
+   "title": "Hamilton Cup R8",
+   "start": "2027-10-27",
+   "end": "2027-10-27",
+   "location": "Rye House Kart Raceway",
+   "kind": "race",
+   "source": "https://www.rye-house.co.uk/pages/adult-rye-house-drivers-club-2027"
+  },
+  {
+   "id": "rye-house-rental-2027-11-24-hamilton-cup-r9",
+   "seriesId": "rye-house-rental",
+   "title": "Hamilton Cup R9",
+   "start": "2027-11-24",
+   "end": "2027-11-24",
+   "location": "Rye House Kart Raceway",
+   "kind": "race",
+   "source": "https://www.rye-house.co.uk/pages/adult-rye-house-drivers-club-2027"
+  },
+  {
+   "id": "rye-house-rental-2027-06-26-12-hour-team-enduran",
+   "seriesId": "rye-house-rental",
+   "title": "12 Hour Team Endurance",
+   "start": "2027-06-26",
+   "end": "2027-06-27",
+   "location": "Rye House Kart Raceway",
+   "kind": "race",
+   "source": "https://www.rye-house.co.uk/blogs/news"
   }
  ],
  "restore": [
