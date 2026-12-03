@@ -599,10 +599,10 @@
    "venue": "Brissac circuit, Brissac, France",
    "kind": "club",
    "short": "SER",
-   "note": "Occitanie club trophy by ASK La Grande Motte; 2026 edition 29 Nov at Brissac. 2027 not yet published.",
+   "note": "2027 dates not yet published.",
    "book": "https://www.karting-sud.com/",
    "color": "#F5C542",
-   "checked": 1793599755234
+   "checked": 1796277869617
   },
   {
    "id": "fr-trophee-mathieu-ruckebusch",
@@ -610,10 +610,10 @@
    "venue": "Circuit d'Arvillers, Arvillers, France",
    "kind": "club",
    "short": "TMR",
-   "note": "2026 edition held 1 Nov at Arvillers. 2027 date not yet published.",
+   "note": "2027 dates not yet published.",
    "book": "https://media-kart.com/calendrier-2026-dates",
    "color": "#B36BFF",
-   "checked": 1793599755234
+   "checked": 1796277869617
   },
   {
    "id": "fr-endurance-relax-max-salbris",
@@ -621,10 +621,10 @@
    "venue": "Circuit de Salbris, Salbris, France",
    "kind": "club",
    "short": "ERM",
-   "note": "Rotax Relax Max endurance at Salbris 28-29 Nov 2026 (Media-Kart calendar).",
+   "note": "2026 edition held 28-29 Nov at Salbris; 2027 date not yet published.",
    "book": "https://media-kart.com/calendrier-2026-dates",
    "color": "#FF6B6B",
-   "checked": 1793599755234
+   "checked": 1796277869617
   },
   {
    "id": "fr-nsk-3mk",
@@ -644,10 +644,10 @@
    "venue": "Circuit Roger Gaillard, Ancenis, France",
    "kind": "club",
    "short": "RGT",
-   "note": "2026 round 2 was held 25 Oct (last race of the year). 2027 dates not yet published.",
+   "note": "2027 dates not yet published.",
    "book": "https://www.ask-ancenis.fr/",
    "color": "#22C3B0",
-   "checked": 1793599755234
+   "checked": 1796277869617
   },
   {
    "id": "fr-ligue-idf-championnat",
@@ -666,10 +666,10 @@
    "venue": "Various circuits, Catalonia, Spain",
    "kind": "club",
    "short": "CCK",
-   "note": "FCA regional championship; final 2026 rounds at Sallent (14-15 Nov) and Vendrell (28-29 Nov). 2027 not yet published.",
+   "note": "2027 dates not yet published.",
    "book": "https://www.fca.cat/ca/karting",
    "color": "#E3342F",
-   "checked": 1793599755234
+   "checked": 1796277869617
   },
   {
    "id": "es-ckcv-comunitat-valenciana",
@@ -677,10 +677,10 @@
    "venue": "Various circuits, Spain",
    "kind": "club",
    "short": "CKCV",
-   "note": "2026 season closed at Recas (31 Oct-1 Nov). 2027 dates not yet published.",
+   "note": "2027 dates not yet published.",
    "book": "https://fedacv.com/karting/",
    "color": "#3BD16F",
-   "checked": 1793599755234
+   "checked": 1796277869617
   },
   {
    "id": "es-campeonato-andalucia-karting",
@@ -688,10 +688,10 @@
    "venue": "Various circuits, Andalusia, Spain",
    "kind": "club",
    "short": "CAK",
-   "note": "FAA regional championship; final 2026 round at Cartaya 15 Nov. 2027 not yet published.",
+   "note": "2027 dates not yet published.",
    "book": "https://www.faa.net/karting/",
    "color": "#E040C8",
-   "checked": 1793599755234
+   "checked": 1796277869617
   },
   {
    "id": "es-campeonato-madrileno-karting",
@@ -699,10 +699,10 @@
    "venue": "Various circuits, Spain",
    "kind": "club",
    "short": "CMK",
-   "note": "2026 ended 10-11 Oct at Recas. 2027 dates not yet published.",
+   "note": "2027 dates not yet published.",
    "book": "https://fmautomovilismo.com/karting",
    "color": "#4C8DFF",
-   "checked": 1793599755234
+   "checked": 1796277869617
   },
   {
    "id": "es-campeonato-castilla-leon-karting",
@@ -710,10 +710,10 @@
    "venue": "Various circuits, Spain",
    "kind": "club",
    "short": "CYL",
-   "note": "2026 rounds ended Aug (Kotarr). 2027 dates not yet published.",
+   "note": "2027 dates not yet published.",
    "book": "https://facyl.com/campeonatos/karting",
    "color": "#F5A623",
-   "checked": 1793599755234
+   "checked": 1796277869617
   },
   {
    "id": "es-campionato-galego-karting",
@@ -721,10 +721,10 @@
    "venue": "Various circuits, Galicia, Spain",
    "kind": "club",
    "short": "GAL",
-   "note": "2026 closed with Supercopa Outeiro de Rei (23-25 Oct). 2027 not yet published.",
+   "note": "2027 dates not yet published.",
    "book": "https://www.fga.es/",
    "color": "#16C5D9",
-   "checked": 1793599755234
+   "checked": 1796277869617
   },
   {
    "id": "pt-trofeu-easykart-portugal",
