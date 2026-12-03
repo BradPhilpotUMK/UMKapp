@@ -396,10 +396,10 @@
    "venue": "Karting des Fagnes, Mariembourg, Belgium",
    "kind": "national",
    "short": "NKIAM",
-   "note": "2026 one-off held at Mariembourg 21-22 Mar. 2027 date not published yet.",
+   "note": "2027 calendar not published yet.",
    "book": "https://www.nkiame.nl/",
    "color": "#E3342F",
-   "checked": 1793599755234
+   "checked": 1796277822952
   },
   {
    "id": "iame-series-benelux",
@@ -407,10 +407,10 @@
    "venue": "Belgium, multiple venues",
    "kind": "national",
    "short": "IAMBX",
-   "note": "2026 season (6 rounds) completed. 2027 calendar not published yet.",
+   "note": "2027 calendar not published yet.",
    "book": "https://www.iame-motorsport.com/iame-series-benelux",
    "color": "#3BD16F",
-   "checked": 1793599755234
+   "checked": 1796277822952
   },
   {
    "id": "dasu-dm-karting",
@@ -418,10 +418,10 @@
    "venue": "Denmark, multiple venues",
    "kind": "national",
    "short": "DM",
-   "note": "DASU Kartingkalender 2027 page has no dated DM events yet; 2027 calendar not published yet.",
+   "note": "2027 calendar not published yet.",
    "book": "https://www.dasu.dk/sportsgrene/karting/kartingkalender-2027",
    "color": "#E040C8",
-   "checked": 1793599755234
+   "checked": 1796277822952
   },
   {
    "id": "sm-karting-sweden",
@@ -432,7 +432,7 @@
    "note": "2027 calendar not published yet.",
    "book": "https://www.sbf.se/",
    "color": "#4C8DFF",
-   "checked": 1793599755234
+   "checked": 1796277822952
   },
   {
    "id": "nm-karting-norway",
@@ -440,10 +440,10 @@
    "venue": "Norway, multiple venues",
    "kind": "national",
    "short": "NM",
-   "note": "2027 NM date listed by gokarting.no calendar (Andebu); not yet seen on NBF site.",
+   "note": "2027 NM 25-27 Jun at Andebu (gokarting.no calendar); not yet seen on NBF site.",
    "book": "https://bilsport.no/",
    "color": "#F5A623",
-   "checked": 1793599755234
+   "checked": 1796277822952
   },
   {
    "id": "sm-karting-finland",
@@ -451,10 +451,10 @@
    "venue": "Finland, multiple venues",
    "kind": "national",
    "short": "SMFI",
-   "note": "AKK 2027 framework calendar (Oct 2026) still excludes karting pending FIA calendar; 2027 not published yet.",
+   "note": "2027 calendar not published yet.",
    "book": "https://kartingsm.fi/",
    "color": "#16C5D9",
-   "checked": 1793599755234
+   "checked": 1796277822952
   },
   {
    "id": "mmcr-karting",
@@ -465,7 +465,7 @@
    "note": "2027 calendar not published yet.",
    "book": "https://www.autoklub.cz/",
    "color": "#F5C542",
-   "checked": 1793599755234
+   "checked": 1796277822952
   },
   {
    "id": "austria-kart-staatsmeisterschaft",
@@ -473,10 +473,10 @@
    "venue": "Austria, multiple venues",
    "kind": "national",
    "short": "AKSM",
-   "note": "Austria Motorsport event calendar shows no 2027 karting dates yet; 2027 calendar not published yet.",
+   "note": "2027 calendar not published yet.",
    "book": "https://www.austria-motorsport.at/events",
    "color": "#B36BFF",
-   "checked": 1793599755234
+   "checked": 1796277822952
   },
   {
    "id": "swiss-kart-championship",
@@ -484,10 +484,10 @@
    "venue": "Switzerland, multiple venues",
    "kind": "national",
    "short": "SKM",
-   "note": "ASS 2027 championship calendar (28 Oct 2026) does not yet include karting; 2027 calendar not published yet.",
+   "note": "2027 provisional calendar (Oct 2026), pending NSK approval; 2 rounds each in Italy and France.",
    "book": "https://motorsport.ch/de/kartsport/rennkalender",
    "color": "#FF6B6B",
-   "checked": 1793599755234
+   "checked": 1796277822952
   },
   {
    "id": "hungary-karting",
@@ -498,7 +498,7 @@
    "note": "2027 calendar not published yet.",
    "book": "https://www.mnasz.hu/",
    "color": "#9BD13B",
-   "checked": 1793599755234
+   "checked": 1796277822952
   },
   {
    "id": "it-kartsport-circuit-ksc",
@@ -6374,6 +6374,56 @@
    "location": "South Garda Karting, Lonato del Garda, Italy",
    "kind": "race",
    "source": "https://www.acisport.it/it/CIK/notizie/2026/128670/le-date-e-i-circuiti-del-campionato-italiano-aci-karting-2027-e-gare-titolate-aci/mixed"
+  },
+  {
+   "id": "swiss-kart-championship-2027-04-25-round-1",
+   "seriesId": "swiss-kart-championship",
+   "title": "Round 1",
+   "start": "2027-04-25",
+   "end": "2027-04-25",
+   "location": "7 Laghi Kart, Castelletto di Branduzzo, Italy",
+   "kind": "race",
+   "source": "https://motorsport.ch/fr/karting/championnat-suisse"
+  },
+  {
+   "id": "swiss-kart-championship-2027-05-30-round-2",
+   "seriesId": "swiss-kart-championship",
+   "title": "Round 2",
+   "start": "2027-05-30",
+   "end": "2027-05-30",
+   "location": "Circuit de l'Enclos, Levier, France",
+   "kind": "race",
+   "source": "https://motorsport.ch/fr/karting/championnat-suisse"
+  },
+  {
+   "id": "swiss-kart-championship-2027-06-27-round-3",
+   "seriesId": "swiss-kart-championship",
+   "title": "Round 3",
+   "start": "2027-06-27",
+   "end": "2027-06-27",
+   "location": "Franciacorta Karting Track, Castrezzato, Italy",
+   "kind": "race",
+   "source": "https://motorsport.ch/fr/karting/championnat-suisse"
+  },
+  {
+   "id": "swiss-kart-championship-2027-08-29-round-4",
+   "seriesId": "swiss-kart-championship",
+   "title": "Round 4",
+   "start": "2027-08-29",
+   "end": "2027-08-29",
+   "location": "Circuit de l'Enclos, Levier, France",
+   "kind": "race",
+   "source": "https://motorsport.ch/fr/karting/championnat-suisse"
+  },
+  {
+   "id": "swiss-kart-championship-2027-10-09-round-5",
+   "seriesId": "swiss-kart-championship",
+   "title": "Round 5",
+   "start": "2027-10-09",
+   "end": "2027-10-09",
+   "location": "Kartbahn Wohlen, Wohlen, Switzerland",
+   "kind": "race",
+   "source": "https://motorsport.ch/fr/karting/championnat-suisse"
   }
  ]
 }
