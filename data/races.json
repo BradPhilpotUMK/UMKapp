@@ -464,7 +464,7 @@
    "kind": "rental",
    "color": "#7ED321",
    "short": "GK24",
-   "checked": 1793599755234,
+   "checked": 1796277451233,
    "book": "https://www.kartinggenk.be/",
    "logoUrl": "logos/karting-genk-24-hours.png",
    "note": "2027 edition 1-2 May"
@@ -476,7 +476,7 @@
    "kind": "rental",
    "color": "#4A90E2",
    "short": "NL24",
-   "checked": 1793599755234,
+   "checked": 1796277451233,
    "note": "2027 editions: 10-11 Apr and 9-10 Oct",
    "book": "https://www.kartcentrumlelystad.nl/en/dutch24h",
    "logoUrl": "logos/dutch-24h.png"
@@ -488,8 +488,8 @@
    "kind": "rental",
    "color": "#BD10E0",
    "short": "IT24",
-   "checked": 1793599755234,
-   "note": "2027 date not published yet (2026 edition was 14-15 Mar)",
+   "checked": 1796277451233,
+   "note": "2027 (10th edition) 10-11 Apr; circuit to be revealed 10 Dec 2026",
    "book": "https://kartcrg.com/",
    "logoUrl": "logos/crg-24-hours-karting-italy.png"
   },
@@ -500,7 +500,7 @@
    "kind": "rental",
    "color": "#50E3C2",
    "short": "JE25",
-   "checked": 1793599755234,
+   "checked": 1796277451233,
    "note": "2027 edition 11-12 Sep",
    "book": "https://pista-azzurra.com/en/eventi",
    "logoUrl": "logos/wek-25-hours-jesolo.png"
@@ -512,9 +512,9 @@
    "kind": "rental",
    "color": "#3BD16F",
    "short": "MK24",
-   "checked": 1793599755234,
+   "checked": 1796277451233,
    "logoUrl": "logos/daytona-milton-keynes-24-hours.png",
-   "note": "2027 date confirmed (29-30 May)",
+   "note": "2027 date confirmed (28-30 May)",
    "book": "https://daytona.co.uk/",
    "phone": "0330 332 7870"
   },
@@ -525,7 +525,7 @@
    "kind": "rental",
    "color": "#F2A93B",
    "short": "KS24",
-   "checked": 1793599755234,
+   "checked": 1796277451233,
    "note": "2027 date provisional, not confirmed yet",
    "book": "https://www.silverstone.co.uk/events/brscc-24-hour",
    "logoUrl": "logos/kart-silverstone-24-hours.png"
@@ -537,7 +537,7 @@
    "kind": "rtrack",
    "color": "#22C3B0",
    "short": "DMK",
-   "checked": 1793599755234,
+   "checked": 1796277451233,
    "note": "Season 2 rounds to Jan 2027 + Race of Champions; 2027 calendar not published (24 Hours under its own series)",
    "book": "https://daytona.co.uk/locations/milton-keynes/",
    "phone": "0330 332 7870",
@@ -550,7 +550,7 @@
    "kind": "rtrack",
    "color": "#D9D23A",
    "short": "DSP",
-   "checked": 1793599755234,
+   "checked": 1796277451233,
    "book": "https://daytona.co.uk/locations/sandown-park/",
    "phone": "0330 332 7870",
    "logoUrl": "logos/daytona.png",
@@ -563,7 +563,7 @@
    "kind": "rtrack",
    "color": "#4C7DFF",
    "short": "DTA",
-   "checked": 1793599755234,
+   "checked": 1796277451233,
    "note": "Season 2 rounds to Jan 2027; 2027 season 1 not published",
    "book": "https://daytona.co.uk/locations/tamworth/",
    "phone": "0330 332 7870",
@@ -576,8 +576,8 @@
    "kind": "rtrack",
    "color": "#E040C8",
    "short": "BRI",
-   "checked": 1793599755234,
-   "note": "Kartmaster dates listed without a year; no dated upcoming rounds",
+   "checked": 1796277451233,
+   "note": "Kartmaster Winter Series under way; round dates not published with a year",
    "book": "https://www.brightonkarting.co.uk/kartmaster-championship",
    "logoUrl": "logos/brighton-karting.png"
   },
@@ -3812,15 +3812,6 @@
    "source": "https://www.motorsport-timing.co.uk/calendar/"
   },
   {
-   "id": "daytona-milton-keynes-24-hours-2027-05-29-daytona-24-hours",
-   "seriesId": "daytona-milton-keynes-24-hours",
-   "title": "Daytona 24 Hours",
-   "start": "2027-05-29",
-   "end": "2027-05-30",
-   "location": "Daytona Milton Keynes",
-   "kind": "race"
-  },
-  {
    "id": "rye-house-rental-2027-06-01-fangio-cup-r4",
    "seriesId": "rye-house-rental",
    "title": "Fangio Cup R4",
@@ -6770,6 +6761,36 @@
    "location": "Karting Track Pautalia, Kyustendil, Bulgaria",
    "kind": "race",
    "source": "https://kartradar.eu/events/endurance-25h-2027-06-19-karting-track-pautalia"
+  },
+  {
+   "id": "crg-24-hours-karting-italy-2027-04-10-24-hours-karting-of-",
+   "seriesId": "crg-24-hours-karting-italy",
+   "title": "24 Hours Karting of Italy",
+   "start": "2027-04-10",
+   "end": "2027-04-11",
+   "location": "Circuit TBA, Italy",
+   "kind": "race",
+   "source": "https://kartcrg.com/2019/03/08/24-hours-of-italy"
+  },
+  {
+   "id": "daytona-milton-keynes-24-hours-2027-05-28-daytona-24-hours",
+   "seriesId": "daytona-milton-keynes-24-hours",
+   "title": "Daytona 24 Hours",
+   "start": "2027-05-28",
+   "end": "2027-05-30",
+   "location": "Daytona Milton Keynes",
+   "kind": "race",
+   "source": "https://daytona.co.uk/locations/milton-keynes"
+  },
+  {
+   "id": "daytona-sandown-park-2026-12-28-battle-of-the-ages-x",
+   "seriesId": "daytona-sandown-park",
+   "title": "Battle of the Ages X",
+   "start": "2026-12-28",
+   "end": "2026-12-28",
+   "location": "Daytona Sandown Park, Esher",
+   "kind": "race",
+   "source": "https://www.daytona.co.uk/venues/sandown-park"
   }
  ],
  "restore": [
