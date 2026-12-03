@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T06:01Z",
+ "updated": "2026-12-03T06:02Z",
  "country": "eu",
  "series": [
   {
@@ -118,10 +118,10 @@
    "venue": "Kartodromo Internacional do Algarve, Portimao, Portugal",
    "kind": "national",
    "short": "RMCGF",
-   "note": "2026 edition Portimao 7-14 Nov confirmed. 2027 venue/dates not published yet.",
+   "note": "2027 Grand Finals at Kartodromo Las Perdices, Melipilla, Chile (27 Nov-4 Dec), outside Europe.",
    "book": "https://grandfinals.rotax-racing.com/",
    "color": "#8B6CF0",
-   "checked": 1793599755234
+   "checked": 1796277752987
   },
   {
    "id": "rotax-max-challenge-switzerland",
@@ -143,7 +143,7 @@
    "note": "2027 calendar complete (Oct 2026). Two-day weekends.",
    "book": "https://www.rotax-racing.com/events",
    "color": "#3BD16F",
-   "checked": 1793599755234
+   "checked": 1796277752987
   },
   {
    "id": "rmc-central-europe",
@@ -151,10 +151,10 @@
    "venue": "Europe, multiple venues",
    "kind": "national",
    "short": "RMCCE",
-   "note": "2026 season ended with Mojo Cup, Jesolo (23-25 Oct). 2027 calendar not published yet.",
+   "note": "2027 calendar published (Oct 2026): Bonus Cup, 5 rounds and Mojo Cup.",
    "book": "https://rmc-ce.com/calendar",
    "color": "#E040C8",
-   "checked": 1793599755234
+   "checked": 1796277752987
   },
   {
    "id": "rotax-max-challenge-poland",
@@ -162,10 +162,10 @@
    "venue": "Poland, multiple venues",
    "kind": "national",
    "short": "RMCPL",
-   "note": "2027 calendar not published yet (PZM calendar shows 2026 rounds only).",
+   "note": "2027 calendar not published yet.",
    "book": "https://pzm.pl/kalendarz",
    "color": "#4C8DFF",
-   "checked": 1793599755234
+   "checked": 1796277752987
   },
   {
    "id": "bnl-karting-series",
@@ -188,7 +188,7 @@
    "book": "https://www.iameeuroseries.com/",
    "phone": "+41 81 302 74 48",
    "color": "#16C5D9",
-   "checked": 1793599755234
+   "checked": 1796277752987
   },
   {
    "id": "iame-warriors-final",
@@ -196,10 +196,10 @@
    "venue": "Europe",
    "kind": "national",
    "short": "IWF",
-   "note": "2026 edition held at Viterbo 20-24 Oct. 2027 date not published yet.",
+   "note": "2027 edition at Viterbo from 25 Oct (IAME calendar); full dates not published.",
    "book": "https://www.iame-motorsport.com/iwf",
    "color": "#F5C542",
-   "checked": 1793599755234
+   "checked": 1796277752987
   },
   {
    "id": "iame-final-games",
@@ -218,11 +218,11 @@
    "venue": "Europe, multiple venues",
    "kind": "national",
    "short": "COTFA",
-   "note": "Round 5 Franciacorta (15 Nov race day) on circuit calendar. 2027 European rounds not published (Macau Jan 2027 and Abu Dhabi round outside Europe).",
+   "note": "2027 International Series published (5 rounds); UK Series and Macau omitted.",
    "book": "https://www.championskartingacademy.com/",
    "phone": "+41 81 302 74 48",
    "color": "#FF6B6B",
-   "checked": 1793599755234
+   "checked": 1796277752987
   },
   {
    "id": "champions-of-the-future-euro-series",
@@ -234,7 +234,7 @@
    "book": "https://www.rgmmc.com/",
    "phone": "+41 81 302 74 48",
    "color": "#9BD13B",
-   "checked": 1793599755234
+   "checked": 1796277752987
   },
   {
    "id": "rok-cup-superfinal",
@@ -242,10 +242,10 @@
    "venue": "South Garda Karting, Lonato del Garda, Italy",
    "kind": "national",
    "short": "ROKSF",
-   "note": "2026 edition held 13-17 Oct. 2027 date not published yet.",
+   "note": "2027 edition 12-16 Oct (provisional).",
    "book": "https://superfinal.rokcup.com/",
    "color": "#22C3B0",
-   "checked": 1793599755234
+   "checked": 1796277752987
   },
   {
    "id": "rok-cup-italia",
@@ -253,10 +253,10 @@
    "venue": "Italy, multiple venues",
    "kind": "national",
    "short": "ROKIT",
-   "note": "ROK Festival 28-29 Nov 2026 (provisional). 2027 calendar not published yet.",
+   "note": "2027 calendar (Dec 2026 change): Winter Trophy, 8 rounds, Festival; provisional.",
    "book": "https://italy.rokcup.com/",
    "color": "#8B6CF0",
-   "checked": 1793599755234
+   "checked": 1796277752987
   },
   {
    "id": "trofeo-delle-industrie",
@@ -6124,6 +6124,246 @@
    "location": "South Garda Karting, Lonato del Garda, Italy",
    "kind": "race",
    "source": "http://www.mondial-karting.com/articles652/64WSK.pdf"
+  },
+  {
+   "id": "rmc-central-europe-2027-02-26-bonus-cup",
+   "seriesId": "rmc-central-europe",
+   "title": "Bonus Cup",
+   "start": "2027-02-26",
+   "end": "2027-02-28",
+   "location": "Pista Azzurra, Jesolo, Italy",
+   "kind": "race",
+   "source": "https://www.facebook.com/rmccentraleurope/posts/2027-rmc-central-europe-race-calendar-1-bonus-cup-2628-february-2027-jesolo-2-rm/122145137373192692"
+  },
+  {
+   "id": "rmc-central-europe-2027-03-05-round-1",
+   "seriesId": "rmc-central-europe",
+   "title": "Round 1",
+   "start": "2027-03-05",
+   "end": "2027-03-07",
+   "location": "Pista Azzurra, Jesolo, Italy",
+   "kind": "race",
+   "source": "https://www.facebook.com/rmccentraleurope/posts/2027-rmc-central-europe-race-calendar-1-bonus-cup-2628-february-2027-jesolo-2-rm/122145137373192692"
+  },
+  {
+   "id": "rmc-central-europe-2027-05-07-round-2",
+   "seriesId": "rmc-central-europe",
+   "title": "Round 2",
+   "start": "2027-05-07",
+   "end": "2027-05-09",
+   "location": "Slovakia Ring, Orechova Poton, Slovakia",
+   "kind": "race",
+   "source": "https://www.facebook.com/rmccentraleurope/posts/2027-rmc-central-europe-race-calendar-1-bonus-cup-2628-february-2027-jesolo-2-rm/122145137373192692"
+  },
+  {
+   "id": "rmc-central-europe-2027-06-18-round-3",
+   "seriesId": "rmc-central-europe",
+   "title": "Round 3",
+   "start": "2027-06-18",
+   "end": "2027-06-20",
+   "location": "Bruck, Austria",
+   "kind": "race",
+   "source": "https://www.facebook.com/rmccentraleurope/posts/2027-rmc-central-europe-race-calendar-1-bonus-cup-2628-february-2027-jesolo-2-rm/122145137373192692"
+  },
+  {
+   "id": "rmc-central-europe-2027-08-13-round-4",
+   "seriesId": "rmc-central-europe",
+   "title": "Round 4",
+   "start": "2027-08-13",
+   "end": "2027-08-15",
+   "location": "Steel Ring, Trinec, Czech Republic",
+   "kind": "race",
+   "source": "https://www.facebook.com/rmccentraleurope/posts/2027-rmc-central-europe-race-calendar-1-bonus-cup-2628-february-2027-jesolo-2-rm/122145137373192692"
+  },
+  {
+   "id": "rmc-central-europe-2027-09-17-round-5",
+   "seriesId": "rmc-central-europe",
+   "title": "Round 5",
+   "start": "2027-09-17",
+   "end": "2027-09-19",
+   "location": "Kecskemet, Hungary",
+   "kind": "race",
+   "source": "https://www.facebook.com/rmccentraleurope/posts/2027-rmc-central-europe-race-calendar-1-bonus-cup-2628-february-2027-jesolo-2-rm/122145137373192692"
+  },
+  {
+   "id": "rmc-central-europe-2027-11-12-mojo-cup",
+   "seriesId": "rmc-central-europe",
+   "title": "Mojo Cup",
+   "start": "2027-11-12",
+   "end": "2027-11-14",
+   "location": "Pista Azzurra, Jesolo, Italy",
+   "kind": "race",
+   "source": "https://www.facebook.com/rmccentraleurope/posts/2027-rmc-central-europe-race-calendar-1-bonus-cup-2628-february-2027-jesolo-2-rm/122145137373192692"
+  },
+  {
+   "id": "iame-warriors-final-2027-10-25-iame-warriors-final-",
+   "seriesId": "iame-warriors-final",
+   "title": "IAME Warriors Final 2027",
+   "start": "2027-10-25",
+   "end": "2027-10-25",
+   "location": "Leopard Circuit Viterbo, Viterbo, Italy",
+   "kind": "race",
+   "source": "https://www.iame-motorsport.com/calendar?region=EU&year=2027"
+  },
+  {
+   "id": "champions-of-the-future-academy-2027-03-19-international-series",
+   "seriesId": "champions-of-the-future-academy",
+   "title": "International Series Round 1",
+   "start": "2027-03-19",
+   "end": "2027-03-21",
+   "location": "Kartodromo Internacional Lucas Guerrero, Chiva (Valencia), Spain",
+   "kind": "race",
+   "source": "https://www.kartxpress.com/ReadMore/2027-cotfa-entries-open-for-the-international-and-uk-series"
+  },
+  {
+   "id": "champions-of-the-future-academy-2027-04-09-international-series",
+   "seriesId": "champions-of-the-future-academy",
+   "title": "International Series Round 2",
+   "start": "2027-04-09",
+   "end": "2027-04-11",
+   "location": "Kartodromo Internacional do Algarve, Portimao, Portugal",
+   "kind": "race",
+   "source": "https://www.kartxpress.com/ReadMore/2027-cotfa-entries-open-for-the-international-and-uk-series"
+  },
+  {
+   "id": "champions-of-the-future-academy-2027-05-28-international-series",
+   "seriesId": "champions-of-the-future-academy",
+   "title": "International Series Round 3",
+   "start": "2027-05-28",
+   "end": "2027-05-30",
+   "location": "Steel Ring, Trinec, Czech Republic",
+   "kind": "race",
+   "source": "https://www.kartxpress.com/ReadMore/2027-cotfa-entries-open-for-the-international-and-uk-series"
+  },
+  {
+   "id": "champions-of-the-future-academy-2027-08-06-international-series",
+   "seriesId": "champions-of-the-future-academy",
+   "title": "International Series Round 4",
+   "start": "2027-08-06",
+   "end": "2027-08-08",
+   "location": "Circuito Internazionale Napoli, Sarno, Italy",
+   "kind": "race",
+   "source": "https://www.kartxpress.com/ReadMore/2027-cotfa-entries-open-for-the-international-and-uk-series"
+  },
+  {
+   "id": "champions-of-the-future-academy-2027-09-09-international-series",
+   "seriesId": "champions-of-the-future-academy",
+   "title": "International Series Round 5",
+   "start": "2027-09-09",
+   "end": "2027-09-11",
+   "location": "Leopard Circuit Viterbo, Viterbo, Italy",
+   "kind": "race",
+   "source": "https://www.kartxpress.com/ReadMore/2027-cotfa-entries-open-for-the-international-and-uk-series"
+  },
+  {
+   "id": "rok-cup-italia-2027-02-19-rok-cup-winter-troph",
+   "seriesId": "rok-cup-italia",
+   "title": "ROK Cup Winter Trophy",
+   "start": "2027-02-19",
+   "end": "2027-02-21",
+   "location": "South Garda Karting, Lonato del Garda, Italy",
+   "kind": "race",
+   "source": "https://www.vortex-rok.com/notizia_en.php?n=3257"
+  },
+  {
+   "id": "rok-cup-italia-2027-03-13-round-1",
+   "seriesId": "rok-cup-italia",
+   "title": "Round 1",
+   "start": "2027-03-13",
+   "end": "2027-03-14",
+   "location": "Franciacorta Karting Track, Castrezzato, Italy",
+   "kind": "race",
+   "source": "https://www.vortex-rok.com/notizia_en.php?n=3257"
+  },
+  {
+   "id": "rok-cup-italia-2027-04-10-round-2",
+   "seriesId": "rok-cup-italia",
+   "title": "Round 2",
+   "start": "2027-04-10",
+   "end": "2027-04-11",
+   "location": "Cremona Circuit, Cremona, Italy",
+   "kind": "race",
+   "source": "https://www.vortex-rok.com/notizia_en.php?n=3257"
+  },
+  {
+   "id": "rok-cup-italia-2027-05-08-round-3",
+   "seriesId": "rok-cup-italia",
+   "title": "Round 3",
+   "start": "2027-05-08",
+   "end": "2027-05-09",
+   "location": "Leopard Circuit Viterbo, Viterbo, Italy",
+   "kind": "race",
+   "source": "https://www.vortex-rok.com/notizia_en.php?n=3257"
+  },
+  {
+   "id": "rok-cup-italia-2027-06-05-round-4",
+   "seriesId": "rok-cup-italia",
+   "title": "Round 4",
+   "start": "2027-06-05",
+   "end": "2027-06-06",
+   "location": "Pista Azzurra, Jesolo, Italy",
+   "kind": "race",
+   "source": "https://www.vortex-rok.com/notizia_en.php?n=3257"
+  },
+  {
+   "id": "rok-cup-italia-2027-06-26-round-5",
+   "seriesId": "rok-cup-italia",
+   "title": "Round 5",
+   "start": "2027-06-26",
+   "end": "2027-06-27",
+   "location": "South Garda Karting, Lonato del Garda, Italy",
+   "kind": "race",
+   "source": "https://www.vortex-rok.com/notizia_en.php?n=3257"
+  },
+  {
+   "id": "rok-cup-italia-2027-07-10-round-6",
+   "seriesId": "rok-cup-italia",
+   "title": "Round 6",
+   "start": "2027-07-10",
+   "end": "2027-07-11",
+   "location": "Franciacorta Karting Track, Castrezzato, Italy",
+   "kind": "race",
+   "source": "https://www.vortex-rok.com/notizia_en.php?n=3257"
+  },
+  {
+   "id": "rok-cup-italia-2027-07-31-round-7",
+   "seriesId": "rok-cup-italia",
+   "title": "Round 7",
+   "start": "2027-07-31",
+   "end": "2027-08-01",
+   "location": "Ala Karting, Ala, Italy",
+   "kind": "race",
+   "source": "https://www.vortex-rok.com/notizia_en.php?n=3257"
+  },
+  {
+   "id": "rok-cup-italia-2027-09-11-round-8",
+   "seriesId": "rok-cup-italia",
+   "title": "Round 8",
+   "start": "2027-09-11",
+   "end": "2027-09-12",
+   "location": "South Garda Karting, Lonato del Garda, Italy",
+   "kind": "race",
+   "source": "https://www.vortex-rok.com/notizia_en.php?n=3257"
+  },
+  {
+   "id": "rok-cup-italia-2027-11-26-rok-cup-festival",
+   "seriesId": "rok-cup-italia",
+   "title": "ROK Cup Festival",
+   "start": "2027-11-26",
+   "end": "2027-11-28",
+   "location": "Franciacorta Karting Track, Castrezzato, Italy",
+   "kind": "race",
+   "source": "https://www.vortex-rok.com/notizia_en.php?n=3257"
+  },
+  {
+   "id": "rok-cup-superfinal-2027-10-12-rok-cup-superfinal-2",
+   "seriesId": "rok-cup-superfinal",
+   "title": "ROK Cup Superfinal 2027",
+   "start": "2027-10-12",
+   "end": "2027-10-16",
+   "location": "South Garda Karting, Lonato del Garda, Italy",
+   "kind": "race",
+   "source": "https://www.vortex-rok.com/notizia_en.php?n=3257"
   }
  ]
 }
