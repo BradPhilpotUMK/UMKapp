@@ -130,7 +130,7 @@
    "book": "https://www.worldkarting.com/series/manufacturers-cup/",
    "phone": "704-455-1606",
    "color": "#8B6CF0",
-   "checked": 1793599755234
+   "checked": 1796278000719
   },
   {
    "id": "wka-road-racing",
@@ -185,11 +185,11 @@
    "venue": "US, multiple venues",
    "kind": "national",
    "short": "CKNA",
-   "note": "Only the 2027 Winter Nationals announced; rest of 2027 schedule due from November.",
+   "note": "2027 Winter Nationals 1-3 Jan (Jacksonville) open on RaceSelect; rest of 2027 schedule not readable yet.",
    "book": "https://www.cupkarts.com/schedule/",
    "phone": "812-598-6704",
    "color": "#F5A623",
-   "checked": 1793599755234
+   "checked": 1796278000719
   },
   {
    "id": "cascadia-karting-cup",
@@ -211,7 +211,7 @@
    "note": "2027 dates not published yet.",
    "book": "https://www.challengekarting.com/",
    "color": "#F5C542",
-   "checked": 1793599755234
+   "checked": 1796278000719
   },
   {
    "id": "florida-karting-championship",
@@ -222,7 +222,7 @@
    "note": "2026 Rounds 9 & 10 (Miami Grand Final) Dec 4-6 at AMR; 2027 dates not published yet (season pass on sale).",
    "book": "https://floridakarting.com/",
    "color": "#B36BFF",
-   "checked": 1793599755234
+   "checked": 1796278000719
   },
   {
    "id": "t4-series-usa",
@@ -233,7 +233,7 @@
    "note": "T4 Night Shootout Dec 12, 2026 confirmed; 2027 dates not published yet.",
    "book": "https://t4seriesusa.com/",
    "color": "#FF6B6B",
-   "checked": 1793599755234
+   "checked": 1796278000719
   },
   {
    "id": "ikf-sprint-grand-nationals",
