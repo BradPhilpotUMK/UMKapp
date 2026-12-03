@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T06:02Z",
+ "updated": "2026-12-03T06:03Z",
  "country": "eu",
  "series": [
   {
@@ -132,7 +132,7 @@
    "note": "2027 provisional V4 (Bulletin 28 Oct 2026); 6 rounds incl. Italy/France plus Wohlen cups; race day only.",
    "book": "https://www.rotaxmax.ch/",
    "color": "#E3342F",
-   "checked": 1793599755234
+   "checked": 1796277798351
   },
   {
    "id": "rotax-max-challenge-germany",
@@ -176,7 +176,7 @@
    "note": "2027 calendar published (4 rounds), Fri-Sun weekends.",
    "book": "https://www.bnlkartingseries.com/",
    "color": "#F5A623",
-   "checked": 1793599755234
+   "checked": 1796277798351
   },
   {
    "id": "iame-euro-series",
@@ -322,7 +322,7 @@
    "note": "2027 calendar published (Oct 2026). One-day events.",
    "book": "https://www.sakc.de/",
    "color": "#16C5D9",
-   "checked": 1793599755234
+   "checked": 1796277798351
   },
   {
    "id": "german-karting-series",
@@ -344,7 +344,7 @@
    "note": "2027 FFSA calendar confirmed (Oct 2026); single-event titles per category group.",
    "book": "https://www.ffsakarting.org/",
    "color": "#B36BFF",
-   "checked": 1793599755234
+   "checked": 1796277798351
   },
   {
    "id": "ffsa-championnat-de-france-junior",
@@ -355,7 +355,7 @@
    "note": "2027 FFSA calendar confirmed (Oct 2026); 5 rounds.",
    "book": "https://www.ffsakarting.org/",
    "color": "#FF6B6B",
-   "checked": 1793599755234
+   "checked": 1796277798351
   },
   {
    "id": "ffsa-coupe-de-france",
@@ -366,7 +366,7 @@
    "note": "2027 FFSA calendar confirmed (Oct 2026); single event.",
    "book": "https://www.ffsakarting.org/",
    "color": "#9BD13B",
-   "checked": 1793599755234
+   "checked": 1796277798351
   },
   {
    "id": "campeonato-espana-karting",
@@ -377,7 +377,7 @@
    "note": "2026 season ended at Aspar (Sep 2026). 2027 calendar not published yet.",
    "book": "https://cek.rfeda.es/",
    "color": "#22C3B0",
-   "checked": 1793599755234
+   "checked": 1796277798351
   },
   {
    "id": "portugal-karting",
@@ -388,7 +388,7 @@
    "note": "Taca de Portugal 21-22 Nov 2026 confirmed on FPAK calendar. 2027 calendar not published yet.",
    "book": "https://www.fpak.pt/calendario",
    "color": "#8B6CF0",
-   "checked": 1793599755234
+   "checked": 1796277798351
   },
   {
    "id": "nk-iame-netherlands",
