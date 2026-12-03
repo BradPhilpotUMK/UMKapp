@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-02T06:09Z",
+ "updated": "2026-12-03T06:01Z",
  "country": "eu",
  "series": [
   {
@@ -11,7 +11,7 @@
    "note": "2027 calendar approved by WMSC (Sep 2026); some rounds subject to circuit homologation. Silverstone round (13-16 May) omitted as UK.",
    "book": "https://www.fiakarting.com/competition-list",
    "color": "#3BD16F",
-   "checked": 1793599755234
+   "checked": 1796277662511
   },
   {
    "id": "fia-karting-world",
@@ -22,7 +22,7 @@
    "note": "2026 OK/Junior World Ch. La Conca confirmed; 2027 calendar published (Bahrain OK/Junior WCh, Nov, omitted as outside Europe).",
    "book": "https://www.fiakarting.com/competition-list",
    "color": "#E040C8",
-   "checked": 1793599755234
+   "checked": 1796277662511
   },
   {
    "id": "fia-karting-academy-trophy",
@@ -33,7 +33,7 @@
    "note": "2027 calendar published (3 rounds each Junior/Senior); Senior Round 1 at Silverstone (UK) omitted.",
    "book": "https://www.fiakarting.com/page/fia-karting-academy-trophy",
    "color": "#4C8DFF",
-   "checked": 1793599755234
+   "checked": 1796277662511
   },
   {
    "id": "wsk-super-master-series",
@@ -41,10 +41,10 @@
    "venue": "Italy, multiple venues",
    "kind": "national",
    "short": "WSKSM",
-   "note": "2027 provisional calendar V2 (Oct 2026), pending ASN. Wed-Sun events.",
+   "note": "2027 provisional calendar V2 (Nov 2026), events now Thu-Sun; pending ASN.",
    "book": "https://www.wskarting.it/SERIES/WSK_SUPERMASTERSERIES",
    "color": "#F5A623",
-   "checked": 1793599755234
+   "checked": 1796277662511
   },
   {
    "id": "wsk-open-master-series",
@@ -52,10 +52,10 @@
    "venue": "Italy, multiple venues",
    "kind": "national",
    "short": "WSKOM",
-   "note": "New for 2027 (replaces WSK Euro Series); 3 rounds, provisional V2.",
+   "note": "2027 provisional calendar V2 (Nov 2026), events now Thu-Sun; pending ASN.",
    "book": "https://www.wskarting.it/",
    "color": "#16C5D9",
-   "checked": 1793599755234
+   "checked": 1796277662511
   },
   {
    "id": "wsk-final-cup",
@@ -63,10 +63,10 @@
    "venue": "Italy, multiple venues",
    "kind": "national",
    "short": "WSKFC",
-   "note": "2026 Lonato (18-22 Nov) and Viterbo (25-29 Nov) confirmed; 2027 provisional V2 dates.",
+   "note": "2027 provisional calendar V2 (Nov 2026), events now Thu-Sun; pending ASN.",
    "book": "https://www.wskarting.it/SERIES/WSK_FINALCUP",
    "color": "#F5C542",
-   "checked": 1793599755234
+   "checked": 1796277662511
   },
   {
    "id": "wsk-euro-series",
@@ -74,10 +74,10 @@
    "venue": "Italy, multiple venues",
    "kind": "national",
    "short": "WSKES",
-   "note": "Not on the updated 2027 WSK calendar (V2, Oct 2026).",
+   "note": "Not on the 2027 WSK calendar (V2 updated, Nov 2026).",
    "book": "https://www.wskarting.it/SERIES/WSK_EUROSERIES",
    "color": "#B36BFF",
-   "checked": 1793599755234
+   "checked": 1796277662511
   },
   {
    "id": "wsk-champions-cup",
@@ -85,10 +85,10 @@
    "venue": "Italy",
    "kind": "national",
    "short": "WSKCC",
-   "note": "Not on the updated 2027 WSK calendar (V2, Oct 2026).",
+   "note": "Not on the 2027 WSK calendar (V2 updated, Nov 2026).",
    "book": "https://www.wskarting.it/SERIES/WSK_CHAMPIONSCUP",
    "color": "#FF6B6B",
-   "checked": 1793599755234
+   "checked": 1796277662511
   },
   {
    "id": "wsk-open-cup",
@@ -96,10 +96,10 @@
    "venue": "Italy",
    "kind": "national",
    "short": "WSKOC",
-   "note": "Not on the updated 2027 WSK calendar (V2, Oct 2026).",
+   "note": "Not on the 2027 WSK calendar (V2 updated, Nov 2026).",
    "book": "https://www.wskarting.it/SERIES/WSK_OPENCUP",
    "color": "#9BD13B",
-   "checked": 1793599755234
+   "checked": 1796277662511
   },
   {
    "id": "rotax-max-euro-trophy",
@@ -110,7 +110,7 @@
    "note": "2027 calendar published Oct 2026 (Winter Cup + 4 rounds); race day only; pending FIA/ASN.",
    "book": "https://www.rotaxmaxchallenge-eurotrophy.com/",
    "color": "#22C3B0",
-   "checked": 1793599755234
+   "checked": 1796277662511
   },
   {
    "id": "rotax-max-grand-finals",
@@ -4046,16 +4046,6 @@
    "source": "https://kartradar.eu/events/slovak-rental-karting-championship-r4-2027-01-16-kart-one-arena"
   },
   {
-   "id": "wsk-super-master-series-2027-01-20-world-circuit-la-conca",
-   "seriesId": "wsk-super-master-series",
-   "title": "Round 1",
-   "start": "2027-01-20",
-   "end": "2027-01-24",
-   "location": "World Circuit La Conca, Muro Leccese, Italy",
-   "kind": "race",
-   "source": "https://www.wskarting.it/NEWS/1839"
-  },
-  {
    "id": "circuit-de-l-europe-2027-01-23-2t-winter-series-r5",
    "seriesId": "circuit-de-l-europe",
    "title": "2T Winter Series / R5",
@@ -4094,16 +4084,6 @@
    "location": "Ouest Karting, Aunay-les-Bois, France",
    "kind": "race",
    "source": "https://kartradar.eu/events/winter-challenge-4h-biathlon-r6-2027-01-24-ouest-karting"
-  },
-  {
-   "id": "wsk-super-master-series-2027-01-27-circuito-internazionale-napoli",
-   "seriesId": "wsk-super-master-series",
-   "title": "Round 2",
-   "start": "2027-01-27",
-   "end": "2027-01-31",
-   "location": "Circuito Internazionale Napoli, Sarno, Italy",
-   "kind": "race",
-   "source": "https://www.wskarting.it/NEWS/1839"
   },
   {
    "id": "karting-angel-burgueno-2027-01-31-2h-endurance-burgueno",
@@ -4164,16 +4144,6 @@
    "location": "Kartodromo Internacional Lucas Guerrero, Chiva (Valencia), Spain",
    "kind": "race",
    "source": "https://www.kartxpress.com/ReadMore/2027-iame-euro-series-calendar-revealed-five-events-three-countries-another-season-to-remember"
-  },
-  {
-   "id": "wsk-super-master-series-2027-02-10-leopard-circuit-viterbo",
-   "seriesId": "wsk-super-master-series",
-   "title": "Round 3",
-   "start": "2027-02-10",
-   "end": "2027-02-14",
-   "location": "Leopard Circuit Viterbo, Viterbo, Italy",
-   "kind": "race",
-   "source": "https://www.wskarting.it/NEWS/1839"
   },
   {
    "id": "circuit-de-l-europe-2027-02-13-2t-winter-series-r6",
@@ -4246,16 +4216,6 @@
    "source": "https://kartradar.eu/events/winter-challenge-4h-biathlon-r9-2027-02-21-ouest-karting"
   },
   {
-   "id": "wsk-super-master-series-2027-02-24-franciacorta-karting-track",
-   "seriesId": "wsk-super-master-series",
-   "title": "Round 4",
-   "start": "2027-02-24",
-   "end": "2027-02-28",
-   "location": "Franciacorta Karting Track, Castrezzato, Italy",
-   "kind": "race",
-   "source": "https://www.wskarting.it/NEWS/1839"
-  },
-  {
    "id": "fr-nsk-3mk-2027-02-25-rd1",
    "seriesId": "fr-nsk-3mk",
    "title": "Round 1",
@@ -4324,16 +4284,6 @@
    "location": "Circuito Internacional de Zuera, Zuera, Spain",
    "kind": "race",
    "source": "https://www.kartxpress.com/ReadMore/2027-iame-euro-series-calendar-revealed-five-events-three-countries-another-season-to-remember"
-  },
-  {
-   "id": "wsk-super-master-series-2027-03-10-south-garda-karting",
-   "seriesId": "wsk-super-master-series",
-   "title": "Round 5",
-   "start": "2027-03-10",
-   "end": "2027-03-14",
-   "location": "South Garda Karting, Lonato del Garda, Italy",
-   "kind": "race",
-   "source": "https://www.wskarting.it/NEWS/1839"
   },
   {
    "id": "ffsa-championnat-de-france-junior-2027-03-12-varennes-sur-allier",
@@ -4444,16 +4394,6 @@
    "location": "Cremona Circuit, Cremona, Italy",
    "kind": "race",
    "source": "https://www.rotaxmax.ch/wp-content/uploads/2026/10/RMC-Bulletin-2026-07-Info-Termine-2027.pdf"
-  },
-  {
-   "id": "wsk-open-master-series-2027-03-31-south-garda-karting",
-   "seriesId": "wsk-open-master-series",
-   "title": "Round 1",
-   "start": "2027-03-31",
-   "end": "2027-04-04",
-   "location": "South Garda Karting, Lonato del Garda, Italy",
-   "kind": "race",
-   "source": "https://www.wskarting.it/NEWS/1839"
   },
   {
    "id": "48h-iron-kart-2027-04-01-48h-iron-kart",
@@ -4666,16 +4606,6 @@
    "source": "https://kartradar.eu/events/superpole-spanish-cup-2027-04-25-kartcenter-campillos"
   },
   {
-   "id": "wsk-open-master-series-2027-04-28-franciacorta-karting-track",
-   "seriesId": "wsk-open-master-series",
-   "title": "Round 2",
-   "start": "2027-04-28",
-   "end": "2027-05-02",
-   "location": "Franciacorta Karting Track, Castrezzato, Italy",
-   "kind": "race",
-   "source": "https://www.wskarting.it/NEWS/1839"
-  },
-  {
    "id": "fr-nsk-3mk-2027-04-29-rd2",
    "seriesId": "fr-nsk-3mk",
    "title": "Round 2",
@@ -4884,16 +4814,6 @@
    "location": "Kartbahn Bopfingen, Bopfingen, Germany",
    "kind": "race",
    "source": "https://www.motorsport-xl.de/news/2026/SAKC/SAKC-setzt-auf-bewaehrtes-Konzept-und-zusaetzliche-Klassen-61393.html"
-  },
-  {
-   "id": "wsk-open-master-series-2027-06-02-leopard-circuit-viterbo",
-   "seriesId": "wsk-open-master-series",
-   "title": "Round 3",
-   "start": "2027-06-02",
-   "end": "2027-06-06",
-   "location": "Leopard Circuit Viterbo, Viterbo, Italy",
-   "kind": "race",
-   "source": "https://www.wskarting.it/NEWS/1839"
   },
   {
    "id": "25h-rkc-paris-2027-06-05-25-hours-of-rkc-paris",
@@ -5606,16 +5526,6 @@
    "source": "https://kartradar.eu/events/endurance-series-1h-burgueno-r6-2027-10-10-karting-angel-burgueno"
   },
   {
-   "id": "wsk-final-cup-2027-10-13-leopard-circuit-viterbo",
-   "seriesId": "wsk-final-cup",
-   "title": "2027 Round 1",
-   "start": "2027-10-13",
-   "end": "2027-10-17",
-   "location": "Leopard Circuit Viterbo, Viterbo, Italy",
-   "kind": "race",
-   "source": "https://www.wskarting.it/NEWS/1839"
-  },
-  {
    "id": "ffsa-coupe-de-france-2027-10-15-val-d-argenton",
    "seriesId": "ffsa-coupe-de-france",
    "title": "Coupe de France & Coupe des Regions",
@@ -5714,26 +5624,6 @@
    "location": "Karting Ángel Burgueño, Pedrezuela, Spain",
    "kind": "race",
    "source": "https://kartradar.eu/events/endurance-series-1h-burgueno-r7-2027-11-21-karting-angel-burgueno"
-  },
-  {
-   "id": "wsk-final-cup-2027-11-24-cremona-circuit",
-   "seriesId": "wsk-final-cup",
-   "title": "2027 Round 2",
-   "start": "2027-11-24",
-   "end": "2027-11-28",
-   "location": "Cremona Circuit, Cremona, Italy",
-   "kind": "race",
-   "source": "https://www.wskarting.it/NEWS/1839"
-  },
-  {
-   "id": "wsk-final-cup-2027-12-01-south-garda-karting",
-   "seriesId": "wsk-final-cup",
-   "title": "2027 Round 3",
-   "start": "2027-12-01",
-   "end": "2027-12-05",
-   "location": "South Garda Karting, Lonato del Garda, Italy",
-   "kind": "race",
-   "source": "https://www.wskarting.it/NEWS/1839"
   },
   {
    "id": "henakart-2027-12-05-henakart-endurance-3h-r7",
@@ -6124,6 +6014,116 @@
    "location": "Kartódromo de Abrantes, Abrantes, Portugal",
    "kind": "race",
    "source": "https://kartradar.eu/events/karting-endurance-trophy-4h-r5-2026-11-14-kartodromo-de-abrantes"
+  },
+  {
+   "id": "wsk-super-master-series-2027-01-21-round-1",
+   "seriesId": "wsk-super-master-series",
+   "title": "Round 1",
+   "start": "2027-01-21",
+   "end": "2027-01-24",
+   "location": "World Circuit La Conca, Muro Leccese, Italy",
+   "kind": "race",
+   "source": "http://www.mondial-karting.com/articles652/64WSK.pdf"
+  },
+  {
+   "id": "wsk-super-master-series-2027-01-28-round-2",
+   "seriesId": "wsk-super-master-series",
+   "title": "Round 2",
+   "start": "2027-01-28",
+   "end": "2027-01-31",
+   "location": "Circuito Internazionale Napoli, Sarno, Italy",
+   "kind": "race",
+   "source": "http://www.mondial-karting.com/articles652/64WSK.pdf"
+  },
+  {
+   "id": "wsk-super-master-series-2027-02-11-round-3",
+   "seriesId": "wsk-super-master-series",
+   "title": "Round 3",
+   "start": "2027-02-11",
+   "end": "2027-02-14",
+   "location": "Leopard Circuit Viterbo, Viterbo, Italy",
+   "kind": "race",
+   "source": "http://www.mondial-karting.com/articles652/64WSK.pdf"
+  },
+  {
+   "id": "wsk-super-master-series-2027-02-25-round-4",
+   "seriesId": "wsk-super-master-series",
+   "title": "Round 4",
+   "start": "2027-02-25",
+   "end": "2027-02-28",
+   "location": "Franciacorta Karting Track, Castrezzato, Italy",
+   "kind": "race",
+   "source": "http://www.mondial-karting.com/articles652/64WSK.pdf"
+  },
+  {
+   "id": "wsk-super-master-series-2027-03-11-round-5",
+   "seriesId": "wsk-super-master-series",
+   "title": "Round 5",
+   "start": "2027-03-11",
+   "end": "2027-03-14",
+   "location": "South Garda Karting, Lonato del Garda, Italy",
+   "kind": "race",
+   "source": "http://www.mondial-karting.com/articles652/64WSK.pdf"
+  },
+  {
+   "id": "wsk-open-master-series-2027-04-01-round-1",
+   "seriesId": "wsk-open-master-series",
+   "title": "Round 1",
+   "start": "2027-04-01",
+   "end": "2027-04-04",
+   "location": "South Garda Karting, Lonato del Garda, Italy",
+   "kind": "race",
+   "source": "http://www.mondial-karting.com/articles652/64WSK.pdf"
+  },
+  {
+   "id": "wsk-open-master-series-2027-04-29-round-2",
+   "seriesId": "wsk-open-master-series",
+   "title": "Round 2",
+   "start": "2027-04-29",
+   "end": "2027-05-02",
+   "location": "Franciacorta Karting Track, Castrezzato, Italy",
+   "kind": "race",
+   "source": "http://www.mondial-karting.com/articles652/64WSK.pdf"
+  },
+  {
+   "id": "wsk-open-master-series-2027-06-03-round-3",
+   "seriesId": "wsk-open-master-series",
+   "title": "Round 3",
+   "start": "2027-06-03",
+   "end": "2027-06-06",
+   "location": "Leopard Circuit Viterbo, Viterbo, Italy",
+   "kind": "race",
+   "source": "http://www.mondial-karting.com/articles652/64WSK.pdf"
+  },
+  {
+   "id": "wsk-final-cup-2027-10-14-2027-round-1",
+   "seriesId": "wsk-final-cup",
+   "title": "2027 Round 1",
+   "start": "2027-10-14",
+   "end": "2027-10-17",
+   "location": "Leopard Circuit Viterbo, Viterbo, Italy",
+   "kind": "race",
+   "source": "http://www.mondial-karting.com/articles652/64WSK.pdf"
+  },
+  {
+   "id": "wsk-final-cup-2027-11-25-2027-round-2",
+   "seriesId": "wsk-final-cup",
+   "title": "2027 Round 2",
+   "start": "2027-11-25",
+   "end": "2027-11-28",
+   "location": "Cremona Circuit, Cremona, Italy",
+   "kind": "race",
+   "source": "http://www.mondial-karting.com/articles652/64WSK.pdf"
+  },
+  {
+   "id": "wsk-final-cup-2027-12-02-2027-round-3",
+   "seriesId": "wsk-final-cup",
+   "title": "2027 Round 3",
+   "start": "2027-12-02",
+   "end": "2027-12-05",
+   "location": "South Garda Karting, Lonato del Garda, Italy",
+   "kind": "race",
+   "source": "http://www.mondial-karting.com/articles652/64WSK.pdf"
   }
  ]
 }
