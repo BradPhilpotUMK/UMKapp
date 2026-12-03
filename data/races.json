@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T05:58Z",
+ "updated": "2026-12-03T05:59Z",
  "series": [
   {
    "id": "access-karting",
@@ -722,8 +722,8 @@
    "kind": "rtrack",
    "color": "#8B6CF0",
    "short": "3S",
-   "checked": 1793599755234,
-   "note": "3S40 R9 10 Nov; winter sprint dates to follow; 2027 not published",
+   "checked": 1796277540667,
+   "note": "3S Winter Sprint listed for Sun 13 Dec (no year shown); 2027 championship dates not published",
    "book": "https://threesisterscircuit.co.uk/adults/open",
    "phone": "01942 719030",
    "logoUrl": "logos/three-sisters-rental.png"
@@ -735,8 +735,8 @@
    "kind": "rtrack",
    "color": "#F26B3A",
    "short": "WL",
-   "checked": 1793599755234,
-   "note": "KNE Winter Race Day 6 Dec; 2027 KNE Sprint dates not published",
+   "checked": 1796277540667,
+   "note": "2027 KNE Sprint: 9 rounds, first Sunday monthly Feb-Oct; only R1 (7 Feb) dated",
    "book": "https://kartingnortheast.com/booking-start",
    "phone": "0191 521 4050"
   },
@@ -747,8 +747,8 @@
    "kind": "rtrack",
    "color": "#22C3B0",
    "short": "GYG",
-   "checked": 1793599755234,
-   "note": "Charity endurance 22 Nov; 2027 dates not published yet",
+   "checked": 1796277540667,
+   "note": "GYG Championship 2026 finished; 2027 dates not published yet",
    "book": "https://gygkarting.com/",
    "logoUrl": "logos/glan-y-gors-rental.png"
   },
@@ -759,8 +759,8 @@
    "kind": "rtrack",
    "color": "#D9D23A",
    "short": "LCI",
-   "checked": 1793599755234,
-   "note": "R-MAX Elite Racer event 22 Nov; rental championship dates not clearly dated; 2027 not published",
+   "checked": 1796277540667,
+   "note": "Rental Championship endurance 6 Dec 2026; 2027 not published",
    "book": "https://booking.larkhallcircuit.com/",
    "logoUrl": "logos/mansell-raceway-rental.png"
   },
@@ -771,8 +771,8 @@
    "kind": "rtrack",
    "color": "#FF5C8A",
    "short": "BM",
-   "checked": 1793599755234,
-   "note": "Winter Cup dates to Mar 2027 published",
+   "checked": 1796277540667,
+   "note": "Winter Cup dates to Mar 2027 and Christmas Cup 28 Dec published",
    "book": "https://bayfordmeadows.co.uk/",
    "logoUrl": "logos/bayford-meadows-rental.png"
   },
@@ -783,8 +783,8 @@
    "kind": "rtrack",
    "color": "#FF5C8A",
    "short": "SCK",
-   "checked": 1793599755234,
-   "note": "Summer series finals in Nov; winter series dates not published yet",
+   "checked": 1796277540667,
+   "note": "Summer series ended 29 Nov 2026; winter series dates not published yet",
    "book": "https://www.southcoastkarting.co.uk/",
    "phone": "01202 577733",
    "logoUrl": "logos/south-coast-karting.png"
@@ -796,7 +796,7 @@
    "kind": "rtrack",
    "color": "#D9D23A",
    "short": "STR",
-   "checked": 1793599755234,
+   "checked": 1796277540667,
    "note": "SCSS R9 22 Nov 2026; 2027 dates not published yet",
    "book": "https://flow.alphatiming.co.uk/stretton-circuit",
    "logoUrl": "logos/stretton-circuit.png"
@@ -808,8 +808,8 @@
    "kind": "rtrack",
    "color": "#3BD16F",
    "short": "ANC",
-   "checked": 1793599755234,
-   "note": "Sunday Championship to Dec 2026; 2027 not published",
+   "checked": 1796277540667,
+   "note": "Sunday Championship dates to Dec 2027 published",
    "book": "https://flow.alphatiming.co.uk/ancasterleisure/book",
    "phone": "01400 230306",
    "logoUrl": "logos/karting-at-ancaster.png"
@@ -821,8 +821,8 @@
    "kind": "rtrack",
    "color": "#F2A93B",
    "short": "RL",
-   "checked": 1793599755234,
-   "note": "2026 calendars end Dec; 2027 dates not published yet",
+   "checked": 1796277540667,
+   "note": "Young Starz to Dec 2026; Formula270 rounds listed without a year; 2027 not confirmed",
    "book": "https://www.redlodgekarting.com/racing",
    "phone": "01638 552316",
    "logoUrl": "logos/red-lodge-karting.png"
@@ -834,7 +834,7 @@
    "kind": "rtrack",
    "color": "#3BB3E0",
    "short": "HER",
-   "checked": 1793599755234,
+   "checked": 1796277540667,
    "note": "Only 2025/26 winter and 2026 summer dates shown; 2026/27 winter dates not yet published",
    "book": "https://www.herefordshireraceway.org.uk/championships/",
    "phone": "01544 318334",
@@ -3020,16 +3020,6 @@
    "location": "Red Lodge Karting",
    "kind": "race",
    "source": "https://www.redlodgekarting.com/youngstarz"
-  },
-  {
-   "id": "karting-at-ancaster-2026-12-20-sunday-championship",
-   "seriesId": "karting-at-ancaster",
-   "title": "Sunday Championship",
-   "start": "2026-12-20",
-   "end": "2026-12-20",
-   "location": "Ancaster Leisure",
-   "kind": "race",
-   "source": "https://www.ancasterleisure.co.uk/things-to-do/events/karting/sunday-championships/"
   },
   {
    "id": "teesside-motorsports-winter-series-2026-12-28-round-2",
@@ -7291,6 +7281,156 @@
    "location": "Rye House Kart Raceway",
    "kind": "race",
    "source": "https://www.rye-house.co.uk/blogs/news"
+  },
+  {
+   "id": "warden-law-rental-2027-02-07-kne-sprint-champions",
+   "seriesId": "warden-law-rental",
+   "title": "KNE Sprint Championship Round 1",
+   "start": "2027-02-07",
+   "end": "2027-02-07",
+   "location": "Warden Law",
+   "kind": "race",
+   "source": "https://kartingnortheast.com/championships/"
+  },
+  {
+   "id": "mansell-raceway-rental-2026-12-06-rental-championship-",
+   "seriesId": "mansell-raceway-rental",
+   "title": "Rental Championship Endurance",
+   "start": "2026-12-06",
+   "end": "2026-12-06",
+   "location": "Larkhall Circuit International",
+   "kind": "race",
+   "source": "https://larkhallcircuit.com/rental-kart-championship-2026/"
+  },
+  {
+   "id": "bayford-meadows-rental-2026-12-28-christmas-cup",
+   "seriesId": "bayford-meadows-rental",
+   "title": "Christmas Cup",
+   "start": "2026-12-28",
+   "end": "2026-12-28",
+   "location": "Bayford Meadows",
+   "kind": "race",
+   "source": "https://bayfordmeadows.co.uk/adult-karting/seasonal-races"
+  },
+  {
+   "id": "karting-at-ancaster-2026-12-20-sunday-championship",
+   "seriesId": "karting-at-ancaster",
+   "title": "Sunday Championship",
+   "start": "2026-12-20",
+   "end": "2026-12-20",
+   "location": "Ancaster Leisure",
+   "kind": "race",
+   "source": "https://www.ancasterleisure.co.uk/things-to-do/events/karting/sunday-championships"
+  },
+  {
+   "id": "karting-at-ancaster-2027-02-14-sunday-championship",
+   "seriesId": "karting-at-ancaster",
+   "title": "Sunday Championship",
+   "start": "2027-02-14",
+   "end": "2027-02-14",
+   "location": "Ancaster Leisure",
+   "kind": "race",
+   "source": "https://www.ancasterleisure.co.uk/things-to-do/events/karting/sunday-championships"
+  },
+  {
+   "id": "karting-at-ancaster-2027-03-21-sunday-championship",
+   "seriesId": "karting-at-ancaster",
+   "title": "Sunday Championship",
+   "start": "2027-03-21",
+   "end": "2027-03-21",
+   "location": "Ancaster Leisure",
+   "kind": "race",
+   "source": "https://www.ancasterleisure.co.uk/things-to-do/events/karting/sunday-championships"
+  },
+  {
+   "id": "karting-at-ancaster-2027-04-11-sunday-championship",
+   "seriesId": "karting-at-ancaster",
+   "title": "Sunday Championship",
+   "start": "2027-04-11",
+   "end": "2027-04-11",
+   "location": "Ancaster Leisure",
+   "kind": "race",
+   "source": "https://www.ancasterleisure.co.uk/things-to-do/events/karting/sunday-championships"
+  },
+  {
+   "id": "karting-at-ancaster-2027-05-09-sunday-championship",
+   "seriesId": "karting-at-ancaster",
+   "title": "Sunday Championship",
+   "start": "2027-05-09",
+   "end": "2027-05-09",
+   "location": "Ancaster Leisure",
+   "kind": "race",
+   "source": "https://www.ancasterleisure.co.uk/things-to-do/events/karting/sunday-championships"
+  },
+  {
+   "id": "karting-at-ancaster-2027-06-06-sunday-championship",
+   "seriesId": "karting-at-ancaster",
+   "title": "Sunday Championship",
+   "start": "2027-06-06",
+   "end": "2027-06-06",
+   "location": "Ancaster Leisure",
+   "kind": "race",
+   "source": "https://www.ancasterleisure.co.uk/things-to-do/events/karting/sunday-championships"
+  },
+  {
+   "id": "karting-at-ancaster-2027-07-11-sunday-championship",
+   "seriesId": "karting-at-ancaster",
+   "title": "Sunday Championship",
+   "start": "2027-07-11",
+   "end": "2027-07-11",
+   "location": "Ancaster Leisure",
+   "kind": "race",
+   "source": "https://www.ancasterleisure.co.uk/things-to-do/events/karting/sunday-championships"
+  },
+  {
+   "id": "karting-at-ancaster-2027-08-08-sunday-championship",
+   "seriesId": "karting-at-ancaster",
+   "title": "Sunday Championship",
+   "start": "2027-08-08",
+   "end": "2027-08-08",
+   "location": "Ancaster Leisure",
+   "kind": "race",
+   "source": "https://www.ancasterleisure.co.uk/things-to-do/events/karting/sunday-championships"
+  },
+  {
+   "id": "karting-at-ancaster-2027-09-05-sunday-championship",
+   "seriesId": "karting-at-ancaster",
+   "title": "Sunday Championship",
+   "start": "2027-09-05",
+   "end": "2027-09-05",
+   "location": "Ancaster Leisure",
+   "kind": "race",
+   "source": "https://www.ancasterleisure.co.uk/things-to-do/events/karting/sunday-championships"
+  },
+  {
+   "id": "karting-at-ancaster-2027-10-10-sunday-championship",
+   "seriesId": "karting-at-ancaster",
+   "title": "Sunday Championship",
+   "start": "2027-10-10",
+   "end": "2027-10-10",
+   "location": "Ancaster Leisure",
+   "kind": "race",
+   "source": "https://www.ancasterleisure.co.uk/things-to-do/events/karting/sunday-championships"
+  },
+  {
+   "id": "karting-at-ancaster-2027-11-07-sunday-championship",
+   "seriesId": "karting-at-ancaster",
+   "title": "Sunday Championship",
+   "start": "2027-11-07",
+   "end": "2027-11-07",
+   "location": "Ancaster Leisure",
+   "kind": "race",
+   "source": "https://www.ancasterleisure.co.uk/things-to-do/events/karting/sunday-championships"
+  },
+  {
+   "id": "karting-at-ancaster-2027-12-05-sunday-championship",
+   "seriesId": "karting-at-ancaster",
+   "title": "Sunday Championship",
+   "start": "2027-12-05",
+   "end": "2027-12-05",
+   "location": "Ancaster Leisure",
+   "kind": "race",
+   "source": "https://www.ancasterleisure.co.uk/things-to-do/events/karting/sunday-championships"
   }
  ],
  "restore": [
