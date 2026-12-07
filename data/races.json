@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T05:56:24Z",
+ "updated": "2026-12-07T05:57:08Z",
  "series": [
   {
    "id": "access-karting",
@@ -77,7 +77,7 @@
    "venue": "PFi, Lincolnshire",
    "kind": "club",
    "color": "#F2A93B",
-   "checked": 1796018329347,
+   "checked": 1796623028225,
    "note": "2027 calendar published",
    "book": "https://www.trakentries.co.uk/clubclone/club.asp?C=14",
    "logoUrl": "logos/trent-valley-kart-club.png"
@@ -88,7 +88,7 @@
    "venue": "Fulbeck, Lincolnshire",
    "kind": "club",
    "color": "#3BB3E0",
-   "checked": 1796018329347,
+   "checked": 1796623028225,
    "note": "2027 dates not published yet",
    "book": "https://fkc.alphatiming.co.uk/users/sign_in",
    "logoUrl": "logos/fulbeck-kart-club.png"
@@ -99,7 +99,7 @@
    "venue": "Kimbolton, Cambridgeshire",
    "kind": "club",
    "color": "#8B6CF0",
-   "checked": 1796018329347,
+   "checked": 1796623028225,
    "note": "2027 calendar published (Motorsport Timing)",
    "book": "https://hkrc.co.uk/hkrc-calendar/"
   },
@@ -109,8 +109,8 @@
    "venue": "Rye House, Hertfordshire",
    "kind": "club",
    "color": "#F26B3A",
-   "checked": 1796018329347,
-   "note": "2027 calendar announced (8 rounds, March to October); dates not published in text yet",
+   "checked": 1796623028225,
+   "note": "2027 dates not published yet (site still shows 2026 calendar)",
    "book": "https://rhkc.alphatiming.co.uk/register/events",
    "phone": "01992 460895",
    "logoUrl": "logos/rye-house-kart-racing-club.png"
@@ -121,7 +121,7 @@
    "venue": "Buckmore Park, Kent",
    "kind": "club",
    "color": "#22C3B0",
-   "checked": 1796018329347,
+   "checked": 1796623028225,
    "note": "Run by Champions Kart Club; 5-round 2027 championship announced, dates not published in text yet",
    "book": "https://www.kartacademy.co.uk/champions-kart-club/",
    "logoUrl": "logos/buckmore-park-kart-club.png"
@@ -132,7 +132,7 @@
    "venue": "Bayford Meadows, Kent",
    "kind": "club",
    "color": "#D9D23A",
-   "checked": 1796018329347,
+   "checked": 1796623028225,
    "note": "BM Plate Jan 2027 listed; 2027 championship dates not published yet",
    "book": "https://bmkr.alphatiming.co.uk/users/sign_in",
    "logoUrl": "logos/bayford-meadows-kart-club.png"
@@ -143,7 +143,7 @@
    "venue": "Lydd, Kent",
    "kind": "club",
    "color": "#FF5C8A",
-   "checked": 1796018329347,
+   "checked": 1796623028225,
    "note": "2027 calendar published",
    "book": "https://lyddkartcircuit.com/owner-driver/",
    "phone": "01797 321747",
@@ -155,7 +155,7 @@
    "venue": "Forest Edge, Hampshire",
    "kind": "club",
    "color": "#4C7DFF",
-   "checked": 1796018329347,
+   "checked": 1796623028225,
    "note": "2027 calendar published",
    "book": "https://fekc.alphatiming.co.uk/users/sign_in"
   },
@@ -165,7 +165,7 @@
    "venue": "Clay Pigeon, Dorset",
    "kind": "club",
    "color": "#E040C8",
-   "checked": 1796018329347,
+   "checked": 1796623028225,
    "note": "2027 calendar published (AlphaTiming)",
    "book": "http://www.claypigeonkartclub.com"
   },
@@ -175,7 +175,7 @@
    "venue": "Ellough Park, Suffolk",
    "kind": "club",
    "color": "#3BD16F",
-   "checked": 1796018329347,
+   "checked": 1796623028225,
    "note": "Only owner-driver test days; Iron League is hire-kart (under Ellough Park rental); 2027 not published",
    "book": "https://www.elloughpark.co.uk/owner-drivers",
    "phone": "01502 717718",
