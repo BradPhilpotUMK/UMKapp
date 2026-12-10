@@ -849,7 +849,7 @@
    "note": "2027 BNL calendar published; listed under BNL Karting Series.",
    "book": "https://www.bnlkartingseries.com/",
    "color": "#F5A623",
-   "checked": 1796277922045
+   "checked": 1796883087503
   },
   {
    "id": "be-karting-des-fagnes-club",
@@ -871,7 +871,7 @@
    "note": "2027 dates not yet published.",
    "book": "https://danishkartingleague.dk",
    "color": "#F5C542",
-   "checked": 1796277922045
+   "checked": 1796883087503
   },
   {
    "id": "se-skcc",
@@ -882,7 +882,7 @@
    "note": "2027 calendar (7 rounds) listed on gokarting.no.",
    "book": "https://skcc.se/",
    "color": "#B36BFF",
-   "checked": 1796277922045
+   "checked": 1796883087503
   },
   {
    "id": "se-kart-cup-vast",
@@ -893,7 +893,7 @@
    "note": "2027 dates not yet published.",
    "book": "https://kcv.nu/",
    "color": "#FF6B6B",
-   "checked": 1796277922045
+   "checked": 1796883087503
   },
   {
    "id": "se-mkr",
@@ -904,7 +904,7 @@
    "note": "2027 dates not yet published.",
    "book": "https://mkr-karting.se/",
    "color": "#9BD13B",
-   "checked": 1796277922045
+   "checked": 1796883087503
   },
   {
    "id": "se-norrlandscupen",
@@ -915,7 +915,7 @@
    "note": "2027 dates not yet published.",
    "book": "https://norrlandscup.se/",
    "color": "#22C3B0",
-   "checked": 1796277922045
+   "checked": 1796883087503
   },
   {
    "id": "no-vestlandsmesterskapet",
@@ -926,7 +926,7 @@
    "note": "2027 dates not yet published.",
    "book": "https://gokarting.no/series/vestlandsmesterskapet.html",
    "color": "#8B6CF0",
-   "checked": 1796277922045
+   "checked": 1796883087503
   },
   {
    "id": "cz-moravsky-pohar",
@@ -970,7 +970,7 @@
    "note": "2027 calendar published; listed under Rotax MAX Challenge Central Europe.",
    "book": "https://rmc-ce.com/",
    "color": "#4C8DFF",
-   "checked": 1796277922045
+   "checked": 1796883087503
   },
   {
    "id": "ch-swiss-kart-championship",
@@ -981,7 +981,7 @@
    "note": "2027 provisional calendar published; listed under Swiss Kart Championship.",
    "book": "https://motorsport.ch/fr/karting/championnat-suisse",
    "color": "#F5A623",
-   "checked": 1796277922045
+   "checked": 1796883087503
   },
   {
    "id": "pl-rotax-max-challenge-poland",
@@ -1003,7 +1003,7 @@
    "note": "2027: four finals dated (E-Finals Vantaa, R-Finals Enclos, Sprint Gran Canaria, Endurance Pomposa).",
    "book": "https://www.sodiwseries.com/en-gb",
    "color": "#F5C542",
-   "checked": 1796277922045
+   "checked": 1796883087503
   },
   {
    "id": "kart-world-championship",
@@ -1033,11 +1033,11 @@
    "venue": "Europe, multiple venues",
    "kind": "rental",
    "short": "KCE",
-   "note": "KCE 2027 endurance calendar published (Int. Cup and 24H Jesolo Apr, 24H Spa and 10H Misanino Jun, 25H Jesolo Sep, 24H Viterbo 29-31 Oct); 6H Simoncelli Misanino 8 Nov 2026.",
+   "note": "KCE 2027: Int. Cup and 24H Jesolo Apr, 24H Spa 18-20 Jun, 10H Misanino Jun, 24H Viterbo Oct (25H Jesolo listed under its own series).",
    "book": "https://app.kce-racing.it/",
    "phone": "+39 335 6266636",
    "color": "#9BD13B",
-   "checked": 1796277932665
+   "checked": 1796883087503
   },
   {
    "id": "karting-events-bulgaria",
@@ -3966,16 +3966,6 @@
    "source": "https://www.mondial-karting.com/evenements2027/SaisonKarting2027.pdf"
   },
   {
-   "id": "kce-wek-endurance-2027-04-10-kce-international-cup",
-   "seriesId": "kce-wek-endurance",
-   "title": "KCE International Cup",
-   "start": "2027-04-10",
-   "end": "2027-04-11",
-   "location": "Pista Azzurra, Jesolo, Italy",
-   "kind": "race",
-   "source": "https://www.kce-racing.it/24h-viterbo-2027/"
-  },
-  {
    "id": "rotax-max-challenge-germany-2027-04-10-prokart-raceland",
    "seriesId": "rotax-max-challenge-germany",
    "title": "Round 1",
@@ -4024,16 +4014,6 @@
    "location": "Karting Track Haskovo, Haskovo, Bulgaria",
    "kind": "race",
    "source": "https://kartradar.eu/events/bulgaria-12h-and-4h-2027-04-17-karting-track-haskovo"
-  },
-  {
-   "id": "kce-wek-endurance-2027-04-17-24-hours-of-jesolo",
-   "seriesId": "kce-wek-endurance",
-   "title": "24 Hours of Jesolo",
-   "start": "2027-04-17",
-   "end": "2027-04-18",
-   "location": "Pista Azzurra, Jesolo, Italy",
-   "kind": "race",
-   "source": "https://www.kce-racing.it/24h-viterbo-2027/"
   },
   {
    "id": "fia-karting-academy-trophy-2027-04-22-kristianstad-karting-circuit",
@@ -4196,16 +4176,6 @@
    "source": "https://www.rotaxmax.ch/wp-content/uploads/2026/10/RMC-Bulletin-2026-07-Info-Termine-2027.pdf"
   },
   {
-   "id": "kce-wek-endurance-2027-05-22-24-hours-of-ala-trento",
-   "seriesId": "kce-wek-endurance",
-   "title": "24 Hours of Ala Trento",
-   "start": "2027-05-22",
-   "end": "2027-05-23",
-   "location": "Ala Karting Circuit, Ala, Italy",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/24h-ala-trento-2027-05-22-ala-karting-circuit"
-  },
-  {
    "id": "karting-de-rennes-2027-05-23-karting-cup-malo-season-2-r6",
    "seriesId": "karting-de-rennes",
    "title": "Karting Cup Malo Season 2 / R6",
@@ -4344,26 +4314,6 @@
    "location": "Karting Track Pautalia, Kyustendil, Bulgaria",
    "kind": "race",
    "source": "https://kartradar.eu/events/endurance-25h-2027-06-19-karting-track-pautalia"
-  },
-  {
-   "id": "kce-wek-endurance-2027-06-19-24-hours-of-spa-kce",
-   "seriesId": "kce-wek-endurance",
-   "title": "24 Hours of Spa (KCE)",
-   "start": "2027-06-19",
-   "end": "2027-06-20",
-   "location": "Karting Spa-Francorchamps, Francorchamps, Belgium",
-   "kind": "race",
-   "source": "https://www.kce-racing.it/24h-viterbo-2027/"
-  },
-  {
-   "id": "kce-wek-endurance-2027-06-20-10-hours-of-misanino-endurance",
-   "seriesId": "kce-wek-endurance",
-   "title": "10 Hours of Misanino (Endurance)",
-   "start": "2027-06-20",
-   "end": "2027-06-20",
-   "location": "Misanino KCE World Circuit, Misano Adriatico, Italy",
-   "kind": "race",
-   "source": "https://www.kce-racing.it/24h-viterbo-2027/"
   },
   {
    "id": "rotax-max-challenge-switzerland-2027-06-20-vesoul-kart-circuit",
@@ -4676,16 +4626,6 @@
    "source": "https://www.motorsport-xl.de/news/2026/German-Karting-Series/German-Karting-Series-2027-Eine-Serie-ein-Konzept-mehr-Kartsport-fuer-Fahrer-und-Teams-61536.html"
   },
   {
-   "id": "kce-wek-endurance-2027-09-11-25-hours-of-jesolo",
-   "seriesId": "kce-wek-endurance",
-   "title": "25 Hours of Jesolo",
-   "start": "2027-09-11",
-   "end": "2027-09-12",
-   "location": "Pista Azzurra, Jesolo, Italy",
-   "kind": "race",
-   "source": "https://www.kce-racing.it/24h-viterbo-2027/"
-  },
-  {
    "id": "dkm-2027-09-17-motorsportarena-mulsen",
    "seriesId": "dkm",
    "title": "Round 5",
@@ -4794,16 +4734,6 @@
    "location": "Kartbahn Wohlen, Wohlen, Switzerland",
    "kind": "race",
    "source": "https://www.rotaxmax.ch/wp-content/uploads/2026/10/RMC-Bulletin-2026-07-Info-Termine-2027.pdf"
-  },
-  {
-   "id": "kce-wek-endurance-2027-10-29-24-hours-of-viterbo-2027",
-   "seriesId": "kce-wek-endurance",
-   "title": "24 Hours of Viterbo 2027",
-   "start": "2027-10-29",
-   "end": "2027-10-31",
-   "location": "Leopard Circuit, Viterbo, Italy",
-   "kind": "race",
-   "source": "https://www.kce-racing.it/24h-viterbo-2027/"
   },
   {
    "id": "champions-of-the-future-euro-series-2027-03-24-round-1",
@@ -8423,6 +8353,66 @@
    "location": "Karting Genk, Genk, Belgium",
    "kind": "race",
    "source": "https://www.rotax-racing.com/events"
+  },
+  {
+   "id": "kce-wek-endurance-2027-04-10-kce-international-cup",
+   "seriesId": "kce-wek-endurance",
+   "title": "KCE International Cup",
+   "start": "2027-04-10",
+   "end": "2027-04-11",
+   "location": "Pista Azzurra, Jesolo, Italy",
+   "kind": "race",
+   "source": "https://www.kce-racing.it/24h-viterbo-2027/"
+  },
+  {
+   "id": "kce-wek-endurance-2027-04-17-24-hours-of-jesolo",
+   "seriesId": "kce-wek-endurance",
+   "title": "24 Hours of Jesolo",
+   "start": "2027-04-17",
+   "end": "2027-04-18",
+   "location": "Pista Azzurra, Jesolo, Italy",
+   "kind": "race",
+   "source": "https://www.kce-racing.it/24h-viterbo-2027/"
+  },
+  {
+   "id": "kce-wek-endurance-2027-05-22-24-hours-of-ala-trento",
+   "seriesId": "kce-wek-endurance",
+   "title": "24 Hours of Ala Trento",
+   "start": "2027-05-22",
+   "end": "2027-05-23",
+   "location": "Ala Karting Circuit, Ala, Italy",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/24h-ala-trento-2027-05-22-ala-karting-circuit"
+  },
+  {
+   "id": "kce-wek-endurance-2027-06-18-24-hours-of-spa--kce",
+   "seriesId": "kce-wek-endurance",
+   "title": "24 Hours of Spa (KCE)",
+   "start": "2027-06-18",
+   "end": "2027-06-20",
+   "location": "Karting Spa-Francorchamps, Francorchamps, Belgium",
+   "kind": "race",
+   "source": "https://www.kce-racing.it/24h-spa-francorchamps"
+  },
+  {
+   "id": "kce-wek-endurance-2027-06-20-10-hours-of-misanino-endurance",
+   "seriesId": "kce-wek-endurance",
+   "title": "10 Hours of Misanino (Endurance)",
+   "start": "2027-06-20",
+   "end": "2027-06-20",
+   "location": "Misanino KCE World Circuit, Misano Adriatico, Italy",
+   "kind": "race",
+   "source": "https://www.kce-racing.it/24h-viterbo-2027/"
+  },
+  {
+   "id": "kce-wek-endurance-2027-10-29-24-hours-of-viterbo-2027",
+   "seriesId": "kce-wek-endurance",
+   "title": "24 Hours of Viterbo 2027",
+   "start": "2027-10-29",
+   "end": "2027-10-31",
+   "location": "Leopard Circuit, Viterbo, Italy",
+   "kind": "race",
+   "source": "https://www.kce-racing.it/24h-viterbo-2027/"
   }
  ]
 }
