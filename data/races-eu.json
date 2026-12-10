@@ -498,7 +498,7 @@
    "note": "2027 calendar not published yet.",
    "book": "https://www.mnasz.hu/",
    "color": "#9BD13B",
-   "checked": 1796277822952
+   "checked": 1796883045554
   },
   {
    "id": "it-kartsport-circuit-ksc",
@@ -510,7 +510,7 @@
    "book": "https://www.franciacortakartingtrack.com/",
    "phone": "+39 030 7040677",
    "color": "#22C3B0",
-   "checked": 1796277854039
+   "checked": 1796883045554
   },
   {
    "id": "it-franciacorta-winter-trophies",
@@ -522,7 +522,7 @@
    "book": "https://www.franciacortakartingtrack.com/",
    "phone": "+39 030 7040677",
    "color": "#8B6CF0",
-   "checked": 1796277854039
+   "checked": 1796883045554
   },
   {
    "id": "it-trofeo-di-primavera",
@@ -534,7 +534,7 @@
    "book": "https://racing.southgardakarting.it/calendario",
    "phone": "+39 0309919958",
    "color": "#E3342F",
-   "checked": 1796277854039
+   "checked": 1796883045554
   },
   {
    "id": "it-aci-coppa-italia-di-zona",
@@ -546,7 +546,7 @@
    "book": "https://circuitointernazionalenapoli.com/event/coppa-dei-campioni-aci-sport/",
    "phone": "+39 375 697 7160",
    "color": "#3BD16F",
-   "checked": 1796277854039
+   "checked": 1796883045554
   },
   {
    "id": "it-trofeo-invernale-ayrton-senna",
@@ -558,7 +558,7 @@
    "book": "https://circuitointernazionalenapoli.com/calendario-stagione-corse-2026/",
    "phone": "+39 375 697 7160",
    "color": "#E040C8",
-   "checked": 1796277854039
+   "checked": 1796883045554
   },
   {
    "id": "it-7-laghi-club-races",
@@ -569,7 +569,7 @@
    "note": "2026 programme ended in October. 2027 calendar not yet published.",
    "book": "https://7laghikartitalia.it/calendario-gare",
    "color": "#4C8DFF",
-   "checked": 1796277854039
+   "checked": 1796883045554
   },
   {
    "id": "fr-kart-mag-organisation",
@@ -580,7 +580,7 @@
    "note": "2027 Kart Mag calendar published (4 events).",
    "book": "https://www.kartmag.fr/epreuves-kmo-des-courses-de-reference",
    "color": "#F5A623",
-   "checked": 1796277854039
+   "checked": 1796883045554
   },
   {
    "id": "fr-atlantic-trophee",
@@ -588,10 +588,10 @@
    "venue": "Various circuits, Nouvelle-Aquitaine, France",
    "kind": "club",
    "short": "ATK",
-   "note": "2027 calendar: 7 events; rounds 1-2 (spring) not shown in sources read.",
+   "note": "2027 calendar: 7 events, all dated (media-kart 2027 calendar)",
    "book": "https://karting-aquitaine.fr/",
    "color": "#16C5D9",
-   "checked": 1796277854039
+   "checked": 1796883045554
   },
   {
    "id": "fr-seranne-trophy",
@@ -655,10 +655,10 @@
    "venue": "Angerville / Salbris / Aunay-les-Bois / Anneville, France",
    "kind": "club",
    "short": "IDF",
-   "note": "2027 calendar not yet published.",
+   "note": "2027 rounds 1, 3 and 4 dated on media-kart calendar; other rounds not shown yet",
    "book": "https://www.ligue-de-karting-idf.fr/",
    "color": "#8B6CF0",
-   "checked": 1796277854039
+   "checked": 1796883045554
   },
   {
    "id": "es-campionat-catalunya-karting",
@@ -8333,6 +8333,56 @@
    "location": "Karting Cartaya, Cartaya, Spain",
    "kind": "race",
    "source": "https://www.faa.net/2026/12/calendario-cak-2027-cinco-citas-para-seguir-impulsando-la-cantera-andaluza-del-karting"
+  },
+  {
+   "id": "fr-atlantic-trophee-2027-03-20-atlantic-trophee-rou",
+   "seriesId": "fr-atlantic-trophee",
+   "title": "Atlantic Trophee Round 1",
+   "start": "2027-03-20",
+   "end": "2027-03-21",
+   "location": "Layrac, France",
+   "kind": "race",
+   "source": "https://media-kart.com/calendrier-2027-mois/"
+  },
+  {
+   "id": "fr-atlantic-trophee-2027-04-24-atlantic-trophee-rou",
+   "seriesId": "fr-atlantic-trophee",
+   "title": "Atlantic Trophee Round 2",
+   "start": "2027-04-24",
+   "end": "2027-04-25",
+   "location": "Teyjat, France",
+   "kind": "race",
+   "source": "https://media-kart.com/calendrier-2027-mois/"
+  },
+  {
+   "id": "fr-ligue-idf-championnat-2027-03-13-championnat-round-1",
+   "seriesId": "fr-ligue-idf-championnat",
+   "title": "Championnat Round 1",
+   "start": "2027-03-13",
+   "end": "2027-03-14",
+   "location": "Circuit d'Angerville, Angerville, France",
+   "kind": "race",
+   "source": "https://media-kart.com/calendrier-2027-mois/"
+  },
+  {
+   "id": "fr-ligue-idf-championnat-2027-04-24-championnat-round-3",
+   "seriesId": "fr-ligue-idf-championnat",
+   "title": "Championnat Round 3",
+   "start": "2027-04-24",
+   "end": "2027-04-25",
+   "location": "Anneville-Ambourville, France",
+   "kind": "race",
+   "source": "https://media-kart.com/calendrier-2027-mois/"
+  },
+  {
+   "id": "fr-ligue-idf-championnat-2027-05-22-championnat-round-4",
+   "seriesId": "fr-ligue-idf-championnat",
+   "title": "Championnat Round 4",
+   "start": "2027-05-22",
+   "end": "2027-05-23",
+   "location": "Circuit d'Angerville, Angerville, France",
+   "kind": "race",
+   "source": "https://media-kart.com/calendrier-2027-mois/"
   }
  ]
 }
