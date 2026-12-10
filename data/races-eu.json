@@ -1814,10 +1814,10 @@
    "venue": "Rennes, France",
    "kind": "rtrack",
    "short": "REN",
-   "note": "Cup Malo season 2 rounds to May 2027 listed",
+   "note": "Karting Cup Malo season 2 R3-R6 (Feb-May 2027) confirmed",
    "book": "https://karting-rennes.fr",
    "color": "#B36BFF",
-   "checked": 1793599755234
+   "checked": 1796882514355
   },
   {
    "id": "karting-plus-belmont",
@@ -1825,10 +1825,10 @@
    "venue": "Belmont, France",
    "kind": "rtrack",
    "short": "KPL",
-   "note": "Grand Prix GP9 6 Dec 2026 listed; 2027 not published yet",
+   "note": "2026 Grand Prix series ended 6 Dec; 2027 not published yet",
    "book": "https://www.kartingplus.com",
    "color": "#FF6B6B",
-   "checked": 1793599755234
+   "checked": 1796882514355
   },
   {
    "id": "karting-le-mans",
@@ -1836,10 +1836,10 @@
    "venue": "Le Mans, France",
    "kind": "rtrack",
    "short": "LMK",
-   "note": "Open Kart sprint races listed to Dec 2026 (endurances under le-mans-karting-endurance); 2027 not published yet",
+   "note": "Open Kart sprint finals held 6 Dec; 2027 not published yet (endurances under le-mans-karting-endurance)",
    "book": "https://www.lemans-karting.com/",
    "color": "#9BD13B",
-   "checked": 1793599755234
+   "checked": 1796882514355
   },
   {
    "id": "kart-are-lavelanet",
@@ -1847,11 +1847,11 @@
    "venue": "Aigues-Vives (Lavelanet), France",
    "kind": "rtrack",
    "short": "KAR",
-   "note": "No dated rental competitions published for the period",
+   "note": "No dated rental competitions published",
    "book": "https://karting-ariege.fr/",
    "phone": "+33 5 61 01 31 89",
    "color": "#22C3B0",
-   "checked": 1793599755234
+   "checked": 1796882514355
   },
   {
    "id": "kart-and-go",
@@ -1859,10 +1859,10 @@
    "venue": "Italy",
    "kind": "rtrack",
    "short": "K&G",
-   "note": "Pork Cup, Draft Cup, Trofeo, Penta Karting and 7H Christmas listed to Dec 2026; 2027 not published yet",
+   "note": "7H Christmas, Trofeo R10 and Draft Cup R12 in Dec 2026; 2027 not published yet",
    "book": "https://kartandgo.it/",
    "color": "#8B6CF0",
-   "checked": 1793599755234
+   "checked": 1796882514355
   },
   {
    "id": "pista-ronco",
@@ -1870,10 +1870,10 @@
    "venue": "Italy",
    "kind": "rtrack",
    "short": "RON",
-   "note": "Adults, Iron Man and 2H R8 listed for Nov 2026; 2027 not published yet",
+   "note": "2026-27 Baby/Junior/Young Winter Cup rounds dated to Feb 2027",
    "book": "https://pistaronco.it/campionati/",
    "color": "#E3342F",
-   "checked": 1793599755234
+   "checked": 1796882514355
   },
   {
    "id": "misanino",
@@ -1881,10 +1881,10 @@
    "venue": "Misano Adriatico, Italy",
    "kind": "rtrack",
    "short": "MIS",
-   "note": "Sprint Night Cup 6 Nov 2026 listed; 2027 not published yet",
+   "note": "No further dated races published; 2027 not published yet",
    "book": "https://www.misanino.it/",
    "color": "#3BD16F",
-   "checked": 1793599755234
+   "checked": 1796882514355
   },
   {
    "id": "lignano-circuit",
@@ -1892,10 +1892,10 @@
    "venue": "Lignano Sabbiadoro, Italy",
    "kind": "rtrack",
    "short": "LIG",
-   "note": "2H Endurance Winter Cup R3-R4 listed; 2027 not published yet",
+   "note": "24H International Cup 8-9 May 2027; Winter Cup 2026 ended 6 Dec",
    "book": "https://www.lignanocircuit.com",
    "color": "#E040C8",
-   "checked": 1793599755234
+   "checked": 1796882514355
   },
   {
    "id": "south-milano-karting",
@@ -1903,10 +1903,10 @@
    "venue": "Ottobiano, Italy",
    "kind": "rtrack",
    "short": "SMK",
-   "note": "Lenovo 3H Endurance and Iron K33 R8 held 1 Nov 2026; no further dated rounds published",
+   "note": "Winter Cup and IRK Race of Champions held 5-6 Dec; 2027 not published yet",
    "book": "https://www.southmilanokarting.com/campionati-rental-kart",
    "color": "#4C8DFF",
-   "checked": 1793599755234
+   "checked": 1796882514355
   },
   {
    "id": "theway-vicenza",
@@ -1914,10 +1914,10 @@
    "venue": "Vicenza, Italy",
    "kind": "rtrack",
    "short": "TWV",
-   "note": "2H endurances Nov-Dec 2026 listed; 2027 not published yet",
+   "note": "2H Endurance 13 Dec 2026 confirmed; 2027 not published yet",
    "book": "https://www.thewaykart.com/",
    "color": "#F5A623",
-   "checked": 1793599755234
+   "checked": 1796882514355
   },
   {
    "id": "pista-azzurra-jesolo",
@@ -8143,6 +8143,76 @@
    "location": "Circuit Beausoleil, Laval, France",
    "kind": "race",
    "source": "https://kartradar.eu/events/4h-beausoleil-laval-2026-12-12-circuit-beausoleil-laval"
+  },
+  {
+   "id": "pista-ronco-2027-01-16-ronco-young-winter-c",
+   "seriesId": "pista-ronco",
+   "title": "Ronco Young Winter Cup R2",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "location": "Pista Ronco Kart, Ronco Scrivia, Italy",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/ronco-young-winter-cup-r2-2027-01-16-pista-ronco-kart"
+  },
+  {
+   "id": "pista-ronco-2027-01-17-ronco-baby-winter-cu",
+   "seriesId": "pista-ronco",
+   "title": "Ronco Baby Winter Cup R2",
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "location": "Pista Ronco Kart, Ronco Scrivia, Italy",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/ronco-baby-winter-cup-r2-2027-01-17-pista-ronco-kart"
+  },
+  {
+   "id": "pista-ronco-2027-01-17-ronco-junior-winter-",
+   "seriesId": "pista-ronco",
+   "title": "Ronco Junior Winter Cup R2",
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "location": "Pista Ronco Kart, Ronco Scrivia, Italy",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/ronco-junior-winter-cup-r2-2027-01-17-pista-ronco-kart"
+  },
+  {
+   "id": "pista-ronco-2027-02-13-ronco-young-winter-c",
+   "seriesId": "pista-ronco",
+   "title": "Ronco Young Winter Cup R3",
+   "start": "2027-02-13",
+   "end": "2027-02-13",
+   "location": "Pista Ronco Kart, Ronco Scrivia, Italy",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/ronco-young-winter-cup-r3-2027-02-13-pista-ronco-kart"
+  },
+  {
+   "id": "pista-ronco-2027-02-14-ronco-junior-winter-",
+   "seriesId": "pista-ronco",
+   "title": "Ronco Junior Winter Cup R3",
+   "start": "2027-02-14",
+   "end": "2027-02-14",
+   "location": "Pista Ronco Kart, Ronco Scrivia, Italy",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/ronco-junior-winter-cup-r3-2027-02-14-pista-ronco-kart"
+  },
+  {
+   "id": "pista-ronco-2027-02-14-ronco-baby-winter-cu",
+   "seriesId": "pista-ronco",
+   "title": "Ronco Baby Winter Cup R3",
+   "start": "2027-02-14",
+   "end": "2027-02-14",
+   "location": "Pista Ronco Kart, Ronco Scrivia, Italy",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/ronco-baby-winter-cup-r3-2027-02-14-pista-ronco-kart"
+  },
+  {
+   "id": "lignano-circuit-2027-05-08-24h-lignano-internat",
+   "seriesId": "lignano-circuit",
+   "title": "24H Lignano International Cup",
+   "start": "2027-05-08",
+   "end": "2027-05-09",
+   "location": "Lignano Circuit, Lignano Sabbiadoro, Italy",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/24h-lignano-international-cup-2027-05-08-lignano-circuit"
   }
  ]
 }
