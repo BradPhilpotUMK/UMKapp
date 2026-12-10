@@ -414,7 +414,7 @@
    "book": "https://dallaskartingcomplex.com/club-racing",
    "phone": "(903) 527-5278",
    "color": "#E3342F",
-   "checked": 1793599755234
+   "checked": 1796882669270
   },
   {
    "id": "gulf-coast-karters",
@@ -422,10 +422,10 @@
    "venue": "GCKI, Katy, TX",
    "kind": "club",
    "short": "GCKI",
-   "note": "No GCKI club dates published (track hosts GHRS/TKL series). 2027 schedule not published yet.",
+   "note": "No GCKI club dates published (track hosts GHRS and TKL series). 2027 schedule not published yet.",
    "book": "https://www.racekarts.com/",
    "color": "#3BD16F",
-   "checked": 1793599755234
+   "checked": 1796882669270
   },
   {
    "id": "nfkc",
@@ -433,10 +433,10 @@
    "venue": "103rd Street Sports Complex, Jacksonville, FL",
    "kind": "club",
    "short": "NFKC",
-   "note": "Races #11 (Nov 21) and #12 (Nov 22) confirmed. 2027 schedule not published yet.",
+   "note": "2026 season over; 2027 season (60th anniversary) opens Jan 16, 2027; full schedule not yet listed.",
    "book": "https://www.northflkarting.com/club-schedule/",
    "color": "#E040C8",
-   "checked": 1793599755234
+   "checked": 1796882669270
   },
   {
    "id": "amr-karting-challenge",
@@ -444,10 +444,10 @@
    "venue": "AMR Homestead-Miami Motorplex, Homestead, FL",
    "kind": "club",
    "short": "AMRKC",
-   "note": "Rounds 10 (Nov 22) and 11 (Dec 20) confirmed. 2027 schedule not published yet.",
+   "note": "Round 11 (Dec 20) + banquet confirmed. 2027 schedule not published yet.",
    "book": "https://www.amrmotorplex.com/race-events/kart-owner-events/amr-motorplex-karting-challenge-2026",
    "color": "#4C8DFF",
-   "checked": 1793599755234
+   "checked": 1796882669270
   },
   {
    "id": "bushnell-cks",
@@ -455,11 +455,11 @@
    "venue": "Bushnell Motorsports Park, Bushnell, FL",
    "kind": "club",
    "short": "BCKS",
-   "note": "Nov 14 final confirmed on 2026 schedule. 2027 schedule not published yet.",
+   "note": "2026 series ended Nov 14; 2027 championship dates not published yet (Spring 2027 Saturday league dates are a separate league).",
    "book": "https://bushnellmotorsportspark.com/championship-kart-series-2",
    "phone": "352-568-0778",
    "color": "#F5A623",
-   "checked": 1793599755234
+   "checked": 1796882669270
   },
   {
    "id": "orlando-cup",
@@ -471,7 +471,7 @@
    "book": "https://orlandokartcenter.com/orlando-cup",
    "phone": "(407) 480-2477",
    "color": "#16C5D9",
-   "checked": 1793599755234
+   "checked": 1796882669270
   },
   {
    "id": "trackhouse-karting-challenge",
@@ -479,11 +479,11 @@
    "venue": "Trackhouse Motorplex (ex-GoPro Motorplex), Mooresville, NC",
    "kind": "club",
    "short": "THKC",
-   "note": "Rounds 11 & 12 (Dec 5-6) confirmed. 2027 schedule not published yet.",
+   "note": "2026 season ended Dec 5-6 (Rounds 11-12). 2027 schedule not published yet.",
    "book": "https://trackhousemotorplex.com/events/2026-karting-challenge",
    "phone": "704-696-2926",
    "color": "#F5C542",
-   "checked": 1793599755234
+   "checked": 1796882669270
   },
   {
    "id": "amp-kart-championship",
@@ -495,7 +495,7 @@
    "book": "https://www.atlantamotorsportspark.com/race-series",
    "phone": "(678) 941-1679",
    "color": "#B36BFF",
-   "checked": 1793599755234
+   "checked": 1796882669270
   },
   {
    "id": "sandy-hook-club-kart",
@@ -503,11 +503,11 @@
    "venue": "Sandy Hook Speedway, Street, MD",
    "kind": "club",
    "short": "SHS",
-   "note": "Race #12 & Turkey Race Nov 8 confirmed. 2027 schedule due Jan 1.",
+   "note": "2026 season complete; 2027 schedule due around Jan 1.",
    "book": "https://www.sandyhookspeedway.com/",
    "phone": "717-615-1820",
    "color": "#FF6B6B",
-   "checked": 1793599755234
+   "checked": 1796882669270
   },
   {
    "id": "pittrace-prks",
@@ -519,7 +519,7 @@
    "book": "https://www.pittrace.com/prks",
    "phone": "724-535-1000",
    "color": "#9BD13B",
-   "checked": 1793599755234
+   "checked": 1796882669270
   },
   {
    "id": "oreville-kart-club",
@@ -3012,6 +3012,16 @@
    "location": "Adams Motorsports Park, Riverside, CA",
    "kind": "race",
    "source": "https://adamsmotorsportspark.com/wp-content/uploads/2026/12/AMP-Karting-League-2027-Class-Rules.pdf"
+  },
+  {
+   "id": "nfkc-2027-01-16-2027-season-opener",
+   "seriesId": "nfkc",
+   "title": "2027 Season Opener",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "location": "103rd Street Sports Complex, Jacksonville, FL",
+   "kind": "race",
+   "source": "https://www.northflkarting.com/"
   }
  ]
 }
