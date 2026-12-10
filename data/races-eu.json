@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T05:57Z",
+ "updated": "2026-12-10T05:58Z",
  "country": "eu",
  "series": [
   {
@@ -1123,10 +1123,10 @@
    "venue": "Europe, multiple venues",
    "kind": "rental",
    "short": "FKB",
-   "note": "Season finale Nov 21 (65kg) at Huizingen; 2027 dates not published yet",
+   "note": "2026 season over; 2027 calendar not published yet",
    "book": "https://www.formulakarting.be/formula-karting-belgium/",
    "color": "#16C5D9",
-   "checked": 1793599755234
+   "checked": 1796882298828
   },
   {
    "id": "benelux-national-kart-championship",
@@ -1134,10 +1134,10 @@
    "venue": "Goodwill Karting, Olen, Belgium",
    "kind": "rental",
    "short": "BNKC",
-   "note": "2026 edition held 31 Oct-1 Nov; 2027 dates not published yet",
+   "note": "BNKC 2027 set for 18-19 Sep at Goodwill Karting",
    "book": "https://www.bnkc-official.be/register/",
    "color": "#F5C542",
-   "checked": 1793599755234
+   "checked": 1796882298828
   },
   {
    "id": "nikc",
@@ -1145,10 +1145,10 @@
    "venue": "Europe, multiple venues",
    "kind": "rental",
    "short": "NIKC",
-   "note": "One-day championship 5 Dec 2026 confirmed; 2027 not published yet",
+   "note": "2026 edition held 5 Dec; 2027 date not published yet",
    "book": "https://nikc.nl/",
    "color": "#B36BFF",
-   "checked": 1793599755234
+   "checked": 1796882298828
   },
   {
    "id": "frkc",
@@ -1156,10 +1156,10 @@
    "venue": "Europe, multiple venues",
    "kind": "rental",
    "short": "FRKC",
-   "note": "FRKC Indoor 5-7 Feb 2027 confirmed; further 2027 rounds TBA",
+   "note": "FRKC Indoor 5-7 Feb 2027 (Metz); Outdoor 2027 date TBA",
    "book": "https://docs.google.com/forms/d/e/1FAIpQLScVU0KiImPS5QY01NS0LFQV4knQF2JSY9Y1dn7dnT8LZW_ezA/viewform",
    "color": "#FF6B6B",
-   "checked": 1793599755234
+   "checked": 1796882298828
   },
   {
    "id": "srkc",
@@ -1167,10 +1167,10 @@
    "venue": "Racehall Stockholm, Stockholm, Sweden",
    "kind": "rental",
    "short": "SRKC",
-   "note": "2027 edition at Racehall Stockholm in March; no other dates",
+   "note": "SRKC 2027 at Racehall Stockholm, 19-21 Mar",
    "book": "https://racehall.com/en/srkc-swedish-rental-kart-championship/",
    "color": "#9BD13B",
-   "checked": 1793599755234
+   "checked": 1796882298828
   },
   {
    "id": "slovak-rental-karting-championship",
@@ -1178,10 +1178,10 @@
    "venue": "Europe, multiple venues",
    "kind": "rental",
    "short": "SVKRC",
-   "note": "Stored dates unchanged (kartradar listing incl. 2027 dates); nothing newer found",
+   "note": "2026-27 season R4-R6 dated (R5 moved to 6 Feb 2027)",
    "book": "https://www.instagram.com/msr_rentalkarting/",
    "color": "#22C3B0",
-   "checked": 1793599755234
+   "checked": 1796882298828
   },
   {
    "id": "superpole-campillos",
@@ -1189,10 +1189,10 @@
    "venue": "Kart Center Campillos, Campillos, Spain",
    "kind": "rental",
    "short": "SPL",
-   "note": "Stored dates unchanged (kartradar listing incl. 2027 dates); nothing newer found",
+   "note": "Earlier 2027 Superpole listings withdrawn; 2027 Spanish Cup / World Cup dates not published yet",
    "book": "https://superpole.es/",
    "color": "#8B6CF0",
-   "checked": 1793599755234
+   "checked": 1796882298828
   },
   {
    "id": "henakart-endurance",
@@ -1200,10 +1200,10 @@
    "venue": "Circuito Henakart, San Fernando de Henares, Spain",
    "kind": "rental",
    "short": "HNK",
-   "note": "Stored dates unchanged (kartradar listing incl. 2027 dates); nothing newer found",
+   "note": "2027 Henakart 3H Endurance and 1H Individual rounds, 11H and Madrid Championship dated (kartradar)",
    "book": "https://www.henakart.com",
    "color": "#E3342F",
-   "checked": 1793599755234
+   "checked": 1796882298828
   },
   {
    "id": "rkc-asi",
@@ -1211,10 +1211,10 @@
    "venue": "Europe, multiple venues",
    "kind": "rental",
    "short": "RKC",
-   "note": "Stored dates unchanged (kartradar listing); 2027 not published yet",
+   "note": "2027 regional calendars and national final not published yet",
    "book": "https://www.rkcasikarting.it/",
    "color": "#3BD16F",
-   "checked": 1793599755234
+   "checked": 1796882298828
   },
   {
    "id": "irk-the-finals",
@@ -1222,10 +1222,10 @@
    "venue": "Circuito Internazionale d'Abruzzo, Italy",
    "kind": "rental",
    "short": "IRK",
-   "note": "The Finals 2026 confirmed; 2027 edition not dated yet",
+   "note": "The Finals 2026 held 13-15 Nov (rescheduled); 2027 edition not dated yet",
    "book": "https://irkpromotion.com/en/subscriptions/the-finals-2026/",
    "color": "#E040C8",
-   "checked": 1793599755234
+   "checked": 1796882298828
   },
   {
    "id": "romagna-rental-karting-championship",
@@ -4036,16 +4036,6 @@
    "source": "https://kartradar.eu/events/joker-lap-trophy-r3-2027-01-16-kartodromo-de-abrantes"
   },
   {
-   "id": "slovak-rental-karting-championship-2027-01-16-slovak-rental-karting-championship-round",
-   "seriesId": "slovak-rental-karting-championship",
-   "title": "Slovak Rental Karting Championship Round 4",
-   "start": "2027-01-16",
-   "end": "2027-01-16",
-   "location": "Kart One Arena, Bratislava, Slovakia",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/slovak-rental-karting-championship-r4-2027-01-16-kart-one-arena"
-  },
-  {
    "id": "circuit-de-l-europe-2027-01-23-2t-winter-series-r5",
    "seriesId": "circuit-de-l-europe",
    "title": "2T Winter Series / R5",
@@ -4154,16 +4144,6 @@
    "location": "Circuit de l'Europe, Sotteville-sous-le-Val, France",
    "kind": "race",
    "source": "https://kartradar.eu/events/2t-winter-series-r6-2027-02-13-circuit-de-l-europe"
-  },
-  {
-   "id": "slovak-rental-karting-championship-2027-02-13-slovak-rental-karting-championship-round",
-   "seriesId": "slovak-rental-karting-championship",
-   "title": "Slovak Rental Karting Championship Round 5",
-   "start": "2027-02-13",
-   "end": "2027-02-13",
-   "location": "E Kart Arena, Nitra, Slovakia",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/slovak-rental-karting-championship-r5-2027-02-13-e-kart-arena-nitra"
   },
   {
    "id": "karting-de-rennes-2027-02-14-karting-cup-malo-season-2-r3",
@@ -4316,16 +4296,6 @@
    "source": "https://kartradar.eu/events/winter-challenge-7h-final-r10-2027-03-13-ouest-karting"
   },
   {
-   "id": "slovak-rental-karting-championship-2027-03-13-slovak-rental-karting-championship-round",
-   "seriesId": "slovak-rental-karting-championship",
-   "title": "Slovak Rental Karting Championship Round 6",
-   "start": "2027-03-13",
-   "end": "2027-03-13",
-   "location": "Kart One Arena, Bratislava, Slovakia",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/slovak-rental-karting-championship-r6-2027-03-13-kart-one-arena"
-  },
-  {
    "id": "karting-de-rennes-2027-03-14-karting-cup-malo-season-2-r4",
    "seriesId": "karting-de-rennes",
    "title": "Karting Cup Malo Season 2 / R4",
@@ -4334,16 +4304,6 @@
    "location": "Karting de Rennes, Rennes, France",
    "kind": "race",
    "source": "https://kartradar.eu/events/karting-cup-malo-season-2-r4-2027-03-14-karting-de-rennes"
-  },
-  {
-   "id": "srkc-2027-03-19-swedish-rental-kart-championship-2027",
-   "seriesId": "srkc",
-   "title": "Swedish Rental Kart Championship 2027",
-   "start": "2027-03-19",
-   "end": "2027-03-19",
-   "location": "Racehall Stockholm, Stockholm, Sweden",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/swedish-rental-kart-championship-2027-2027-03-19-racehall-stockholm"
   },
   {
    "id": "circuit-de-l-europe-2027-03-20-2t-winter-series-r8",
@@ -4364,16 +4324,6 @@
    "location": "Prokart Raceland, Wackersdorf, Germany",
    "kind": "race",
    "source": "https://www.motorsport-xl.de/news/2026/German-Karting-Series/German-Karting-Series-2027-Eine-Serie-ein-Konzept-mehr-Kartsport-fuer-Fahrer-und-Teams-61536.html"
-  },
-  {
-   "id": "henakart-endurance-2027-03-20-henakart-11-hours-endurance",
-   "seriesId": "henakart-endurance",
-   "title": "Henakart 11 Hours Endurance",
-   "start": "2027-03-20",
-   "end": "2027-03-20",
-   "location": "Circuito Henakart, San Fernando de Henares, Spain",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/henakart-11h-2027-03-20-circuito-henakart"
   },
   {
    "id": "karting-angel-burgueno-2027-03-21-endurance-series-1h-burgueno-r2",
@@ -4596,16 +4546,6 @@
    "source": "https://www.rotaxmaxchallenge-eurotrophy.com/news/the-2027-rmc-euro-trophy-calendar-is-out"
   },
   {
-   "id": "superpole-campillos-2027-04-25-superpole-spanish-cup",
-   "seriesId": "superpole-campillos",
-   "title": "Superpole Spanish Cup",
-   "start": "2027-04-25",
-   "end": "2027-04-25",
-   "location": "Kart Center Campillos, Campillos, Spain",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/superpole-spanish-cup-2027-04-25-kartcenter-campillos"
-  },
-  {
    "id": "fr-nsk-3mk-2027-04-29-rd2",
    "seriesId": "fr-nsk-3mk",
    "title": "Round 2",
@@ -4826,16 +4766,6 @@
    "source": "https://www.motorsport-xl.de/news/2026/German-Karting-Series/German-Karting-Series-2027-Eine-Serie-ein-Konzept-mehr-Kartsport-fuer-Fahrer-und-Teams-61536.html"
   },
   {
-   "id": "superpole-campillos-2027-06-05-superpole-world-cup-2027",
-   "seriesId": "superpole-campillos",
-   "title": "Superpole World Cup 2027",
-   "start": "2027-06-05",
-   "end": "2027-06-06",
-   "location": "Kart Center Campillos, Campillos, Spain",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/super-pole-world-cup-2027-06-05-kartcenter-campillos"
-  },
-  {
    "id": "fia-karting-academy-trophy-2027-06-10-karting-genk",
    "seriesId": "fia-karting-academy-trophy",
    "title": "Academy Senior - Round 2",
@@ -4864,16 +4794,6 @@
    "location": "Prokart Raceland, Wackersdorf, Germany",
    "kind": "race",
    "source": "https://www.motorsport-xl.de/news/2026/ADAC-Kart-Masters/ADAC-Kart-Masters-Neue-ADAC-Mini-Academy-und-Termine-2027-61334.html"
-  },
-  {
-   "id": "henakart-endurance-2027-06-12-madrid-karting-championship",
-   "seriesId": "henakart-endurance",
-   "title": "Madrid Karting Championship",
-   "start": "2027-06-12",
-   "end": "2027-06-13",
-   "location": "Circuito Henakart, San Fernando de Henares, Spain",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/madrid-karting-championship-2027-06-12-circuito-henakart"
   },
   {
    "id": "rotax-max-challenge-germany-2027-06-12-kartbahn-wittgenborn",
@@ -5274,16 +5194,6 @@
    "location": "Karting Track Pautalia, Kyustendil, Bulgaria",
    "kind": "race",
    "source": "https://kartradar.eu/events/bulgaria-12h-and-4h-2027-08-28-karting-track-pautalia"
-  },
-  {
-   "id": "superpole-campillos-2027-08-28-7-hours-of-campillos-endurance",
-   "seriesId": "superpole-campillos",
-   "title": "7 Hours of Campillos (Endurance)",
-   "start": "2027-08-28",
-   "end": "2027-08-28",
-   "location": "Kart Center Campillos, Campillos, Spain",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/7h-campillos-2027-08-28-kartcenter-campillos"
   },
   {
    "id": "sueddeutscher-adac-kart-cup-2027-08-29-kartbahn-liedolsheim",
@@ -6763,6 +6673,226 @@
    "location": "Autodrom Vysoké Mýto, Vysoké Mýto, Czech Republic",
    "kind": "race",
    "source": "https://www.poharcr.cz/"
+  },
+  {
+   "id": "benelux-national-kart-championship-2027-09-18-bnkc-2027",
+   "seriesId": "benelux-national-kart-championship",
+   "title": "BNKC 2027",
+   "start": "2027-09-18",
+   "end": "2027-09-19",
+   "location": "Goodwill Karting, Olen, Belgium",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/bnkc-2027-2027-09-18-goodwill-karting"
+  },
+  {
+   "id": "srkc-2027-03-19-swedish-rental-kart-championship-2027",
+   "seriesId": "srkc",
+   "title": "Swedish Rental Kart Championship 2027",
+   "start": "2027-03-19",
+   "end": "2027-03-21",
+   "location": "Racehall Stockholm, Stockholm, Sweden",
+   "kind": "race",
+   "source": "https://racehall.com/srkc-swedish-rental-kart-championship"
+  },
+  {
+   "id": "slovak-rental-karting-championship-2027-01-16-slovak-rental-karting-championship-round",
+   "seriesId": "slovak-rental-karting-championship",
+   "title": "Slovak Rental Karting Championship Round 4",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "location": "Kart One Arena, Bratislava, Slovakia",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/slovak-rental-karting-championship-r4-2027-01-16-kart-one-arena"
+  },
+  {
+   "id": "slovak-rental-karting-championship-2027-02-06-slovak-rental-kartin",
+   "seriesId": "slovak-rental-karting-championship",
+   "title": "Slovak Rental Karting Championship Round 5",
+   "start": "2027-02-06",
+   "end": "2027-02-06",
+   "location": "E Kart Arena, Nitra, Slovakia",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/slovak-rental-karting-championship-r5-2027-02-06-e-kart-arena-nitra"
+  },
+  {
+   "id": "slovak-rental-karting-championship-2027-03-13-slovak-rental-karting-championship-round",
+   "seriesId": "slovak-rental-karting-championship",
+   "title": "Slovak Rental Karting Championship Round 6",
+   "start": "2027-03-13",
+   "end": "2027-03-13",
+   "location": "Kart One Arena, Bratislava, Slovakia",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/slovak-rental-karting-championship-r6-2027-03-13-kart-one-arena"
+  },
+  {
+   "id": "superpole-campillos-2026-12-27-superpole-2h-enduran",
+   "seriesId": "superpole-campillos",
+   "title": "Superpole 2H Endurance",
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "location": "Kart Center Campillos, Campillos, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/superpole-2h-endurance-2026-12-27-karting-campillos"
+  },
+  {
+   "id": "henakart-endurance-2026-12-19-christmas-trophy-202",
+   "seriesId": "henakart-endurance",
+   "title": "Christmas Trophy 2026",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "location": "Circuito Henakart, San Fernando de Henares, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/christmas-trophy-2026-2026-12-19-circuito-henakart"
+  },
+  {
+   "id": "henakart-endurance-2027-01-02-kings--race",
+   "seriesId": "henakart-endurance",
+   "title": "Kings' Race",
+   "start": "2027-01-02",
+   "end": "2027-01-02",
+   "location": "Circuito Henakart, San Fernando de Henares, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/kings-race-2027-01-02-circuito-henakart"
+  },
+  {
+   "id": "henakart-endurance-2027-01-10-henakart-endurance-3",
+   "seriesId": "henakart-endurance",
+   "title": "Henakart Endurance 3H Round 1",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "location": "Circuito Henakart, San Fernando de Henares, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/henakart-endurance-3h-r1-2027-01-10-circuito-henakart"
+  },
+  {
+   "id": "henakart-endurance-2027-02-06-henakart-individual-",
+   "seriesId": "henakart-endurance",
+   "title": "Henakart Individual 1H Round 1",
+   "start": "2027-02-06",
+   "end": "2027-02-06",
+   "location": "Circuito Henakart, San Fernando de Henares, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/henakart-individual-1h-r1-2027-02-06-circuito-henakart"
+  },
+  {
+   "id": "henakart-endurance-2027-02-21-henakart-endurance-3",
+   "seriesId": "henakart-endurance",
+   "title": "Henakart Endurance 3H Round 2",
+   "start": "2027-02-21",
+   "end": "2027-02-21",
+   "location": "Circuito Henakart, San Fernando de Henares, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/henakart-endurance-3h-r2-2027-02-21-circuito-henakart"
+  },
+  {
+   "id": "henakart-endurance-2027-03-20-henakart-11-hours-endurance",
+   "seriesId": "henakart-endurance",
+   "title": "Henakart 11 Hours Endurance",
+   "start": "2027-03-20",
+   "end": "2027-03-20",
+   "location": "Circuito Henakart, San Fernando de Henares, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/henakart-11h-2027-03-20-circuito-henakart"
+  },
+  {
+   "id": "henakart-endurance-2027-04-18-henakart-endurance-3",
+   "seriesId": "henakart-endurance",
+   "title": "Henakart Endurance 3H Round 3",
+   "start": "2027-04-18",
+   "end": "2027-04-18",
+   "location": "Circuito Henakart, San Fernando de Henares, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/henakart-endurance-3h-r3-2027-04-18-circuito-henakart"
+  },
+  {
+   "id": "henakart-endurance-2027-05-15-henakart-individual-",
+   "seriesId": "henakart-endurance",
+   "title": "Henakart Individual 1H Round 3",
+   "start": "2027-05-15",
+   "end": "2027-05-15",
+   "location": "Circuito Henakart, San Fernando de Henares, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/henakart-individual-1h-r3-2027-05-15-circuito-henakart"
+  },
+  {
+   "id": "henakart-endurance-2027-06-12-madrid-karting-championship",
+   "seriesId": "henakart-endurance",
+   "title": "Madrid Karting Championship",
+   "start": "2027-06-12",
+   "end": "2027-06-13",
+   "location": "Circuito Henakart, San Fernando de Henares, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/madrid-karting-championship-2027-06-12-circuito-henakart"
+  },
+  {
+   "id": "henakart-endurance-2027-07-17-henakart-individual-",
+   "seriesId": "henakart-endurance",
+   "title": "Henakart Individual 1H Round 4",
+   "start": "2027-07-17",
+   "end": "2027-07-17",
+   "location": "Circuito Henakart, San Fernando de Henares, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/henakart-individual-1h-r4-2027-07-17-circuito-henakart"
+  },
+  {
+   "id": "henakart-endurance-2027-09-05-henakart-endurance-3",
+   "seriesId": "henakart-endurance",
+   "title": "Henakart Endurance 3H Round 5",
+   "start": "2027-09-05",
+   "end": "2027-09-05",
+   "location": "Circuito Henakart, San Fernando de Henares, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/henakart-endurance-3h-r5-2027-09-05-circuito-henakart"
+  },
+  {
+   "id": "henakart-endurance-2027-09-18-henakart-individual-",
+   "seriesId": "henakart-endurance",
+   "title": "Henakart Individual 1H Round 5",
+   "start": "2027-09-18",
+   "end": "2027-09-18",
+   "location": "Circuito Henakart, San Fernando de Henares, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/henakart-individual-1h-r5-2027-09-18-circuito-henakart"
+  },
+  {
+   "id": "henakart-endurance-2027-10-09-henakart-individual-",
+   "seriesId": "henakart-endurance",
+   "title": "Henakart Individual 1H Round 6",
+   "start": "2027-10-09",
+   "end": "2027-10-09",
+   "location": "Circuito Henakart, San Fernando de Henares, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/henakart-individual-1h-r6-2027-10-09-circuito-henakart"
+  },
+  {
+   "id": "henakart-endurance-2027-10-17-henakart-endurance-3",
+   "seriesId": "henakart-endurance",
+   "title": "Henakart Endurance 3H Round 6",
+   "start": "2027-10-17",
+   "end": "2027-10-17",
+   "location": "Circuito Henakart, San Fernando de Henares, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/henakart-endurance-3h-r6-2027-10-17-circuito-henakart"
+  },
+  {
+   "id": "henakart-endurance-2027-12-05-henakart-endurance-3",
+   "seriesId": "henakart-endurance",
+   "title": "Henakart Endurance 3H Round 7",
+   "start": "2027-12-05",
+   "end": "2027-12-05",
+   "location": "Circuito Henakart, San Fernando de Henares, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/henakart-endurance-3h-r7-2027-12-05-circuito-henakart"
+  },
+  {
+   "id": "henakart-endurance-2027-12-18-christmas-trophy-202",
+   "seriesId": "henakart-endurance",
+   "title": "Christmas Trophy 2027",
+   "start": "2027-12-18",
+   "end": "2027-12-18",
+   "location": "Circuito Henakart, San Fernando de Henares, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/christmas-trophy-2027-12-18-circuito-henakart"
   }
  ]
 }
