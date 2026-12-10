@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T05:57:53Z",
+ "updated": "2026-12-10T06:07Z",
  "series": [
   {
    "id": "access-karting",
@@ -356,7 +356,7 @@
    "kind": "rental",
    "color": "#22C3B0",
    "short": "BRKC",
-   "checked": 1796277420183,
+   "checked": 1796882840559,
    "note": "BRKC 2027 26-28 Feb confirmed",
    "book": "https://brkc.co.uk/enter-brkc",
    "phone": "01908 904111",
@@ -369,7 +369,7 @@
    "kind": "rental",
    "color": "#D9D23A",
    "short": "BIKC",
-   "checked": 1796277420183,
+   "checked": 1796882840559,
    "note": "2026 finished (National Finals 14-15 Nov); 2027 dates not published yet",
    "book": "https://www.team-sport.co.uk/go-kart-racing-events/bikc",
    "logoUrl": "logos/british-indoor-karting-championship.png"
@@ -381,7 +381,7 @@
    "kind": "rental",
    "color": "#FF5C8A",
    "short": "C100",
-   "checked": 1796277420183,
+   "checked": 1796882840559,
    "note": "2027 Senior Sprint National calendar (10 rounds)",
    "book": "https://club100.co.uk/",
    "logoUrl": "logos/club100-sprint-championship.png"
@@ -393,7 +393,7 @@
    "kind": "rental",
    "color": "#4C7DFF",
    "short": "BUKC",
-   "checked": 1796277420183,
+   "checked": 1796882840559,
    "note": "2026-27 Mains, Inters and Drivers Championship dates published",
    "book": "https://bukc.co.uk/",
    "logoUrl": "logos/british-universities-karting-championship.png"
@@ -405,7 +405,7 @@
    "kind": "rental",
    "color": "#E040C8",
    "short": "SWS",
-   "checked": 1796277420183,
+   "checked": 1796882840559,
    "note": "2027 UK dates not published yet",
    "book": "https://www.sodiwseries.com/en-gb",
    "logoUrl": "logos/sodi-world-series-uk.png"
@@ -417,7 +417,7 @@
    "kind": "rental",
    "color": "#3BD16F",
    "short": "SWS",
-   "checked": 1796277420183,
+   "checked": 1796882840559,
    "note": "2027: all four International Finals dated",
    "book": "https://www.sodiwseries.com/en-gb",
    "logoUrl": "logos/sodi-world-finals.png"
@@ -429,7 +429,7 @@
    "kind": "rental",
    "color": "#3BB3E0",
    "short": "24H",
-   "checked": 1796277420183,
+   "checked": 1796882840559,
    "note": "24H Karting Championship (Teesside Motorsports)",
    "book": "https://teessidemotorsports.co.uk/karting/24hr-karting/24hr-karts/",
    "phone": "01642 231117",
@@ -442,7 +442,7 @@
    "kind": "rental",
    "color": "#E10600",
    "short": "S25",
-   "checked": 1796277420183,
+   "checked": 1796882840559,
    "note": "No dated 2027 edition found"
   },
   {
