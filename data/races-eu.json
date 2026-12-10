@@ -374,10 +374,10 @@
    "venue": "Spain, multiple venues",
    "kind": "national",
    "short": "CEK",
-   "note": "2026 season ended at Aspar (Sep 2026). 2027 calendar not published yet.",
+   "note": "RFEDA provisional 2027 circuit calendar published (Nov 2026, pending approval); CEK rounds not clearly identified yet.",
    "book": "https://cek.rfeda.es/",
    "color": "#22C3B0",
-   "checked": 1796277798351
+   "checked": 1796883023343
   },
   {
    "id": "portugal-karting",
@@ -388,7 +388,7 @@
    "note": "Taca de Portugal 21-22 Nov 2026 confirmed on FPAK calendar. 2027 calendar not published yet.",
    "book": "https://www.fpak.pt/calendario",
    "color": "#8B6CF0",
-   "checked": 1796277798351
+   "checked": 1796883023343
   },
   {
    "id": "nk-iame-netherlands",
@@ -399,7 +399,7 @@
    "note": "2027 calendar not published yet.",
    "book": "https://www.nkiame.nl/",
    "color": "#E3342F",
-   "checked": 1796277822952
+   "checked": 1796883023343
   },
   {
    "id": "iame-series-benelux",
@@ -421,7 +421,7 @@
    "note": "2027 calendar not published yet.",
    "book": "https://www.dasu.dk/sportsgrene/karting/kartingkalender-2027",
    "color": "#E040C8",
-   "checked": 1796277822952
+   "checked": 1796883023343
   },
   {
    "id": "sm-karting-sweden",
@@ -432,7 +432,7 @@
    "note": "2027 calendar not published yet.",
    "book": "https://www.sbf.se/",
    "color": "#4C8DFF",
-   "checked": 1796277822952
+   "checked": 1796883023343
   },
   {
    "id": "nm-karting-norway",
@@ -443,7 +443,7 @@
    "note": "2027 NM 25-27 Jun at Andebu (gokarting.no calendar); not yet seen on NBF site.",
    "book": "https://bilsport.no/",
    "color": "#F5A623",
-   "checked": 1796277822952
+   "checked": 1796883023343
   },
   {
    "id": "sm-karting-finland",
@@ -454,7 +454,7 @@
    "note": "2027 calendar not published yet.",
    "book": "https://kartingsm.fi/",
    "color": "#16C5D9",
-   "checked": 1796277822952
+   "checked": 1796883023343
   },
   {
    "id": "mmcr-karting",
@@ -465,7 +465,7 @@
    "note": "2027 calendar not published yet.",
    "book": "https://www.autoklub.cz/",
    "color": "#F5C542",
-   "checked": 1796277822952
+   "checked": 1796883023343
   },
   {
    "id": "austria-kart-staatsmeisterschaft",
@@ -476,7 +476,7 @@
    "note": "2027 calendar not published yet.",
    "book": "https://www.austria-motorsport.at/events",
    "color": "#B36BFF",
-   "checked": 1796277822952
+   "checked": 1796883023343
   },
   {
    "id": "swiss-kart-championship",
@@ -487,7 +487,7 @@
    "note": "2027 provisional calendar (Oct 2026), pending NSK approval; 2 rounds each in Italy and France.",
    "book": "https://motorsport.ch/de/kartsport/rennkalender",
    "color": "#FF6B6B",
-   "checked": 1796277822952
+   "checked": 1796883023343
   },
   {
    "id": "hungary-karting",
