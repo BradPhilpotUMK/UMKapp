@@ -601,7 +601,7 @@
    "kind": "rtrack",
    "color": "#F2A93B",
    "short": "KS",
-   "checked": 1796277620670,
+   "checked": 1796882930316,
    "note": "2027 Weekend Championship (8 Sunday rounds) and GR63 Academy Championship dates published",
    "book": "https://www.kart.silverstone.co.uk/championships",
    "logoUrl": "logos/kart-silverstone.png"
@@ -1059,7 +1059,7 @@
    "kind": "rtrack",
    "color": "#3BB3E0",
    "short": "GTK",
-   "checked": 1796277579837,
+   "checked": 1796882930316,
    "note": "No race events",
    "book": "http://gtkarting.co.uk/book-now/",
    "logoUrl": "logos/gt-karting-leeds.png"
@@ -1071,7 +1071,7 @@
    "kind": "rtrack",
    "color": "#F26B3A",
    "short": "KSB",
-   "checked": 1796277579837,
+   "checked": 1796882930316,
    "note": "Members nights only; no dated race events published"
   },
   {
@@ -1081,7 +1081,7 @@
    "kind": "rtrack",
    "color": "#FF5C8A",
    "short": "WWK",
-   "checked": 1796277579837,
+   "checked": 1796882930316,
    "note": "Hosts Pembrokeshire Karting Championship (8 rounds) and weekly competitions; no dated calendar published",
    "book": "https://westwaleskarting.com/booking/competitions/",
    "phone": "01437 769555",
@@ -1094,7 +1094,7 @@
    "kind": "rental",
    "color": "#4C7DFF",
    "short": "C73",
-   "checked": 1796277620670,
+   "checked": 1796882930316,
    "note": "2027 dates not published yet",
    "book": "https://www.club73karting.co.uk/book-now",
    "logoUrl": "logos/club73-karting-championships.png"
@@ -1106,7 +1106,7 @@
    "kind": "rental",
    "color": "#E040C8",
    "short": "FAT",
-   "checked": 1796277620670,
+   "checked": 1796882930316,
    "note": "2027 Regional Championship (9 rounds) published",
    "book": "https://fat-kartingleague.com/hubs",
    "logoUrl": "logos/fat-karting-league-uk.png"
@@ -1118,8 +1118,8 @@
    "kind": "rental",
    "color": "#3BB3E0",
    "short": "EKS",
-   "checked": 1796277620670,
-   "note": "2027 rounds to be announced in December; dates not published yet",
+   "checked": 1796882930316,
+   "note": "2027 rounds not yet published on the EKS site",
    "book": "https://elitekartingseries.co.uk/",
    "logoUrl": "logos/elite-karting-series.png"
   },
@@ -1130,7 +1130,7 @@
    "kind": "rental",
    "color": "#FF5C8A",
    "short": "SRK",
-   "checked": 1796277620670,
+   "checked": 1796882930316,
    "note": "Round dates not published on site; 2027 not published",
    "book": "https://www.srkchampionship.com/",
    "logoUrl": "logos/southern-rental-kart-championship.png"
@@ -1142,7 +1142,7 @@
    "kind": "rental",
    "color": "#F5A623",
    "short": "DRS",
-   "checked": 1796277620670,
+   "checked": 1796882930316,
    "note": "2027 DRS40 R1-R2 dated; rest of 2027 calendar not readable yet",
    "book": "https://drs.alphatiming.co.uk/register/events",
    "phone": "01527 889595",
@@ -1195,7 +1195,7 @@
    "logoUrl": "logos/daytona.png",
    "note": "2027 calendar from Daytona Motorsport",
    "book": "https://www.daytona.co.uk",
-   "checked": 1796277620670
+   "checked": 1796882930316
   },
   {
    "id": "jamie-chadwick-series",
