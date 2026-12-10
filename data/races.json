@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T06:08Z",
+ "updated": "2026-12-10T06:09Z",
  "series": [
   {
    "id": "access-karting",
@@ -1207,7 +1207,7 @@
    "logoUrl": "logos/daytona.png",
    "note": "2027 calendar from Daytona Motorsport",
    "book": "https://www.daytona.co.uk",
-   "checked": 1796277620670
+   "checked": 1796882945012
   },
   {
    "id": "daytona-dmax-tour",
@@ -1219,7 +1219,7 @@
    "logoUrl": "logos/daytona.png",
    "note": "2027 calendar from Daytona Motorsport",
    "book": "https://www.daytona.co.uk",
-   "checked": 1796277620670
+   "checked": 1796882945012
   },
   {
    "id": "jesolo-supercup",
@@ -1228,7 +1228,7 @@
    "kind": "rental",
    "color": "#00A3E0",
    "short": "JSC",
-   "checked": 1796277620670,
+   "checked": 1796882945012,
    "note": "2027 date provisional, not confirmed yet",
    "book": "https://pista-azzurra.com/en/eventi"
   },
@@ -1239,7 +1239,7 @@
    "kind": "rental",
    "color": "#E8B21C",
    "short": "GSC",
-   "checked": 1796277633561,
+   "checked": 1796882945012,
    "note": "2027 edition weekend of 19 Aug"
   }
  ],

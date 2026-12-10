@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T06:03Z",
+ "updated": "2026-12-10T06:09Z",
  "country": "eu",
  "series": [
   {
@@ -11,7 +11,7 @@
    "note": "2027 calendar approved by WMSC (Sep 2026); some rounds subject to circuit homologation. Silverstone round (13-16 May) omitted as UK.",
    "book": "https://www.fiakarting.com/competition-list",
    "color": "#3BD16F",
-   "checked": 1796277662511
+   "checked": 1796882945012
   },
   {
    "id": "fia-karting-world",
@@ -22,7 +22,7 @@
    "note": "2026 OK/Junior World Ch. La Conca confirmed; 2027 calendar published (Bahrain OK/Junior WCh, Nov, omitted as outside Europe).",
    "book": "https://www.fiakarting.com/competition-list",
    "color": "#E040C8",
-   "checked": 1796277662511
+   "checked": 1796882945012
   },
   {
    "id": "fia-karting-academy-trophy",
@@ -33,7 +33,7 @@
    "note": "2027 calendar published (3 rounds each Junior/Senior); Senior Round 1 at Silverstone (UK) omitted.",
    "book": "https://www.fiakarting.com/page/fia-karting-academy-trophy",
    "color": "#4C8DFF",
-   "checked": 1796277662511
+   "checked": 1796882945012
   },
   {
    "id": "wsk-super-master-series",
@@ -41,10 +41,10 @@
    "venue": "Italy, multiple venues",
    "kind": "national",
    "short": "WSKSM",
-   "note": "2027 provisional calendar V2 (Nov 2026), events now Thu-Sun; pending ASN.",
+   "note": "2027 provisional calendar V3 (26 Nov 2026), Thu-Sun; dates unchanged; pending ASN.",
    "book": "https://www.wskarting.it/SERIES/WSK_SUPERMASTERSERIES",
    "color": "#F5A623",
-   "checked": 1796277662511
+   "checked": 1796882945012
   },
   {
    "id": "wsk-open-master-series",
@@ -52,10 +52,10 @@
    "venue": "Italy, multiple venues",
    "kind": "national",
    "short": "WSKOM",
-   "note": "2027 provisional calendar V2 (Nov 2026), events now Thu-Sun; pending ASN.",
+   "note": "2027 provisional calendar V3 (26 Nov 2026), Thu-Sun; dates unchanged; pending ASN.",
    "book": "https://www.wskarting.it/",
    "color": "#16C5D9",
-   "checked": 1796277662511
+   "checked": 1796882945012
   },
   {
    "id": "wsk-final-cup",
@@ -63,10 +63,10 @@
    "venue": "Italy, multiple venues",
    "kind": "national",
    "short": "WSKFC",
-   "note": "2027 provisional calendar V2 (Nov 2026), events now Thu-Sun; pending ASN.",
+   "note": "2027 provisional calendar V3 (26 Nov 2026), Thu-Sun; dates unchanged; pending ASN.",
    "book": "https://www.wskarting.it/SERIES/WSK_FINALCUP",
    "color": "#F5C542",
-   "checked": 1796277662511
+   "checked": 1796882945012
   },
   {
    "id": "wsk-euro-series",
