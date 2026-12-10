@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T06:09Z",
+ "updated": "2026-12-10T06:10Z",
  "country": "eu",
  "series": [
   {
@@ -132,7 +132,7 @@
    "note": "2027 provisional V4 (Bulletin 28 Oct 2026); 6 rounds incl. Italy/France plus Wohlen cups; race day only.",
    "book": "https://www.rotaxmax.ch/",
    "color": "#E3342F",
-   "checked": 1796277798351
+   "checked": 1796883010476
   },
   {
    "id": "rotax-max-challenge-germany",
@@ -176,7 +176,7 @@
    "note": "2027 calendar published (4 rounds), Fri-Sun weekends.",
    "book": "https://www.bnlkartingseries.com/",
    "color": "#F5A623",
-   "checked": 1796277798351
+   "checked": 1796883010476
   },
   {
    "id": "iame-euro-series",
@@ -311,7 +311,7 @@
    "note": "2027 dates published (Oct 2026); new ADAC Mini Academy class.",
    "book": "https://www.adac-motorsport.de/",
    "color": "#F5A623",
-   "checked": 1796277778368
+   "checked": 1796883010476
   },
   {
    "id": "sueddeutscher-adac-kart-cup",
@@ -322,7 +322,7 @@
    "note": "2027 calendar published (Oct 2026). One-day events.",
    "book": "https://www.sakc.de/",
    "color": "#16C5D9",
-   "checked": 1796277798351
+   "checked": 1796883010476
   },
   {
    "id": "german-karting-series",
@@ -333,7 +333,7 @@
    "note": "2027 calendar published (Oct 2026); Light and Pro merged into one series.",
    "book": "https://www.german-karting-series.de/",
    "color": "#F5C542",
-   "checked": 1796277778368
+   "checked": 1796883010476
   },
   {
    "id": "ffsa-championnat-de-france",
@@ -344,7 +344,7 @@
    "note": "2027 FFSA calendar confirmed (Oct 2026); single-event titles per category group.",
    "book": "https://www.ffsakarting.org/",
    "color": "#B36BFF",
-   "checked": 1796277798351
+   "checked": 1796883010476
   },
   {
    "id": "ffsa-championnat-de-france-junior",
@@ -355,7 +355,7 @@
    "note": "2027 FFSA calendar confirmed (Oct 2026); 5 rounds.",
    "book": "https://www.ffsakarting.org/",
    "color": "#FF6B6B",
-   "checked": 1796277798351
+   "checked": 1796883010476
   },
   {
    "id": "ffsa-coupe-de-france",
@@ -366,7 +366,7 @@
    "note": "2027 FFSA calendar confirmed (Oct 2026); single event.",
    "book": "https://www.ffsakarting.org/",
    "color": "#9BD13B",
-   "checked": 1796277798351
+   "checked": 1796883010476
   },
   {
    "id": "campeonato-espana-karting",
@@ -407,10 +407,10 @@
    "venue": "Belgium, multiple venues",
    "kind": "national",
    "short": "IAMBX",
-   "note": "2027 calendar not published yet.",
+   "note": "2027 calendar published on IAME site (6 rounds)",
    "book": "https://www.iame-motorsport.com/iame-series-benelux",
    "color": "#3BD16F",
-   "checked": 1796277822952
+   "checked": 1796883010476
   },
   {
    "id": "dasu-dm-karting",
@@ -688,10 +688,10 @@
    "venue": "Various circuits, Andalusia, Spain",
    "kind": "club",
    "short": "CAK",
-   "note": "2027 dates not yet published.",
+   "note": "2027 CAK calendar published by FAA (4 Dec 2026), 5 rounds",
    "book": "https://www.faa.net/karting/",
    "color": "#E040C8",
-   "checked": 1796277869617
+   "checked": 1796883010476
   },
   {
    "id": "es-campeonato-madrileno-karting",
@@ -8223,6 +8223,116 @@
    "location": "Leopard Circuit Viterbo, Viterbo, Italy",
    "kind": "race",
    "source": "https://www.viterbocircuit.com/en"
+  },
+  {
+   "id": "iame-series-benelux-2027-03-26-round-1",
+   "seriesId": "iame-series-benelux",
+   "title": "Round 1",
+   "start": "2027-03-26",
+   "end": "2027-03-28",
+   "location": "Karting des Fagnes, Mariembourg, Belgium",
+   "kind": "race",
+   "source": "https://www.iame-motorsport.com/iame-series-benelux/round-1-2027"
+  },
+  {
+   "id": "iame-series-benelux-2027-04-30-round-2",
+   "seriesId": "iame-series-benelux",
+   "title": "Round 2",
+   "start": "2027-04-30",
+   "end": "2027-05-02",
+   "location": "Racing Kart JPR, Ostricourt, France",
+   "kind": "race",
+   "source": "https://www.iame-motorsport.com/iame-series-benelux/round-2-2027"
+  },
+  {
+   "id": "iame-series-benelux-2027-05-28-round-3",
+   "seriesId": "iame-series-benelux",
+   "title": "Round 3",
+   "start": "2027-05-28",
+   "end": "2027-05-30",
+   "location": "Karting des Fagnes, Mariembourg, Belgium",
+   "kind": "race",
+   "source": "https://www.iame-motorsport.com/iame-series-benelux/round-3-2027"
+  },
+  {
+   "id": "iame-series-benelux-2027-07-23-round-4",
+   "seriesId": "iame-series-benelux",
+   "title": "Round 4",
+   "start": "2027-07-23",
+   "end": "2027-07-25",
+   "location": "Karting Genk, Genk, Belgium",
+   "kind": "race",
+   "source": "https://www.iame-motorsport.com/iame-series-benelux/round-4-2027"
+  },
+  {
+   "id": "iame-series-benelux-2027-08-13-round-5",
+   "seriesId": "iame-series-benelux",
+   "title": "Round 5",
+   "start": "2027-08-13",
+   "end": "2027-08-15",
+   "location": "Karting Genk, Genk, Belgium",
+   "kind": "race",
+   "source": "https://www.iame-motorsport.com/iame-series-benelux/round-5-2027"
+  },
+  {
+   "id": "iame-series-benelux-2027-09-24-round-6",
+   "seriesId": "iame-series-benelux",
+   "title": "Round 6",
+   "start": "2027-09-24",
+   "end": "2027-09-26",
+   "location": "Karting des Fagnes, Mariembourg, Belgium",
+   "kind": "race",
+   "source": "https://www.iame-motorsport.com/iame-series-benelux/round-6-2027"
+  },
+  {
+   "id": "es-campeonato-andalucia-karting-2027-03-21-round-1",
+   "seriesId": "es-campeonato-andalucia-karting",
+   "title": "Round 1",
+   "start": "2027-03-21",
+   "end": "2027-03-21",
+   "location": "Kart Center Campillos, Campillos, Spain",
+   "kind": "race",
+   "source": "https://www.faa.net/2026/12/calendario-cak-2027-cinco-citas-para-seguir-impulsando-la-cantera-andaluza-del-karting"
+  },
+  {
+   "id": "es-campeonato-andalucia-karting-2027-06-06-round-2",
+   "seriesId": "es-campeonato-andalucia-karting",
+   "title": "Round 2",
+   "start": "2027-06-06",
+   "end": "2027-06-06",
+   "location": "Circuito de Villafranca, Villafranca de Cordoba, Spain",
+   "kind": "race",
+   "source": "https://www.faa.net/2026/12/calendario-cak-2027-cinco-citas-para-seguir-impulsando-la-cantera-andaluza-del-karting"
+  },
+  {
+   "id": "es-campeonato-andalucia-karting-2027-09-26-round-3",
+   "seriesId": "es-campeonato-andalucia-karting",
+   "title": "Round 3",
+   "start": "2027-09-26",
+   "end": "2027-09-26",
+   "location": "Circuito de Recas, Recas, Spain",
+   "kind": "race",
+   "source": "https://www.faa.net/2026/12/calendario-cak-2027-cinco-citas-para-seguir-impulsando-la-cantera-andaluza-del-karting"
+  },
+  {
+   "id": "es-campeonato-andalucia-karting-2027-10-24-round-4",
+   "seriesId": "es-campeonato-andalucia-karting",
+   "title": "Round 4",
+   "start": "2027-10-24",
+   "end": "2027-10-24",
+   "location": "Kart Center Campillos, Campillos, Spain",
+   "kind": "race",
+   "source": "https://www.faa.net/2026/12/calendario-cak-2027-cinco-citas-para-seguir-impulsando-la-cantera-andaluza-del-karting"
+  },
+  {
+   "id": "es-campeonato-andalucia-karting-2027-11-21-round-5",
+   "seriesId": "es-campeonato-andalucia-karting",
+   "title": "Round 5",
+   "start": "2027-11-21",
+   "end": "2027-11-21",
+   "location": "Karting Cartaya, Cartaya, Spain",
+   "kind": "race",
+   "source": "https://www.faa.net/2026/12/calendario-cak-2027-cinco-citas-para-seguir-impulsando-la-cantera-andaluza-del-karting"
   }
  ]
 }
