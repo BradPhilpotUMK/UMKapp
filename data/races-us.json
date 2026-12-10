@@ -993,7 +993,7 @@
    "book": "https://orlandokartcenter.com/endurance-races",
    "phone": "407-480-2477",
    "color": "#E040C8",
-   "checked": 1793599755234
+   "checked": 1796882815637
   },
   {
    "id": "dallas-karting-complex",
@@ -1005,7 +1005,7 @@
    "book": "https://dallaskartingcomplex.com/kart-rentals",
    "phone": "903-527-5278",
    "color": "#4C8DFF",
-   "checked": 1793599755234
+   "checked": 1796882815637
   },
   {
    "id": "houston-karting-complex",
@@ -1017,7 +1017,7 @@
    "book": "https://www.houstonkartingcomplex.com/leagues",
    "phone": "936-494-1827",
    "color": "#F5A623",
-   "checked": 1793599755234
+   "checked": 1796882815637
   },
   {
    "id": "trackhouse-motorplex",
@@ -1029,7 +1029,7 @@
    "book": "https://trackhousemotorplex.com/events/",
    "phone": "704-696-2926",
    "color": "#16C5D9",
-   "checked": 1793599755234
+   "checked": 1796882815637
   },
   {
    "id": "music-city-kartplex",
@@ -1037,11 +1037,11 @@
    "venue": "Shelbyville, TN",
    "kind": "rtrack",
    "short": "MCK",
-   "note": "Rental Class finale Nov 7 and Iron Man solo enduros Nov 13/20; 2027 schedule not published yet",
+   "note": "Fast Track Showdown Wednesday league Dec 2026; 2027 Iron Man/enduro dates not set yet",
    "book": "https://musiccitykartplex.com/series/rental-class",
    "phone": "931-437-3225",
    "color": "#F5C542",
-   "checked": 1793599755234
+   "checked": 1796882815637
   },
   {
    "id": "carolina-mp",
@@ -1052,7 +1052,7 @@
    "note": "Ironman 90-Minute Enduro (rental); no upcoming dates published",
    "book": "https://carolinamotorsportspark.com/karting/",
    "color": "#B36BFF",
-   "checked": 1793599755234
+   "checked": 1796882815637
   },
   {
    "id": "vir-karting",
@@ -1063,7 +1063,7 @@
    "note": "MAKES enduros listed under their own series; no other dated race events published",
    "book": "https://kartenduro.com/",
    "color": "#FF6B6B",
-   "checked": 1793599755234
+   "checked": 1796882815637
   },
   {
    "id": "rushhour-karting",
@@ -1075,7 +1075,7 @@
    "book": "https://rushhourkarting.com/rush-hour-karting-league/",
    "phone": "919-662-9101",
    "color": "#9BD13B",
-   "checked": 1793599755234
+   "checked": 1796882815637
   },
   {
    "id": "victory-lane",
@@ -1083,11 +1083,11 @@
    "venue": "Charlotte, NC",
    "kind": "rtrack",
    "short": "VLK",
-   "note": "Youth League Nov 7/14 and Sunday LeMans Nov 15 confirmed; later dates not published yet",
+   "note": "2027 league dates not published yet",
    "book": "https://www.victorylanekarting.com/events",
    "phone": "704-377-3278",
    "color": "#22C3B0",
-   "checked": 1793599755234
+   "checked": 1796882815637
   },
   {
    "id": "allrad-karting",
@@ -1099,7 +1099,7 @@
    "book": "https://allradkarting.com/",
    "phone": "706-829-8211",
    "color": "#8B6CF0",
-   "checked": 1793599755234
+   "checked": 1796882815637
   },
   {
    "id": "monza-foxwoods",
@@ -1972,16 +1972,6 @@
    "location": "103rd Street Sports Complex (North Florida Kart Club), Jacksonville, FL",
    "kind": "race",
    "source": "https://www.endurancekarting.com/events-1/2026-12hours-to-endalz"
-  },
-  {
-   "id": "houston-karting-complex-2026-12-12-season-4-endurance-race",
-   "seriesId": "houston-karting-complex",
-   "title": "Season 4 Endurance Race",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "location": "Houston Karting Complex, Conroe, TX",
-   "kind": "race",
-   "source": "https://www.houstonkartingcomplex.com/leagues"
   },
   {
    "id": "t4-series-usa-2026-12-12-t4-night-shootout-2026",
@@ -3902,6 +3892,26 @@
    "location": "Bushnell Motorsports Park, Bushnell, FL",
    "kind": "race",
    "source": "https://bushnellmotorsportspark.com/leagueracing/"
+  },
+  {
+   "id": "music-city-kartplex-2026-12-16-fast-track-showdown-",
+   "seriesId": "music-city-kartplex",
+   "title": "Fast Track Showdown Round 3",
+   "start": "2026-12-16",
+   "end": "2026-12-16",
+   "location": "Music City Kartplex, Shelbyville, TN",
+   "kind": "race",
+   "source": "https://musiccitykartplex.com/leagues/fast-track-showdown"
+  },
+  {
+   "id": "houston-karting-complex-2026-12-12-season-4-endurance-race",
+   "seriesId": "houston-karting-complex",
+   "title": "Season 4 Endurance Race",
+   "start": "2026-12-12",
+   "end": "2026-12-12",
+   "location": "Houston Karting Complex, Conroe, TX",
+   "kind": "race",
+   "source": "https://www.houstonkartingcomplex.com/leagues"
   }
  ]
 }
