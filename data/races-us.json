@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T06:04Z",
+ "updated": "2026-12-10T06:05Z",
  "country": "us",
  "series": [
   {
@@ -647,7 +647,7 @@
    "book": "https://kartidaho.com/schedule/",
    "phone": "(208) 991-7231",
    "color": "#FF6B6B",
-   "checked": 1793599755234
+   "checked": 1796882711501
   },
   {
    "id": "ukc-umc",
@@ -655,11 +655,11 @@
    "venue": "Utah Motorsports Campus, Grantsville, UT",
    "kind": "club",
    "short": "UKC",
-   "note": "2026 10-round series complete. 2027 schedule not published yet",
+   "note": "2026 10-round series complete (banquet Dec 12). 2027 schedule not published yet",
    "book": "https://www.utahmotorsportscampus.com/ukc-at-umc/",
    "phone": "(435) 277-8575",
    "color": "#9BD13B",
-   "checked": 1793599755234
+   "checked": 1796882711501
   },
   {
    "id": "colorado-karting-tour",
@@ -670,7 +670,7 @@
    "note": "2026 schedule shows no further dated rounds. 2027 schedule not published yet",
    "book": "https://www.coloradokartingtour.com/championship-schedule",
    "color": "#22C3B0",
-   "checked": 1793599755234
+   "checked": 1796882711501
   },
   {
    "id": "psgka",
@@ -681,7 +681,7 @@
    "note": "2026 club races complete. 2027 schedule not published yet",
    "book": "https://www.motorsportreg.com/orgs/puget-sound-go-kart-assoc-psgka",
    "color": "#8B6CF0",
-   "checked": 1793599755234
+   "checked": 1796882711501
   },
   {
    "id": "oskcs",
@@ -693,7 +693,7 @@
    "book": "https://patsacres.com/kart-racing/2025-oskcs-kart-racing/",
    "phone": "(503) 266-7287",
    "color": "#E3342F",
-   "checked": 1793599755234
+   "checked": 1796882711501
   },
   {
    "id": "endurance-karting",
@@ -701,10 +701,10 @@
    "venue": "US, multiple venues",
    "kind": "rental",
    "short": "EK",
-   "note": "Remaining 2026 enduros confirmed; 2027 calendar not published yet",
+   "note": "12 Hours to ENDALZ (Dec 11-12) is the last 2026 race; 2027 pre-registration open, dated calendar not yet published in text",
    "book": "https://www.endurancekarting.com/events-1",
    "color": "#3BD16F",
-   "checked": 1793599755234
+   "checked": 1796882711501
   },
   {
    "id": "amp-lo206-enduro",
@@ -712,11 +712,11 @@
    "venue": "Atlanta Motorsports Park, Dawsonville, GA",
    "kind": "rental",
    "short": "LO206",
-   "note": "Nov 20-21 and Dec 11-12 rounds confirmed; 2027 dates not published yet",
+   "note": "Final 2026 round Dec 11-12 confirmed; 2027 dates not published yet",
    "book": "https://www.motorsportreg.com/events/2026-amp-briggs-lo206-4-hour-enduro-series-atlanta-motorsports-park-events-803709",
    "phone": "(678) 329-8051",
    "color": "#E040C8",
-   "checked": 1793599755234
+   "checked": 1796882711501
   },
   {
    "id": "lvgp-leagues-enduros",
@@ -724,11 +724,11 @@
    "venue": "Lehigh Valley Grand Prix, Allentown, PA",
    "kind": "rtrack",
    "short": "LVGP",
-   "note": "Junior League Rounds 2-5 through May 2027 and Turkey Bowl published; LVGP500 2027 date TBA",
+   "note": "Junior League Rounds 3-5 (Jan-May 2027) published; Turkey Bowl held Nov 15; LVGP500 2027 date TBA",
    "book": "https://www.lehighvalleygrandprix.com/racing/leagues-and-enduro-races",
    "phone": "(610) 432-7223",
    "color": "#4C8DFF",
-   "checked": 1793599755234
+   "checked": 1796882711501
   },
   {
    "id": "k1-speed-us-championship",
@@ -736,10 +736,10 @@
    "venue": "K1 Circuit, Winchester, CA",
    "kind": "rental",
    "short": "K1WC",
-   "note": "2027 State and US/World E-Karting Championship dates TBD",
+   "note": "2027 State and US/World E-Karting Championship dates not published yet",
    "book": "https://www.k1speed.com/k1-world-championship.html",
    "color": "#F5A623",
-   "checked": 1793599755234
+   "checked": 1796882711501
   },
   {
    "id": "okc-endurance-championship",
@@ -747,11 +747,11 @@
    "venue": "Orlando Kart Center, Orlando, FL",
    "kind": "rental",
    "short": "OKCE",
-   "note": "12 Hour finale Dec 19, 2026; 2027 dates not published yet",
+   "note": "12 Hour finale Dec 19, 2026 (registration open); 2027 dates not published yet",
    "book": "https://orlandokartcenter.com/endurance-races/",
    "phone": "(407) 480-2477",
    "color": "#16C5D9",
-   "checked": 1793599755234
+   "checked": 1796882711501
   },
   {
    "id": "sodi-world-series-usa",
