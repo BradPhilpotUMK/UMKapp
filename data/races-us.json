@@ -531,7 +531,7 @@
    "book": "https://orevillekartclub.org/",
    "phone": "610-381-3787",
    "color": "#22C3B0",
-   "checked": 1793599755234
+   "checked": 1796882692535
   },
   {
    "id": "ovrp-kart-club",
@@ -539,11 +539,11 @@
    "venue": "Oakland Valley Race Park, Cuddebackville, NY",
    "kind": "club",
    "short": "OVRP",
-   "note": "No future dates published. 2027 schedule not published yet.",
+   "note": "Only 2026 schedule published. 2027 club schedule not published yet.",
    "book": "https://ovrp.net/kart-club-members/",
    "phone": "845-754-8500",
    "color": "#8B6CF0",
-   "checked": 1793599755234
+   "checked": 1796882692535
   },
   {
    "id": "kra-new-castle",
@@ -551,11 +551,11 @@
    "venue": "New Castle Motorsports Park, New Castle, IN",
    "kind": "club",
    "short": "KRA",
-   "note": "14-round 2026 series complete (finale Oct 25). 2027 schedule not published yet.",
+   "note": "2026 KRA series complete (banquet Dec 12). 2027 schedule not published yet.",
    "book": "https://newcastlemotorsportspark.com/schedule",
    "phone": "765-987-8090",
    "color": "#E3342F",
-   "checked": 1793599755234
+   "checked": 1796882692535
   },
   {
    "id": "road-america-karting-club",
@@ -566,7 +566,7 @@
    "note": "2026 season complete (banquet). 2027 schedule not published yet.",
    "book": "https://www.roadamerica.com/karting-club",
    "color": "#3BD16F",
-   "checked": 1793599755234
+   "checked": 1796882692535
   },
   {
    "id": "badger-kart-club",
@@ -574,10 +574,10 @@
    "venue": "Badger Kart Club, Wisconsin",
    "kind": "club",
    "short": "BKC",
-   "note": "2026 season complete (banquet). 2027 schedule not published yet.",
+   "note": "Tentative 2027 schedule posted as an image on Facebook only; dates not published in text yet.",
    "book": "https://www.badgerkartclub.com/",
    "color": "#E040C8",
-   "checked": 1793599755234
+   "checked": 1796882692535
   },
   {
    "id": "kca-karting-challenge",
@@ -585,11 +585,11 @@
    "venue": "Kart Circuit Autobahn, Joliet, IL",
    "kind": "club",
    "short": "KCA",
-   "note": "2026 season complete. 2027 schedule not published yet.",
+   "note": "2026 season complete; track reopens April 2027. 2027 schedule not published yet.",
    "book": "https://kartcircuitautobahn.com/karting-challenge/",
    "phone": "(833) 527-8222",
    "color": "#4C8DFF",
-   "checked": 1793599755234
+   "checked": 1796882692535
   },
   {
    "id": "mid-state-kart-club",
@@ -601,7 +601,7 @@
    "book": "https://www.midstatekartclub.com/",
    "phone": "(309) 241-0504",
    "color": "#F5A623",
-   "checked": 1793599755234
+   "checked": 1796882692535
   },
   {
    "id": "gateway-kartplex",
@@ -613,7 +613,7 @@
    "book": "https://www.gatewaykartplex.com/schedule",
    "phone": "618-219-8515",
    "color": "#16C5D9",
-   "checked": 1793599755234
+   "checked": 1796882692535
   },
   {
    "id": "black-river-kart-club",
@@ -621,10 +621,10 @@
    "venue": "Lorain Ohio KartPlex, Lorain, OH",
    "kind": "club",
    "short": "BRKC",
-   "note": "2026 season complete. 2027 schedule not published yet.",
+   "note": "2027 season (12 rounds, Feb-Dec) announced; round dates not yet readable on the club calendar.",
    "book": "https://www.blackriverkartclub.com/",
    "color": "#F5C542",
-   "checked": 1793599755234
+   "checked": 1796882692535
   },
   {
    "id": "ignite-karting-nebraska",
@@ -632,10 +632,10 @@
    "venue": "Motorsport Park Hastings, Hastings, NE",
    "kind": "club",
    "short": "IKN",
-   "note": "2026 season complete (Apr-Oct). 2027 schedule not published yet",
+   "note": "2026 season complete (Apr-Oct). 2027 schedule not published yet.",
    "book": "https://racemph.com/karting/",
    "color": "#B36BFF",
-   "checked": 1793599755234
+   "checked": 1796882692535
   },
   {
    "id": "kart-idaho-racing-series",
