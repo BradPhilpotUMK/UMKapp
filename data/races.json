@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T06:07Z",
+ "updated": "2026-12-10T06:08Z",
  "series": [
   {
    "id": "access-karting",
@@ -686,7 +686,7 @@
    "kind": "rtrack",
    "color": "#3BD16F",
    "short": "WM",
-   "checked": 1796277500278,
+   "checked": 1796882893035,
    "note": "No dated rental race events (WMKC rounds listed under the club)",
    "book": "https://www.whiltonmill.co.uk/whats-on",
    "logoUrl": "logos/whilton-mill-rental.png"
@@ -698,7 +698,7 @@
    "kind": "rtrack",
    "color": "#F2A93B",
    "short": "RH",
-   "checked": 1796277500278,
+   "checked": 1796882893035,
    "note": "2027 Junior and Adult Drivers Club cup dates and 12 Hour (26 Jun) published",
    "book": "https://www.rye-house.co.uk/",
    "phone": "01992 460895",
@@ -711,7 +711,7 @@
    "kind": "rtrack",
    "color": "#3BB3E0",
    "short": "HP",
-   "checked": 1796277500278,
+   "checked": 1796882893035,
    "note": "No upcoming race events listed; 2027 not published",
    "book": "https://chkrc.alphatiming.co.uk/register/events"
   },
@@ -722,7 +722,7 @@
    "kind": "rtrack",
    "color": "#8B6CF0",
    "short": "3S",
-   "checked": 1796277540667,
+   "checked": 1796882893035,
    "note": "3S Winter Sprint listed for Sun 13 Dec (no year shown); 2027 championship dates not published",
    "book": "https://threesisterscircuit.co.uk/adults/open",
    "phone": "01942 719030",
@@ -735,7 +735,7 @@
    "kind": "rtrack",
    "color": "#F26B3A",
    "short": "WL",
-   "checked": 1796277540667,
+   "checked": 1796882893035,
    "note": "2027 KNE Sprint: 9 rounds, first Sunday monthly Feb-Oct; only R1 (7 Feb) dated",
    "book": "https://kartingnortheast.com/booking-start",
    "phone": "0191 521 4050"
@@ -747,7 +747,7 @@
    "kind": "rtrack",
    "color": "#22C3B0",
    "short": "GYG",
-   "checked": 1796277540667,
+   "checked": 1796882893035,
    "note": "GYG Championship 2026 finished; 2027 dates not published yet",
    "book": "https://gygkarting.com/",
    "logoUrl": "logos/glan-y-gors-rental.png"
@@ -759,7 +759,7 @@
    "kind": "rtrack",
    "color": "#D9D23A",
    "short": "LCI",
-   "checked": 1796277540667,
+   "checked": 1796882893035,
    "note": "Rental Championship endurance 6 Dec 2026; 2027 not published",
    "book": "https://booking.larkhallcircuit.com/",
    "logoUrl": "logos/mansell-raceway-rental.png"
@@ -771,7 +771,7 @@
    "kind": "rtrack",
    "color": "#FF5C8A",
    "short": "BM",
-   "checked": 1796277540667,
+   "checked": 1796882893035,
    "note": "Winter Cup dates to Mar 2027 and Christmas Cup 28 Dec published",
    "book": "https://bayfordmeadows.co.uk/",
    "logoUrl": "logos/bayford-meadows-rental.png"
@@ -783,7 +783,7 @@
    "kind": "rtrack",
    "color": "#FF5C8A",
    "short": "SCK",
-   "checked": 1796277540667,
+   "checked": 1796882893035,
    "note": "Summer series ended 29 Nov 2026; winter series dates not published yet",
    "book": "https://www.southcoastkarting.co.uk/",
    "phone": "01202 577733",
@@ -821,8 +821,8 @@
    "kind": "rtrack",
    "color": "#F2A93B",
    "short": "RL",
-   "checked": 1796277540667,
-   "note": "Young Starz to Dec 2026; Formula270 rounds listed without a year; 2027 not confirmed",
+   "checked": 1796882893035,
+   "note": "Club2000 2027 championship (12 rounds, incl. Club270 RLK karts) published",
    "book": "https://www.redlodgekarting.com/racing",
    "phone": "01638 552316",
    "logoUrl": "logos/red-lodge-karting.png"
@@ -7601,6 +7601,126 @@
    "location": "Daytona Milton Keynes",
    "kind": "race",
    "source": "https://www.daytona.co.uk/"
+  },
+  {
+   "id": "red-lodge-karting-2027-01-03-club2000-round-1",
+   "seriesId": "red-lodge-karting",
+   "title": "Club2000 Round 1",
+   "start": "2027-01-03",
+   "end": "2027-01-03",
+   "location": "Red Lodge Karting, Bury St Edmunds",
+   "kind": "race",
+   "source": "https://www.redlodgekarting.com/club2000"
+  },
+  {
+   "id": "red-lodge-karting-2027-02-06-club2000-round-2",
+   "seriesId": "red-lodge-karting",
+   "title": "Club2000 Round 2",
+   "start": "2027-02-06",
+   "end": "2027-02-06",
+   "location": "Red Lodge Karting, Bury St Edmunds",
+   "kind": "race",
+   "source": "https://www.redlodgekarting.com/club2000"
+  },
+  {
+   "id": "red-lodge-karting-2027-03-06-club2000-round-3",
+   "seriesId": "red-lodge-karting",
+   "title": "Club2000 Round 3",
+   "start": "2027-03-06",
+   "end": "2027-03-06",
+   "location": "Red Lodge Karting, Bury St Edmunds",
+   "kind": "race",
+   "source": "https://www.redlodgekarting.com/club2000"
+  },
+  {
+   "id": "red-lodge-karting-2027-04-03-club2000-round-4",
+   "seriesId": "red-lodge-karting",
+   "title": "Club2000 Round 4",
+   "start": "2027-04-03",
+   "end": "2027-04-03",
+   "location": "Red Lodge Karting, Bury St Edmunds",
+   "kind": "race",
+   "source": "https://www.redlodgekarting.com/club2000"
+  },
+  {
+   "id": "red-lodge-karting-2027-05-01-club2000-round-5",
+   "seriesId": "red-lodge-karting",
+   "title": "Club2000 Round 5",
+   "start": "2027-05-01",
+   "end": "2027-05-01",
+   "location": "Red Lodge Karting, Bury St Edmunds",
+   "kind": "race",
+   "source": "https://www.redlodgekarting.com/club2000"
+  },
+  {
+   "id": "red-lodge-karting-2027-06-05-club2000-round-6",
+   "seriesId": "red-lodge-karting",
+   "title": "Club2000 Round 6",
+   "start": "2027-06-05",
+   "end": "2027-06-05",
+   "location": "Red Lodge Karting, Bury St Edmunds",
+   "kind": "race",
+   "source": "https://www.redlodgekarting.com/club2000"
+  },
+  {
+   "id": "red-lodge-karting-2027-07-03-club2000-round-7",
+   "seriesId": "red-lodge-karting",
+   "title": "Club2000 Round 7",
+   "start": "2027-07-03",
+   "end": "2027-07-03",
+   "location": "Red Lodge Karting, Bury St Edmunds",
+   "kind": "race",
+   "source": "https://www.redlodgekarting.com/club2000"
+  },
+  {
+   "id": "red-lodge-karting-2027-08-14-club2000-round-8",
+   "seriesId": "red-lodge-karting",
+   "title": "Club2000 Round 8",
+   "start": "2027-08-14",
+   "end": "2027-08-14",
+   "location": "Red Lodge Karting, Bury St Edmunds",
+   "kind": "race",
+   "source": "https://www.redlodgekarting.com/club2000"
+  },
+  {
+   "id": "red-lodge-karting-2027-08-15-club2000-round-9",
+   "seriesId": "red-lodge-karting",
+   "title": "Club2000 Round 9",
+   "start": "2027-08-15",
+   "end": "2027-08-15",
+   "location": "Red Lodge Karting, Bury St Edmunds",
+   "kind": "race",
+   "source": "https://www.redlodgekarting.com/club2000"
+  },
+  {
+   "id": "red-lodge-karting-2027-09-04-club2000-round-10",
+   "seriesId": "red-lodge-karting",
+   "title": "Club2000 Round 10",
+   "start": "2027-09-04",
+   "end": "2027-09-04",
+   "location": "Red Lodge Karting, Bury St Edmunds",
+   "kind": "race",
+   "source": "https://www.redlodgekarting.com/club2000"
+  },
+  {
+   "id": "red-lodge-karting-2027-10-02-club2000-round-11",
+   "seriesId": "red-lodge-karting",
+   "title": "Club2000 Round 11",
+   "start": "2027-10-02",
+   "end": "2027-10-02",
+   "location": "Red Lodge Karting, Bury St Edmunds",
+   "kind": "race",
+   "source": "https://www.redlodgekarting.com/club2000"
+  },
+  {
+   "id": "red-lodge-karting-2027-11-06-club2000-round-12",
+   "seriesId": "red-lodge-karting",
+   "title": "Club2000 Round 12",
+   "start": "2027-11-06",
+   "end": "2027-11-06",
+   "location": "Red Lodge Karting, Bury St Edmunds",
+   "kind": "race",
+   "source": "https://www.redlodgekarting.com/club2000"
   }
  ],
  "restore": [
