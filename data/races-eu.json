@@ -74,10 +74,10 @@
    "venue": "Italy, multiple venues",
    "kind": "national",
    "short": "WSKES",
-   "note": "Not on the 2027 WSK calendar (V2 updated, Nov 2026).",
+   "note": "Not on the 2027 WSK calendar (V3, 26 Nov 2026).",
    "book": "https://www.wskarting.it/SERIES/WSK_EUROSERIES",
    "color": "#B36BFF",
-   "checked": 1796277662511
+   "checked": 1796882958061
   },
   {
    "id": "wsk-champions-cup",
@@ -85,10 +85,10 @@
    "venue": "Italy",
    "kind": "national",
    "short": "WSKCC",
-   "note": "Not on the 2027 WSK calendar (V2 updated, Nov 2026).",
+   "note": "Not on the 2027 WSK calendar (V3, 26 Nov 2026).",
    "book": "https://www.wskarting.it/SERIES/WSK_CHAMPIONSCUP",
    "color": "#FF6B6B",
-   "checked": 1796277662511
+   "checked": 1796882958061
   },
   {
    "id": "wsk-open-cup",
@@ -96,10 +96,10 @@
    "venue": "Italy",
    "kind": "national",
    "short": "WSKOC",
-   "note": "Not on the 2027 WSK calendar (V2 updated, Nov 2026).",
+   "note": "Not on the 2027 WSK calendar (V3, 26 Nov 2026).",
    "book": "https://www.wskarting.it/SERIES/WSK_OPENCUP",
    "color": "#9BD13B",
-   "checked": 1796277662511
+   "checked": 1796882958061
   },
   {
    "id": "rotax-max-euro-trophy",
@@ -110,7 +110,7 @@
    "note": "2027 calendar published Oct 2026 (Winter Cup + 4 rounds); race day only; pending FIA/ASN.",
    "book": "https://www.rotaxmaxchallenge-eurotrophy.com/",
    "color": "#22C3B0",
-   "checked": 1796277662511
+   "checked": 1796882958061
   },
   {
    "id": "rotax-max-grand-finals",
@@ -121,7 +121,7 @@
    "note": "2027 Grand Finals at Kartodromo Las Perdices, Melipilla, Chile (27 Nov-4 Dec), outside Europe.",
    "book": "https://grandfinals.rotax-racing.com/",
    "color": "#8B6CF0",
-   "checked": 1796277752987
+   "checked": 1796882958061
   },
   {
    "id": "rotax-max-challenge-switzerland",
@@ -143,7 +143,7 @@
    "note": "2027 calendar complete (Oct 2026). Two-day weekends.",
    "book": "https://www.rotax-racing.com/events",
    "color": "#3BD16F",
-   "checked": 1796277752987
+   "checked": 1796882958061
   },
   {
    "id": "rmc-central-europe",
@@ -154,7 +154,7 @@
    "note": "2027 calendar published (Oct 2026): Bonus Cup, 5 rounds and Mojo Cup.",
    "book": "https://rmc-ce.com/calendar",
    "color": "#E040C8",
-   "checked": 1796277752987
+   "checked": 1796882958061
   },
   {
    "id": "rotax-max-challenge-poland",
@@ -165,7 +165,7 @@
    "note": "2027 calendar not published yet.",
    "book": "https://pzm.pl/kalendarz",
    "color": "#4C8DFF",
-   "checked": 1796277752987
+   "checked": 1796882958061
   },
   {
    "id": "bnl-karting-series",
@@ -188,7 +188,7 @@
    "book": "https://www.iameeuroseries.com/",
    "phone": "+41 81 302 74 48",
    "color": "#16C5D9",
-   "checked": 1796277752987
+   "checked": 1796882958061
   },
   {
    "id": "iame-warriors-final",
@@ -199,7 +199,7 @@
    "note": "2027 edition at Viterbo from 25 Oct (IAME calendar); full dates not published.",
    "book": "https://www.iame-motorsport.com/iwf",
    "color": "#F5C542",
-   "checked": 1796277752987
+   "checked": 1796882958061
   },
   {
    "id": "iame-final-games",
