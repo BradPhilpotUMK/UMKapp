@@ -196,10 +196,10 @@
    "venue": "Europe",
    "kind": "national",
    "short": "IWF",
-   "note": "2027 edition at Viterbo from 25 Oct (IAME calendar); full dates not published.",
+   "note": "IWF27 at Viterbo 25-30 Oct 2027 (IAME and Viterbo circuit calendars)",
    "book": "https://www.iame-motorsport.com/iwf",
    "color": "#F5C542",
-   "checked": 1796882958061
+   "checked": 1796882979137
   },
   {
    "id": "iame-final-games",
@@ -210,7 +210,7 @@
    "note": "Not on the 2027 IAME calendar yet; 2027 date not published.",
    "book": "https://www.iame-motorsport.com/iame-series-italy",
    "color": "#B36BFF",
-   "checked": 1796277778368
+   "checked": 1796882979137
   },
   {
    "id": "champions-of-the-future-academy",
@@ -222,7 +222,7 @@
    "book": "https://www.championskartingacademy.com/",
    "phone": "+41 81 302 74 48",
    "color": "#FF6B6B",
-   "checked": 1796277752987
+   "checked": 1796882979137
   },
   {
    "id": "champions-of-the-future-euro-series",
@@ -234,7 +234,7 @@
    "book": "https://www.rgmmc.com/",
    "phone": "+41 81 302 74 48",
    "color": "#9BD13B",
-   "checked": 1796277752987
+   "checked": 1796882979137
   },
   {
    "id": "rok-cup-superfinal",
@@ -245,7 +245,7 @@
    "note": "2027 edition 12-16 Oct (provisional).",
    "book": "https://superfinal.rokcup.com/",
    "color": "#22C3B0",
-   "checked": 1796277752987
+   "checked": 1796882979137
   },
   {
    "id": "rok-cup-italia",
@@ -256,7 +256,7 @@
    "note": "2027 calendar (Dec 2026 change): Winter Trophy, 8 rounds, Festival; provisional.",
    "book": "https://italy.rokcup.com/",
    "color": "#8B6CF0",
-   "checked": 1796277752987
+   "checked": 1796882979137
   },
   {
    "id": "trofeo-delle-industrie",
@@ -264,10 +264,10 @@
    "venue": "South Garda Karting, Lonato del Garda, Italy",
    "kind": "national",
    "short": "TDI",
-   "note": "54th edition held 12-15 Nov 2026; 2027 date not published yet.",
+   "note": "55th edition weekend of 13-14 Nov 2027 (media-kart calendar)",
    "book": "https://www.trofeodelleindustrie.it/",
    "color": "#E3342F",
-   "checked": 1796277778368
+   "checked": 1796882979137
   },
   {
    "id": "trofeo-andrea-margutti",
@@ -275,10 +275,10 @@
    "venue": "Italy",
    "kind": "national",
    "short": "TAM",
-   "note": "37th edition held 12-15 Mar 2026. 2027 date not published yet.",
+   "note": "38th edition 19-21 Mar 2027 (Lonato)",
    "book": "https://www.acisport.it/it/cik/home",
    "color": "#3BD16F",
-   "checked": 1796277778368
+   "checked": 1796882979137
   },
   {
    "id": "aci-karting-italian-championship",
@@ -289,7 +289,7 @@
    "note": "2027 dates and circuits approved by ACI (Nov 2026); Coppa dei Campioni circuit TBA.",
    "book": "https://www.acisport.it/en/cik/home",
    "color": "#E040C8",
-   "checked": 1796277778368
+   "checked": 1796882979137
   },
   {
    "id": "dkm",
@@ -300,7 +300,7 @@
    "note": "2027 calendar published by ADAC (Oct 2026), Germany + Czech Republic; subject to change.",
    "book": "https://www.adac-motorsport.de/en/deutsche-kart-meisterschaft/",
    "color": "#4C8DFF",
-   "checked": 1796277778368
+   "checked": 1796882979137
   },
   {
    "id": "adac-kart-masters",
@@ -5256,16 +5256,6 @@
    "source": "https://www.facebook.com/rmccentraleurope/posts/2027-rmc-central-europe-race-calendar-1-bonus-cup-2628-february-2027-jesolo-2-rm/122145137373192692"
   },
   {
-   "id": "iame-warriors-final-2027-10-25-iame-warriors-final-",
-   "seriesId": "iame-warriors-final",
-   "title": "IAME Warriors Final 2027",
-   "start": "2027-10-25",
-   "end": "2027-10-25",
-   "location": "Leopard Circuit Viterbo, Viterbo, Italy",
-   "kind": "race",
-   "source": "https://www.iame-motorsport.com/calendar?region=EU&year=2027"
-  },
-  {
    "id": "champions-of-the-future-academy-2027-03-19-international-series",
    "seriesId": "champions-of-the-future-academy",
    "title": "International Series Round 1",
@@ -8203,6 +8193,36 @@
    "location": "Lange Motokeskus, Estonia",
    "kind": "race",
    "source": "https://kartradar.eu/events/dual-power-series-r12-2026-12-13-lange-motokeskus"
+  },
+  {
+   "id": "trofeo-andrea-margutti-2027-03-19-38th-trofeo-andrea-m",
+   "seriesId": "trofeo-andrea-margutti",
+   "title": "38th Trofeo Andrea Margutti",
+   "start": "2027-03-19",
+   "end": "2027-03-21",
+   "location": "South Garda Karting, Lonato del Garda, Italy",
+   "kind": "race",
+   "source": "https://www.motorsport-xl.de/kalender/kartsport-termine-2027.html"
+  },
+  {
+   "id": "trofeo-delle-industrie-2027-11-13-55th-trofeo-delle-in",
+   "seriesId": "trofeo-delle-industrie",
+   "title": "55th Trofeo delle Industrie",
+   "start": "2027-11-13",
+   "end": "2027-11-14",
+   "location": "South Garda Karting, Lonato del Garda, Italy",
+   "kind": "race",
+   "source": "https://media-kart.com/calendrier-2027-mois/"
+  },
+  {
+   "id": "iame-warriors-final-2027-10-25-iame-warriors-final-",
+   "seriesId": "iame-warriors-final",
+   "title": "IAME Warriors Final 2027",
+   "start": "2027-10-25",
+   "end": "2027-10-30",
+   "location": "Leopard Circuit Viterbo, Viterbo, Italy",
+   "kind": "race",
+   "source": "https://www.viterbocircuit.com/en"
   }
  ]
 }
