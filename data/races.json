@@ -602,7 +602,31 @@
    "color": "#F2A93B",
    "short": "KS",
    "checked": 1796882930316,
-   "note": "2027 Weekend Championship (8 Sunday rounds) and GR63 Academy Championship dates published",
+   "note": "Weekend Championship and GR63 Championship are listed as their own series",
+   "book": "https://www.kart.silverstone.co.uk/championships",
+   "logoUrl": "logos/kart-silverstone.png"
+  },
+  {
+   "id": "kart-silverstone-weekend-championship",
+   "name": "Kart Silverstone Weekend Championship",
+   "venue": "Kart Silverstone, Northamptonshire",
+   "kind": "rental",
+   "color": "#F2A93B",
+   "short": "KSW",
+   "checked": 1796924250820,
+   "note": "2027: 8 Sunday rounds, layouts TBC",
+   "book": "https://www.kart.silverstone.co.uk/championships",
+   "logoUrl": "logos/kart-silverstone.png"
+  },
+  {
+   "id": "kart-silverstone-gr63",
+   "name": "Kart Silverstone GR63 Championship",
+   "venue": "Kart Silverstone, Northamptonshire",
+   "kind": "rental",
+   "color": "#E8762B",
+   "short": "GR63",
+   "checked": 1796924250820,
+   "note": "2027: Academy Shootout plus 8 rounds",
    "book": "https://www.kart.silverstone.co.uk/championships",
    "logoUrl": "logos/kart-silverstone.png"
   },
@@ -6448,7 +6472,7 @@
   },
   {
    "id": "kart-silverstone-2027-02-28-weekend-championship-r1",
-   "seriesId": "kart-silverstone",
+   "seriesId": "kart-silverstone-weekend-championship",
    "title": "Weekend Championship R1",
    "start": "2027-02-28",
    "end": "2027-02-28",
@@ -6459,7 +6483,7 @@
   },
   {
    "id": "kart-silverstone-2027-03-28-weekend-championship-r2",
-   "seriesId": "kart-silverstone",
+   "seriesId": "kart-silverstone-weekend-championship",
    "title": "Weekend Championship R2",
    "start": "2027-03-28",
    "end": "2027-03-28",
@@ -6470,7 +6494,7 @@
   },
   {
    "id": "kart-silverstone-2027-04-18-weekend-championship-r3",
-   "seriesId": "kart-silverstone",
+   "seriesId": "kart-silverstone-weekend-championship",
    "title": "Weekend Championship R3",
    "start": "2027-04-18",
    "end": "2027-04-18",
@@ -6481,7 +6505,7 @@
   },
   {
    "id": "kart-silverstone-2027-05-02-weekend-championship-r4",
-   "seriesId": "kart-silverstone",
+   "seriesId": "kart-silverstone-weekend-championship",
    "title": "Weekend Championship R4",
    "start": "2027-05-02",
    "end": "2027-05-02",
@@ -6492,7 +6516,7 @@
   },
   {
    "id": "kart-silverstone-2027-07-18-weekend-championship-r5",
-   "seriesId": "kart-silverstone",
+   "seriesId": "kart-silverstone-weekend-championship",
    "title": "Weekend Championship R5",
    "start": "2027-07-18",
    "end": "2027-07-18",
@@ -6503,7 +6527,7 @@
   },
   {
    "id": "kart-silverstone-2027-09-12-weekend-championship-r6",
-   "seriesId": "kart-silverstone",
+   "seriesId": "kart-silverstone-weekend-championship",
    "title": "Weekend Championship R6",
    "start": "2027-09-12",
    "end": "2027-09-12",
@@ -6514,7 +6538,7 @@
   },
   {
    "id": "kart-silverstone-2027-10-03-weekend-championship-r7",
-   "seriesId": "kart-silverstone",
+   "seriesId": "kart-silverstone-weekend-championship",
    "title": "Weekend Championship R7",
    "start": "2027-10-03",
    "end": "2027-10-03",
@@ -6525,7 +6549,7 @@
   },
   {
    "id": "kart-silverstone-2027-11-14-weekend-championship-r8",
-   "seriesId": "kart-silverstone",
+   "seriesId": "kart-silverstone-weekend-championship",
    "title": "Weekend Championship R8",
    "start": "2027-11-14",
    "end": "2027-11-14",
@@ -7504,7 +7528,7 @@
   },
   {
    "id": "kart-silverstone-2027-01-31-gr63-academy-shootou",
-   "seriesId": "kart-silverstone",
+   "seriesId": "kart-silverstone-gr63",
    "title": "GR63 Academy Shootout",
    "start": "2027-01-31",
    "end": "2027-01-31",
@@ -7514,7 +7538,7 @@
   },
   {
    "id": "kart-silverstone-2027-03-28-gr63-championship-r1",
-   "seriesId": "kart-silverstone",
+   "seriesId": "kart-silverstone-gr63",
    "title": "GR63 Championship R1",
    "start": "2027-03-28",
    "end": "2027-03-28",
@@ -7524,7 +7548,7 @@
   },
   {
    "id": "kart-silverstone-2027-04-18-gr63-championship-r2",
-   "seriesId": "kart-silverstone",
+   "seriesId": "kart-silverstone-gr63",
    "title": "GR63 Championship R2",
    "start": "2027-04-18",
    "end": "2027-04-18",
@@ -7534,7 +7558,7 @@
   },
   {
    "id": "kart-silverstone-2027-05-02-gr63-championship-r3",
-   "seriesId": "kart-silverstone",
+   "seriesId": "kart-silverstone-gr63",
    "title": "GR63 Championship R3",
    "start": "2027-05-02",
    "end": "2027-05-02",
@@ -7544,7 +7568,7 @@
   },
   {
    "id": "kart-silverstone-2027-06-20-gr63-championship-r4",
-   "seriesId": "kart-silverstone",
+   "seriesId": "kart-silverstone-gr63",
    "title": "GR63 Championship R4",
    "start": "2027-06-20",
    "end": "2027-06-20",
@@ -7554,7 +7578,7 @@
   },
   {
    "id": "kart-silverstone-2027-07-18-gr63-championship-r5",
-   "seriesId": "kart-silverstone",
+   "seriesId": "kart-silverstone-gr63",
    "title": "GR63 Championship R5",
    "start": "2027-07-18",
    "end": "2027-07-18",
@@ -7564,7 +7588,7 @@
   },
   {
    "id": "kart-silverstone-2027-09-12-gr63-championship-r6",
-   "seriesId": "kart-silverstone",
+   "seriesId": "kart-silverstone-gr63",
    "title": "GR63 Championship R6",
    "start": "2027-09-12",
    "end": "2027-09-12",
@@ -7574,7 +7598,7 @@
   },
   {
    "id": "kart-silverstone-2027-10-03-gr63-championship-r7",
-   "seriesId": "kart-silverstone",
+   "seriesId": "kart-silverstone-gr63",
    "title": "GR63 Championship R7",
    "start": "2027-10-03",
    "end": "2027-10-03",
@@ -7584,7 +7608,7 @@
   },
   {
    "id": "kart-silverstone-2027-11-14-gr63-championship-r8",
-   "seriesId": "kart-silverstone",
+   "seriesId": "kart-silverstone-gr63",
    "title": "GR63 Championship R8",
    "start": "2027-11-14",
    "end": "2027-11-14",
