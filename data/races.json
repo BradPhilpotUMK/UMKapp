@@ -537,7 +537,7 @@
    "kind": "rtrack",
    "color": "#22C3B0",
    "short": "DMK",
-   "checked": 1796882852741,
+   "checked": 1796882874828,
    "note": "Season 2 rounds to Jan 2027 + Race of Champions; 2027 calendar not published (24 Hours under its own series)",
    "book": "https://daytona.co.uk/locations/milton-keynes/",
    "phone": "0330 332 7870",
@@ -563,7 +563,7 @@
    "kind": "rtrack",
    "color": "#4C7DFF",
    "short": "DTA",
-   "checked": 1796277451233,
+   "checked": 1796882874828,
    "note": "Season 2 rounds to Jan 2027; 2027 season 1 not published",
    "book": "https://daytona.co.uk/locations/tamworth/",
    "phone": "0330 332 7870",
@@ -576,7 +576,7 @@
    "kind": "rtrack",
    "color": "#E040C8",
    "short": "BRI",
-   "checked": 1796277451233,
+   "checked": 1796882874828,
    "note": "Kartmaster Winter Series under way; round dates not published with a year",
    "book": "https://www.brightonkarting.co.uk/kartmaster-championship",
    "logoUrl": "logos/brighton-karting.png"
@@ -588,7 +588,7 @@
    "kind": "rtrack",
    "color": "#3BD16F",
    "short": "BP",
-   "checked": 1796277500278,
+   "checked": 1796882874828,
    "note": "24 Hours 2027 date TBA; no other dated race events published",
    "book": "https://booking.buckmore.co.uk/",
    "phone": "01634 201562",
@@ -613,7 +613,7 @@
    "kind": "rtrack",
    "color": "#3BB3E0",
    "short": "TA",
-   "checked": 1796277500278,
+   "checked": 1796882874828,
    "note": "NRG Hire 2027 (7 rounds) published (British 24H, Winter Enduro, Winter Series under own series)",
    "book": "https://teessidemotorsports.co.uk/events-activities-calendar/",
    "phone": "01642 231117",
@@ -626,7 +626,7 @@
    "kind": "rtrack",
    "color": "#F26B3A",
    "short": "TS",
-   "checked": 1796277500278,
+   "checked": 1796882874828,
    "note": "Grid Series returns for 2027; round dates not clearly published (BIKC under its own series)",
    "book": "https://www.team-sport.co.uk/",
    "logoUrl": "logos/teamsport-go-karting-all-venues.png"
@@ -638,7 +638,7 @@
    "kind": "rtrack",
    "color": "#22C3B0",
    "short": "THX",
-   "checked": 1796277500278,
+   "checked": 1796882874828,
    "note": "Team endurance 13 Dec 2026; 2027 endurance dates not published yet",
    "book": "https://www.thruxtonkarting.co.uk/",
    "logoUrl": "logos/thruxton-karting.png"
@@ -650,7 +650,7 @@
    "kind": "rtrack",
    "color": "#FF5C8A",
    "short": "FE",
-   "checked": 1796277500278,
+   "checked": 1796882874828,
    "note": "No race events",
    "book": "https://fekc.co.uk/"
   },
@@ -661,7 +661,7 @@
    "kind": "rtrack",
    "color": "#4C7DFF",
    "short": "CP",
-   "checked": 1796277500278,
+   "checked": 1796882874828,
    "note": "2027 IKR Winter and Main Series and Turkey Trot dates published",
    "book": "https://www.claypigeonraceway.com/enter-race-meeting",
    "logoUrl": "logos/clay-pigeon-rental.png"
@@ -673,7 +673,7 @@
    "kind": "rtrack",
    "color": "#E040C8",
    "short": "EP",
-   "checked": 1796277500278,
+   "checked": 1796882874828,
    "note": "League nights to Dec 2026; 2027 league dates not published yet",
    "book": "https://flow.alphatiming.co.uk/elloughpark",
    "phone": "01502 717718",
@@ -7591,6 +7591,16 @@
    "location": "Kart Silverstone",
    "kind": "race",
    "source": "https://www.kart.silverstone.co.uk/gr63-academy"
+  },
+  {
+   "id": "daytona-milton-keynes-2026-12-28-battle-of-the-ages-x",
+   "seriesId": "daytona-milton-keynes",
+   "title": "Battle of the Ages X",
+   "start": "2026-12-28",
+   "end": "2026-12-28",
+   "location": "Daytona Milton Keynes",
+   "kind": "race",
+   "source": "https://www.daytona.co.uk/"
   }
  ],
  "restore": [
