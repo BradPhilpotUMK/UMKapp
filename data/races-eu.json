@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T06:00Z",
+ "updated": "2026-12-10T06:01Z",
  "country": "eu",
  "series": [
   {
@@ -1678,11 +1678,11 @@
    "venue": "Wackersdorf, Germany",
    "kind": "rtrack",
    "short": "PKR",
-   "note": "KTWB series ended Oct 2026; 2027 dates not published yet",
+   "note": "No rental race events dated for 2027 yet (RMC, FIA and IAME rounds under their own series)",
    "book": "https://www.prokart-raceland.com/",
    "phone": "+49 9431 75520",
    "color": "#B36BFF",
-   "checked": 1793599755234
+   "checked": 1796882490278
   },
   {
    "id": "racing-kart-jpr",
@@ -1690,11 +1690,11 @@
    "venue": "Ostricourt, France",
    "kind": "rtrack",
    "short": "JPR",
-   "note": "Open GP, Sprint Cup and endurance listed to Dec 2026; 2027 not published yet",
+   "note": "Sprint Cup 20 Dec 2026; 2027 not published yet (BNL/IAME rounds under own series)",
    "book": "https://karting-lille-jpr.fr/course-karting",
    "phone": "+33 3 27 89 90 50",
    "color": "#FF6B6B",
-   "checked": 1793599755234
+   "checked": 1796882490278
   },
   {
    "id": "rkc-cormeilles",
@@ -1702,11 +1702,11 @@
    "venue": "Boissy-l'Aillerie, France",
    "kind": "rtrack",
    "short": "RKC",
-   "note": "Grand Prix du Pere Noel and 13H SWS announced without dates found; 25H RKC covered separately",
+   "note": "No dated own events besides 25H RKC (5-6 Jun 2027, own series)",
    "book": "https://rkc-karting-paris.com/reservation-courses/",
    "phone": "+33 1 30 73 28 00",
    "color": "#9BD13B",
-   "checked": 1793599755234
+   "checked": 1796882490278
   },
   {
    "id": "rko-angerville",
@@ -1714,10 +1714,10 @@
    "venue": "Angerville, France",
    "kind": "rtrack",
    "short": "RKO",
-   "note": "Sprint and Kid Cup R9-R10 plus Christmas GP listed; 2027 not published yet",
+   "note": "Christmas GP and RKO Sprint 2027 R1-R7 dated (kartradar)",
    "book": "https://www.rko.fr/",
    "color": "#22C3B0",
-   "checked": 1793599755234
+   "checked": 1796882490278
   },
   {
    "id": "ouest-karting",
@@ -1725,11 +1725,11 @@
    "venue": "Aunay-les-Bois, France",
    "kind": "rtrack",
    "short": "OKN",
-   "note": "Winter Challenge rounds to Feb 2027 listed (Winter Challenge series separate in file)",
+   "note": "All Ouest Karting races are Winter Challenge rounds, listed under that series",
    "book": "https://ouest-karting-normandie.com/les-courses/",
    "phone": "+33 2 33 27 65 87",
    "color": "#8B6CF0",
-   "checked": 1793599755234
+   "checked": 1796882490278
   },
   {
    "id": "circuit-de-l-europe",
@@ -1737,10 +1737,10 @@
    "venue": "Sotteville-sous-le-Val, France",
    "kind": "rtrack",
    "short": "CDE",
-   "note": "2T Winter Series R1-R8 to Mar 2027 listed",
+   "note": "2T Winter Series R3-R8 to Mar 2027 dated",
    "book": "https://www.circuit-europe.fr/calendrier-des-courses",
    "color": "#E3342F",
-   "checked": 1793599755234
+   "checked": 1796882490278
   },
   {
    "id": "solokart",
@@ -1748,10 +1748,10 @@
    "venue": "Plaisance-du-Touch, France",
    "kind": "rtrack",
    "short": "SOL",
-   "note": "Open Cup and 4H endurance listed to Dec 2026; 2027 not published yet",
+   "note": "Open Cup Vitesse/Racing rounds dated through Dec 2027",
    "book": "https://www.solokart.com/",
    "color": "#3BD16F",
-   "checked": 1793599755234
+   "checked": 1796882490278
   },
   {
    "id": "cap-karting",
@@ -1759,10 +1759,10 @@
    "venue": "Cap d'Agde, France",
    "kind": "rtrack",
    "short": "CAP",
-   "note": "100 Laps, OpenKart trophy and 2H listed to Dec 2026; 2027 not published yet",
+   "note": "2027 Cap Karting sprints, trophies and endurance (incl. 24H 9-10 Oct) dated",
    "book": "https://www.capkarting.com/evenements",
    "color": "#E040C8",
-   "checked": 1793599755234
+   "checked": 1796882490278
   },
   {
    "id": "brignoles-karting",
@@ -1770,10 +1770,10 @@
    "venue": "Brignoles, France",
    "kind": "rtrack",
    "short": "BKL",
-   "note": "Leisure challenges, Junior Trophy and 5H listed to Dec 2026; 2027 not published yet",
+   "note": "Dec races and Scuderia Varoise R5 (31 Jan 2027) dated",
    "book": "https://brignoleskartingloisir.com/challengesloisirs/",
    "color": "#4C8DFF",
-   "checked": 1793599755234
+   "checked": 1796882490278
   },
   {
    "id": "circuit-beausoleil-laval",
@@ -1781,10 +1781,10 @@
    "venue": "Laval, France",
    "kind": "rtrack",
    "short": "LAV",
-   "note": "Sprint races and 4H listed to Dec 2026 (6H covered separately); 2027 not published yet",
+   "note": "4H 12 Dec 2026; 2027 not published yet (6H under its own series)",
    "book": "https://www.karting-laval.fr",
    "color": "#F5A623",
-   "checked": 1793599755234
+   "checked": 1796882490278
   },
   {
    "id": "karting-du-bugey",
@@ -1792,10 +1792,10 @@
    "venue": "Bugey, France",
    "kind": "rtrack",
    "short": "BUG",
-   "note": "Endurance and Sprint Cup Grand Final listed; 2027 not published yet",
+   "note": "6H Christmas SWS Endurance 12 Dec; 2027 not published yet",
    "book": "https://www.kartingdubugey.com/",
    "color": "#16C5D9",
-   "checked": 1793599755234
+   "checked": 1796882490278
   },
   {
    "id": "karting-belval",
@@ -1803,10 +1803,10 @@
    "venue": "Belval, France",
    "kind": "rtrack",
    "short": "BEL",
-   "note": "Final Cup 13 Dec 2026 listed; 2027 not published yet",
+   "note": "Final Cup 13 Dec 2026; 2027 not published yet",
    "book": "https://www.karting-belval.fr",
    "color": "#F5C542",
-   "checked": 1793599755234
+   "checked": 1796882490278
   },
   {
    "id": "karting-de-rennes",
@@ -3616,26 +3616,6 @@
    "source": "https://kartradar.eu/events/endurance-cup-alcanede-7h-r4-2026-12-12-kartodromo-de-alcanede"
   },
   {
-   "id": "circuit-beausoleil-laval-2026-12-12-4h-beausoleil-laval",
-   "seriesId": "circuit-beausoleil-laval",
-   "title": "4H Beausoleil Laval",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "location": "Circuit Beausoleil, Laval, France",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/4h-beausoleil-laval-2026-12-12-circuit-beausoleil-laval"
-  },
-  {
-   "id": "circuit-de-l-europe-2026-12-12-2t-winter-series-r3",
-   "seriesId": "circuit-de-l-europe",
-   "title": "2T Winter Series / R3",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "location": "Circuit de l'Europe, Sotteville-sous-le-Val, France",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/2t-winter-series-r3-2026-12-12-circuit-de-l-europe"
-  },
-  {
    "id": "jmk-liege-2026-12-12-jmk-sprint",
    "seriesId": "jmk-liege",
    "title": "JMK Sprint",
@@ -3654,36 +3634,6 @@
    "location": "Kart & Go, Italy",
    "kind": "race",
    "source": "https://kartradar.eu/events/7h-christmas-endurance-2026-12-12-kart-go"
-  },
-  {
-   "id": "rko-angerville-2026-12-12-rko-christmas-gp",
-   "seriesId": "rko-angerville",
-   "title": "RKO Christmas GP",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "location": "RKO Angerville, Angerville, France",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/rko-christmas-gp-2026-12-12-rko-angerville"
-  },
-  {
-   "id": "brignoles-karting-2026-12-13-5h-race-brignoles",
-   "seriesId": "brignoles-karting",
-   "title": "5H Race Brignoles",
-   "start": "2026-12-13",
-   "end": "2026-12-13",
-   "location": "Brignoles Karting Loisir, Brignoles, France",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/5h-race-brignoles-2026-12-13-brignoles-karting-loisir"
-  },
-  {
-   "id": "cap-karting-2026-12-13-cap-karting-2h",
-   "seriesId": "cap-karting",
-   "title": "Cap Karting 2H",
-   "start": "2026-12-13",
-   "end": "2026-12-13",
-   "location": "Cap Karting, Cap d'Agde, France",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/cap-karting-2h-2026-12-13-cap-karting"
   },
   {
    "id": "formula-karting-nederland-2026-12-13-formula-karting-nederland-round-10",
@@ -3706,16 +3656,6 @@
    "source": "https://kartradar.eu/events/trofeo-kart-go-r10-2026-12-13-kart-go"
   },
   {
-   "id": "karting-belval-2026-12-13-belval-final-cup",
-   "seriesId": "karting-belval",
-   "title": "Belval Final Cup",
-   "start": "2026-12-13",
-   "end": "2026-12-13",
-   "location": "Karting Belval, Belval, France",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/belval-final-cup-2026-12-13-karting-belval"
-  },
-  {
    "id": "karting-vuiteboeuf-2026-12-13-junior-cup-2026-r12",
    "seriesId": "karting-vuiteboeuf",
    "title": "Junior Cup 2026 / R12",
@@ -3724,16 +3664,6 @@
    "location": "Karting de Vuiteboeuf, Vuiteboeuf, Switzerland",
    "kind": "race",
    "source": "https://kartradar.eu/events/junior-cup-2026-r12-2026-12-13-karting-vuiteboeuf"
-  },
-  {
-   "id": "ouest-karting-2026-12-13-winter-challenge-sprints",
-   "seriesId": "ouest-karting",
-   "title": "Winter Challenge Sprints",
-   "start": "2026-12-13",
-   "end": "2026-12-13",
-   "location": "Ouest Karting, Aunay-les-Bois, France",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/winter-challenge-sprints-2026-12-13-ouest-karting"
   },
   {
    "id": "pt-karting-madeira-2026-12-13-taca",
@@ -3754,16 +3684,6 @@
    "location": "Circuito di Pomposa, Comacchio, Italy",
    "kind": "race",
    "source": "https://kartradar.eu/events/romagna-rental-karting-championship-2026-12-13-circuito-di-pomposa"
-  },
-  {
-   "id": "solokart-2026-12-13-solokart-open-cup-vitesse",
-   "seriesId": "solokart",
-   "title": "Solokart Open Cup Vitesse",
-   "start": "2026-12-13",
-   "end": "2026-12-13",
-   "location": "Solokart, Plaisance-du-Touch, France",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/solokart-open-cup-vitesse-2026-12-13-solokart"
   },
   {
    "id": "theway-vicenza-2026-12-13-2h-endurance-theway-vicenza",
@@ -3826,26 +3746,6 @@
    "source": "https://kartradar.eu/events/the-24h-la-conca-2026-12-19-world-circuit-la-conca"
   },
   {
-   "id": "brignoles-karting-2026-12-19-junior-trophy-brignoles-karting-loisir",
-   "seriesId": "brignoles-karting",
-   "title": "Junior Trophy Brignoles Karting Loisir",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "location": "Brignoles Karting Loisir, Brignoles, France",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/junior-trophy-brignoles-karting-loisir-2026-12-19-brignoles-karting-loisir"
-  },
-  {
-   "id": "circuit-de-l-europe-2026-12-19-2t-winter-series-r4",
-   "seriesId": "circuit-de-l-europe",
-   "title": "2T Winter Series / R4",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "location": "Circuit de l'Europe, Sotteville-sous-le-Val, France",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/2t-winter-series-r4-2026-12-19-circuit-de-l-europe"
-  },
-  {
    "id": "daytona-essen-2026-12-19-daytona-3h-team-essen",
    "seriesId": "daytona-essen",
    "title": "Daytona 3H Team Essen",
@@ -3866,26 +3766,6 @@
    "source": "https://kartradar.eu/events/iron-championship-2026-r6-2026-12-19-karting-vuiteboeuf"
   },
   {
-   "id": "ouest-karting-2026-12-19-winter-challenge-sprints",
-   "seriesId": "ouest-karting",
-   "title": "Winter Challenge Sprints",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "location": "Ouest Karting, Aunay-les-Bois, France",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/winter-challenge-sprints-2026-12-19-ouest-karting"
-  },
-  {
-   "id": "brignoles-karting-2026-12-20-kr-racing-cup-brignoles",
-   "seriesId": "brignoles-karting",
-   "title": "KR Racing Cup Brignoles",
-   "start": "2026-12-20",
-   "end": "2026-12-20",
-   "location": "Brignoles Karting Loisir, Brignoles, France",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/kr-racing-cup-brignoles-2026-12-20-brignoles-karting-loisir"
-  },
-  {
    "id": "it-kartsport-circuit-ksc-2026-12-20-winter",
    "seriesId": "it-kartsport-circuit-ksc",
    "title": "KSC 20 December",
@@ -3904,26 +3784,6 @@
    "location": "Kartódromo de Alcanede, Alcanede, Portugal",
    "kind": "race",
    "source": "https://kartradar.eu/events/stone-soup-trophy-r4-2026-12-20-kartodromo-de-alcanede"
-  },
-  {
-   "id": "racing-kart-jpr-2026-12-20-sprint-cup-jpr",
-   "seriesId": "racing-kart-jpr",
-   "title": "Sprint Cup JPR",
-   "start": "2026-12-20",
-   "end": "2026-12-20",
-   "location": "Racing Kart JPR (Circuit d'Ostricourt), Ostricourt, France",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/sprint-cup-jpr-2026-12-20-racing-kart-jpr"
-  },
-  {
-   "id": "rko-angerville-2026-12-20-rko-sprint-2026-r10",
-   "seriesId": "rko-angerville",
-   "title": "RKO Sprint 2026 / R10",
-   "start": "2026-12-20",
-   "end": "2026-12-20",
-   "location": "RKO Angerville, Angerville, France",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/rko-sprint-2026-r10-2026-12-20-rko-angerville"
   },
   {
    "id": "experience-factory-eupen-2026-12-22-eupen-autumn-series-r12",
@@ -3976,26 +3836,6 @@
    "source": "https://kartradar.eu/events/joker-lap-trophy-r3-2027-01-16-kartodromo-de-abrantes"
   },
   {
-   "id": "circuit-de-l-europe-2027-01-23-2t-winter-series-r5",
-   "seriesId": "circuit-de-l-europe",
-   "title": "2T Winter Series / R5",
-   "start": "2027-01-23",
-   "end": "2027-01-23",
-   "location": "Circuit de l'Europe, Sotteville-sous-le-Val, France",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/2t-winter-series-r5-2027-01-23-circuit-de-l-europe"
-  },
-  {
-   "id": "ouest-karting-2027-01-23-winter-challenge-4h-r5",
-   "seriesId": "ouest-karting",
-   "title": "Winter Challenge 4H / R5",
-   "start": "2027-01-23",
-   "end": "2027-01-23",
-   "location": "Ouest Karting, Aunay-les-Bois, France",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/winter-challenge-4h-r5-2027-01-23-ouest-karting"
-  },
-  {
    "id": "kartcenter-campillos-2027-01-24-superpole-sac-r1",
    "seriesId": "kartcenter-campillos",
    "title": "Superpole SAC / R1",
@@ -4004,16 +3844,6 @@
    "location": "KartCenter Campillos, Campillos, Spain",
    "kind": "race",
    "source": "https://kartradar.eu/events/superpole-sac-r1-2027-01-24-kartcenter-campillos"
-  },
-  {
-   "id": "ouest-karting-2027-01-24-winter-challenge-4h-biathlon-r6",
-   "seriesId": "ouest-karting",
-   "title": "Winter Challenge 4H (+Biathlon) / R6",
-   "start": "2027-01-24",
-   "end": "2027-01-24",
-   "location": "Ouest Karting, Aunay-les-Bois, France",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/winter-challenge-4h-biathlon-r6-2027-01-24-ouest-karting"
   },
   {
    "id": "karting-angel-burgueno-2027-01-31-2h-endurance-burgueno",
@@ -4046,16 +3876,6 @@
    "source": "https://kartradar.eu/events/henakart-individual-1h-r1-2027-02-06-circuito-henakart"
   },
   {
-   "id": "ouest-karting-2027-02-06-winter-challenge-4h-r7",
-   "seriesId": "ouest-karting",
-   "title": "Winter Challenge 4H / R7",
-   "start": "2027-02-06",
-   "end": "2027-02-06",
-   "location": "Ouest Karting, Aunay-les-Bois, France",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/winter-challenge-4h-r7-2027-02-06-ouest-karting"
-  },
-  {
    "id": "rotax-max-euro-trophy-2027-02-07-south-garda-karting",
    "seriesId": "rotax-max-euro-trophy",
    "title": "RMC Winter Cup",
@@ -4076,16 +3896,6 @@
    "source": "https://www.kartxpress.com/ReadMore/2027-iame-euro-series-calendar-revealed-five-events-three-countries-another-season-to-remember"
   },
   {
-   "id": "circuit-de-l-europe-2027-02-13-2t-winter-series-r6",
-   "seriesId": "circuit-de-l-europe",
-   "title": "2T Winter Series / R6",
-   "start": "2027-02-13",
-   "end": "2027-02-13",
-   "location": "Circuit de l'Europe, Sotteville-sous-le-Val, France",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/2t-winter-series-r6-2027-02-13-circuit-de-l-europe"
-  },
-  {
    "id": "karting-de-rennes-2027-02-14-karting-cup-malo-season-2-r3",
    "seriesId": "karting-de-rennes",
    "title": "Karting Cup Malo Season 2 / R3",
@@ -4094,16 +3904,6 @@
    "location": "Karting de Rennes, Rennes, France",
    "kind": "race",
    "source": "https://kartradar.eu/events/karting-cup-malo-season-2-r3-2027-02-14-karting-de-rennes"
-  },
-  {
-   "id": "ouest-karting-2027-02-20-winter-challenge-4h-r8",
-   "seriesId": "ouest-karting",
-   "title": "Winter Challenge 4H / R8",
-   "start": "2027-02-20",
-   "end": "2027-02-20",
-   "location": "Ouest Karting, Aunay-les-Bois, France",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/winter-challenge-4h-r8-2027-02-20-ouest-karting"
   },
   {
    "id": "henakart-2027-02-21-henakart-endurance-3h-r2",
@@ -4126,16 +3926,6 @@
    "source": "https://kartradar.eu/events/endurance-series-1h-burgueno-2027-02-21-karting-angel-burgueno"
   },
   {
-   "id": "ouest-karting-2027-02-21-winter-challenge-4h-biathlon-r9",
-   "seriesId": "ouest-karting",
-   "title": "Winter Challenge 4H (+Biathlon) / R9",
-   "start": "2027-02-21",
-   "end": "2027-02-21",
-   "location": "Ouest Karting, Aunay-les-Bois, France",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/winter-challenge-4h-biathlon-r9-2027-02-21-ouest-karting"
-  },
-  {
    "id": "fr-nsk-3mk-2027-02-25-rd1",
    "seriesId": "fr-nsk-3mk",
    "title": "Round 1",
@@ -4144,16 +3934,6 @@
    "location": "Circuit de Salbris, Salbris, France",
    "kind": "race",
    "source": "https://www.mondial-karting.com/evenements2027/3MKEvents2027.pdf"
-  },
-  {
-   "id": "circuit-de-l-europe-2027-02-27-2t-winter-series-r7",
-   "seriesId": "circuit-de-l-europe",
-   "title": "2T Winter Series / R7",
-   "start": "2027-02-27",
-   "end": "2027-02-27",
-   "location": "Circuit de l'Europe, Sotteville-sous-le-Val, France",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/2t-winter-series-r7-2027-02-27-circuit-de-l-europe"
   },
   {
    "id": "german-karting-series-2027-02-27-erftlandring",
@@ -4214,16 +3994,6 @@
    "location": "Karting de Rennes, Rennes, France",
    "kind": "race",
    "source": "https://kartradar.eu/events/karting-cup-malo-season-2-r4-2027-03-14-karting-de-rennes"
-  },
-  {
-   "id": "circuit-de-l-europe-2027-03-20-2t-winter-series-r8",
-   "seriesId": "circuit-de-l-europe",
-   "title": "2T Winter Series / R8",
-   "start": "2027-03-20",
-   "end": "2027-03-20",
-   "location": "Circuit de l'Europe, Sotteville-sous-le-Val, France",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/2t-winter-series-r8-2027-03-20-circuit-de-l-europe"
   },
   {
    "id": "german-karting-series-2027-03-20-prokart-raceland",
@@ -7663,6 +7433,716 @@
    "location": "Kartbahn Lüneburg, Embsen, Germany",
    "kind": "race",
    "source": "https://kartradar.eu/events/kart-masters-nord-luneburg-reversed-gp-2027-10-17-kartbahn-luneburg"
+  },
+  {
+   "id": "rko-angerville-2026-12-12-rko-christmas-gp",
+   "seriesId": "rko-angerville",
+   "title": "RKO Christmas GP",
+   "start": "2026-12-12",
+   "end": "2026-12-13",
+   "location": "RKO Angerville, Angerville, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/rko-christmas-gp-2026-12-12-rko-angerville"
+  },
+  {
+   "id": "rko-angerville-2026-12-20-rko-sprint-2026-r10",
+   "seriesId": "rko-angerville",
+   "title": "RKO Sprint 2026 / R10",
+   "start": "2026-12-20",
+   "end": "2026-12-20",
+   "location": "RKO Angerville, Angerville, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/rko-sprint-2026-r10-2026-12-20-rko-angerville"
+  },
+  {
+   "id": "rko-angerville-2027-01-23-rko-sprint-2027---r1",
+   "seriesId": "rko-angerville",
+   "title": "RKO Sprint 2027 / R1",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "location": "RKO Angerville, Angerville, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/rko-sprint-2027-r1-2027-01-23-rko-angerville"
+  },
+  {
+   "id": "rko-angerville-2027-02-13-rko-sprint-2027---r2",
+   "seriesId": "rko-angerville",
+   "title": "RKO Sprint 2027 / R2",
+   "start": "2027-02-13",
+   "end": "2027-02-13",
+   "location": "RKO Angerville, Angerville, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/rko-sprint-2027-r2-2027-02-13-rko-angerville"
+  },
+  {
+   "id": "rko-angerville-2027-04-10-rko-sprint-2027---r3",
+   "seriesId": "rko-angerville",
+   "title": "RKO Sprint 2027 / R3",
+   "start": "2027-04-10",
+   "end": "2027-04-10",
+   "location": "RKO Angerville, Angerville, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/rko-sprint-2027-r3-2027-04-10-rko-angerville"
+  },
+  {
+   "id": "rko-angerville-2027-05-08-rko-sprint-2027---r4",
+   "seriesId": "rko-angerville",
+   "title": "RKO Sprint 2027 / R4",
+   "start": "2027-05-08",
+   "end": "2027-05-08",
+   "location": "RKO Angerville, Angerville, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/rko-sprint-2027-r4-2027-05-08-rko-angerville"
+  },
+  {
+   "id": "rko-angerville-2027-07-18-rko-sprint-2027---r5",
+   "seriesId": "rko-angerville",
+   "title": "RKO Sprint 2027 / R5",
+   "start": "2027-07-18",
+   "end": "2027-07-18",
+   "location": "RKO Angerville, Angerville, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/rko-sprint-2027-r5-2027-07-18-rko-angerville"
+  },
+  {
+   "id": "rko-angerville-2027-09-18-rko-sprint-2027---r6",
+   "seriesId": "rko-angerville",
+   "title": "RKO Sprint 2027 / R6",
+   "start": "2027-09-18",
+   "end": "2027-09-18",
+   "location": "RKO Angerville, Angerville, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/rko-sprint-2027-r6-2027-09-18-rko-angerville"
+  },
+  {
+   "id": "rko-angerville-2027-11-20-rko-sprint-2027---r7",
+   "seriesId": "rko-angerville",
+   "title": "RKO Sprint 2027 / R7",
+   "start": "2027-11-20",
+   "end": "2027-11-20",
+   "location": "RKO Angerville, Angerville, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/rko-sprint-2027-r7-2027-11-20-rko-angerville"
+  },
+  {
+   "id": "circuit-de-l-europe-2026-12-12-2t-winter-series-r3",
+   "seriesId": "circuit-de-l-europe",
+   "title": "2T Winter Series / R3",
+   "start": "2026-12-12",
+   "end": "2026-12-12",
+   "location": "Circuit de l'Europe, Sotteville-sous-le-Val, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/2t-winter-series-r3-2026-12-12-circuit-de-l-europe"
+  },
+  {
+   "id": "circuit-de-l-europe-2026-12-19-2t-winter-series-r4",
+   "seriesId": "circuit-de-l-europe",
+   "title": "2T Winter Series / R4",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "location": "Circuit de l'Europe, Sotteville-sous-le-Val, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/2t-winter-series-r4-2026-12-19-circuit-de-l-europe"
+  },
+  {
+   "id": "circuit-de-l-europe-2027-01-23-2t-winter-series-r5",
+   "seriesId": "circuit-de-l-europe",
+   "title": "2T Winter Series / R5",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "location": "Circuit de l'Europe, Sotteville-sous-le-Val, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/2t-winter-series-r5-2027-01-23-circuit-de-l-europe"
+  },
+  {
+   "id": "circuit-de-l-europe-2027-02-13-2t-winter-series-r6",
+   "seriesId": "circuit-de-l-europe",
+   "title": "2T Winter Series / R6",
+   "start": "2027-02-13",
+   "end": "2027-02-13",
+   "location": "Circuit de l'Europe, Sotteville-sous-le-Val, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/2t-winter-series-r6-2027-02-13-circuit-de-l-europe"
+  },
+  {
+   "id": "circuit-de-l-europe-2027-02-27-2t-winter-series-r7",
+   "seriesId": "circuit-de-l-europe",
+   "title": "2T Winter Series / R7",
+   "start": "2027-02-27",
+   "end": "2027-02-27",
+   "location": "Circuit de l'Europe, Sotteville-sous-le-Val, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/2t-winter-series-r7-2027-02-27-circuit-de-l-europe"
+  },
+  {
+   "id": "circuit-de-l-europe-2027-03-20-2t-winter-series-r8",
+   "seriesId": "circuit-de-l-europe",
+   "title": "2T Winter Series / R8",
+   "start": "2027-03-20",
+   "end": "2027-03-20",
+   "location": "Circuit de l'Europe, Sotteville-sous-le-Val, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/2t-winter-series-r8-2027-03-20-circuit-de-l-europe"
+  },
+  {
+   "id": "karting-du-bugey-2026-12-12-6h-christmas-sws-end",
+   "seriesId": "karting-du-bugey",
+   "title": "6H Christmas SWS Endurance Cup",
+   "start": "2026-12-12",
+   "end": "2026-12-12",
+   "location": "Karting du Bugey, Bugey, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/6h-christmas-sws-endurance-cup-2026-12-12-karting-du-bugey"
+  },
+  {
+   "id": "cap-karting-2026-12-13-cap-karting-4h",
+   "seriesId": "cap-karting",
+   "title": "Cap Karting 4H",
+   "start": "2026-12-13",
+   "end": "2026-12-13",
+   "location": "Cap Karting, Cap d'Agde, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/cap-karting-4h-2026-12-13-cap-karting"
+  },
+  {
+   "id": "cap-karting-2027-01-30-cap-karting-night-sp",
+   "seriesId": "cap-karting",
+   "title": "Cap Karting Night Sprint",
+   "start": "2027-01-30",
+   "end": "2027-01-30",
+   "location": "Cap Karting, Cap d'Agde, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/cap-karting-night-sprint-2027-01-30-cap-karting"
+  },
+  {
+   "id": "cap-karting-2027-01-31-cap-karting-2h",
+   "seriesId": "cap-karting",
+   "title": "Cap Karting 2H",
+   "start": "2027-01-31",
+   "end": "2027-01-31",
+   "location": "Cap Karting, Cap d'Agde, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/cap-karting-2h-2027-01-31-cap-karting"
+  },
+  {
+   "id": "cap-karting-2027-02-21-troph-e-cap-karting-",
+   "seriesId": "cap-karting",
+   "title": "Trophée Cap Karting 390cc",
+   "start": "2027-02-21",
+   "end": "2027-02-21",
+   "location": "Cap Karting, Cap d'Agde, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/trophee-cap-karting-390cc-2027-02-21-cap-karting"
+  },
+  {
+   "id": "cap-karting-2027-02-28-cap-karting-2h",
+   "seriesId": "cap-karting",
+   "title": "Cap Karting 2H",
+   "start": "2027-02-28",
+   "end": "2027-02-28",
+   "location": "Cap Karting, Cap d'Agde, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/cap-karting-2h-2027-02-28-cap-karting"
+  },
+  {
+   "id": "cap-karting-2027-03-07-cap-karting-junior-s",
+   "seriesId": "cap-karting",
+   "title": "Cap Karting Junior Sprint",
+   "start": "2027-03-07",
+   "end": "2027-03-07",
+   "location": "Cap Karting, Cap d'Agde, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/cap-karting-junior-sprint-2027-03-07-cap-karting"
+  },
+  {
+   "id": "cap-karting-2027-03-14-cap-karting-4h",
+   "seriesId": "cap-karting",
+   "title": "Cap Karting 4H",
+   "start": "2027-03-14",
+   "end": "2027-03-14",
+   "location": "Cap Karting, Cap d'Agde, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/cap-karting-4h-2027-03-14-cap-karting"
+  },
+  {
+   "id": "cap-karting-2027-03-28-cap-karting-sprint",
+   "seriesId": "cap-karting",
+   "title": "Cap Karting Sprint",
+   "start": "2027-03-28",
+   "end": "2027-03-28",
+   "location": "Cap Karting, Cap d'Agde, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/cap-karting-sprint-2027-03-28-cap-karting"
+  },
+  {
+   "id": "cap-karting-2027-04-04-cap-karting-2h",
+   "seriesId": "cap-karting",
+   "title": "Cap Karting 2H",
+   "start": "2027-04-04",
+   "end": "2027-04-04",
+   "location": "Cap Karting, Cap d'Agde, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/cap-karting-2h-2027-04-04-cap-karting"
+  },
+  {
+   "id": "cap-karting-2027-04-10-troph-e-cap-karting-",
+   "seriesId": "cap-karting",
+   "title": "Trophée Cap Karting Night Sprint",
+   "start": "2027-04-10",
+   "end": "2027-04-10",
+   "location": "Cap Karting, Cap d'Agde, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/trophee-cap-karting-night-sprint-2027-04-10-cap-karting"
+  },
+  {
+   "id": "cap-karting-2027-04-11-troph-e-cap-karting-",
+   "seriesId": "cap-karting",
+   "title": "Trophée Cap Karting Rotax",
+   "start": "2027-04-11",
+   "end": "2027-04-11",
+   "location": "Cap Karting, Cap d'Agde, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/trophee-cap-karting-rotax-2027-04-11-cap-karting"
+  },
+  {
+   "id": "cap-karting-2027-04-18-cap-karting-junior-s",
+   "seriesId": "cap-karting",
+   "title": "Cap Karting Junior Sprint",
+   "start": "2027-04-18",
+   "end": "2027-04-18",
+   "location": "Cap Karting, Cap d'Agde, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/cap-karting-junior-sprint-2027-04-18-cap-karting"
+  },
+  {
+   "id": "cap-karting-2027-05-08-cap-karting-12h",
+   "seriesId": "cap-karting",
+   "title": "Cap Karting 12H",
+   "start": "2027-05-08",
+   "end": "2027-05-08",
+   "location": "Cap Karting, Cap d'Agde, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/cap-karting-12h-2027-05-08-cap-karting"
+  },
+  {
+   "id": "cap-karting-2027-07-04-cap-karting-5h",
+   "seriesId": "cap-karting",
+   "title": "Cap Karting 5H",
+   "start": "2027-07-04",
+   "end": "2027-07-04",
+   "location": "Cap Karting, Cap d'Agde, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/cap-karting-5h-2027-07-04-cap-karting"
+  },
+  {
+   "id": "cap-karting-2027-07-09-cap-karting-night-sp",
+   "seriesId": "cap-karting",
+   "title": "Cap Karting Night Sprint",
+   "start": "2027-07-09",
+   "end": "2027-07-09",
+   "location": "Cap Karting, Cap d'Agde, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/cap-karting-night-sprint-2027-07-09-cap-karting"
+  },
+  {
+   "id": "cap-karting-2027-07-11-cap-karting-junior-s",
+   "seriesId": "cap-karting",
+   "title": "Cap Karting Junior Sprint",
+   "start": "2027-07-11",
+   "end": "2027-07-11",
+   "location": "Cap Karting, Cap d'Agde, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/cap-karting-junior-sprint-2027-07-11-cap-karting"
+  },
+  {
+   "id": "cap-karting-2027-08-08-cap-karting-junior-s",
+   "seriesId": "cap-karting",
+   "title": "Cap Karting Junior Sprint",
+   "start": "2027-08-08",
+   "end": "2027-08-08",
+   "location": "Cap Karting, Cap d'Agde, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/cap-karting-junior-sprint-2027-08-08-cap-karting"
+  },
+  {
+   "id": "cap-karting-2027-08-29-troph-e-cap-karting-",
+   "seriesId": "cap-karting",
+   "title": "Trophée Cap Karting 390cc",
+   "start": "2027-08-29",
+   "end": "2027-08-29",
+   "location": "Cap Karting, Cap d'Agde, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/trophee-cap-karting-390cc-2027-08-29-cap-karting"
+  },
+  {
+   "id": "cap-karting-2027-09-12-cap-karting-5h",
+   "seriesId": "cap-karting",
+   "title": "Cap Karting 5H",
+   "start": "2027-09-12",
+   "end": "2027-09-12",
+   "location": "Cap Karting, Cap d'Agde, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/cap-karting-5h-2027-09-12-cap-karting"
+  },
+  {
+   "id": "cap-karting-2027-09-25-cap-karting-night-sp",
+   "seriesId": "cap-karting",
+   "title": "Cap Karting Night Sprint",
+   "start": "2027-09-25",
+   "end": "2027-09-25",
+   "location": "Cap Karting, Cap d'Agde, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/cap-karting-night-sprint-2027-09-25-cap-karting"
+  },
+  {
+   "id": "cap-karting-2027-09-26-troph-e-cap-karting-",
+   "seriesId": "cap-karting",
+   "title": "Trophée Cap Karting Rotax",
+   "start": "2027-09-26",
+   "end": "2027-09-26",
+   "location": "Cap Karting, Cap d'Agde, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/trophee-cap-karting-rotax-2027-09-26-cap-karting"
+  },
+  {
+   "id": "cap-karting-2027-10-03-cap-karting-junior-s",
+   "seriesId": "cap-karting",
+   "title": "Cap Karting Junior Sprint",
+   "start": "2027-10-03",
+   "end": "2027-10-03",
+   "location": "Cap Karting, Cap d'Agde, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/cap-karting-junior-sprint-2027-10-03-cap-karting"
+  },
+  {
+   "id": "cap-karting-2027-10-09-cap-karting-24h",
+   "seriesId": "cap-karting",
+   "title": "Cap Karting 24H",
+   "start": "2027-10-09",
+   "end": "2027-10-10",
+   "location": "Cap Karting, Cap d'Agde, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/cap-karting-24h-2027-10-09-cap-karting"
+  },
+  {
+   "id": "cap-karting-2027-10-16-troph-e-cap-karting-",
+   "seriesId": "cap-karting",
+   "title": "Trophée Cap Karting Night Sprint",
+   "start": "2027-10-16",
+   "end": "2027-10-16",
+   "location": "Cap Karting, Cap d'Agde, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/trophee-cap-karting-night-sprint-2027-10-16-cap-karting"
+  },
+  {
+   "id": "cap-karting-2027-10-24-cap-karting-2h",
+   "seriesId": "cap-karting",
+   "title": "Cap Karting 2H",
+   "start": "2027-10-24",
+   "end": "2027-10-24",
+   "location": "Cap Karting, Cap d'Agde, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/cap-karting-2h-2027-10-24-cap-karting"
+  },
+  {
+   "id": "cap-karting-2027-10-31-troph-e-cap-karting-",
+   "seriesId": "cap-karting",
+   "title": "Trophée Cap Karting Rotax",
+   "start": "2027-10-31",
+   "end": "2027-10-31",
+   "location": "Cap Karting, Cap d'Agde, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/trophee-cap-karting-rotax-2027-10-31-cap-karting"
+  },
+  {
+   "id": "cap-karting-2027-11-14-cap-karting-100-laps",
+   "seriesId": "cap-karting",
+   "title": "Cap Karting 100 Laps",
+   "start": "2027-11-14",
+   "end": "2027-11-14",
+   "location": "Cap Karting, Cap d'Agde, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/cap-karting-100-laps-2027-11-14-cap-karting"
+  },
+  {
+   "id": "cap-karting-2027-11-21-cap-karting-sprint",
+   "seriesId": "cap-karting",
+   "title": "Cap Karting Sprint",
+   "start": "2027-11-21",
+   "end": "2027-11-21",
+   "location": "Cap Karting, Cap d'Agde, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/cap-karting-sprint-2027-11-21-cap-karting"
+  },
+  {
+   "id": "cap-karting-2027-12-05-cap-karting-2h",
+   "seriesId": "cap-karting",
+   "title": "Cap Karting 2H",
+   "start": "2027-12-05",
+   "end": "2027-12-05",
+   "location": "Cap Karting, Cap d'Agde, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/cap-karting-2h-2027-12-05-cap-karting"
+  },
+  {
+   "id": "cap-karting-2027-12-12-cap-karting-sprint",
+   "seriesId": "cap-karting",
+   "title": "Cap Karting Sprint",
+   "start": "2027-12-12",
+   "end": "2027-12-12",
+   "location": "Cap Karting, Cap d'Agde, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/cap-karting-sprint-2027-12-12-cap-karting"
+  },
+  {
+   "id": "brignoles-karting-2026-12-13-5h-race-brignoles",
+   "seriesId": "brignoles-karting",
+   "title": "5H Race Brignoles",
+   "start": "2026-12-13",
+   "end": "2026-12-13",
+   "location": "Brignoles Karting Loisir, Brignoles, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/5h-race-brignoles-2026-12-13-brignoles-karting-loisir"
+  },
+  {
+   "id": "brignoles-karting-2026-12-19-junior-trophy-brigno",
+   "seriesId": "brignoles-karting",
+   "title": "Junior Trophy Brignoles",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "location": "Brignoles Karting Loisir, Brignoles, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/junior-trophy-brignoles-karting-loisir-2026-12-19-brignoles-karting-loisir"
+  },
+  {
+   "id": "brignoles-karting-2026-12-20-kr-racing-cup-brignoles",
+   "seriesId": "brignoles-karting",
+   "title": "KR Racing Cup Brignoles",
+   "start": "2026-12-20",
+   "end": "2026-12-20",
+   "location": "Brignoles Karting Loisir, Brignoles, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/kr-racing-cup-brignoles-2026-12-20-brignoles-karting-loisir"
+  },
+  {
+   "id": "brignoles-karting-2027-01-31-scuderia-varoise-end",
+   "seriesId": "brignoles-karting",
+   "title": "Scuderia Varoise Endurance Cup / R5",
+   "start": "2027-01-31",
+   "end": "2027-01-31",
+   "location": "Brignoles Karting Loisir, Brignoles, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/scuderia-varoise-endurance-cup-r5-2027-01-31-brignoles-karting-loisir"
+  },
+  {
+   "id": "solokart-2026-12-13-solokart-open-cup-vitesse",
+   "seriesId": "solokart",
+   "title": "Solokart Open Cup Vitesse",
+   "start": "2026-12-13",
+   "end": "2026-12-13",
+   "location": "Solokart, Plaisance-du-Touch, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/solokart-open-cup-vitesse-2026-12-13-solokart"
+  },
+  {
+   "id": "solokart-2027-01-24-solokart-open-cup-vi",
+   "seriesId": "solokart",
+   "title": "Solokart Open Cup Vitesse",
+   "start": "2027-01-24",
+   "end": "2027-01-24",
+   "location": "Solokart, Plaisance-du-Touch, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/solokart-open-cup-vitesse-2027-01-24-solokart"
+  },
+  {
+   "id": "solokart-2027-02-14-solokart-open-cup-ra",
+   "seriesId": "solokart",
+   "title": "Solokart Open Cup Racing",
+   "start": "2027-02-14",
+   "end": "2027-02-14",
+   "location": "Solokart, Plaisance-du-Touch, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/solokart-open-cup-racing-2027-02-14-solokart"
+  },
+  {
+   "id": "solokart-2027-02-21-solokart-open-cup-vi",
+   "seriesId": "solokart",
+   "title": "Solokart Open Cup Vitesse",
+   "start": "2027-02-21",
+   "end": "2027-02-21",
+   "location": "Solokart, Plaisance-du-Touch, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/solokart-open-cup-vitesse-2027-02-21-solokart"
+  },
+  {
+   "id": "solokart-2027-03-07-solokart-open-cup-ra",
+   "seriesId": "solokart",
+   "title": "Solokart Open Cup Racing",
+   "start": "2027-03-07",
+   "end": "2027-03-07",
+   "location": "Solokart, Plaisance-du-Touch, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/solokart-open-cup-racing-2027-03-07-solokart"
+  },
+  {
+   "id": "solokart-2027-05-02-solokart-open-cup-vi",
+   "seriesId": "solokart",
+   "title": "Solokart Open Cup Vitesse",
+   "start": "2027-05-02",
+   "end": "2027-05-02",
+   "location": "Solokart, Plaisance-du-Touch, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/solokart-open-cup-vitesse-2027-05-02-solokart"
+  },
+  {
+   "id": "solokart-2027-05-08-solokart-open-cup-ra",
+   "seriesId": "solokart",
+   "title": "Solokart Open Cup Racing",
+   "start": "2027-05-08",
+   "end": "2027-05-08",
+   "location": "Solokart, Plaisance-du-Touch, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/solokart-open-cup-racing-2027-05-08-solokart"
+  },
+  {
+   "id": "solokart-2027-06-13-solokart-open-cup-vi",
+   "seriesId": "solokart",
+   "title": "Solokart Open Cup Vitesse",
+   "start": "2027-06-13",
+   "end": "2027-06-13",
+   "location": "Solokart, Plaisance-du-Touch, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/solokart-open-cup-vitesse-2027-06-13-solokart"
+  },
+  {
+   "id": "solokart-2027-07-17-solokart-open-cup-ra",
+   "seriesId": "solokart",
+   "title": "Solokart Open Cup Racing",
+   "start": "2027-07-17",
+   "end": "2027-07-17",
+   "location": "Solokart, Plaisance-du-Touch, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/solokart-open-cup-racing-2027-07-17-solokart"
+  },
+  {
+   "id": "solokart-2027-07-24-solokart-open-cup-vi",
+   "seriesId": "solokart",
+   "title": "Solokart Open Cup Vitesse",
+   "start": "2027-07-24",
+   "end": "2027-07-24",
+   "location": "Solokart, Plaisance-du-Touch, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/solokart-open-cup-vitesse-2027-07-24-solokart"
+  },
+  {
+   "id": "solokart-2027-08-07-solokart-open-cup-ra",
+   "seriesId": "solokart",
+   "title": "Solokart Open Cup Racing",
+   "start": "2027-08-07",
+   "end": "2027-08-07",
+   "location": "Solokart, Plaisance-du-Touch, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/solokart-open-cup-racing-2027-08-07-solokart"
+  },
+  {
+   "id": "solokart-2027-08-21-solokart-open-cup-vi",
+   "seriesId": "solokart",
+   "title": "Solokart Open Cup Vitesse",
+   "start": "2027-08-21",
+   "end": "2027-08-21",
+   "location": "Solokart, Plaisance-du-Touch, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/solokart-open-cup-vitesse-2027-08-21-solokart"
+  },
+  {
+   "id": "solokart-2027-09-18-solokart-open-cup-vi",
+   "seriesId": "solokart",
+   "title": "Solokart Open Cup Vitesse",
+   "start": "2027-09-18",
+   "end": "2027-09-18",
+   "location": "Solokart, Plaisance-du-Touch, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/solokart-open-cup-vitesse-2027-09-18-solokart"
+  },
+  {
+   "id": "solokart-2027-10-30-solokart-open-cup-vi",
+   "seriesId": "solokart",
+   "title": "Solokart Open Cup Vitesse",
+   "start": "2027-10-30",
+   "end": "2027-10-30",
+   "location": "Solokart, Plaisance-du-Touch, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/solokart-open-cup-vitesse-2027-10-30-solokart"
+  },
+  {
+   "id": "solokart-2027-11-07-solokart-open-cup-ra",
+   "seriesId": "solokart",
+   "title": "Solokart Open Cup Racing",
+   "start": "2027-11-07",
+   "end": "2027-11-07",
+   "location": "Solokart, Plaisance-du-Touch, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/solokart-open-cup-racing-2027-11-07-solokart"
+  },
+  {
+   "id": "solokart-2027-11-21-solokart-open-cup-vi",
+   "seriesId": "solokart",
+   "title": "Solokart Open Cup Vitesse",
+   "start": "2027-11-21",
+   "end": "2027-11-21",
+   "location": "Solokart, Plaisance-du-Touch, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/solokart-open-cup-vitesse-2027-11-21-solokart"
+  },
+  {
+   "id": "solokart-2027-12-05-solokart-open-cup-ra",
+   "seriesId": "solokart",
+   "title": "Solokart Open Cup Racing",
+   "start": "2027-12-05",
+   "end": "2027-12-05",
+   "location": "Solokart, Plaisance-du-Touch, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/solokart-open-cup-racing-2027-12-05-solokart"
+  },
+  {
+   "id": "solokart-2027-12-11-solokart-open-cup-vi",
+   "seriesId": "solokart",
+   "title": "Solokart Open Cup Vitesse",
+   "start": "2027-12-11",
+   "end": "2027-12-11",
+   "location": "Solokart, Plaisance-du-Touch, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/solokart-open-cup-vitesse-2027-12-11-solokart"
+  },
+  {
+   "id": "karting-belval-2026-12-13-belval-final-cup",
+   "seriesId": "karting-belval",
+   "title": "Belval Final Cup",
+   "start": "2026-12-13",
+   "end": "2026-12-13",
+   "location": "Karting Belval, Belval, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/belval-final-cup-2026-12-13-karting-belval"
+  },
+  {
+   "id": "racing-kart-jpr-2026-12-20-sprint-cup-jpr",
+   "seriesId": "racing-kart-jpr",
+   "title": "Sprint Cup JPR",
+   "start": "2026-12-20",
+   "end": "2026-12-20",
+   "location": "Racing Kart JPR (Circuit d'Ostricourt), Ostricourt, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/sprint-cup-jpr-2026-12-20-racing-kart-jpr"
+  },
+  {
+   "id": "circuit-beausoleil-laval-2026-12-12-4h-beausoleil-laval",
+   "seriesId": "circuit-beausoleil-laval",
+   "title": "4H Beausoleil Laval",
+   "start": "2026-12-12",
+   "end": "2026-12-12",
+   "location": "Circuit Beausoleil, Laval, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/4h-beausoleil-laval-2026-12-12-circuit-beausoleil-laval"
   }
  ]
 }
