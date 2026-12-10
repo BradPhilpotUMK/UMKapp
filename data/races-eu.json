@@ -735,7 +735,7 @@
    "note": "2027 dates not yet published.",
    "book": "https://www.fpak.pt/campeonatos/2026/karting/ekpt",
    "color": "#F5C542",
-   "checked": 1796277891091
+   "checked": 1796883070567
   },
   {
    "id": "pt-karting-madeira",
@@ -746,7 +746,7 @@
    "note": "Trofeu 2026 ended 1 Nov (Faial 5); Taca da Madeira 13 Dec 2026. 2027 not yet published.",
    "book": "https://www.fpak.pt/campeonatos/2026/karting/tfkm",
    "color": "#B36BFF",
-   "checked": 1796277891091
+   "checked": 1796883070567
   },
   {
    "id": "de-oakc",
@@ -757,7 +757,7 @@
    "note": "2027 calendar published (Nov 2026): 5 events incl. Cheb (CZ).",
    "book": "https://www.oakc.de/",
    "color": "#FF6B6B",
-   "checked": 1796277891091
+   "checked": 1796883070567
   },
   {
    "id": "de-wakc",
@@ -768,7 +768,7 @@
    "note": "2027 calendar published (Nov 2026): 5 rounds.",
    "book": "https://www.adac-motorsport.de/adac-kart-clubsport",
    "color": "#9BD13B",
-   "checked": 1796277891091
+   "checked": 1796883070567
   },
   {
    "id": "de-nakc",
@@ -779,7 +779,7 @@
    "note": "2027 dates not yet published.",
    "book": "https://www.nakc.de/",
    "color": "#22C3B0",
-   "checked": 1796277891091
+   "checked": 1796883070567
   },
   {
    "id": "de-eifel-erft-cup",
@@ -791,7 +791,7 @@
    "book": "https://www.kcbb.de/index.php/meisterschaften/eifel-erft-cup-info",
    "phone": "+49 2275 913214",
    "color": "#8B6CF0",
-   "checked": 1796277891091
+   "checked": 1796883070567
   },
   {
    "id": "nl-united-karting-series",
@@ -799,11 +799,11 @@
    "venue": "Various circuits, Netherlands / Belgium",
    "kind": "club",
    "short": "UKS",
-   "note": "2027 rounds 1-5 dated (Media-Kart calendar); later rounds not published.",
+   "note": "2027 rounds 1-6 dated (Media-Kart calendar).",
    "book": "https://www.chrono.nl/",
    "phone": "+31 6 53 81 44 37",
    "color": "#E3342F",
-   "checked": 1796277891091
+   "checked": 1796883070567
   },
   {
    "id": "nl-nk-4-takt-karting",
@@ -811,11 +811,11 @@
    "venue": "Various circuits, Netherlands",
    "kind": "club",
    "short": "NK4T",
-   "note": "2027 dates not yet published.",
+   "note": "2027 Round 1 Genk 6-7 Mar (Rotax events calendar); later rounds not published yet.",
    "book": "https://www.chrono.nl/nk-4-takt/",
    "phone": "+31 6 53 81 44 37",
    "color": "#3BD16F",
-   "checked": 1796277891091
+   "checked": 1796883070567
   },
   {
    "id": "nl-chrono-open-winter-serie",
@@ -827,7 +827,7 @@
    "book": "https://www.chrono.nl/nk-4-takt/winter-serie-4-takt/",
    "phone": "+31 6 53 81 44 37",
    "color": "#E040C8",
-   "checked": 1796277891091
+   "checked": 1796883070567
   },
   {
    "id": "be-gk4-kart-series",
@@ -838,7 +838,7 @@
    "note": "2027 dates not yet published.",
    "book": "https://www.gk4-kartseries.com/",
    "color": "#4C8DFF",
-   "checked": 1796277891091
+   "checked": 1796883070567
   },
   {
    "id": "be-bnl-karting-series",
@@ -8403,6 +8403,26 @@
    "location": "MotorLand Aragon Karting Circuit, Alcaniz, Spain",
    "kind": "race",
    "source": "http://www.motorlandaragon.com/"
+  },
+  {
+   "id": "nl-united-karting-series-2027-11-06-round-6",
+   "seriesId": "nl-united-karting-series",
+   "title": "Round 6",
+   "start": "2027-11-06",
+   "end": "2027-11-07",
+   "location": "Karting Genk, Genk, Belgium",
+   "kind": "race",
+   "source": "https://media-kart.com/calendrier-2027-mois/"
+  },
+  {
+   "id": "nl-nk-4-takt-karting-2027-03-06-round-1",
+   "seriesId": "nl-nk-4-takt-karting",
+   "title": "Round 1",
+   "start": "2027-03-06",
+   "end": "2027-03-07",
+   "location": "Karting Genk, Genk, Belgium",
+   "kind": "race",
+   "source": "https://www.rotax-racing.com/events"
   }
  ]
 }
