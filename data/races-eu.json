@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T06:10Z",
+ "updated": "2026-12-10T06:11Z",
  "country": "eu",
  "series": [
   {
@@ -374,10 +374,10 @@
    "venue": "Spain, multiple venues",
    "kind": "national",
    "short": "CEK",
-   "note": "RFEDA provisional 2027 circuit calendar published (Nov 2026, pending approval); CEK rounds not clearly identified yet.",
+   "note": "2027: MotorLand Aragon round 26-27 Jun confirmed by circuit; RFEDA provisional calendar pending approval, other rounds not clearly identified.",
    "book": "https://cek.rfeda.es/",
    "color": "#22C3B0",
-   "checked": 1796883023343
+   "checked": 1796883060462
   },
   {
    "id": "portugal-karting",
@@ -602,7 +602,7 @@
    "note": "2027 dates not yet published.",
    "book": "https://www.karting-sud.com/",
    "color": "#F5C542",
-   "checked": 1796277869617
+   "checked": 1796883060462
   },
   {
    "id": "fr-trophee-mathieu-ruckebusch",
@@ -613,7 +613,7 @@
    "note": "2027 dates not yet published.",
    "book": "https://media-kart.com/calendrier-2026-dates",
    "color": "#B36BFF",
-   "checked": 1796277869617
+   "checked": 1796883060462
   },
   {
    "id": "fr-endurance-relax-max-salbris",
@@ -624,7 +624,7 @@
    "note": "2026 edition held 28-29 Nov at Salbris; 2027 date not yet published.",
    "book": "https://media-kart.com/calendrier-2026-dates",
    "color": "#FF6B6B",
-   "checked": 1796277869617
+   "checked": 1796883060462
   },
   {
    "id": "fr-nsk-3mk",
@@ -636,7 +636,7 @@
    "book": "https://www.3mkevents.com/",
    "phone": "+33 240 384 388",
    "color": "#9BD13B",
-   "checked": 1796277854039
+   "checked": 1796883060462
   },
   {
    "id": "fr-roger-gaillard-trophy",
@@ -647,7 +647,7 @@
    "note": "2027 dates not yet published.",
    "book": "https://www.ask-ancenis.fr/",
    "color": "#22C3B0",
-   "checked": 1796277869617
+   "checked": 1796883060462
   },
   {
    "id": "fr-ligue-idf-championnat",
@@ -669,7 +669,7 @@
    "note": "2027 dates not yet published.",
    "book": "https://www.fca.cat/ca/karting",
    "color": "#E3342F",
-   "checked": 1796277869617
+   "checked": 1796883060462
   },
   {
    "id": "es-ckcv-comunitat-valenciana",
@@ -677,10 +677,10 @@
    "venue": "Various circuits, Spain",
    "kind": "club",
    "short": "CKCV",
-   "note": "2027 dates not yet published.",
+   "note": "2027 round at MotorLand Aragon 12-13 Jun (circuit calendar); other dates not yet published",
    "book": "https://fedacv.com/karting/",
    "color": "#3BD16F",
-   "checked": 1796277869617
+   "checked": 1796883060462
   },
   {
    "id": "es-campeonato-andalucia-karting",
@@ -699,10 +699,10 @@
    "venue": "Various circuits, Spain",
    "kind": "club",
    "short": "CMK",
-   "note": "2027 dates not yet published.",
+   "note": "2027 joint CAK-CMK rounds (Recas 26 Sep, Campillos 24 Oct) listed under Campeonato de Andalucia; other dates not yet published.",
    "book": "https://fmautomovilismo.com/karting",
    "color": "#4C8DFF",
-   "checked": 1796277869617
+   "checked": 1796883060462
   },
   {
    "id": "es-campeonato-castilla-leon-karting",
@@ -713,7 +713,7 @@
    "note": "2027 dates not yet published.",
    "book": "https://facyl.com/campeonatos/karting",
    "color": "#F5A623",
-   "checked": 1796277869617
+   "checked": 1796883060462
   },
   {
    "id": "es-campionato-galego-karting",
@@ -724,7 +724,7 @@
    "note": "2027 dates not yet published.",
    "book": "https://www.fga.es/",
    "color": "#16C5D9",
-   "checked": 1796277869617
+   "checked": 1796883060462
   },
   {
    "id": "pt-trofeu-easykart-portugal",
@@ -8383,6 +8383,26 @@
    "location": "Circuit d'Angerville, Angerville, France",
    "kind": "race",
    "source": "https://media-kart.com/calendrier-2027-mois/"
+  },
+  {
+   "id": "es-ckcv-comunitat-valenciana-2027-06-12-ckcv-motorland-arago",
+   "seriesId": "es-ckcv-comunitat-valenciana",
+   "title": "CKCV MotorLand Aragon",
+   "start": "2027-06-12",
+   "end": "2027-06-13",
+   "location": "MotorLand Aragon Karting Circuit, Alcaniz, Spain",
+   "kind": "race",
+   "source": "http://www.motorlandaragon.com/"
+  },
+  {
+   "id": "campeonato-espana-karting-2027-06-26-cek-motorland-aragon",
+   "seriesId": "campeonato-espana-karting",
+   "title": "CEK MotorLand Aragon",
+   "start": "2027-06-26",
+   "end": "2027-06-27",
+   "location": "MotorLand Aragon Karting Circuit, Alcaniz, Spain",
+   "kind": "race",
+   "source": "http://www.motorlandaragon.com/"
   }
  ]
 }
