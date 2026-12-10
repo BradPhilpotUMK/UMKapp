@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T06:03Z",
+ "updated": "2026-12-10T06:04Z",
  "country": "us",
  "series": [
   {
@@ -297,10 +297,10 @@
    "venue": "SMKA Kart Track, Santa Maria, CA",
    "kind": "club",
    "short": "SMKA",
-   "note": "Nov 8 make-up race confirmed; 2027 schedule not published yet.",
+   "note": "2026 season ended; club track page lists next season's round dates without a year, so none listed yet.",
    "book": "https://www.smka.org/club-schedule/",
    "color": "#E040C8",
-   "checked": 1793599755234
+   "checked": 1796882647794
   },
   {
    "id": "adams-amp-league",
@@ -308,11 +308,11 @@
    "venue": "Adams Motorsports Park, Riverside, CA",
    "kind": "club",
    "short": "AMPL",
-   "note": "2026 SoCal Sprinters league ended Sep 19; 2027 dates not published yet (separate Winter League listed on timing site without year).",
+   "note": "Winter League (Dec 19, Jan 9) and 2027 AMP Karting Series (8 rounds Feb-Sep) published.",
    "book": "https://adamsmotorsportspark.com/calendar/791",
    "phone": "(951) 686-3826",
    "color": "#4C8DFF",
-   "checked": 1793599755234
+   "checked": 1796882647794
   },
   {
    "id": "all-star-karting",
@@ -324,7 +324,7 @@
    "book": "https://pckarting.com/",
    "phone": "916-355-0116",
    "color": "#F5A623",
-   "checked": 1793599755234
+   "checked": 1796882647794
   },
   {
    "id": "blue-max-kart-club",
@@ -332,10 +332,10 @@
    "venue": "Blue Max Kart Club, Davis, CA",
    "kind": "club",
    "short": "BMKC",
-   "note": "2026 season complete (banquet Nov 15). 2027 schedule not published yet.",
+   "note": "No upcoming events listed; 2027 schedule not published yet.",
    "book": "https://www.bluemaxkartclub.com/",
    "color": "#16C5D9",
-   "checked": 1793599755234
+   "checked": 1796882647794
   },
   {
    "id": "kinsmen-kart-club",
@@ -346,7 +346,7 @@
    "note": "Club site shows only old dates; 2027 schedule not published yet.",
    "book": "https://kinsmenkartclub.net/",
    "color": "#F5C542",
-   "checked": 1793599755234
+   "checked": 1796882647794
   },
   {
    "id": "smk-race-series",
@@ -354,11 +354,11 @@
    "venue": "Spring Mountain Karting Complex, Pahrump, NV",
    "kind": "club",
    "short": "SMK",
-   "note": "Only 2026 schedule PDF published; Nov 8 and Dec 13 club races kept. 2027 schedule not published yet.",
+   "note": "Dec 13 club race kept from 2026 schedule PDF; 2027 schedule not published yet.",
    "book": "https://springmountainkarting.com/racing-leagues/smk-race-series/",
    "phone": "775-727-3990",
    "color": "#B36BFF",
-   "checked": 1793599755234
+   "checked": 1796882647794
   },
   {
    "id": "nnkc",
@@ -369,7 +369,7 @@
    "note": "2026 season ended Sep 20. 2027 schedule not published yet.",
    "book": "https://www.nnkcreno.com/schedule",
    "color": "#FF6B6B",
-   "checked": 1793599755234
+   "checked": 1796882647794
   },
   {
    "id": "north-texas-karters",
@@ -377,10 +377,10 @@
    "venue": "NTK Track, Denton, TX",
    "kind": "club",
    "short": "NTK",
-   "note": "Fall Series Race 6 Nov 7 confirmed; Dec 5 winter endurance listed as tentative (not included). 2027 schedule not published yet.",
+   "note": "2026 Fall Series ended Nov 7; 2027 schedule not published yet (TSRS Round 2 at NTK Apr 2-4, 2027 is a separate series).",
    "book": "https://www.ntkarters.com/",
    "color": "#9BD13B",
-   "checked": 1793599755234
+   "checked": 1796882647794
   },
   {
    "id": "heart-of-texas-kart-club",
@@ -388,10 +388,10 @@
    "venue": "HOTKC Track, Waco, TX",
    "kind": "club",
    "short": "HOTKC",
-   "note": "Races 17-18 (Nov 14-15) confirmed on 2026 schedule. 2027 schedule not published yet.",
+   "note": "2026 season over; 2027 schedule not published yet.",
    "book": "https://heartoftexaskartclub.com/2026-schedule",
    "color": "#22C3B0",
-   "checked": 1793599755234
+   "checked": 1796882647794
   },
   {
    "id": "hill-country-kart-club",
@@ -399,10 +399,10 @@
    "venue": "HCKC Raceway, New Braunfels, TX",
    "kind": "club",
    "short": "HCKC",
-   "note": "Kartoberfest Nov 7-8 and club races Nov 21 & Dec 5 confirmed on club site. 2027 schedule not published yet.",
+   "note": "2026 season ended Dec 5; club says 2027 schedule will be announced in January.",
    "book": "https://hillcountrykartclub.com/",
    "color": "#8B6CF0",
-   "checked": 1793599755234
+   "checked": 1796882647794
   },
   {
    "id": "dkc-club-racing",
@@ -2912,6 +2912,106 @@
    "location": "Musselman Honda Circuit, Tucson, AZ",
    "kind": "race",
    "source": "https://mhcircuit.com/calendar"
+  },
+  {
+   "id": "adams-amp-league-2026-12-19-winter-league",
+   "seriesId": "adams-amp-league",
+   "title": "Winter League",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "location": "Adams Motorsports Park, Riverside, CA",
+   "kind": "race",
+   "source": "https://adamsmotorsportspark.com/wp-content/uploads/2026/12/AMP-Karting-League-2027-Class-Rules.pdf"
+  },
+  {
+   "id": "adams-amp-league-2027-01-09-winter-league",
+   "seriesId": "adams-amp-league",
+   "title": "Winter League",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "location": "Adams Motorsports Park, Riverside, CA",
+   "kind": "race",
+   "source": "https://adamsmotorsportspark.com/wp-content/uploads/2026/12/AMP-Karting-League-2027-Class-Rules.pdf"
+  },
+  {
+   "id": "adams-amp-league-2027-02-20-amp-karting-series-r",
+   "seriesId": "adams-amp-league",
+   "title": "AMP Karting Series Round 1",
+   "start": "2027-02-20",
+   "end": "2027-02-20",
+   "location": "Adams Motorsports Park, Riverside, CA",
+   "kind": "race",
+   "source": "https://adamsmotorsportspark.com/wp-content/uploads/2026/12/AMP-Karting-League-2027-Class-Rules.pdf"
+  },
+  {
+   "id": "adams-amp-league-2027-03-20-amp-karting-series-r",
+   "seriesId": "adams-amp-league",
+   "title": "AMP Karting Series Round 2",
+   "start": "2027-03-20",
+   "end": "2027-03-20",
+   "location": "Adams Motorsports Park, Riverside, CA",
+   "kind": "race",
+   "source": "https://adamsmotorsportspark.com/wp-content/uploads/2026/12/AMP-Karting-League-2027-Class-Rules.pdf"
+  },
+  {
+   "id": "adams-amp-league-2027-04-24-amp-karting-series-r",
+   "seriesId": "adams-amp-league",
+   "title": "AMP Karting Series Round 3",
+   "start": "2027-04-24",
+   "end": "2027-04-24",
+   "location": "Adams Motorsports Park, Riverside, CA",
+   "kind": "race",
+   "source": "https://adamsmotorsportspark.com/wp-content/uploads/2026/12/AMP-Karting-League-2027-Class-Rules.pdf"
+  },
+  {
+   "id": "adams-amp-league-2027-05-15-amp-karting-series-r",
+   "seriesId": "adams-amp-league",
+   "title": "AMP Karting Series Round 4",
+   "start": "2027-05-15",
+   "end": "2027-05-15",
+   "location": "Adams Motorsports Park, Riverside, CA",
+   "kind": "race",
+   "source": "https://adamsmotorsportspark.com/wp-content/uploads/2026/12/AMP-Karting-League-2027-Class-Rules.pdf"
+  },
+  {
+   "id": "adams-amp-league-2027-06-19-amp-karting-series-r",
+   "seriesId": "adams-amp-league",
+   "title": "AMP Karting Series Round 5 (Night Race)",
+   "start": "2027-06-19",
+   "end": "2027-06-19",
+   "location": "Adams Motorsports Park, Riverside, CA",
+   "kind": "race",
+   "source": "https://adamsmotorsportspark.com/wp-content/uploads/2026/12/AMP-Karting-League-2027-Class-Rules.pdf"
+  },
+  {
+   "id": "adams-amp-league-2027-07-17-amp-karting-series-r",
+   "seriesId": "adams-amp-league",
+   "title": "AMP Karting Series Round 6 (Night Race)",
+   "start": "2027-07-17",
+   "end": "2027-07-17",
+   "location": "Adams Motorsports Park, Riverside, CA",
+   "kind": "race",
+   "source": "https://adamsmotorsportspark.com/wp-content/uploads/2026/12/AMP-Karting-League-2027-Class-Rules.pdf"
+  },
+  {
+   "id": "adams-amp-league-2027-08-21-amp-karting-series-r",
+   "seriesId": "adams-amp-league",
+   "title": "AMP Karting Series Round 7 (Night Race)",
+   "start": "2027-08-21",
+   "end": "2027-08-21",
+   "location": "Adams Motorsports Park, Riverside, CA",
+   "kind": "race",
+   "source": "https://adamsmotorsportspark.com/wp-content/uploads/2026/12/AMP-Karting-League-2027-Class-Rules.pdf"
+  },
+  {
+   "id": "adams-amp-league-2027-09-18-amp-karting-series-r",
+   "seriesId": "adams-amp-league",
+   "title": "AMP Karting Series Round 8",
+   "start": "2027-09-18",
+   "end": "2027-09-18",
+   "location": "Adams Motorsports Park, Riverside, CA",
+   "kind": "race",
+   "source": "https://adamsmotorsportspark.com/wp-content/uploads/2026/12/AMP-Karting-League-2027-Class-Rules.pdf"
   }
  ]
 }
