@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T06:05Z",
+ "updated": "2026-12-10T06:06Z",
  "country": "us",
  "series": [
   {
@@ -875,7 +875,7 @@
    "note": "Leagues offered per location; no dated league schedule published",
    "book": "https://www.rpmraceway.com/leagues-lessons-and-camps",
    "color": "#F5A623",
-   "checked": 1793599755234
+   "checked": 1796882798054
   },
   {
    "id": "pole-position",
@@ -887,7 +887,7 @@
    "book": "https://www.polepositionraceway.com/",
    "phone": "702-227-7223",
    "color": "#16C5D9",
-   "checked": 1793599755234
+   "checked": 1796882798054
   },
   {
    "id": "mb2-raceway",
@@ -899,7 +899,7 @@
    "book": "https://mb2raceway.com/info",
    "phone": "818-364-8000",
    "color": "#F5C542",
-   "checked": 1793599755234
+   "checked": 1796882798054
   },
   {
    "id": "gpny",
@@ -910,7 +910,7 @@
    "note": "Now part of K1 Speed (Mount Kisco); Challenge GP covered under K1 Speed series; no own dated events",
    "book": "https://www.gpny.com/",
    "color": "#B36BFF",
-   "checked": 1793599755234
+   "checked": 1796882798054
   },
   {
    "id": "unser-karting",
@@ -922,7 +922,7 @@
    "book": "https://unserkarting.com/",
    "phone": "720-282-5000",
    "color": "#FF6B6B",
-   "checked": 1793599755234
+   "checked": 1796882798054
   },
   {
    "id": "octane-raceway",
@@ -930,11 +930,11 @@
    "venue": "Scottsdale, AZ",
    "kind": "rtrack",
    "short": "OCT",
-   "note": "12-week league started Feb 25, 2026 (ended); next season start not published",
+   "note": "Next league season start not published",
    "book": "https://octaneraceway.com/leagues/",
    "phone": "602-302-7223",
    "color": "#9BD13B",
-   "checked": 1793599755234
+   "checked": 1796882798054
   },
   {
    "id": "speed-factory",
@@ -942,11 +942,11 @@
    "venue": "Greenville, SC",
    "kind": "rtrack",
    "short": "SFK",
-   "note": "Fall leagues and Nov 22 200-lap enduro confirmed; later dates not published yet",
+   "note": "2027 dates not published yet",
    "book": "https://www.motorsportreg.com/orgs/speed-factory-indoor-karting",
    "phone": "864-412-3323",
    "color": "#22C3B0",
-   "checked": 1793599755234
+   "checked": 1796882798054
   },
   {
    "id": "njmp-tempest",
@@ -954,11 +954,11 @@
    "venue": "Millville, NJ",
    "kind": "rtrack",
    "short": "NJMP",
-   "note": "League 6 and Nov 21 3-hour enduro confirmed; 2027 dates not published yet",
+   "note": "2027 leagues and endurance races published",
    "book": "https://www.motorsportreg.com/orgs/njmp/karting",
    "phone": "856-327-7223",
    "color": "#8B6CF0",
-   "checked": 1793599755234
+   "checked": 1796882798054
   },
   {
    "id": "amp-karting",
@@ -966,10 +966,10 @@
    "venue": "Dawsonville, GA",
    "kind": "rtrack",
    "short": "AMP",
-   "note": "Rental league (Nov 12-Dec 3) and 8 Hour (Nov 14) confirmed; 2027 not published yet",
+   "note": "2027 not published yet",
    "book": "https://www.atlantamotorsportspark.com/karting",
    "color": "#E3342F",
-   "checked": 1793599755234
+   "checked": 1796882798054
   },
   {
    "id": "bushnell-mp",
@@ -977,11 +977,11 @@
    "venue": "Bushnell, FL",
    "kind": "rtrack",
    "short": "BMP",
-   "note": "Fall 2026 Thursday Night League dates confirmed; 2027 not published yet",
+   "note": "2027 endurance races and Spring league published",
    "book": "https://bushnellmotorsportspark.com/leagueracing",
    "phone": "352-568-0778",
    "color": "#3BD16F",
-   "checked": 1793599755234
+   "checked": 1796882798054
   },
   {
    "id": "orlando-kart-center",
@@ -3582,6 +3582,326 @@
    "location": "K1 Circuit, Winchester, CA",
    "kind": "race",
    "source": "https://www.k1circuit.com/winchester/semi-pro-mini"
+  },
+  {
+   "id": "njmp-tempest-2027-03-12-league-1",
+   "seriesId": "njmp-tempest",
+   "title": "League 1",
+   "start": "2027-03-12",
+   "end": "2027-04-09",
+   "location": "NJMP Tempest Raceway, Millville, NJ",
+   "kind": "race",
+   "source": "https://njmp.com/go-karting/"
+  },
+  {
+   "id": "njmp-tempest-2027-04-23-league-2",
+   "seriesId": "njmp-tempest",
+   "title": "League 2",
+   "start": "2027-04-23",
+   "end": "2027-05-21",
+   "location": "NJMP Tempest Raceway, Millville, NJ",
+   "kind": "race",
+   "source": "https://njmp.com/go-karting/"
+  },
+  {
+   "id": "njmp-tempest-2027-06-04-league-3",
+   "seriesId": "njmp-tempest",
+   "title": "League 3",
+   "start": "2027-06-04",
+   "end": "2027-07-02",
+   "location": "NJMP Tempest Raceway, Millville, NJ",
+   "kind": "race",
+   "source": "https://njmp.com/go-karting/"
+  },
+  {
+   "id": "njmp-tempest-2027-07-16-league-4",
+   "seriesId": "njmp-tempest",
+   "title": "League 4",
+   "start": "2027-07-16",
+   "end": "2027-08-13",
+   "location": "NJMP Tempest Raceway, Millville, NJ",
+   "kind": "race",
+   "source": "https://njmp.com/go-karting/"
+  },
+  {
+   "id": "njmp-tempest-2027-08-27-league-5",
+   "seriesId": "njmp-tempest",
+   "title": "League 5",
+   "start": "2027-08-27",
+   "end": "2027-09-24",
+   "location": "NJMP Tempest Raceway, Millville, NJ",
+   "kind": "race",
+   "source": "https://njmp.com/go-karting/"
+  },
+  {
+   "id": "njmp-tempest-2027-10-08-league-6",
+   "seriesId": "njmp-tempest",
+   "title": "League 6",
+   "start": "2027-10-08",
+   "end": "2027-11-12",
+   "location": "NJMP Tempest Raceway, Millville, NJ",
+   "kind": "race",
+   "source": "https://njmp.com/go-karting/"
+  },
+  {
+   "id": "njmp-tempest-2027-03-27-2-hour-enduro",
+   "seriesId": "njmp-tempest",
+   "title": "2-Hour Enduro",
+   "start": "2027-03-27",
+   "end": "2027-03-27",
+   "location": "NJMP Tempest Raceway, Millville, NJ",
+   "kind": "race",
+   "source": "https://njmp.com/go-karting/"
+  },
+  {
+   "id": "njmp-tempest-2027-04-04-3-hour-enduro",
+   "seriesId": "njmp-tempest",
+   "title": "3-Hour Enduro",
+   "start": "2027-04-04",
+   "end": "2027-04-04",
+   "location": "NJMP Tempest Raceway, Millville, NJ",
+   "kind": "race",
+   "source": "https://njmp.com/go-karting/"
+  },
+  {
+   "id": "njmp-tempest-2027-04-24-3-hour-enduro",
+   "seriesId": "njmp-tempest",
+   "title": "3-Hour Enduro",
+   "start": "2027-04-24",
+   "end": "2027-04-24",
+   "location": "NJMP Tempest Raceway, Millville, NJ",
+   "kind": "race",
+   "source": "https://njmp.com/go-karting/"
+  },
+  {
+   "id": "njmp-tempest-2027-05-02-2-hour-enduro",
+   "seriesId": "njmp-tempest",
+   "title": "2-Hour Enduro",
+   "start": "2027-05-02",
+   "end": "2027-05-02",
+   "location": "NJMP Tempest Raceway, Millville, NJ",
+   "kind": "race",
+   "source": "https://njmp.com/go-karting/"
+  },
+  {
+   "id": "njmp-tempest-2027-05-09-3-hour-enduro",
+   "seriesId": "njmp-tempest",
+   "title": "3-Hour Enduro",
+   "start": "2027-05-09",
+   "end": "2027-05-09",
+   "location": "NJMP Tempest Raceway, Millville, NJ",
+   "kind": "race",
+   "source": "https://njmp.com/go-karting/"
+  },
+  {
+   "id": "njmp-tempest-2027-05-29-3-hour-enduro",
+   "seriesId": "njmp-tempest",
+   "title": "3-Hour Enduro",
+   "start": "2027-05-29",
+   "end": "2027-05-29",
+   "location": "NJMP Tempest Raceway, Millville, NJ",
+   "kind": "race",
+   "source": "https://njmp.com/go-karting/"
+  },
+  {
+   "id": "njmp-tempest-2027-06-06-2-hour-enduro",
+   "seriesId": "njmp-tempest",
+   "title": "2-Hour Enduro",
+   "start": "2027-06-06",
+   "end": "2027-06-06",
+   "location": "NJMP Tempest Raceway, Millville, NJ",
+   "kind": "race",
+   "source": "https://njmp.com/go-karting/"
+  },
+  {
+   "id": "njmp-tempest-2027-06-19-3-hour-enduro",
+   "seriesId": "njmp-tempest",
+   "title": "3-Hour Enduro",
+   "start": "2027-06-19",
+   "end": "2027-06-19",
+   "location": "NJMP Tempest Raceway, Millville, NJ",
+   "kind": "race",
+   "source": "https://njmp.com/go-karting/"
+  },
+  {
+   "id": "njmp-tempest-2027-07-24-3-hour-enduro",
+   "seriesId": "njmp-tempest",
+   "title": "3-Hour Enduro",
+   "start": "2027-07-24",
+   "end": "2027-07-24",
+   "location": "NJMP Tempest Raceway, Millville, NJ",
+   "kind": "race",
+   "source": "https://njmp.com/go-karting/"
+  },
+  {
+   "id": "njmp-tempest-2027-08-08-3-hour-enduro",
+   "seriesId": "njmp-tempest",
+   "title": "3-Hour Enduro",
+   "start": "2027-08-08",
+   "end": "2027-08-08",
+   "location": "NJMP Tempest Raceway, Millville, NJ",
+   "kind": "race",
+   "source": "https://njmp.com/go-karting/"
+  },
+  {
+   "id": "njmp-tempest-2027-08-28-3-hour-enduro",
+   "seriesId": "njmp-tempest",
+   "title": "3-Hour Enduro",
+   "start": "2027-08-28",
+   "end": "2027-08-28",
+   "location": "NJMP Tempest Raceway, Millville, NJ",
+   "kind": "race",
+   "source": "https://njmp.com/go-karting/"
+  },
+  {
+   "id": "njmp-tempest-2027-09-12-2-hour-enduro",
+   "seriesId": "njmp-tempest",
+   "title": "2-Hour Enduro",
+   "start": "2027-09-12",
+   "end": "2027-09-12",
+   "location": "NJMP Tempest Raceway, Millville, NJ",
+   "kind": "race",
+   "source": "https://njmp.com/go-karting/"
+  },
+  {
+   "id": "njmp-tempest-2027-09-25-3-hour-enduro",
+   "seriesId": "njmp-tempest",
+   "title": "3-Hour Enduro",
+   "start": "2027-09-25",
+   "end": "2027-09-25",
+   "location": "NJMP Tempest Raceway, Millville, NJ",
+   "kind": "race",
+   "source": "https://njmp.com/go-karting/"
+  },
+  {
+   "id": "njmp-tempest-2027-10-24-3-hour-enduro",
+   "seriesId": "njmp-tempest",
+   "title": "3-Hour Enduro",
+   "start": "2027-10-24",
+   "end": "2027-10-24",
+   "location": "NJMP Tempest Raceway, Millville, NJ",
+   "kind": "race",
+   "source": "https://njmp.com/go-karting/"
+  },
+  {
+   "id": "njmp-tempest-2027-11-07-3-hour-enduro",
+   "seriesId": "njmp-tempest",
+   "title": "3-Hour Enduro",
+   "start": "2027-11-07",
+   "end": "2027-11-07",
+   "location": "NJMP Tempest Raceway, Millville, NJ",
+   "kind": "race",
+   "source": "https://njmp.com/go-karting/"
+  },
+  {
+   "id": "njmp-tempest-2027-11-20-3-hour-enduro",
+   "seriesId": "njmp-tempest",
+   "title": "3-Hour Enduro",
+   "start": "2027-11-20",
+   "end": "2027-11-20",
+   "location": "NJMP Tempest Raceway, Millville, NJ",
+   "kind": "race",
+   "source": "https://njmp.com/go-karting/"
+  },
+  {
+   "id": "bushnell-mp-2027-02-06-4-hour-enduro",
+   "seriesId": "bushnell-mp",
+   "title": "4 Hour Enduro",
+   "start": "2027-02-06",
+   "end": "2027-02-06",
+   "location": "Bushnell Motorsports Park, Bushnell, FL",
+   "kind": "race",
+   "source": "https://bushnellmotorsportspark.com/endurance-racing/"
+  },
+  {
+   "id": "bushnell-mp-2027-07-17-4-hour-enduro",
+   "seriesId": "bushnell-mp",
+   "title": "4 Hour Enduro",
+   "start": "2027-07-17",
+   "end": "2027-07-17",
+   "location": "Bushnell Motorsports Park, Bushnell, FL",
+   "kind": "race",
+   "source": "https://bushnellmotorsportspark.com/endurance-racing/"
+  },
+  {
+   "id": "bushnell-mp-2027-09-06-labor-day-enduros",
+   "seriesId": "bushnell-mp",
+   "title": "Labor Day Enduros",
+   "start": "2027-09-06",
+   "end": "2027-09-06",
+   "location": "Bushnell Motorsports Park, Bushnell, FL",
+   "kind": "race",
+   "source": "https://bushnellmotorsportspark.com/endurance-racing/"
+  },
+  {
+   "id": "bushnell-mp-2027-10-23-12-hours-of-bushnell",
+   "seriesId": "bushnell-mp",
+   "title": "12 Hours of Bushnell",
+   "start": "2027-10-23",
+   "end": "2027-10-23",
+   "location": "Bushnell Motorsports Park, Bushnell, FL",
+   "kind": "race",
+   "source": "https://bushnellmotorsportspark.com/endurance-racing/"
+  },
+  {
+   "id": "bushnell-mp-2027-02-13-spring-league-r1",
+   "seriesId": "bushnell-mp",
+   "title": "Spring League R1",
+   "start": "2027-02-13",
+   "end": "2027-02-13",
+   "location": "Bushnell Motorsports Park, Bushnell, FL",
+   "kind": "race",
+   "source": "https://bushnellmotorsportspark.com/leagueracing/"
+  },
+  {
+   "id": "bushnell-mp-2027-02-27-spring-league-r2",
+   "seriesId": "bushnell-mp",
+   "title": "Spring League R2",
+   "start": "2027-02-27",
+   "end": "2027-02-27",
+   "location": "Bushnell Motorsports Park, Bushnell, FL",
+   "kind": "race",
+   "source": "https://bushnellmotorsportspark.com/leagueracing/"
+  },
+  {
+   "id": "bushnell-mp-2027-03-13-spring-league-r3",
+   "seriesId": "bushnell-mp",
+   "title": "Spring League R3",
+   "start": "2027-03-13",
+   "end": "2027-03-13",
+   "location": "Bushnell Motorsports Park, Bushnell, FL",
+   "kind": "race",
+   "source": "https://bushnellmotorsportspark.com/leagueracing/"
+  },
+  {
+   "id": "bushnell-mp-2027-03-27-spring-league-r4",
+   "seriesId": "bushnell-mp",
+   "title": "Spring League R4",
+   "start": "2027-03-27",
+   "end": "2027-03-27",
+   "location": "Bushnell Motorsports Park, Bushnell, FL",
+   "kind": "race",
+   "source": "https://bushnellmotorsportspark.com/leagueracing/"
+  },
+  {
+   "id": "bushnell-mp-2027-04-10-spring-league-r5",
+   "seriesId": "bushnell-mp",
+   "title": "Spring League R5",
+   "start": "2027-04-10",
+   "end": "2027-04-10",
+   "location": "Bushnell Motorsports Park, Bushnell, FL",
+   "kind": "race",
+   "source": "https://bushnellmotorsportspark.com/leagueracing/"
+  },
+  {
+   "id": "bushnell-mp-2027-04-24-spring-league-r6",
+   "seriesId": "bushnell-mp",
+   "title": "Spring League R6",
+   "start": "2027-04-24",
+   "end": "2027-04-24",
+   "location": "Bushnell Motorsports Park, Bushnell, FL",
+   "kind": "race",
+   "source": "https://bushnellmotorsportspark.com/leagueracing/"
   }
  ]
 }
