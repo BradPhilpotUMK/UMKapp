@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T06:06Z",
+ "updated": "2026-12-10T06:03Z",
  "country": "us",
  "series": [
   {
@@ -138,11 +138,11 @@
    "venue": "US, multiple venues",
    "kind": "national",
    "short": "WKARR",
-   "note": "Daytona KartWeek road race opener confirmed on RaceSelect; further 2027 road-race dates not published yet.",
+   "note": "Daytona KartWeek road race 28-30 Dec 2026 open on RaceSelect; rest of 2027 road-race calendar not published yet.",
    "book": "https://www.worldkarting.com/series/road-racing/",
    "phone": "704-455-1606",
    "color": "#E3342F",
-   "checked": 1793599755234
+   "checked": 1796882624947
   },
   {
    "id": "wka-gold-cup",
@@ -154,7 +154,7 @@
    "book": "https://www.worldkarting.com/series/gold-cup/",
    "phone": "704-455-1606",
    "color": "#3BD16F",
-   "checked": 1793599755234
+   "checked": 1796882624947
   },
   {
    "id": "cotf-america",
@@ -162,10 +162,10 @@
    "venue": "US, multiple venues",
    "kind": "national",
    "short": "COTFA",
-   "note": "2027 East/West divisional calendar published; NC East round at Charlotte Motor Speedway. Separate COTF Club Series at K1 Circuits not listed here.",
+   "note": "2027 East/West divisional calendar and National Final confirmed; separate COTF Club Series at K1 Circuits not listed here.",
    "book": "https://www.championskartingamerica.com/",
    "color": "#E040C8",
-   "checked": 1793599755234
+   "checked": 1796882624947
   },
   {
    "id": "route-66-sprint-series",
@@ -173,11 +173,11 @@
    "venue": "US, multiple venues (Midwest)",
    "kind": "national",
    "short": "R66",
-   "note": "2027 calendar published (Route 66 event timeline PDF).",
+   "note": "2027 calendar confirmed (5 rounds, Apr 30 to Sep 19).",
    "book": "https://www.route66kartracing.com/schedule/",
    "phone": "608-235-4761",
    "color": "#4C8DFF",
-   "checked": 1793599755234
+   "checked": 1796882624947
   },
   {
    "id": "cup-karts-north-america",
@@ -197,10 +197,10 @@
    "venue": "US, multiple venues (Pacific Northwest)",
    "kind": "national",
    "short": "CKC",
-   "note": "2027 three-event schedule announced (EKN Oct 2026); June venue TBA.",
+   "note": "2027 three-event schedule announced (Oct 2026); June venue still TBA.",
    "book": "https://www.challengekarting.com/",
    "color": "#16C5D9",
-   "checked": 1793599755234
+   "checked": 1796882624947
   },
   {
    "id": "challenge-of-the-americas",
@@ -244,7 +244,7 @@
    "note": "2026 held Oct 16-18 at Spring Mountain; 2027 dates not published yet.",
    "book": "https://www.ikfkarting.com/ikf-sprint-grandnationals/",
    "color": "#9BD13B",
-   "checked": 1793599755234
+   "checked": 1796882624947
   },
   {
    "id": "rock-island-grand-prix",
@@ -252,10 +252,10 @@
    "venue": "Rock Island, IL",
    "kind": "national",
    "short": "RIGP",
-   "note": "2026 suspended; organizers' release says Sept 4-5, 2027 race planned (format/location under review).",
+   "note": "RIGP organisers move the 2027 street race to East Moline as the Quad Cities Grand Prix (Sept 4-5, 2027).",
    "book": "https://rockislandgrandprix.com/",
    "color": "#22C3B0",
-   "checked": 1793599755234
+   "checked": 1796882624947
   },
   {
    "id": "pkra",
@@ -266,7 +266,7 @@
    "note": "2026-27 Winter Championship schedule confirmed on PKRA site (rain date Apr 18, 2027).",
    "book": "https://pkra.com/racing-schedule/",
    "color": "#8B6CF0",
-   "checked": 1793599755234
+   "checked": 1796882624947
   },
   {
    "id": "mhc-kart-races",
@@ -274,11 +274,11 @@
    "venue": "Musselman Honda Circuit, Tucson, AZ",
    "kind": "club",
    "short": "MHC",
-   "note": "Monthly owner kart races (usually 4th weekend); check track calendar - no future dates listed yet",
+   "note": "Monthly kart race days (usually 4th weekend); next on track calendar 27 Dec 2026",
    "book": "https://mhcircuit.com/race-karting",
    "phone": "520-245-5278",
    "color": "#E3342F",
-   "checked": 1793599755234
+   "checked": 1796882624947
   },
   {
    "id": "tri-c-karters",
@@ -286,10 +286,10 @@
    "venue": "Adams Motorsports Park, Riverside, CA / Apex Racing Center, Perris, CA",
    "kind": "club",
    "short": "TRIC",
-   "note": "SoCal club; 2026-27 Chill Challenge (Blizzard 1-3, venue TBC) and 2027 Club Series at Adams & Apex confirmed on club site.",
+   "note": "2026-27 Chill Challenge (Blizzard 2-3) and 2027 Club Series (8 rounds at Adams & Apex) confirmed on club site.",
    "book": "https://www.tri-ckarters.org/",
    "color": "#3BD16F",
-   "checked": 1793599755234
+   "checked": 1796882624947
   },
   {
    "id": "smka",
@@ -2524,16 +2524,6 @@
    "source": "https://www.superkartsusa.com/event-schedules.html"
   },
   {
-   "id": "rock-island-grand-prix-2027-09-04-xtream-rock-island-g",
-   "seriesId": "rock-island-grand-prix",
-   "title": "Xtream Rock Island Grand Prix 2027",
-   "start": "2027-09-04",
-   "end": "2027-09-05",
-   "location": "Downtown Rock Island, Rock Island, IL",
-   "kind": "race",
-   "source": "https://www.ekartingnews.com/2026/07/16/xtream-rock-island-grand-prix-suspends-31st-annual-race"
-  },
-  {
    "id": "lvgp-leagues-enduros-2027-01-02-junior-league-round-",
    "seriesId": "lvgp-leagues-enduros",
    "title": "Junior League Round 3",
@@ -2902,6 +2892,26 @@
    "location": "New Castle Motorsports Park, New Castle, IN",
    "kind": "race",
    "source": "http://superkartsusa.com/event-schedules.html"
+  },
+  {
+   "id": "rock-island-grand-prix-2027-09-04-quad-cities-grand-pr",
+   "seriesId": "rock-island-grand-prix",
+   "title": "Quad Cities Grand Prix 2027",
+   "start": "2027-09-04",
+   "end": "2027-09-05",
+   "location": "The Bend, East Moline, IL",
+   "kind": "race",
+   "source": "https://www.motorsport-xl.de/news/2026/Kartsport-Allgemein/Neues-Kart-Strassenrennen-feiert-2027-Premiere-in-den-USA-62071.html"
+  },
+  {
+   "id": "mhc-kart-races-2026-12-27-kart-race-day",
+   "seriesId": "mhc-kart-races",
+   "title": "Kart Race Day",
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "location": "Musselman Honda Circuit, Tucson, AZ",
+   "kind": "race",
+   "source": "https://mhcircuit.com/calendar"
   }
  ]
 }
