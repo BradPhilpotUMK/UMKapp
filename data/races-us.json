@@ -759,10 +759,10 @@
    "venue": "US, multiple venues",
    "kind": "rental",
    "short": "SWS",
-   "note": "No US-specific dated SWS rounds published (2027 international finals all in Europe)",
+   "note": "No US-specific dated SWS rounds published (2027 SWS finals all in Europe)",
    "book": "https://www.sodiwseries.com/en-gb/",
    "color": "#F5C542",
-   "checked": 1793599755234
+   "checked": 1796882741950
   },
   {
    "id": "makes-kart-enduro",
@@ -773,7 +773,7 @@
    "note": "2026 races complete (Oct 17). 2027 dates not published yet",
    "book": "https://kartenduro.com/",
    "color": "#B36BFF",
-   "checked": 1793599755234
+   "checked": 1796882741950
   },
   {
    "id": "k1-speed",
@@ -781,10 +781,10 @@
    "venue": "Nationwide (70+ US centers)",
    "kind": "rtrack",
    "short": "K1",
-   "note": "Remaining 2026 Challenge GP dates confirmed; 2027 league schedule not published yet",
+   "note": "2027 Adult (Sundays) and Teen (Tuesdays) Challenge GP dates published; Junior dates not listed",
    "book": "https://www.k1speed.com/racing-leagues.html",
    "color": "#FF6B6B",
-   "checked": 1793599755234
+   "checked": 1796882741950
   },
   {
    "id": "k1-canton",
@@ -792,10 +792,10 @@
    "venue": "Canton, OH",
    "kind": "rtrack",
    "short": "K1CAN",
-   "note": "Fall Boost League and Endurance Season Nine (Dec 2026-Feb 2027) confirmed",
+   "note": "Endurance Championship Season Nine (Dec 2026-Feb 2027) confirmed",
    "book": "https://www.k1speed.com/canton-location/canton-leagues.html",
    "color": "#9BD13B",
-   "checked": 1793599755234
+   "checked": 1796882741950
   },
   {
    "id": "k1-concord",
@@ -803,10 +803,10 @@
    "venue": "Concord, NC",
    "kind": "rtrack",
    "short": "K1CON",
-   "note": "Last 2-hour endurance race Oct 20, 2026; next date not published",
+   "note": "No upcoming endurance race dates published",
    "book": "https://www.k1speed.com/endurance-race.html",
    "color": "#22C3B0",
-   "checked": 1793599755234
+   "checked": 1796882741950
   },
   {
    "id": "k1-circuit",
@@ -814,10 +814,10 @@
    "venue": "Winchester, CA",
    "kind": "rtrack",
    "short": "K1C",
-   "note": "Monthly Semi-Pro rental series (2026 final rounds in Nov); 2027 Semi-Pro calendar and K1 US/World Champs dates TBD",
+   "note": "2027 Semi-Pro Senior (L/H class) and Semi-Pro Mini calendars published; K1 US/World Champs dates TBD",
    "book": "https://www.k1circuit.com/",
    "color": "#8B6CF0",
-   "checked": 1793599755234
+   "checked": 1796882741950
   },
   {
    "id": "andretti",
@@ -828,7 +828,7 @@
    "note": "No race events",
    "book": "https://andrettikarting.com/race",
    "color": "#E3342F",
-   "checked": 1793599755234
+   "checked": 1796882741950
   },
   {
    "id": "supercharged-nj",
@@ -836,11 +836,11 @@
    "venue": "Edison, NJ",
    "kind": "rtrack",
    "short": "SCNJ",
-   "note": "Next six-week league session starts Nov 11, 2026",
+   "note": "Six-week league session started Nov 11, 2026; next session date not published",
    "book": "https://www.superchargednj.com/racing-league",
    "phone": "908-624-8242",
    "color": "#3BD16F",
-   "checked": 1793599755234
+   "checked": 1796882741950
   },
   {
    "id": "supercharged-ct",
@@ -848,11 +848,11 @@
    "venue": "Oakdale, CT",
    "kind": "rtrack",
    "short": "SCCT",
-   "note": "Leagues/racing academy offered; dates not published",
+   "note": "Leagues offered; session dates not published",
    "book": "https://superchargedracing.com/",
    "phone": "860-444-7700",
    "color": "#E040C8",
-   "checked": 1793599755234
+   "checked": 1796882741950
   },
   {
    "id": "supercharged-ma",
@@ -860,11 +860,11 @@
    "venue": "Wrentham, MA",
    "kind": "rtrack",
    "short": "SCMA",
-   "note": "League dates not published",
+   "note": "Six-week league sessions offered; dates not published",
    "book": "https://superchargedma.com/",
    "phone": "774-847-9010",
    "color": "#4C8DFF",
-   "checked": 1793599755234
+   "checked": 1796882741950
   },
   {
    "id": "rpm-raceway",
@@ -3022,6 +3022,566 @@
    "location": "103rd Street Sports Complex, Jacksonville, FL",
    "kind": "race",
    "source": "https://www.northflkarting.com/"
+  },
+  {
+   "id": "k1-speed-2027-01-03-adult-challenge-gp",
+   "seriesId": "k1-speed",
+   "title": "Adult Challenge GP",
+   "start": "2027-01-03",
+   "end": "2027-01-03",
+   "location": "All US K1 Speed centers (Salt Lake City following Monday)",
+   "kind": "race",
+   "source": "https://www.k1speed.com/challenge-gp.html"
+  },
+  {
+   "id": "k1-speed-2027-02-07-adult-challenge-gp",
+   "seriesId": "k1-speed",
+   "title": "Adult Challenge GP",
+   "start": "2027-02-07",
+   "end": "2027-02-07",
+   "location": "All US K1 Speed centers (Salt Lake City following Monday)",
+   "kind": "race",
+   "source": "https://www.k1speed.com/challenge-gp.html"
+  },
+  {
+   "id": "k1-speed-2027-03-07-adult-challenge-gp",
+   "seriesId": "k1-speed",
+   "title": "Adult Challenge GP",
+   "start": "2027-03-07",
+   "end": "2027-03-07",
+   "location": "All US K1 Speed centers (Salt Lake City following Monday)",
+   "kind": "race",
+   "source": "https://www.k1speed.com/challenge-gp.html"
+  },
+  {
+   "id": "k1-speed-2027-04-04-adult-challenge-gp",
+   "seriesId": "k1-speed",
+   "title": "Adult Challenge GP",
+   "start": "2027-04-04",
+   "end": "2027-04-04",
+   "location": "All US K1 Speed centers (Salt Lake City following Monday)",
+   "kind": "race",
+   "source": "https://www.k1speed.com/challenge-gp.html"
+  },
+  {
+   "id": "k1-speed-2027-05-02-adult-challenge-gp",
+   "seriesId": "k1-speed",
+   "title": "Adult Challenge GP",
+   "start": "2027-05-02",
+   "end": "2027-05-02",
+   "location": "All US K1 Speed centers (Salt Lake City following Monday)",
+   "kind": "race",
+   "source": "https://www.k1speed.com/challenge-gp.html"
+  },
+  {
+   "id": "k1-speed-2027-06-06-adult-challenge-gp",
+   "seriesId": "k1-speed",
+   "title": "Adult Challenge GP",
+   "start": "2027-06-06",
+   "end": "2027-06-06",
+   "location": "All US K1 Speed centers (Salt Lake City following Monday)",
+   "kind": "race",
+   "source": "https://www.k1speed.com/challenge-gp.html"
+  },
+  {
+   "id": "k1-speed-2027-07-11-adult-challenge-gp",
+   "seriesId": "k1-speed",
+   "title": "Adult Challenge GP",
+   "start": "2027-07-11",
+   "end": "2027-07-11",
+   "location": "All US K1 Speed centers (Salt Lake City following Monday)",
+   "kind": "race",
+   "source": "https://www.k1speed.com/challenge-gp.html"
+  },
+  {
+   "id": "k1-speed-2027-08-01-adult-challenge-gp",
+   "seriesId": "k1-speed",
+   "title": "Adult Challenge GP",
+   "start": "2027-08-01",
+   "end": "2027-08-01",
+   "location": "All US K1 Speed centers (Salt Lake City following Monday)",
+   "kind": "race",
+   "source": "https://www.k1speed.com/challenge-gp.html"
+  },
+  {
+   "id": "k1-speed-2027-09-12-adult-challenge-gp",
+   "seriesId": "k1-speed",
+   "title": "Adult Challenge GP",
+   "start": "2027-09-12",
+   "end": "2027-09-12",
+   "location": "All US K1 Speed centers (Salt Lake City following Monday)",
+   "kind": "race",
+   "source": "https://www.k1speed.com/challenge-gp.html"
+  },
+  {
+   "id": "k1-speed-2027-10-03-adult-challenge-gp",
+   "seriesId": "k1-speed",
+   "title": "Adult Challenge GP",
+   "start": "2027-10-03",
+   "end": "2027-10-03",
+   "location": "All US K1 Speed centers (Salt Lake City following Monday)",
+   "kind": "race",
+   "source": "https://www.k1speed.com/challenge-gp.html"
+  },
+  {
+   "id": "k1-speed-2027-11-07-adult-challenge-gp",
+   "seriesId": "k1-speed",
+   "title": "Adult Challenge GP",
+   "start": "2027-11-07",
+   "end": "2027-11-07",
+   "location": "All US K1 Speed centers (Salt Lake City following Monday)",
+   "kind": "race",
+   "source": "https://www.k1speed.com/challenge-gp.html"
+  },
+  {
+   "id": "k1-speed-2027-12-05-adult-challenge-gp",
+   "seriesId": "k1-speed",
+   "title": "Adult Challenge GP",
+   "start": "2027-12-05",
+   "end": "2027-12-05",
+   "location": "All US K1 Speed centers (Salt Lake City following Monday)",
+   "kind": "race",
+   "source": "https://www.k1speed.com/challenge-gp.html"
+  },
+  {
+   "id": "k1-speed-2027-01-05-teen-challenge-gp",
+   "seriesId": "k1-speed",
+   "title": "Teen Challenge GP",
+   "start": "2027-01-05",
+   "end": "2027-01-05",
+   "location": "All US K1 Speed centers",
+   "kind": "race",
+   "source": "https://www.k1speed.com/teen-cup.html"
+  },
+  {
+   "id": "k1-speed-2027-02-02-teen-challenge-gp",
+   "seriesId": "k1-speed",
+   "title": "Teen Challenge GP",
+   "start": "2027-02-02",
+   "end": "2027-02-02",
+   "location": "All US K1 Speed centers",
+   "kind": "race",
+   "source": "https://www.k1speed.com/teen-cup.html"
+  },
+  {
+   "id": "k1-speed-2027-03-02-teen-challenge-gp",
+   "seriesId": "k1-speed",
+   "title": "Teen Challenge GP",
+   "start": "2027-03-02",
+   "end": "2027-03-02",
+   "location": "All US K1 Speed centers",
+   "kind": "race",
+   "source": "https://www.k1speed.com/teen-cup.html"
+  },
+  {
+   "id": "k1-speed-2027-04-06-teen-challenge-gp",
+   "seriesId": "k1-speed",
+   "title": "Teen Challenge GP",
+   "start": "2027-04-06",
+   "end": "2027-04-06",
+   "location": "All US K1 Speed centers",
+   "kind": "race",
+   "source": "https://www.k1speed.com/teen-cup.html"
+  },
+  {
+   "id": "k1-speed-2027-05-04-teen-challenge-gp",
+   "seriesId": "k1-speed",
+   "title": "Teen Challenge GP",
+   "start": "2027-05-04",
+   "end": "2027-05-04",
+   "location": "All US K1 Speed centers",
+   "kind": "race",
+   "source": "https://www.k1speed.com/teen-cup.html"
+  },
+  {
+   "id": "k1-speed-2027-06-01-teen-challenge-gp",
+   "seriesId": "k1-speed",
+   "title": "Teen Challenge GP",
+   "start": "2027-06-01",
+   "end": "2027-06-01",
+   "location": "All US K1 Speed centers",
+   "kind": "race",
+   "source": "https://www.k1speed.com/teen-cup.html"
+  },
+  {
+   "id": "k1-speed-2027-07-06-teen-challenge-gp",
+   "seriesId": "k1-speed",
+   "title": "Teen Challenge GP",
+   "start": "2027-07-06",
+   "end": "2027-07-06",
+   "location": "All US K1 Speed centers",
+   "kind": "race",
+   "source": "https://www.k1speed.com/teen-cup.html"
+  },
+  {
+   "id": "k1-speed-2027-08-03-teen-challenge-gp",
+   "seriesId": "k1-speed",
+   "title": "Teen Challenge GP",
+   "start": "2027-08-03",
+   "end": "2027-08-03",
+   "location": "All US K1 Speed centers",
+   "kind": "race",
+   "source": "https://www.k1speed.com/teen-cup.html"
+  },
+  {
+   "id": "k1-speed-2027-09-07-teen-challenge-gp",
+   "seriesId": "k1-speed",
+   "title": "Teen Challenge GP",
+   "start": "2027-09-07",
+   "end": "2027-09-07",
+   "location": "All US K1 Speed centers",
+   "kind": "race",
+   "source": "https://www.k1speed.com/teen-cup.html"
+  },
+  {
+   "id": "k1-speed-2027-10-05-teen-challenge-gp",
+   "seriesId": "k1-speed",
+   "title": "Teen Challenge GP",
+   "start": "2027-10-05",
+   "end": "2027-10-05",
+   "location": "All US K1 Speed centers",
+   "kind": "race",
+   "source": "https://www.k1speed.com/teen-cup.html"
+  },
+  {
+   "id": "k1-speed-2027-11-09-teen-challenge-gp",
+   "seriesId": "k1-speed",
+   "title": "Teen Challenge GP",
+   "start": "2027-11-09",
+   "end": "2027-11-09",
+   "location": "All US K1 Speed centers",
+   "kind": "race",
+   "source": "https://www.k1speed.com/teen-cup.html"
+  },
+  {
+   "id": "k1-speed-2027-12-07-teen-challenge-gp",
+   "seriesId": "k1-speed",
+   "title": "Teen Challenge GP",
+   "start": "2027-12-07",
+   "end": "2027-12-07",
+   "location": "All US K1 Speed centers",
+   "kind": "race",
+   "source": "https://www.k1speed.com/teen-cup.html"
+  },
+  {
+   "id": "k1-circuit-2027-01-22-semi-pro-senior-seri",
+   "seriesId": "k1-circuit",
+   "title": "Semi-Pro Senior Series L-Class Rd 1",
+   "start": "2027-01-22",
+   "end": "2027-01-22",
+   "location": "K1 Circuit, Winchester, CA",
+   "kind": "race",
+   "source": "https://www.k1circuit.com/winchester/semi-pro-senior"
+  },
+  {
+   "id": "k1-circuit-2027-02-12-semi-pro-senior-seri",
+   "seriesId": "k1-circuit",
+   "title": "Semi-Pro Senior Series L-Class Rd 2",
+   "start": "2027-02-12",
+   "end": "2027-02-12",
+   "location": "K1 Circuit, Winchester, CA",
+   "kind": "race",
+   "source": "https://www.k1circuit.com/winchester/semi-pro-senior"
+  },
+  {
+   "id": "k1-circuit-2027-03-19-semi-pro-senior-seri",
+   "seriesId": "k1-circuit",
+   "title": "Semi-Pro Senior Series L-Class Rd 3",
+   "start": "2027-03-19",
+   "end": "2027-03-19",
+   "location": "K1 Circuit, Winchester, CA",
+   "kind": "race",
+   "source": "https://www.k1circuit.com/winchester/semi-pro-senior"
+  },
+  {
+   "id": "k1-circuit-2027-04-16-semi-pro-senior-seri",
+   "seriesId": "k1-circuit",
+   "title": "Semi-Pro Senior Series L-Class Rd 4",
+   "start": "2027-04-16",
+   "end": "2027-04-16",
+   "location": "K1 Circuit, Winchester, CA",
+   "kind": "race",
+   "source": "https://www.k1circuit.com/winchester/semi-pro-senior"
+  },
+  {
+   "id": "k1-circuit-2027-05-21-semi-pro-senior-seri",
+   "seriesId": "k1-circuit",
+   "title": "Semi-Pro Senior Series L-Class Rd 5",
+   "start": "2027-05-21",
+   "end": "2027-05-21",
+   "location": "K1 Circuit, Winchester, CA",
+   "kind": "race",
+   "source": "https://www.k1circuit.com/winchester/semi-pro-senior"
+  },
+  {
+   "id": "k1-circuit-2027-06-11-semi-pro-senior-seri",
+   "seriesId": "k1-circuit",
+   "title": "Semi-Pro Senior Series L-Class Rd 6",
+   "start": "2027-06-11",
+   "end": "2027-06-11",
+   "location": "K1 Circuit, Winchester, CA",
+   "kind": "race",
+   "source": "https://www.k1circuit.com/winchester/semi-pro-senior"
+  },
+  {
+   "id": "k1-circuit-2027-07-23-semi-pro-senior-seri",
+   "seriesId": "k1-circuit",
+   "title": "Semi-Pro Senior Series L-Class Rd 7",
+   "start": "2027-07-23",
+   "end": "2027-07-23",
+   "location": "K1 Circuit, Winchester, CA",
+   "kind": "race",
+   "source": "https://www.k1circuit.com/winchester/semi-pro-senior"
+  },
+  {
+   "id": "k1-circuit-2027-08-20-semi-pro-senior-seri",
+   "seriesId": "k1-circuit",
+   "title": "Semi-Pro Senior Series L-Class Rd 8",
+   "start": "2027-08-20",
+   "end": "2027-08-20",
+   "location": "K1 Circuit, Winchester, CA",
+   "kind": "race",
+   "source": "https://www.k1circuit.com/winchester/semi-pro-senior"
+  },
+  {
+   "id": "k1-circuit-2027-09-24-semi-pro-senior-seri",
+   "seriesId": "k1-circuit",
+   "title": "Semi-Pro Senior Series L-Class Rd 9",
+   "start": "2027-09-24",
+   "end": "2027-09-24",
+   "location": "K1 Circuit, Winchester, CA",
+   "kind": "race",
+   "source": "https://www.k1circuit.com/winchester/semi-pro-senior"
+  },
+  {
+   "id": "k1-circuit-2027-10-22-semi-pro-senior-seri",
+   "seriesId": "k1-circuit",
+   "title": "Semi-Pro Senior Series L-Class Rd 10",
+   "start": "2027-10-22",
+   "end": "2027-10-22",
+   "location": "K1 Circuit, Winchester, CA",
+   "kind": "race",
+   "source": "https://www.k1circuit.com/winchester/semi-pro-senior"
+  },
+  {
+   "id": "k1-circuit-2027-11-12-semi-pro-senior-seri",
+   "seriesId": "k1-circuit",
+   "title": "Semi-Pro Senior Series L-Class Rd 11",
+   "start": "2027-11-12",
+   "end": "2027-11-12",
+   "location": "K1 Circuit, Winchester, CA",
+   "kind": "race",
+   "source": "https://www.k1circuit.com/winchester/semi-pro-senior"
+  },
+  {
+   "id": "k1-circuit-2027-01-15-semi-pro-senior-seri",
+   "seriesId": "k1-circuit",
+   "title": "Semi-Pro Senior Series H-Class Rd 1",
+   "start": "2027-01-15",
+   "end": "2027-01-15",
+   "location": "K1 Circuit, Winchester, CA",
+   "kind": "race",
+   "source": "https://www.k1circuit.com/winchester/semi-pro-senior"
+  },
+  {
+   "id": "k1-circuit-2027-02-05-semi-pro-senior-seri",
+   "seriesId": "k1-circuit",
+   "title": "Semi-Pro Senior Series H-Class Rd 2",
+   "start": "2027-02-05",
+   "end": "2027-02-05",
+   "location": "K1 Circuit, Winchester, CA",
+   "kind": "race",
+   "source": "https://www.k1circuit.com/winchester/semi-pro-senior"
+  },
+  {
+   "id": "k1-circuit-2027-03-05-semi-pro-senior-seri",
+   "seriesId": "k1-circuit",
+   "title": "Semi-Pro Senior Series H-Class Rd 3",
+   "start": "2027-03-05",
+   "end": "2027-03-05",
+   "location": "K1 Circuit, Winchester, CA",
+   "kind": "race",
+   "source": "https://www.k1circuit.com/winchester/semi-pro-senior"
+  },
+  {
+   "id": "k1-circuit-2027-04-02-semi-pro-senior-seri",
+   "seriesId": "k1-circuit",
+   "title": "Semi-Pro Senior Series H-Class Rd 4",
+   "start": "2027-04-02",
+   "end": "2027-04-02",
+   "location": "K1 Circuit, Winchester, CA",
+   "kind": "race",
+   "source": "https://www.k1circuit.com/winchester/semi-pro-senior"
+  },
+  {
+   "id": "k1-circuit-2027-05-14-semi-pro-senior-seri",
+   "seriesId": "k1-circuit",
+   "title": "Semi-Pro Senior Series H-Class Rd 5",
+   "start": "2027-05-14",
+   "end": "2027-05-14",
+   "location": "K1 Circuit, Winchester, CA",
+   "kind": "race",
+   "source": "https://www.k1circuit.com/winchester/semi-pro-senior"
+  },
+  {
+   "id": "k1-circuit-2027-06-04-semi-pro-senior-seri",
+   "seriesId": "k1-circuit",
+   "title": "Semi-Pro Senior Series H-Class Rd 6",
+   "start": "2027-06-04",
+   "end": "2027-06-04",
+   "location": "K1 Circuit, Winchester, CA",
+   "kind": "race",
+   "source": "https://www.k1circuit.com/winchester/semi-pro-senior"
+  },
+  {
+   "id": "k1-circuit-2027-07-09-semi-pro-senior-seri",
+   "seriesId": "k1-circuit",
+   "title": "Semi-Pro Senior Series H-Class Rd 7",
+   "start": "2027-07-09",
+   "end": "2027-07-09",
+   "location": "K1 Circuit, Winchester, CA",
+   "kind": "race",
+   "source": "https://www.k1circuit.com/winchester/semi-pro-senior"
+  },
+  {
+   "id": "k1-circuit-2027-08-06-semi-pro-senior-seri",
+   "seriesId": "k1-circuit",
+   "title": "Semi-Pro Senior Series H-Class Rd 8",
+   "start": "2027-08-06",
+   "end": "2027-08-06",
+   "location": "K1 Circuit, Winchester, CA",
+   "kind": "race",
+   "source": "https://www.k1circuit.com/winchester/semi-pro-senior"
+  },
+  {
+   "id": "k1-circuit-2027-09-10-semi-pro-senior-seri",
+   "seriesId": "k1-circuit",
+   "title": "Semi-Pro Senior Series H-Class Rd 9",
+   "start": "2027-09-10",
+   "end": "2027-09-10",
+   "location": "K1 Circuit, Winchester, CA",
+   "kind": "race",
+   "source": "https://www.k1circuit.com/winchester/semi-pro-senior"
+  },
+  {
+   "id": "k1-circuit-2027-10-15-semi-pro-senior-seri",
+   "seriesId": "k1-circuit",
+   "title": "Semi-Pro Senior Series H-Class Rd 10",
+   "start": "2027-10-15",
+   "end": "2027-10-15",
+   "location": "K1 Circuit, Winchester, CA",
+   "kind": "race",
+   "source": "https://www.k1circuit.com/winchester/semi-pro-senior"
+  },
+  {
+   "id": "k1-circuit-2027-11-05-semi-pro-senior-seri",
+   "seriesId": "k1-circuit",
+   "title": "Semi-Pro Senior Series H-Class Rd 11",
+   "start": "2027-11-05",
+   "end": "2027-11-05",
+   "location": "K1 Circuit, Winchester, CA",
+   "kind": "race",
+   "source": "https://www.k1circuit.com/winchester/semi-pro-senior"
+  },
+  {
+   "id": "k1-circuit-2027-01-24-semi-pro-mini-series",
+   "seriesId": "k1-circuit",
+   "title": "Semi-Pro Mini Series Rd 1",
+   "start": "2027-01-24",
+   "end": "2027-01-24",
+   "location": "K1 Circuit, Winchester, CA",
+   "kind": "race",
+   "source": "https://www.k1circuit.com/winchester/semi-pro-mini"
+  },
+  {
+   "id": "k1-circuit-2027-02-07-semi-pro-mini-series",
+   "seriesId": "k1-circuit",
+   "title": "Semi-Pro Mini Series Rd 2",
+   "start": "2027-02-07",
+   "end": "2027-02-07",
+   "location": "K1 Circuit, Winchester, CA",
+   "kind": "race",
+   "source": "https://www.k1circuit.com/winchester/semi-pro-mini"
+  },
+  {
+   "id": "k1-circuit-2027-04-11-semi-pro-mini-series",
+   "seriesId": "k1-circuit",
+   "title": "Semi-Pro Mini Series Rd 3",
+   "start": "2027-04-11",
+   "end": "2027-04-11",
+   "location": "K1 Circuit, Winchester, CA",
+   "kind": "race",
+   "source": "https://www.k1circuit.com/winchester/semi-pro-mini"
+  },
+  {
+   "id": "k1-circuit-2027-05-23-semi-pro-mini-series",
+   "seriesId": "k1-circuit",
+   "title": "Semi-Pro Mini Series Rd 4",
+   "start": "2027-05-23",
+   "end": "2027-05-23",
+   "location": "K1 Circuit, Winchester, CA",
+   "kind": "race",
+   "source": "https://www.k1circuit.com/winchester/semi-pro-mini"
+  },
+  {
+   "id": "k1-circuit-2027-06-13-semi-pro-mini-series",
+   "seriesId": "k1-circuit",
+   "title": "Semi-Pro Mini Series Rd 5",
+   "start": "2027-06-13",
+   "end": "2027-06-13",
+   "location": "K1 Circuit, Winchester, CA",
+   "kind": "race",
+   "source": "https://www.k1circuit.com/winchester/semi-pro-mini"
+  },
+  {
+   "id": "k1-circuit-2027-07-18-semi-pro-mini-series",
+   "seriesId": "k1-circuit",
+   "title": "Semi-Pro Mini Series Rd 6",
+   "start": "2027-07-18",
+   "end": "2027-07-18",
+   "location": "K1 Circuit, Winchester, CA",
+   "kind": "race",
+   "source": "https://www.k1circuit.com/winchester/semi-pro-mini"
+  },
+  {
+   "id": "k1-circuit-2027-08-15-semi-pro-mini-series",
+   "seriesId": "k1-circuit",
+   "title": "Semi-Pro Mini Series Rd 7",
+   "start": "2027-08-15",
+   "end": "2027-08-15",
+   "location": "K1 Circuit, Winchester, CA",
+   "kind": "race",
+   "source": "https://www.k1circuit.com/winchester/semi-pro-mini"
+  },
+  {
+   "id": "k1-circuit-2027-09-19-semi-pro-mini-series",
+   "seriesId": "k1-circuit",
+   "title": "Semi-Pro Mini Series Rd 8",
+   "start": "2027-09-19",
+   "end": "2027-09-19",
+   "location": "K1 Circuit, Winchester, CA",
+   "kind": "race",
+   "source": "https://www.k1circuit.com/winchester/semi-pro-mini"
+  },
+  {
+   "id": "k1-circuit-2027-10-10-semi-pro-mini-series",
+   "seriesId": "k1-circuit",
+   "title": "Semi-Pro Mini Series Rd 9",
+   "start": "2027-10-10",
+   "end": "2027-10-10",
+   "location": "K1 Circuit, Winchester, CA",
+   "kind": "race",
+   "source": "https://www.k1circuit.com/winchester/semi-pro-mini"
+  },
+  {
+   "id": "k1-circuit-2027-11-14-semi-pro-mini-series",
+   "seriesId": "k1-circuit",
+   "title": "Semi-Pro Mini Series Rd 10",
+   "start": "2027-11-14",
+   "end": "2027-11-14",
+   "location": "K1 Circuit, Winchester, CA",
+   "kind": "race",
+   "source": "https://www.k1circuit.com/winchester/semi-pro-mini"
   }
  ]
 }
