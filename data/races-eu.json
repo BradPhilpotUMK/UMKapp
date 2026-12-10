@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T06:01Z",
+ "updated": "2026-12-10T06:02Z",
  "country": "eu",
  "series": [
   {
@@ -1200,10 +1200,10 @@
    "venue": "Circuito Henakart, San Fernando de Henares, Spain",
    "kind": "rental",
    "short": "HNK",
-   "note": "2027 Henakart 3H Endurance and 1H Individual rounds, 11H and Madrid Championship dated (kartradar)",
+   "note": "2027 Henakart 3H Endurance R1-R7, 1H Individual R1-R7, 11H and Madrid Championship dated (kartradar)",
    "book": "https://www.henakart.com",
    "color": "#E3342F",
-   "checked": 1796882298828
+   "checked": 1796882577258
   },
   {
    "id": "rkc-asi",
@@ -1464,11 +1464,11 @@
    "venue": "Stavelot, Belgium",
    "kind": "rtrack",
    "short": "SPA",
-   "note": "2027: Kart Masters NRW 10 Apr, 24H Spa 19-20 Jun (Teesside Spa 24H under 24 Hour Series)",
+   "note": "Kart Masters NRW 10 Apr 2027; 24H Spa (KCE) under KCE/WEK, Teesside Spa 24H under 24 Hour Series",
    "book": "https://www.francorchamps-karting.be/",
    "phone": "+32 87 27 58 54",
    "color": "#E3342F",
-   "checked": 1796882416130
+   "checked": 1796882577258
   },
   {
    "id": "experience-factory-eupen",
@@ -1925,10 +1925,10 @@
    "venue": "Jesolo, Italy",
    "kind": "rtrack",
    "short": "JES",
-   "note": "No dated rental races besides 24H/25H Jesolo (covered separately)",
+   "note": "No dated rental races besides 24H/25H Jesolo and KCE Cup (under KCE/WEK and own series)",
    "book": "https://pista-azzurra.com/en/noleggio",
    "color": "#16C5D9",
-   "checked": 1793599755234
+   "checked": 1796882577258
   },
   {
    "id": "kartcenter-campillos",
@@ -1936,11 +1936,11 @@
    "venue": "Campillos, Spain",
    "kind": "rtrack",
    "short": "CMP",
-   "note": "Superpole SAC 2027 rounds listed (Superpole events also covered by superpole-campillos)",
+   "note": "GP Piston 26 Jun and 30H 9-10 Oct 2027; Superpole SAC listings withdrawn; KWC and 24H Campillos under own series",
    "book": "https://kartingcampillos.com/en/",
    "phone": "+34 951 163 120",
    "color": "#F5C542",
-   "checked": 1793599755234
+   "checked": 1796882577258
   },
   {
    "id": "henakart",
@@ -1948,11 +1948,11 @@
    "venue": "San Fernando de Henares, Spain",
    "kind": "rtrack",
    "short": "HNK",
-   "note": "2027 endurance and individual championship calendar published",
+   "note": "Henakart's own championships and endurances listed under Henakart Championships & Endurance",
    "book": "https://www.henakart.com",
    "phone": "+34 606 150 066",
    "color": "#B36BFF",
-   "checked": 1793599755234
+   "checked": 1796882577258
   },
   {
    "id": "karting-angel-burgueno",
@@ -1960,11 +1960,11 @@
    "venue": "Pedrezuela, Spain",
    "kind": "rtrack",
    "short": "KAB",
-   "note": "2027 endurance series calendar published",
+   "note": "2027 Burgueño endurance series, 10H and GP Piston dates published",
    "book": "https://www.kartingangelburgueno.com/campeonatos/",
    "phone": "+34 918 433 571",
    "color": "#FF6B6B",
-   "checked": 1793599755234
+   "checked": 1796882577258
   },
   {
    "id": "karting-sevilla",
@@ -1972,10 +1972,10 @@
    "venue": "Seville, Spain",
    "kind": "rtrack",
    "short": "SEV",
-   "note": "IRC Sprint Championship R3-R5 listed; 2027 not published yet",
+   "note": "Record Day 26 Dec and 24H Lights Off 22-24 Jan 2027",
    "book": "https://www.kartingsevilla.com/",
    "color": "#9BD13B",
-   "checked": 1793599755234
+   "checked": 1796882577258
   },
   {
    "id": "karting-villafranca",
@@ -1983,10 +1983,10 @@
    "venue": "Villafranca de Córdoba, Spain",
    "kind": "rtrack",
    "short": "VIL",
-   "note": "VRS Endurance Cup R2 22 Nov 2026 (VRS also covered separately); 2027 not published yet",
+   "note": "VRS Sprint Cup R1-R4 2027 dated; VRS Endurance Cup under its own series",
    "book": "https://kartingescaperoomcordoba.com/karting-villafranca/inicio.html",
    "color": "#22C3B0",
-   "checked": 1793599755234
+   "checked": 1796882577258
   },
   {
    "id": "ariza-racing",
@@ -1994,10 +1994,10 @@
    "venue": "Spain",
    "kind": "rtrack",
    "short": "ARZ",
-   "note": "4H endurance and Junior Cup 21 Nov 2026 listed; 2027 not published yet",
+   "note": "European Championship Qualifier 20-21 Feb 2027",
    "book": "https://arizaracing.com/",
    "color": "#8B6CF0",
-   "checked": 1793599755234
+   "checked": 1796882577258
   },
   {
    "id": "lucas-guerrero-chiva",
@@ -2005,10 +2005,10 @@
    "venue": "Chiva, Spain",
    "kind": "rtrack",
    "short": "CHV",
-   "note": "No dated rental-kart races found for the period",
+   "note": "6H Christmas 19 Dec; GP Piston rounds Apr and Aug 2027",
    "book": "https://kartodromovalencia.com/servicios/karts-de-alquiler/",
    "color": "#E3342F",
-   "checked": 1793599755234
+   "checked": 1796882577258
   },
   {
    "id": "kartodromo-alcanede",
@@ -2016,10 +2016,10 @@
    "venue": "Alcanede, Portugal",
    "kind": "rtrack",
    "short": "ALC",
-   "note": "Stone Soup Trophy R3-R4 listed (26H covered separately); 2027 not published yet",
+   "note": "Stone Soup Trophy R4 20 Dec 2026 (Endurance Cup under its own series); 2027 not published yet",
    "book": "https://www.kartalcanede.com/",
    "color": "#3BD16F",
-   "checked": 1793599755234
+   "checked": 1796882577258
   },
   {
    "id": "kartodromo-abrantes",
@@ -2027,10 +2027,10 @@
    "venue": "Abrantes, Portugal",
    "kind": "rtrack",
    "short": "ABR",
-   "note": "Endurance Trophy R5 added; Race of Champions and Joker Lap R3 listed",
+   "note": "Joker Lap Trophy R2-R3 dated",
    "book": "https://kartodromo-abrantes.com/",
    "color": "#E040C8",
-   "checked": 1793599755234
+   "checked": 1796882577258
   },
   {
    "id": "kartodromo-baltar",
@@ -3806,56 +3806,6 @@
    "source": "https://kartradar.eu/events/eupen-autumn-series-grand-finale-2026-12-29-experience-factory-eupen"
   },
   {
-   "id": "henakart-2027-01-02-kings-race",
-   "seriesId": "henakart",
-   "title": "Kings' Race",
-   "start": "2027-01-02",
-   "end": "2027-01-02",
-   "location": "Circuito Henakart, San Fernando de Henares, Spain",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/kings-race-2027-01-02-circuito-henakart"
-  },
-  {
-   "id": "henakart-2027-01-10-henakart-endurance-3h-r1",
-   "seriesId": "henakart",
-   "title": "Henakart Endurance 3H / R1",
-   "start": "2027-01-10",
-   "end": "2027-01-10",
-   "location": "Circuito Henakart, San Fernando de Henares, Spain",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/henakart-endurance-3h-r1-2027-01-10-circuito-henakart"
-  },
-  {
-   "id": "kartodromo-abrantes-2027-01-16-joker-lap-trophy-r3",
-   "seriesId": "kartodromo-abrantes",
-   "title": "Joker Lap Trophy / R3",
-   "start": "2027-01-16",
-   "end": "2027-01-16",
-   "location": "Kartódromo de Abrantes, Abrantes, Portugal",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/joker-lap-trophy-r3-2027-01-16-kartodromo-de-abrantes"
-  },
-  {
-   "id": "kartcenter-campillos-2027-01-24-superpole-sac-r1",
-   "seriesId": "kartcenter-campillos",
-   "title": "Superpole SAC / R1",
-   "start": "2027-01-24",
-   "end": "2027-01-24",
-   "location": "KartCenter Campillos, Campillos, Spain",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/superpole-sac-r1-2027-01-24-kartcenter-campillos"
-  },
-  {
-   "id": "karting-angel-burgueno-2027-01-31-2h-endurance-burgueno",
-   "seriesId": "karting-angel-burgueno",
-   "title": "2H Endurance Burgueno",
-   "start": "2027-01-31",
-   "end": "2027-01-31",
-   "location": "Karting Ángel Burgueño, Pedrezuela, Spain",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/2h-endurance-burgueno-2027-01-31-karting-angel-burgueno"
-  },
-  {
    "id": "frkc-2027-02-05-frkc-indoor-2027",
    "seriesId": "frkc",
    "title": "FRKC Indoor 2027",
@@ -3864,16 +3814,6 @@
    "location": "Metz Kart Indoor, Metz, France",
    "kind": "race",
    "source": "https://kartradar.eu/events/frkc-indoor-2027-2027-02-05-metz-kart-indoor"
-  },
-  {
-   "id": "henakart-2027-02-06-henakart-individual-1h-r1",
-   "seriesId": "henakart",
-   "title": "Henakart Individual 1H / R1",
-   "start": "2027-02-06",
-   "end": "2027-02-06",
-   "location": "Circuito Henakart, San Fernando de Henares, Spain",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/henakart-individual-1h-r1-2027-02-06-circuito-henakart"
   },
   {
    "id": "rotax-max-euro-trophy-2027-02-07-south-garda-karting",
@@ -3906,26 +3846,6 @@
    "source": "https://kartradar.eu/events/karting-cup-malo-season-2-r3-2027-02-14-karting-de-rennes"
   },
   {
-   "id": "henakart-2027-02-21-henakart-endurance-3h-r2",
-   "seriesId": "henakart",
-   "title": "Henakart Endurance 3H / R2",
-   "start": "2027-02-21",
-   "end": "2027-02-21",
-   "location": "Circuito Henakart, San Fernando de Henares, Spain",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/henakart-endurance-3h-r2-2027-02-21-circuito-henakart"
-  },
-  {
-   "id": "karting-angel-burgueno-2027-02-21-endurance-series-1h-burgueno",
-   "seriesId": "karting-angel-burgueno",
-   "title": "Endurance Series 1H Burgueno",
-   "start": "2027-02-21",
-   "end": "2027-02-21",
-   "location": "Karting Ángel Burgueño, Pedrezuela, Spain",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/endurance-series-1h-burgueno-2027-02-21-karting-angel-burgueno"
-  },
-  {
    "id": "fr-nsk-3mk-2027-02-25-rd1",
    "seriesId": "fr-nsk-3mk",
    "title": "Round 1",
@@ -3944,26 +3864,6 @@
    "location": "Erftlandring, Kerpen, Germany",
    "kind": "race",
    "source": "https://www.motorsport-xl.de/news/2026/German-Karting-Series/German-Karting-Series-2027-Eine-Serie-ein-Konzept-mehr-Kartsport-fuer-Fahrer-und-Teams-61536.html"
-  },
-  {
-   "id": "henakart-2027-03-06-henakart-individual-1h-r2",
-   "seriesId": "henakart",
-   "title": "Henakart Individual 1H / R2",
-   "start": "2027-03-06",
-   "end": "2027-03-06",
-   "location": "Circuito Henakart, San Fernando de Henares, Spain",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/henakart-individual-1h-r2-2027-03-06-circuito-henakart"
-  },
-  {
-   "id": "kartcenter-campillos-2027-03-07-superpole-sac-r2",
-   "seriesId": "kartcenter-campillos",
-   "title": "Superpole SAC / R2",
-   "start": "2027-03-07",
-   "end": "2027-03-07",
-   "location": "KartCenter Campillos, Campillos, Spain",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/superpole-sac-r2-2027-03-07-kartcenter-campillos"
   },
   {
    "id": "iame-euro-series-2027-03-10-circuito-internacional-de-zuer",
@@ -4006,16 +3906,6 @@
    "source": "https://www.motorsport-xl.de/news/2026/German-Karting-Series/German-Karting-Series-2027-Eine-Serie-ein-Konzept-mehr-Kartsport-fuer-Fahrer-und-Teams-61536.html"
   },
   {
-   "id": "karting-angel-burgueno-2027-03-21-endurance-series-1h-burgueno-r2",
-   "seriesId": "karting-angel-burgueno",
-   "title": "Endurance Series 1H Burgueno / R2",
-   "start": "2027-03-21",
-   "end": "2027-03-21",
-   "location": "Karting Ángel Burgueño, Pedrezuela, Spain",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/endurance-series-1h-burgueno-r2-2027-03-21-karting-angel-burgueno"
-  },
-  {
    "id": "rotax-max-challenge-switzerland-2027-03-21-cremona-circuit",
    "seriesId": "rotax-max-challenge-switzerland",
    "title": "RMC Round 1",
@@ -4054,16 +3944,6 @@
    "location": "Prokart Raceland, Wackersdorf, Germany",
    "kind": "race",
    "source": "https://www.motorsport-xl.de/news/2026/ROTAX-MAX-Challenge/RMC-Kalender-2027-vollstaendig-Kerpen-komplettiert-den-Tourplan-61140.html"
-  },
-  {
-   "id": "karting-angel-burgueno-2027-04-04-2h-endurance-burgueno-r2",
-   "seriesId": "karting-angel-burgueno",
-   "title": "2H Endurance Burgueno / R2",
-   "start": "2027-04-04",
-   "end": "2027-04-04",
-   "location": "Karting Ángel Burgueño, Pedrezuela, Spain",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/2h-endurance-burgueno-r2-2027-04-04-karting-angel-burgueno"
   },
   {
    "id": "sueddeutscher-adac-kart-cup-2027-04-04-schweppermannring",
@@ -4116,16 +3996,6 @@
    "source": "https://www.motorsport-xl.de/news/2026/ROTAX-MAX-Challenge/RMC-Kalender-2027-vollstaendig-Kerpen-komplettiert-den-Tourplan-61140.html"
   },
   {
-   "id": "karting-angel-burgueno-2027-04-11-endurance-series-1h-burgueno-r3",
-   "seriesId": "karting-angel-burgueno",
-   "title": "Endurance Series 1H Burgueno / R3",
-   "start": "2027-04-11",
-   "end": "2027-04-11",
-   "location": "Karting Ángel Burgueño, Pedrezuela, Spain",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/endurance-series-1h-burgueno-r3-2027-04-11-karting-angel-burgueno"
-  },
-  {
    "id": "karting-de-rennes-2027-04-11-karting-cup-malo-season-2-r5",
    "seriesId": "karting-de-rennes",
    "title": "Karting Cup Malo Season 2 / R5",
@@ -4174,16 +4044,6 @@
    "location": "Pista Azzurra, Jesolo, Italy",
    "kind": "race",
    "source": "https://www.kce-racing.it/24h-viterbo-2027/"
-  },
-  {
-   "id": "henakart-2027-04-18-henakart-endurance-3h-r3",
-   "seriesId": "henakart",
-   "title": "Henakart Endurance 3H / R3",
-   "start": "2027-04-18",
-   "end": "2027-04-18",
-   "location": "Circuito Henakart, San Fernando de Henares, Spain",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/henakart-endurance-3h-r3-2027-04-18-circuito-henakart"
   },
   {
    "id": "fia-karting-academy-trophy-2027-04-22-kristianstad-karting-circuit",
@@ -4314,16 +4174,6 @@
    "location": "Aunay-les-Bois, France",
    "kind": "race",
    "source": "https://www.mondial-karting.com/evenements2027/SaisonKarting2027.pdf"
-  },
-  {
-   "id": "henakart-2027-05-15-henakart-individual-1h-r3",
-   "seriesId": "henakart",
-   "title": "Henakart Individual 1H / R3",
-   "start": "2027-05-15",
-   "end": "2027-05-15",
-   "location": "Circuito Henakart, San Fernando de Henares, Spain",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/henakart-individual-1h-r3-2027-05-15-circuito-henakart"
   },
   {
    "id": "karting-events-bulgaria-2027-05-15-bulgaria-12-hours-and-4-hours-endurance",
@@ -4466,16 +4316,6 @@
    "source": "https://www.motorsport-xl.de/news/2026/ROTAX-MAX-Challenge/RMC-Kalender-2027-vollstaendig-Kerpen-komplettiert-den-Tourplan-61140.html"
   },
   {
-   "id": "karting-angel-burgueno-2027-06-13-2h-endurance-burgueno-r3",
-   "seriesId": "karting-angel-burgueno",
-   "title": "2H Endurance Burgueno / R3",
-   "start": "2027-06-13",
-   "end": "2027-06-13",
-   "location": "Karting Ángel Burgueño, Pedrezuela, Spain",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/2h-endurance-burgueno-r3-2027-06-13-karting-angel-burgueno"
-  },
-  {
    "id": "iame-euro-series-2027-06-16-karting-des-fagnes",
    "seriesId": "iame-euro-series",
    "title": "Round 2",
@@ -4526,16 +4366,6 @@
    "source": "https://www.kce-racing.it/24h-viterbo-2027/"
   },
   {
-   "id": "henakart-2027-06-20-henakart-endurance-3h-r4-dry-wet",
-   "seriesId": "henakart",
-   "title": "Henakart Endurance 3H / R4 (DRY-WET)",
-   "start": "2027-06-20",
-   "end": "2027-06-20",
-   "location": "Circuito Henakart, San Fernando de Henares, Spain",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/henakart-endurance-3h-r4-dry-wet-2027-06-20-circuito-henakart"
-  },
-  {
    "id": "kce-wek-endurance-2027-06-20-10-hours-of-misanino-endurance",
    "seriesId": "kce-wek-endurance",
    "title": "10 Hours of Misanino (Endurance)",
@@ -4554,16 +4384,6 @@
    "location": "Vesoul kart circuit, Vesoul, France",
    "kind": "race",
    "source": "https://www.rotaxmax.ch/wp-content/uploads/2026/10/RMC-Bulletin-2026-07-Info-Termine-2027.pdf"
-  },
-  {
-   "id": "karting-angel-burgueno-2027-06-27-endurance-series-1h-burgueno-r4",
-   "seriesId": "karting-angel-burgueno",
-   "title": "Endurance Series 1H Burgueno / R4",
-   "start": "2027-06-27",
-   "end": "2027-06-27",
-   "location": "Karting Ángel Burgueño, Pedrezuela, Spain",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/endurance-series-1h-burgueno-r4-2027-06-27-karting-angel-burgueno"
   },
   {
    "id": "fia-karting-academy-trophy-2027-07-01-prokart-raceland",
@@ -4636,16 +4456,6 @@
    "source": "https://www.adac-motorsport.de/en/deutsche-kart-meisterschaft/news/2026/dkm-2027-established-circuits-and-youth-development-opportunities"
   },
   {
-   "id": "henakart-2027-07-17-henakart-individual-1h-r4",
-   "seriesId": "henakart",
-   "title": "Henakart Individual 1H / R4",
-   "start": "2027-07-17",
-   "end": "2027-07-17",
-   "location": "Circuito Henakart, San Fernando de Henares, Spain",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/henakart-individual-1h-r4-2027-07-17-circuito-henakart"
-  },
-  {
    "id": "ffsa-championnat-de-france-2027-07-23-varennes-sur-allier",
    "seriesId": "ffsa-championnat-de-france",
    "title": "KZ2, KZ2 Master, KZ2 Gentleman / Mini 60 U10 / Feminin",
@@ -4664,16 +4474,6 @@
    "location": "Motorsportarena Mulsen, Mulsen, Germany",
    "kind": "race",
    "source": "https://www.motorsport-xl.de/news/2026/German-Karting-Series/German-Karting-Series-2027-Eine-Serie-ein-Konzept-mehr-Kartsport-fuer-Fahrer-und-Teams-61536.html"
-  },
-  {
-   "id": "kartcenter-campillos-2027-07-25-superpole-sac-r4",
-   "seriesId": "kartcenter-campillos",
-   "title": "Superpole SAC / R4",
-   "start": "2027-07-25",
-   "end": "2027-07-25",
-   "location": "KartCenter Campillos, Campillos, Spain",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/superpole-sac-r4-2027-07-25-kartcenter-campillos"
   },
   {
    "id": "kart-world-championship-2027-07-26-kart-world-championship-2027",
@@ -4776,16 +4576,6 @@
    "source": "https://kartradar.eu/events/13h10-oriokart-2027-08-14-oriokart"
   },
   {
-   "id": "henakart-2027-08-21-piston-cup",
-   "seriesId": "henakart",
-   "title": "Piston Cup",
-   "start": "2027-08-21",
-   "end": "2027-08-21",
-   "location": "Circuito Henakart, San Fernando de Henares, Spain",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/piston-cup-2027-08-21-circuito-henakart"
-  },
-  {
    "id": "iame-euro-series-2027-08-25-karting-genk",
    "seriesId": "iame-euro-series",
    "title": "Round 4",
@@ -4866,16 +4656,6 @@
    "source": "https://teessidemotorsports.co.uk/karting/24hr-karting/"
   },
   {
-   "id": "henakart-2027-09-05-henakart-endurance-3h-r5",
-   "seriesId": "henakart",
-   "title": "Henakart Endurance 3H / R5",
-   "start": "2027-09-05",
-   "end": "2027-09-05",
-   "location": "Circuito Henakart, San Fernando de Henares, Spain",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/henakart-endurance-3h-r5-2027-09-05-circuito-henakart"
-  },
-  {
    "id": "rotax-max-euro-trophy-2027-09-05-cremona-circuit",
    "seriesId": "rotax-max-euro-trophy",
    "title": "Round 4",
@@ -4916,16 +4696,6 @@
    "source": "https://www.kce-racing.it/24h-viterbo-2027/"
   },
   {
-   "id": "karting-angel-burgueno-2027-09-12-2h-endurance-burgueno-r4",
-   "seriesId": "karting-angel-burgueno",
-   "title": "2H Endurance Burgueno / R4",
-   "start": "2027-09-12",
-   "end": "2027-09-12",
-   "location": "Karting Ángel Burgueño, Pedrezuela, Spain",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/2h-endurance-burgueno-r4-2027-09-12-karting-angel-burgueno"
-  },
-  {
    "id": "dkm-2027-09-17-motorsportarena-mulsen",
    "seriesId": "dkm",
    "title": "Round 5",
@@ -4934,16 +4704,6 @@
    "location": "Motorsportarena Mulsen, Mulsen, Germany",
    "kind": "race",
    "source": "https://www.adac-motorsport.de/en/deutsche-kart-meisterschaft/news/2026/dkm-2027-established-circuits-and-youth-development-opportunities"
-  },
-  {
-   "id": "henakart-2027-09-18-henakart-individual-1h-r5",
-   "seriesId": "henakart",
-   "title": "Henakart Individual 1H / R5",
-   "start": "2027-09-18",
-   "end": "2027-09-18",
-   "location": "Circuito Henakart, San Fernando de Henares, Spain",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/henakart-individual-1h-r5-2027-09-18-circuito-henakart"
   },
   {
    "id": "rotax-max-challenge-germany-2027-09-18-erftlandring",
@@ -4964,16 +4724,6 @@
    "location": "Kartbahn Wohlen, Wohlen, Switzerland",
    "kind": "race",
    "source": "https://www.rotaxmax.ch/wp-content/uploads/2026/10/RMC-Bulletin-2026-07-Info-Termine-2027.pdf"
-  },
-  {
-   "id": "karting-angel-burgueno-2027-09-19-endurance-series-1h-burgueno-r5",
-   "seriesId": "karting-angel-burgueno",
-   "title": "Endurance Series 1H Burgueno / R5",
-   "start": "2027-09-19",
-   "end": "2027-09-19",
-   "location": "Karting Ángel Burgueño, Pedrezuela, Spain",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/endurance-series-1h-burgueno-r5-2027-09-19-karting-angel-burgueno"
   },
   {
    "id": "karting-events-bulgaria-2027-09-25-slovakia-25-hours-endurance-keb",
@@ -5026,26 +4776,6 @@
    "source": "https://www.motorsport-xl.de/news/2026/SAKC/SAKC-setzt-auf-bewaehrtes-Konzept-und-zusaetzliche-Klassen-61393.html"
   },
   {
-   "id": "henakart-2027-10-09-henakart-individual-1h-r6",
-   "seriesId": "henakart",
-   "title": "Henakart Individual 1H / R6",
-   "start": "2027-10-09",
-   "end": "2027-10-09",
-   "location": "Circuito Henakart, San Fernando de Henares, Spain",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/henakart-individual-1h-r6-2027-10-09-circuito-henakart"
-  },
-  {
-   "id": "karting-angel-burgueno-2027-10-10-endurance-series-1h-burgueno-r6",
-   "seriesId": "karting-angel-burgueno",
-   "title": "Endurance Series 1H Burgueno / R6",
-   "start": "2027-10-10",
-   "end": "2027-10-10",
-   "location": "Karting Ángel Burgueño, Pedrezuela, Spain",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/endurance-series-1h-burgueno-r6-2027-10-10-karting-angel-burgueno"
-  },
-  {
    "id": "ffsa-coupe-de-france-2027-10-15-val-d-argenton",
    "seriesId": "ffsa-coupe-de-france",
    "title": "Coupe de France & Coupe des Regions",
@@ -5054,26 +4784,6 @@
    "location": "Val d'Argenton, Argenton-les-Vallees, France",
    "kind": "race",
    "source": "https://www.mondial-karting.com/evenements2027/SaisonKarting2027.pdf"
-  },
-  {
-   "id": "henakart-2027-10-17-henakart-endurance-3h-r6",
-   "seriesId": "henakart",
-   "title": "Henakart Endurance 3H / R6",
-   "start": "2027-10-17",
-   "end": "2027-10-17",
-   "location": "Circuito Henakart, San Fernando de Henares, Spain",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/henakart-endurance-3h-r6-2027-10-17-circuito-henakart"
-  },
-  {
-   "id": "karting-angel-burgueno-2027-10-23-10h-endurance-burgueno-2027",
-   "seriesId": "karting-angel-burgueno",
-   "title": "10H Endurance Burgueno 2027",
-   "start": "2027-10-23",
-   "end": "2027-10-23",
-   "location": "Karting Ángel Burgueño, Pedrezuela, Spain",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/10h-endurance-burgueno-2027-2027-10-23-karting-angel-burgueno"
   },
   {
    "id": "karting-events-bulgaria-2027-10-23-keb-12-hours-and-4-hours-endurance-final",
@@ -5104,66 +4814,6 @@
    "location": "Leopard Circuit, Viterbo, Italy",
    "kind": "race",
    "source": "https://www.kce-racing.it/24h-viterbo-2027/"
-  },
-  {
-   "id": "henakart-2027-11-06-henakart-individual-1h-r7",
-   "seriesId": "henakart",
-   "title": "Henakart Individual 1H / R7",
-   "start": "2027-11-06",
-   "end": "2027-11-06",
-   "location": "Circuito Henakart, San Fernando de Henares, Spain",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/henakart-individual-1h-r7-2027-11-06-circuito-henakart"
-  },
-  {
-   "id": "kartcenter-campillos-2027-11-07-superpole-sac-r5",
-   "seriesId": "kartcenter-campillos",
-   "title": "Superpole SAC / R5",
-   "start": "2027-11-07",
-   "end": "2027-11-07",
-   "location": "KartCenter Campillos, Campillos, Spain",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/superpole-sac-r5-2027-11-07-kartcenter-campillos"
-  },
-  {
-   "id": "karting-angel-burgueno-2027-11-21-endurance-series-1h-burgueno-r7",
-   "seriesId": "karting-angel-burgueno",
-   "title": "Endurance Series 1H Burgueno / R7",
-   "start": "2027-11-21",
-   "end": "2027-11-21",
-   "location": "Karting Ángel Burgueño, Pedrezuela, Spain",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/endurance-series-1h-burgueno-r7-2027-11-21-karting-angel-burgueno"
-  },
-  {
-   "id": "henakart-2027-12-05-henakart-endurance-3h-r7",
-   "seriesId": "henakart",
-   "title": "Henakart Endurance 3H / R7",
-   "start": "2027-12-05",
-   "end": "2027-12-05",
-   "location": "Circuito Henakart, San Fernando de Henares, Spain",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/henakart-endurance-3h-r7-2027-12-05-circuito-henakart"
-  },
-  {
-   "id": "henakart-2027-12-18-christmas-trophy",
-   "seriesId": "henakart",
-   "title": "Christmas Trophy",
-   "start": "2027-12-18",
-   "end": "2027-12-18",
-   "location": "Circuito Henakart, San Fernando de Henares, Spain",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/christmas-trophy-2027-12-18-circuito-henakart"
-  },
-  {
-   "id": "kartcenter-campillos-2027-12-19-superpole-winter-cup",
-   "seriesId": "kartcenter-campillos",
-   "title": "Superpole Winter Cup",
-   "start": "2027-12-19",
-   "end": "2027-12-19",
-   "location": "KartCenter Campillos, Campillos, Spain",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/superpole-winter-cup-2027-12-19-kartcenter-campillos"
   },
   {
    "id": "champions-of-the-future-euro-series-2027-03-24-round-1",
@@ -6325,166 +5975,6 @@
    "source": "https://kartradar.eu/events/superpole-2h-endurance-2026-12-27-karting-campillos"
   },
   {
-   "id": "henakart-endurance-2026-12-19-christmas-trophy-202",
-   "seriesId": "henakart-endurance",
-   "title": "Christmas Trophy 2026",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "location": "Circuito Henakart, San Fernando de Henares, Spain",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/christmas-trophy-2026-2026-12-19-circuito-henakart"
-  },
-  {
-   "id": "henakart-endurance-2027-01-02-kings--race",
-   "seriesId": "henakart-endurance",
-   "title": "Kings' Race",
-   "start": "2027-01-02",
-   "end": "2027-01-02",
-   "location": "Circuito Henakart, San Fernando de Henares, Spain",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/kings-race-2027-01-02-circuito-henakart"
-  },
-  {
-   "id": "henakart-endurance-2027-01-10-henakart-endurance-3",
-   "seriesId": "henakart-endurance",
-   "title": "Henakart Endurance 3H Round 1",
-   "start": "2027-01-10",
-   "end": "2027-01-10",
-   "location": "Circuito Henakart, San Fernando de Henares, Spain",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/henakart-endurance-3h-r1-2027-01-10-circuito-henakart"
-  },
-  {
-   "id": "henakart-endurance-2027-02-06-henakart-individual-",
-   "seriesId": "henakart-endurance",
-   "title": "Henakart Individual 1H Round 1",
-   "start": "2027-02-06",
-   "end": "2027-02-06",
-   "location": "Circuito Henakart, San Fernando de Henares, Spain",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/henakart-individual-1h-r1-2027-02-06-circuito-henakart"
-  },
-  {
-   "id": "henakart-endurance-2027-02-21-henakart-endurance-3",
-   "seriesId": "henakart-endurance",
-   "title": "Henakart Endurance 3H Round 2",
-   "start": "2027-02-21",
-   "end": "2027-02-21",
-   "location": "Circuito Henakart, San Fernando de Henares, Spain",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/henakart-endurance-3h-r2-2027-02-21-circuito-henakart"
-  },
-  {
-   "id": "henakart-endurance-2027-03-20-henakart-11-hours-endurance",
-   "seriesId": "henakart-endurance",
-   "title": "Henakart 11 Hours Endurance",
-   "start": "2027-03-20",
-   "end": "2027-03-20",
-   "location": "Circuito Henakart, San Fernando de Henares, Spain",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/henakart-11h-2027-03-20-circuito-henakart"
-  },
-  {
-   "id": "henakart-endurance-2027-04-18-henakart-endurance-3",
-   "seriesId": "henakart-endurance",
-   "title": "Henakart Endurance 3H Round 3",
-   "start": "2027-04-18",
-   "end": "2027-04-18",
-   "location": "Circuito Henakart, San Fernando de Henares, Spain",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/henakart-endurance-3h-r3-2027-04-18-circuito-henakart"
-  },
-  {
-   "id": "henakart-endurance-2027-05-15-henakart-individual-",
-   "seriesId": "henakart-endurance",
-   "title": "Henakart Individual 1H Round 3",
-   "start": "2027-05-15",
-   "end": "2027-05-15",
-   "location": "Circuito Henakart, San Fernando de Henares, Spain",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/henakart-individual-1h-r3-2027-05-15-circuito-henakart"
-  },
-  {
-   "id": "henakart-endurance-2027-06-12-madrid-karting-championship",
-   "seriesId": "henakart-endurance",
-   "title": "Madrid Karting Championship",
-   "start": "2027-06-12",
-   "end": "2027-06-13",
-   "location": "Circuito Henakart, San Fernando de Henares, Spain",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/madrid-karting-championship-2027-06-12-circuito-henakart"
-  },
-  {
-   "id": "henakart-endurance-2027-07-17-henakart-individual-",
-   "seriesId": "henakart-endurance",
-   "title": "Henakart Individual 1H Round 4",
-   "start": "2027-07-17",
-   "end": "2027-07-17",
-   "location": "Circuito Henakart, San Fernando de Henares, Spain",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/henakart-individual-1h-r4-2027-07-17-circuito-henakart"
-  },
-  {
-   "id": "henakart-endurance-2027-09-05-henakart-endurance-3",
-   "seriesId": "henakart-endurance",
-   "title": "Henakart Endurance 3H Round 5",
-   "start": "2027-09-05",
-   "end": "2027-09-05",
-   "location": "Circuito Henakart, San Fernando de Henares, Spain",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/henakart-endurance-3h-r5-2027-09-05-circuito-henakart"
-  },
-  {
-   "id": "henakart-endurance-2027-09-18-henakart-individual-",
-   "seriesId": "henakart-endurance",
-   "title": "Henakart Individual 1H Round 5",
-   "start": "2027-09-18",
-   "end": "2027-09-18",
-   "location": "Circuito Henakart, San Fernando de Henares, Spain",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/henakart-individual-1h-r5-2027-09-18-circuito-henakart"
-  },
-  {
-   "id": "henakart-endurance-2027-10-09-henakart-individual-",
-   "seriesId": "henakart-endurance",
-   "title": "Henakart Individual 1H Round 6",
-   "start": "2027-10-09",
-   "end": "2027-10-09",
-   "location": "Circuito Henakart, San Fernando de Henares, Spain",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/henakart-individual-1h-r6-2027-10-09-circuito-henakart"
-  },
-  {
-   "id": "henakart-endurance-2027-10-17-henakart-endurance-3",
-   "seriesId": "henakart-endurance",
-   "title": "Henakart Endurance 3H Round 6",
-   "start": "2027-10-17",
-   "end": "2027-10-17",
-   "location": "Circuito Henakart, San Fernando de Henares, Spain",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/henakart-endurance-3h-r6-2027-10-17-circuito-henakart"
-  },
-  {
-   "id": "henakart-endurance-2027-12-05-henakart-endurance-3",
-   "seriesId": "henakart-endurance",
-   "title": "Henakart Endurance 3H Round 7",
-   "start": "2027-12-05",
-   "end": "2027-12-05",
-   "location": "Circuito Henakart, San Fernando de Henares, Spain",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/henakart-endurance-3h-r7-2027-12-05-circuito-henakart"
-  },
-  {
-   "id": "henakart-endurance-2027-12-18-christmas-trophy-202",
-   "seriesId": "henakart-endurance",
-   "title": "Christmas Trophy 2027",
-   "start": "2027-12-18",
-   "end": "2027-12-18",
-   "location": "Circuito Henakart, San Fernando de Henares, Spain",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/christmas-trophy-2027-12-18-circuito-henakart"
-  },
-  {
    "id": "grimma-rental-karting-series-2026-12-18-grks-singlesprint-championship-round-10",
    "seriesId": "grimma-rental-karting-series",
    "title": "GRKS Singlesprint Championship Round 10",
@@ -7063,26 +6553,6 @@
    "location": "Karting des Fagnes, Mariembourg, Belgium",
    "kind": "race",
    "source": "https://kartradar.eu/events/kft-sprint-2027-r7-2027-11-28-karting-des-fagnes"
-  },
-  {
-   "id": "karting-spa-francorchamps-2027-04-10-kart-masters-nrw-spa",
-   "seriesId": "karting-spa-francorchamps",
-   "title": "Kart Masters NRW Spa",
-   "start": "2027-04-10",
-   "end": "2027-04-10",
-   "location": "Karting Spa-Francorchamps, Stavelot, Belgium",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/kart-masters-nrw-spa-2027-04-10-karting-spa-francorchamps"
-  },
-  {
-   "id": "karting-spa-francorchamps-2027-06-19-24h-spa",
-   "seriesId": "karting-spa-francorchamps",
-   "title": "24H Spa",
-   "start": "2027-06-19",
-   "end": "2027-06-20",
-   "location": "Karting Spa-Francorchamps, Stavelot, Belgium",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/24h-spa-2027-06-19-karting-spa-francorchamps"
   },
   {
    "id": "kartcentrum-lelystad-2026-12-19-1-hour-oliebollen-ra",
@@ -8213,6 +7683,506 @@
    "location": "Lignano Circuit, Lignano Sabbiadoro, Italy",
    "kind": "race",
    "source": "https://kartradar.eu/events/24h-lignano-international-cup-2027-05-08-lignano-circuit"
+  },
+  {
+   "id": "kartcenter-campillos-2027-06-26-gp-piston-2027---and",
+   "seriesId": "kartcenter-campillos",
+   "title": "GP Piston 2027 / Andalucía",
+   "start": "2027-06-26",
+   "end": "2027-06-26",
+   "location": "KartCenter Campillos, Campillos, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/gp-piston-2027-andalucia-2027-06-26-kartcenter-campillos"
+  },
+  {
+   "id": "kartcenter-campillos-2027-10-09-30h-karting-campillo",
+   "seriesId": "kartcenter-campillos",
+   "title": "30H Karting Campillos",
+   "start": "2027-10-09",
+   "end": "2027-10-10",
+   "location": "KartCenter Campillos, Campillos, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/30h-karting-campillos-2027-10-09-kartcenter-campillos"
+  },
+  {
+   "id": "henakart-2027-08-21-piston-cup",
+   "seriesId": "henakart",
+   "title": "Piston Cup",
+   "start": "2027-08-21",
+   "end": "2027-08-21",
+   "location": "Circuito Henakart, San Fernando de Henares, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/piston-cup-2027-08-21-circuito-henakart"
+  },
+  {
+   "id": "henakart-endurance-2026-12-19-christmas-trophy-202",
+   "seriesId": "henakart-endurance",
+   "title": "Christmas Trophy 2026",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "location": "Circuito Henakart, San Fernando de Henares, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/christmas-trophy-2026-2026-12-19-circuito-henakart"
+  },
+  {
+   "id": "henakart-endurance-2027-01-02-kings--race",
+   "seriesId": "henakart-endurance",
+   "title": "Kings' Race",
+   "start": "2027-01-02",
+   "end": "2027-01-02",
+   "location": "Circuito Henakart, San Fernando de Henares, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/kings-race-2027-01-02-circuito-henakart"
+  },
+  {
+   "id": "henakart-endurance-2027-01-10-henakart-endurance-3",
+   "seriesId": "henakart-endurance",
+   "title": "Henakart Endurance 3H Round 1",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "location": "Circuito Henakart, San Fernando de Henares, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/henakart-endurance-3h-r1-2027-01-10-circuito-henakart"
+  },
+  {
+   "id": "henakart-endurance-2027-02-06-henakart-individual-",
+   "seriesId": "henakart-endurance",
+   "title": "Henakart Individual 1H Round 1",
+   "start": "2027-02-06",
+   "end": "2027-02-06",
+   "location": "Circuito Henakart, San Fernando de Henares, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/henakart-individual-1h-r1-2027-02-06-circuito-henakart"
+  },
+  {
+   "id": "henakart-endurance-2027-02-21-henakart-endurance-3",
+   "seriesId": "henakart-endurance",
+   "title": "Henakart Endurance 3H Round 2",
+   "start": "2027-02-21",
+   "end": "2027-02-21",
+   "location": "Circuito Henakart, San Fernando de Henares, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/henakart-endurance-3h-r2-2027-02-21-circuito-henakart"
+  },
+  {
+   "id": "henakart-endurance-2027-03-20-henakart-11-hours-endurance",
+   "seriesId": "henakart-endurance",
+   "title": "Henakart 11 Hours Endurance",
+   "start": "2027-03-20",
+   "end": "2027-03-20",
+   "location": "Circuito Henakart, San Fernando de Henares, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/henakart-11h-2027-03-20-circuito-henakart"
+  },
+  {
+   "id": "henakart-endurance-2027-04-18-henakart-endurance-3",
+   "seriesId": "henakart-endurance",
+   "title": "Henakart Endurance 3H Round 3",
+   "start": "2027-04-18",
+   "end": "2027-04-18",
+   "location": "Circuito Henakart, San Fernando de Henares, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/henakart-endurance-3h-r3-2027-04-18-circuito-henakart"
+  },
+  {
+   "id": "henakart-endurance-2027-05-15-henakart-individual-",
+   "seriesId": "henakart-endurance",
+   "title": "Henakart Individual 1H Round 3",
+   "start": "2027-05-15",
+   "end": "2027-05-15",
+   "location": "Circuito Henakart, San Fernando de Henares, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/henakart-individual-1h-r3-2027-05-15-circuito-henakart"
+  },
+  {
+   "id": "henakart-endurance-2027-06-12-madrid-karting-championship",
+   "seriesId": "henakart-endurance",
+   "title": "Madrid Karting Championship",
+   "start": "2027-06-12",
+   "end": "2027-06-13",
+   "location": "Circuito Henakart, San Fernando de Henares, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/madrid-karting-championship-2027-06-12-circuito-henakart"
+  },
+  {
+   "id": "henakart-endurance-2027-07-17-henakart-individual-",
+   "seriesId": "henakart-endurance",
+   "title": "Henakart Individual 1H Round 4",
+   "start": "2027-07-17",
+   "end": "2027-07-17",
+   "location": "Circuito Henakart, San Fernando de Henares, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/henakart-individual-1h-r4-2027-07-17-circuito-henakart"
+  },
+  {
+   "id": "henakart-endurance-2027-09-05-henakart-endurance-3",
+   "seriesId": "henakart-endurance",
+   "title": "Henakart Endurance 3H Round 5",
+   "start": "2027-09-05",
+   "end": "2027-09-05",
+   "location": "Circuito Henakart, San Fernando de Henares, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/henakart-endurance-3h-r5-2027-09-05-circuito-henakart"
+  },
+  {
+   "id": "henakart-endurance-2027-09-18-henakart-individual-",
+   "seriesId": "henakart-endurance",
+   "title": "Henakart Individual 1H Round 5",
+   "start": "2027-09-18",
+   "end": "2027-09-18",
+   "location": "Circuito Henakart, San Fernando de Henares, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/henakart-individual-1h-r5-2027-09-18-circuito-henakart"
+  },
+  {
+   "id": "henakart-endurance-2027-10-09-henakart-individual-",
+   "seriesId": "henakart-endurance",
+   "title": "Henakart Individual 1H Round 6",
+   "start": "2027-10-09",
+   "end": "2027-10-09",
+   "location": "Circuito Henakart, San Fernando de Henares, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/henakart-individual-1h-r6-2027-10-09-circuito-henakart"
+  },
+  {
+   "id": "henakart-endurance-2027-10-17-henakart-endurance-3",
+   "seriesId": "henakart-endurance",
+   "title": "Henakart Endurance 3H Round 6",
+   "start": "2027-10-17",
+   "end": "2027-10-17",
+   "location": "Circuito Henakart, San Fernando de Henares, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/henakart-endurance-3h-r6-2027-10-17-circuito-henakart"
+  },
+  {
+   "id": "henakart-endurance-2027-12-05-henakart-endurance-3",
+   "seriesId": "henakart-endurance",
+   "title": "Henakart Endurance 3H Round 7",
+   "start": "2027-12-05",
+   "end": "2027-12-05",
+   "location": "Circuito Henakart, San Fernando de Henares, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/henakart-endurance-3h-r7-2027-12-05-circuito-henakart"
+  },
+  {
+   "id": "henakart-endurance-2027-12-18-christmas-trophy-202",
+   "seriesId": "henakart-endurance",
+   "title": "Christmas Trophy 2027",
+   "start": "2027-12-18",
+   "end": "2027-12-18",
+   "location": "Circuito Henakart, San Fernando de Henares, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/christmas-trophy-2027-12-18-circuito-henakart"
+  },
+  {
+   "id": "henakart-endurance-2027-03-06-henakart-individual-",
+   "seriesId": "henakart-endurance",
+   "title": "Henakart Individual 1H Round 2",
+   "start": "2027-03-06",
+   "end": "2027-03-06",
+   "location": "Circuito Henakart, San Fernando de Henares, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/henakart-individual-1h-r2-2027-03-06-circuito-henakart"
+  },
+  {
+   "id": "henakart-endurance-2027-06-20-henakart-endurance-3",
+   "seriesId": "henakart-endurance",
+   "title": "Henakart Endurance 3H Round 4 (Dry-Wet)",
+   "start": "2027-06-20",
+   "end": "2027-06-20",
+   "location": "Circuito Henakart, San Fernando de Henares, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/henakart-endurance-3h-r4-dry-wet-2027-06-20-circuito-henakart"
+  },
+  {
+   "id": "henakart-endurance-2027-11-06-henakart-individual-",
+   "seriesId": "henakart-endurance",
+   "title": "Henakart Individual 1H Round 7",
+   "start": "2027-11-06",
+   "end": "2027-11-06",
+   "location": "Circuito Henakart, San Fernando de Henares, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/henakart-individual-1h-r7-2027-11-06-circuito-henakart"
+  },
+  {
+   "id": "karting-spa-francorchamps-2027-04-10-kart-masters-nrw-spa",
+   "seriesId": "karting-spa-francorchamps",
+   "title": "Kart Masters NRW Spa",
+   "start": "2027-04-10",
+   "end": "2027-04-10",
+   "location": "Karting Spa-Francorchamps, Stavelot, Belgium",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/kart-masters-nrw-spa-2027-04-10-karting-spa-francorchamps"
+  },
+  {
+   "id": "karting-angel-burgueno-2026-12-12-gp-piston-2026",
+   "seriesId": "karting-angel-burgueno",
+   "title": "GP Piston 2026",
+   "start": "2026-12-12",
+   "end": "2026-12-12",
+   "location": "Karting Ángel Burgueño, Pedrezuela, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/gp-piston-2026-2026-12-12-karting-angel-burgueno"
+  },
+  {
+   "id": "karting-angel-burgueno-2027-01-31-2h-endurance-burgueno",
+   "seriesId": "karting-angel-burgueno",
+   "title": "2H Endurance Burgueno",
+   "start": "2027-01-31",
+   "end": "2027-01-31",
+   "location": "Karting Ángel Burgueño, Pedrezuela, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/2h-endurance-burgueno-2027-01-31-karting-angel-burgueno"
+  },
+  {
+   "id": "karting-angel-burgueno-2027-02-21-endurance-series-1h-burgueno",
+   "seriesId": "karting-angel-burgueno",
+   "title": "Endurance Series 1H Burgueno",
+   "start": "2027-02-21",
+   "end": "2027-02-21",
+   "location": "Karting Ángel Burgueño, Pedrezuela, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/endurance-series-1h-burgueno-2027-02-21-karting-angel-burgueno"
+  },
+  {
+   "id": "karting-angel-burgueno-2027-03-21-endurance-series-1h-burgueno-r2",
+   "seriesId": "karting-angel-burgueno",
+   "title": "Endurance Series 1H Burgueno / R2",
+   "start": "2027-03-21",
+   "end": "2027-03-21",
+   "location": "Karting Ángel Burgueño, Pedrezuela, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/endurance-series-1h-burgueno-r2-2027-03-21-karting-angel-burgueno"
+  },
+  {
+   "id": "karting-angel-burgueno-2027-04-04-2h-endurance-burgueno-r2",
+   "seriesId": "karting-angel-burgueno",
+   "title": "2H Endurance Burgueno / R2",
+   "start": "2027-04-04",
+   "end": "2027-04-04",
+   "location": "Karting Ángel Burgueño, Pedrezuela, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/2h-endurance-burgueno-r2-2027-04-04-karting-angel-burgueno"
+  },
+  {
+   "id": "karting-angel-burgueno-2027-04-11-endurance-series-1h-burgueno-r3",
+   "seriesId": "karting-angel-burgueno",
+   "title": "Endurance Series 1H Burgueno / R3",
+   "start": "2027-04-11",
+   "end": "2027-04-11",
+   "location": "Karting Ángel Burgueño, Pedrezuela, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/endurance-series-1h-burgueno-r3-2027-04-11-karting-angel-burgueno"
+  },
+  {
+   "id": "karting-angel-burgueno-2027-06-13-2h-endurance-burgueno-r3",
+   "seriesId": "karting-angel-burgueno",
+   "title": "2H Endurance Burgueno / R3",
+   "start": "2027-06-13",
+   "end": "2027-06-13",
+   "location": "Karting Ángel Burgueño, Pedrezuela, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/2h-endurance-burgueno-r3-2027-06-13-karting-angel-burgueno"
+  },
+  {
+   "id": "karting-angel-burgueno-2027-06-27-endurance-series-1h-burgueno-r4",
+   "seriesId": "karting-angel-burgueno",
+   "title": "Endurance Series 1H Burgueno / R4",
+   "start": "2027-06-27",
+   "end": "2027-06-27",
+   "location": "Karting Ángel Burgueño, Pedrezuela, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/endurance-series-1h-burgueno-r4-2027-06-27-karting-angel-burgueno"
+  },
+  {
+   "id": "karting-angel-burgueno-2027-07-10-gp-piston-2027---mad",
+   "seriesId": "karting-angel-burgueno",
+   "title": "GP Piston 2027 / Madrid I",
+   "start": "2027-07-10",
+   "end": "2027-07-10",
+   "location": "Karting Ángel Burgueño, Pedrezuela, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/gp-piston-2027-madrid-i-2027-07-10-karting-angel-burgueno"
+  },
+  {
+   "id": "karting-angel-burgueno-2027-09-12-2h-endurance-burgueno-r4",
+   "seriesId": "karting-angel-burgueno",
+   "title": "2H Endurance Burgueno / R4",
+   "start": "2027-09-12",
+   "end": "2027-09-12",
+   "location": "Karting Ángel Burgueño, Pedrezuela, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/2h-endurance-burgueno-r4-2027-09-12-karting-angel-burgueno"
+  },
+  {
+   "id": "karting-angel-burgueno-2027-09-18-gp-piston-2027---mad",
+   "seriesId": "karting-angel-burgueno",
+   "title": "GP Piston 2027 / Madrid II",
+   "start": "2027-09-18",
+   "end": "2027-09-18",
+   "location": "Karting Ángel Burgueño, Pedrezuela, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/gp-piston-2027-madrid-ii-2027-09-18-karting-angel-burgueno"
+  },
+  {
+   "id": "karting-angel-burgueno-2027-09-19-endurance-series-1h-burgueno-r5",
+   "seriesId": "karting-angel-burgueno",
+   "title": "Endurance Series 1H Burgueno / R5",
+   "start": "2027-09-19",
+   "end": "2027-09-19",
+   "location": "Karting Ángel Burgueño, Pedrezuela, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/endurance-series-1h-burgueno-r5-2027-09-19-karting-angel-burgueno"
+  },
+  {
+   "id": "karting-angel-burgueno-2027-10-10-endurance-series-1h-burgueno-r6",
+   "seriesId": "karting-angel-burgueno",
+   "title": "Endurance Series 1H Burgueno / R6",
+   "start": "2027-10-10",
+   "end": "2027-10-10",
+   "location": "Karting Ángel Burgueño, Pedrezuela, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/endurance-series-1h-burgueno-r6-2027-10-10-karting-angel-burgueno"
+  },
+  {
+   "id": "karting-angel-burgueno-2027-10-23-10h-endurance-burgueno-2027",
+   "seriesId": "karting-angel-burgueno",
+   "title": "10H Endurance Burgueno 2027",
+   "start": "2027-10-23",
+   "end": "2027-10-23",
+   "location": "Karting Ángel Burgueño, Pedrezuela, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/10h-endurance-burgueno-2027-2027-10-23-karting-angel-burgueno"
+  },
+  {
+   "id": "karting-angel-burgueno-2027-11-21-endurance-series-1h-burgueno-r7",
+   "seriesId": "karting-angel-burgueno",
+   "title": "Endurance Series 1H Burgueno / R7",
+   "start": "2027-11-21",
+   "end": "2027-11-21",
+   "location": "Karting Ángel Burgueño, Pedrezuela, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/endurance-series-1h-burgueno-r7-2027-11-21-karting-angel-burgueno"
+  },
+  {
+   "id": "karting-sevilla-2026-12-26-paketes-cup-record-d",
+   "seriesId": "karting-sevilla",
+   "title": "Paketes Cup Record Day Sprints",
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "location": "Karting Sevilla, Seville, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/paketes-cup-record-day-sprints-2026-12-26-karting-sevilla"
+  },
+  {
+   "id": "karting-sevilla-2027-01-22-24h-lights-off-sevil",
+   "seriesId": "karting-sevilla",
+   "title": "24H Lights Off Sevilla",
+   "start": "2027-01-22",
+   "end": "2027-01-24",
+   "location": "Karting Sevilla, Seville, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/24h-lights-off-sevilla-2027-01-22-karting-sevilla"
+  },
+  {
+   "id": "karting-villafranca-2027-01-10-vrs-sprint-cup-r1",
+   "seriesId": "karting-villafranca",
+   "title": "VRS Sprint Cup R1",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "location": "Circuito de Villafranca, Villafranca de Córdoba, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/vrs-sprint-cup-r1-2027-01-10-circuito-de-villafranca"
+  },
+  {
+   "id": "karting-villafranca-2027-02-07-vrs-sprint-cup-r2",
+   "seriesId": "karting-villafranca",
+   "title": "VRS Sprint Cup R2",
+   "start": "2027-02-07",
+   "end": "2027-02-07",
+   "location": "Circuito de Villafranca, Villafranca de Córdoba, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/vrs-sprint-cup-r2-2027-02-07-circuito-de-villafranca"
+  },
+  {
+   "id": "karting-villafranca-2027-03-14-vrs-sprint-cup-r3",
+   "seriesId": "karting-villafranca",
+   "title": "VRS Sprint Cup R3",
+   "start": "2027-03-14",
+   "end": "2027-03-14",
+   "location": "Circuito de Villafranca, Villafranca de Córdoba, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/vrs-sprint-cup-r3-2027-03-14-circuito-de-villafranca"
+  },
+  {
+   "id": "karting-villafranca-2027-05-16-vrs-sprint-cup-r4",
+   "seriesId": "karting-villafranca",
+   "title": "VRS Sprint Cup R4",
+   "start": "2027-05-16",
+   "end": "2027-05-16",
+   "location": "Circuito de Villafranca, Villafranca de Córdoba, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/vrs-sprint-cup-r4-2027-05-16-circuito-de-villafranca"
+  },
+  {
+   "id": "ariza-racing-2027-02-20-european-championshi",
+   "seriesId": "ariza-racing",
+   "title": "European Championship Qualifier 2027",
+   "start": "2027-02-20",
+   "end": "2027-02-21",
+   "location": "Ariza Racing Circuit, Ariza, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/european-championship-qualifier-2027-2027-02-20-ariza-racing-circuit"
+  },
+  {
+   "id": "lucas-guerrero-chiva-2026-12-19-6h-christmas-valenci",
+   "seriesId": "lucas-guerrero-chiva",
+   "title": "6H Christmas Valencia",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "location": "Kartódromo Lucas Guerrero, Chiva, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/6h-christmas-valencia-2026-12-19-kartodromo-internacional-lucas-guerrero"
+  },
+  {
+   "id": "lucas-guerrero-chiva-2027-04-03-gp-piston-2027---val",
+   "seriesId": "lucas-guerrero-chiva",
+   "title": "GP Piston 2027 / Valencia I",
+   "start": "2027-04-03",
+   "end": "2027-04-03",
+   "location": "Kartódromo Lucas Guerrero, Chiva, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/gp-piston-2027-valencia-i-2027-04-03-circuito-internacional-lucas-guerrero"
+  },
+  {
+   "id": "lucas-guerrero-chiva-2027-08-07-gp-piston-2027---val",
+   "seriesId": "lucas-guerrero-chiva",
+   "title": "GP Piston 2027 / Valencia II",
+   "start": "2027-08-07",
+   "end": "2027-08-07",
+   "location": "Kartódromo Lucas Guerrero, Chiva, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/gp-piston-2027-valencia-ii-2027-08-07-circuito-internacional-lucas-guerrero"
+  },
+  {
+   "id": "kartodromo-abrantes-2026-12-12-joker-lap-trophy---r",
+   "seriesId": "kartodromo-abrantes",
+   "title": "Joker Lap Trophy / R2",
+   "start": "2026-12-12",
+   "end": "2026-12-12",
+   "location": "Kartódromo de Abrantes, Abrantes, Portugal",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/joker-lap-trophy-r2-2026-12-12-kartodromo-de-abrantes"
+  },
+  {
+   "id": "kartodromo-abrantes-2027-01-16-joker-lap-trophy-r3",
+   "seriesId": "kartodromo-abrantes",
+   "title": "Joker Lap Trophy / R3",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "location": "Kartódromo de Abrantes, Abrantes, Portugal",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/joker-lap-trophy-r3-2027-01-16-kartodromo-de-abrantes"
   }
  ]
 }
