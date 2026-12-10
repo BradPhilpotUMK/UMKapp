@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T05:58Z",
+ "updated": "2026-12-10T05:59Z",
  "country": "eu",
  "series": [
   {
@@ -1233,10 +1233,10 @@
    "venue": "Europe, multiple venues",
    "kind": "rental",
    "short": "RRKC",
-   "note": "Stored dates unchanged (kartradar listing); 2027 not published yet",
+   "note": "13 Dec 2026 round confirmed (kartradar); 2027 not published yet",
    "book": "https://kartradar.eu/events/romagna-rental-karting-championship-2026-11-15-circuito-di-siena",
    "color": "#4C8DFF",
-   "checked": 1793599755234
+   "checked": 1796882342021
   },
   {
    "id": "grimma-rental-karting-series",
@@ -1244,10 +1244,10 @@
    "venue": "Grimma Kart Center, Grimma, Germany",
    "kind": "rental",
    "short": "GRKS",
-   "note": "Stored dates unchanged (kartradar listing); 2027 not published yet",
+   "note": "2027 GRKS Singlesprint, Amateursprint and endurance rounds published (kartradar); GIKC and 25H Grimma under the track",
    "book": "https://linktr.ee/kartcentergrimma",
    "color": "#F5A623",
-   "checked": 1793599755234
+   "checked": 1796882342021
   },
   {
    "id": "ouest-karting-winter-challenge",
@@ -1255,10 +1255,10 @@
    "venue": "Ouest Karting, Aunay-les-Bois, France",
    "kind": "rental",
    "short": "OWC",
-   "note": "Stored dates unchanged (kartradar listing incl. 2027 dates); nothing newer found",
+   "note": "2026-27 Winter Challenge rounds to the 13 Mar 2027 final",
    "book": "https://ouest-karting-normandie.com/les-courses/",
    "color": "#16C5D9",
-   "checked": 1793599755234
+   "checked": 1796882342021
   },
   {
    "id": "alcanede-endurance",
@@ -1266,10 +1266,10 @@
    "venue": "Kartódromo de Alcanede, Alcanede, Portugal",
    "kind": "rental",
    "short": "ALC",
-   "note": "26H (7-8 Nov) and 7H Endurance Cup R4 (12 Dec) confirmed; 2027 not published yet",
+   "note": "7H Endurance Cup R4 12 Dec 2026 confirmed; 2027 not published yet",
    "book": "https://www.kartalcanede.com/",
    "color": "#F5C542",
-   "checked": 1793599755234
+   "checked": 1796882342021
   },
   {
    "id": "25h-of-greece",
@@ -1277,10 +1277,10 @@
    "venue": "Go Kart Volan, Thessaloniki, Greece",
    "kind": "rental",
    "short": "GR25",
-   "note": "Stored dates unchanged (kartradar listing); 2027 not published yet",
+   "note": "No 2027 edition published yet",
    "book": "https://kartvolan.gr/",
    "color": "#B36BFF",
-   "checked": 1793599755234
+   "checked": 1796882342021
   },
   {
    "id": "12h-kartbaan-oldenzaal",
@@ -1288,10 +1288,10 @@
    "venue": "Kartbaan Oldenzaal, Oldenzaal, Netherlands",
    "kind": "rental",
    "short": "OLD12",
-   "note": "Stored dates unchanged (kartradar listing); 2027 not published yet",
+   "note": "No 2027 edition published yet",
    "book": "https://kartbaanoldenzaal.nl/en/races/12-hour-race-2026/",
    "color": "#FF6B6B",
-   "checked": 1793599755234
+   "checked": 1796882342021
   },
   {
    "id": "le-mans-karting-endurance",
@@ -1299,10 +1299,10 @@
    "venue": "Karting des 24 Heures, Le Mans, France",
    "kind": "rental",
    "short": "LM",
-   "note": "Open Kart endurance races through Dec 2026; 2027 dates not published yet",
+   "note": "4H Open Kart 12 Dec 2026 confirmed; 2027 endurance dates not published yet",
    "book": "https://www.lemans-karting.com/karting/open-kart/",
    "color": "#9BD13B",
-   "checked": 1793599755234
+   "checked": 1796882342021
   },
   {
    "id": "7h-osona",
@@ -1310,10 +1310,10 @@
    "venue": "Circuit d'Osona, Catalonia, Spain",
    "kind": "rental",
    "short": "OSO",
-   "note": "Stored dates unchanged (kartradar listing); 2027 not published yet",
+   "note": "No 2027 edition published yet",
    "book": "https://circuitosona.com",
    "color": "#22C3B0",
-   "checked": 1793599755234
+   "checked": 1796882342021
   },
   {
    "id": "6h-beausoleil-laval",
@@ -1321,10 +1321,10 @@
    "venue": "Circuit Beausoleil, Laval, France",
    "kind": "rental",
    "short": "LAV",
-   "note": "Stored dates unchanged (kartradar listing); 2027 not published yet",
+   "note": "No 2027 6H date published yet",
    "book": "https://www.karting-laval.fr",
    "color": "#8B6CF0",
-   "checked": 1793599755234
+   "checked": 1796882342021
   },
   {
    "id": "25h-gran-canaria",
@@ -1332,10 +1332,10 @@
    "venue": "Parque del Motor, Gran Canaria, Spain",
    "kind": "rental",
    "short": "GC25",
-   "note": "Stored dates unchanged (kartradar listing); 2027 not published yet",
+   "note": "2026 edition held 5-6 Dec; 2027 not published yet",
    "book": "https://parquedelmotor.com/producto/endurance-25h-sws-05-12-2026/",
    "color": "#E3342F",
-   "checked": 1793599755234
+   "checked": 1796882342021
   },
   {
    "id": "13h-reverse-chorzow",
@@ -3656,16 +3656,6 @@
    "source": "https://kartradar.eu/events/7h-christmas-endurance-2026-12-12-kart-go"
   },
   {
-   "id": "ouest-karting-winter-challenge-2026-12-12-winter-challenge-7-hours-endurance-round",
-   "seriesId": "ouest-karting-winter-challenge",
-   "title": "Winter Challenge 7 Hours Endurance Round 4",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "location": "Ouest Karting, Aunay-les-Bois, France",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/winter-challenge-7h-r4-2026-12-12-ouest-karting"
-  },
-  {
    "id": "rko-angerville-2026-12-12-rko-christmas-gp",
    "seriesId": "rko-angerville",
    "title": "RKO Christmas GP",
@@ -3844,16 +3834,6 @@
    "location": "Kart & Go, Italy",
    "kind": "race",
    "source": "https://kartradar.eu/events/draft-cup-kart-go-r12-2026-12-17-kart-go"
-  },
-  {
-   "id": "grimma-rental-karting-series-2026-12-18-grks-singlesprint-championship-round-10",
-   "seriesId": "grimma-rental-karting-series",
-   "title": "GRKS Singlesprint Championship Round 10",
-   "start": "2026-12-18",
-   "end": "2026-12-18",
-   "location": "Grimma Kart Center, Grimma, Germany",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/grks-singlesprint-championship-r10-2026-12-18-grimma-kart-center"
   },
   {
    "id": "24h-la-conca-2026-12-19-24-hours-of-la-conca",
@@ -4284,16 +4264,6 @@
    "location": "Kartbahn Ampfing, Ampfing, Germany",
    "kind": "race",
    "source": "https://kartshop-ampfing.de/collections/leihkart-rennen"
-  },
-  {
-   "id": "ouest-karting-winter-challenge-2027-03-13-winter-challenge-7-hours-endurance-final",
-   "seriesId": "ouest-karting-winter-challenge",
-   "title": "Winter Challenge 7 Hours Endurance Final",
-   "start": "2027-03-13",
-   "end": "2027-03-13",
-   "location": "Ouest Karting, Aunay-les-Bois, France",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/winter-challenge-7h-final-r10-2027-03-13-ouest-karting"
   },
   {
    "id": "karting-de-rennes-2027-03-14-karting-cup-malo-season-2-r4",
@@ -6893,6 +6863,316 @@
    "location": "Circuito Henakart, San Fernando de Henares, Spain",
    "kind": "race",
    "source": "https://kartradar.eu/events/christmas-trophy-2027-12-18-circuito-henakart"
+  },
+  {
+   "id": "grimma-rental-karting-series-2026-12-18-grks-singlesprint-championship-round-10",
+   "seriesId": "grimma-rental-karting-series",
+   "title": "GRKS Singlesprint Championship Round 10",
+   "start": "2026-12-18",
+   "end": "2026-12-18",
+   "location": "Grimma Kart Center, Grimma, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/grks-singlesprint-championship-r10-2026-12-18-grimma-kart-center"
+  },
+  {
+   "id": "grimma-rental-karting-series-2027-01-15-grks-singlesprint-ch",
+   "seriesId": "grimma-rental-karting-series",
+   "title": "GRKS Singlesprint Championship Round 1",
+   "start": "2027-01-15",
+   "end": "2027-01-15",
+   "location": "Grimma Kart Center, Grimma, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/grks-singlesprint-championship-r1-2027-01-15-grimma-kart-center"
+  },
+  {
+   "id": "grimma-rental-karting-series-2027-02-26-grks-singlesprint-ch",
+   "seriesId": "grimma-rental-karting-series",
+   "title": "GRKS Singlesprint Championship Round 2",
+   "start": "2027-02-26",
+   "end": "2027-02-26",
+   "location": "Grimma Kart Center, Grimma, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/grks-singlesprint-championship-r2-2027-02-26-grimma-kart-center"
+  },
+  {
+   "id": "grimma-rental-karting-series-2027-02-27-grks-6-hours-round-1",
+   "seriesId": "grimma-rental-karting-series",
+   "title": "GRKS 6 Hours Round 1",
+   "start": "2027-02-27",
+   "end": "2027-02-27",
+   "location": "Grimma Kart Center, Grimma, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/grimma-rental-karting-series-6h-r1-2027-02-27-grimma-kart-center"
+  },
+  {
+   "id": "grimma-rental-karting-series-2027-03-05-grks-amateursprint-r",
+   "seriesId": "grimma-rental-karting-series",
+   "title": "GRKS Amateursprint Round 1",
+   "start": "2027-03-05",
+   "end": "2027-03-05",
+   "location": "Grimma Kart Center, Grimma, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/grks-amateursprint-r1-2027-03-05-grimma-kart-center"
+  },
+  {
+   "id": "grimma-rental-karting-series-2027-03-12-grks-singlesprint-ch",
+   "seriesId": "grimma-rental-karting-series",
+   "title": "GRKS Singlesprint Championship Round 3",
+   "start": "2027-03-12",
+   "end": "2027-03-12",
+   "location": "Grimma Kart Center, Grimma, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/grks-singlesprint-championship-r3-2027-03-12-grimma-kart-center"
+  },
+  {
+   "id": "grimma-rental-karting-series-2027-04-16-grks-singlesprint-ch",
+   "seriesId": "grimma-rental-karting-series",
+   "title": "GRKS Singlesprint Championship Round 4",
+   "start": "2027-04-16",
+   "end": "2027-04-16",
+   "location": "Grimma Kart Center, Grimma, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/grks-singlesprint-championship-r4-2027-04-16-grimma-kart-center"
+  },
+  {
+   "id": "grimma-rental-karting-series-2027-04-17-grks-8-hours-round-2",
+   "seriesId": "grimma-rental-karting-series",
+   "title": "GRKS 8 Hours Round 2",
+   "start": "2027-04-17",
+   "end": "2027-04-17",
+   "location": "Grimma Kart Center, Grimma, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/grimma-rental-karting-series-8h-r2-2027-04-17-grimma-kart-center"
+  },
+  {
+   "id": "grimma-rental-karting-series-2027-04-30-grks-amateursprint-r",
+   "seriesId": "grimma-rental-karting-series",
+   "title": "GRKS Amateursprint Round 2",
+   "start": "2027-04-30",
+   "end": "2027-04-30",
+   "location": "Grimma Kart Center, Grimma, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/grks-amateursprint-r2-2027-04-30-grimma-kart-center"
+  },
+  {
+   "id": "grimma-rental-karting-series-2027-05-14-grks-singlesprint-ch",
+   "seriesId": "grimma-rental-karting-series",
+   "title": "GRKS Singlesprint Championship Round 5",
+   "start": "2027-05-14",
+   "end": "2027-05-14",
+   "location": "Grimma Kart Center, Grimma, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/grks-singlesprint-championship-r5-2027-05-14-grimma-kart-center"
+  },
+  {
+   "id": "grimma-rental-karting-series-2027-06-11-grks-amateursprint-r",
+   "seriesId": "grimma-rental-karting-series",
+   "title": "GRKS Amateursprint Round 3",
+   "start": "2027-06-11",
+   "end": "2027-06-11",
+   "location": "Grimma Kart Center, Grimma, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/grks-amateursprint-r3-2027-06-11-grimma-kart-center"
+  },
+  {
+   "id": "grimma-rental-karting-series-2027-06-25-grks-singlesprint-ch",
+   "seriesId": "grimma-rental-karting-series",
+   "title": "GRKS Singlesprint Championship Round 6",
+   "start": "2027-06-25",
+   "end": "2027-06-25",
+   "location": "Grimma Kart Center, Grimma, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/grks-singlesprint-championship-r6-2027-06-25-grimma-kart-center"
+  },
+  {
+   "id": "grimma-rental-karting-series-2027-06-26-grks-12-hours-round-",
+   "seriesId": "grimma-rental-karting-series",
+   "title": "GRKS 12 Hours Round 3",
+   "start": "2027-06-26",
+   "end": "2027-06-26",
+   "location": "Grimma Kart Center, Grimma, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/grimma-rental-karting-series-12h-r3-2027-06-26-grimma-kart-center"
+  },
+  {
+   "id": "grimma-rental-karting-series-2027-08-14-grks-9-hours-round-4",
+   "seriesId": "grimma-rental-karting-series",
+   "title": "GRKS 9 Hours Round 4",
+   "start": "2027-08-14",
+   "end": "2027-08-14",
+   "location": "Grimma Kart Center, Grimma, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/grimma-rental-karting-series-9h-r4-2027-08-14-grimma-kart-center"
+  },
+  {
+   "id": "grimma-rental-karting-series-2027-08-14-grks-singlesprint-ch",
+   "seriesId": "grimma-rental-karting-series",
+   "title": "GRKS Singlesprint Championship Round 7",
+   "start": "2027-08-14",
+   "end": "2027-08-14",
+   "location": "Grimma Kart Center, Grimma, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/grks-singlesprint-championship-r7-2027-08-14-grimma-kart-center"
+  },
+  {
+   "id": "grimma-rental-karting-series-2027-08-27-grks-amateursprint-r",
+   "seriesId": "grimma-rental-karting-series",
+   "title": "GRKS Amateursprint Round 4",
+   "start": "2027-08-27",
+   "end": "2027-08-27",
+   "location": "Grimma Kart Center, Grimma, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/grks-amateursprint-r4-2027-08-27-grimma-kart-center"
+  },
+  {
+   "id": "grimma-rental-karting-series-2027-10-01-grks-amateursprint-r",
+   "seriesId": "grimma-rental-karting-series",
+   "title": "GRKS Amateursprint Round 5",
+   "start": "2027-10-01",
+   "end": "2027-10-01",
+   "location": "Grimma Kart Center, Grimma, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/grks-amateursprint-r5-2027-10-01-grimma-kart-center"
+  },
+  {
+   "id": "grimma-rental-karting-series-2027-10-22-grks-singlesprint-ch",
+   "seriesId": "grimma-rental-karting-series",
+   "title": "GRKS Singlesprint Championship Round 8",
+   "start": "2027-10-22",
+   "end": "2027-10-22",
+   "location": "Grimma Kart Center, Grimma, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/grks-singlesprint-championship-r8-2027-10-22-grimma-kart-center"
+  },
+  {
+   "id": "grimma-rental-karting-series-2027-11-19-grks-singlesprint-ch",
+   "seriesId": "grimma-rental-karting-series",
+   "title": "GRKS Singlesprint Championship Round 9",
+   "start": "2027-11-19",
+   "end": "2027-11-19",
+   "location": "Grimma Kart Center, Grimma, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/grks-singlesprint-championship-r9-2027-11-19-grimma-kart-center"
+  },
+  {
+   "id": "grimma-rental-karting-series-2027-11-20-grks-12-hours-round-",
+   "seriesId": "grimma-rental-karting-series",
+   "title": "GRKS 12 Hours Round 6",
+   "start": "2027-11-20",
+   "end": "2027-11-20",
+   "location": "Grimma Kart Center, Grimma, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/grimma-rental-karting-series-12h-r6-2027-11-20-grimma-kart-center"
+  },
+  {
+   "id": "grimma-rental-karting-series-2027-11-26-grks-amateursprint-r",
+   "seriesId": "grimma-rental-karting-series",
+   "title": "GRKS Amateursprint Round 6",
+   "start": "2027-11-26",
+   "end": "2027-11-26",
+   "location": "Grimma Kart Center, Grimma, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/grks-amateursprint-r6-2027-11-26-grimma-kart-center"
+  },
+  {
+   "id": "grimma-rental-karting-series-2027-12-10-grks-singlesprint-ch",
+   "seriesId": "grimma-rental-karting-series",
+   "title": "GRKS Singlesprint Championship Round 10",
+   "start": "2027-12-10",
+   "end": "2027-12-10",
+   "location": "Grimma Kart Center, Grimma, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/grks-singlesprint-championship-r10-2027-12-10-grimma-kart-center"
+  },
+  {
+   "id": "ouest-karting-winter-challenge-2026-12-12-winter-challenge-7-hours-endurance-round",
+   "seriesId": "ouest-karting-winter-challenge",
+   "title": "Winter Challenge 7 Hours Endurance Round 4",
+   "start": "2026-12-12",
+   "end": "2026-12-12",
+   "location": "Ouest Karting, Aunay-les-Bois, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/winter-challenge-7h-r4-2026-12-12-ouest-karting"
+  },
+  {
+   "id": "ouest-karting-winter-challenge-2026-12-13-winter-challenge-spr",
+   "seriesId": "ouest-karting-winter-challenge",
+   "title": "Winter Challenge Sprints",
+   "start": "2026-12-13",
+   "end": "2026-12-13",
+   "location": "Ouest Karting, Aunay-les-Bois, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/winter-challenge-sprints-2026-12-13-ouest-karting"
+  },
+  {
+   "id": "ouest-karting-winter-challenge-2026-12-19-winter-challenge-spr",
+   "seriesId": "ouest-karting-winter-challenge",
+   "title": "Winter Challenge Sprints",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "location": "Ouest Karting, Aunay-les-Bois, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/winter-challenge-sprints-2026-12-19-ouest-karting"
+  },
+  {
+   "id": "ouest-karting-winter-challenge-2027-01-23-winter-challenge-4-h",
+   "seriesId": "ouest-karting-winter-challenge",
+   "title": "Winter Challenge 4 Hours Round 5",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "location": "Ouest Karting, Aunay-les-Bois, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/winter-challenge-4h-r5-2027-01-23-ouest-karting"
+  },
+  {
+   "id": "ouest-karting-winter-challenge-2027-01-24-winter-challenge-4-h",
+   "seriesId": "ouest-karting-winter-challenge",
+   "title": "Winter Challenge 4 Hours (+Biathlon) Round 6",
+   "start": "2027-01-24",
+   "end": "2027-01-24",
+   "location": "Ouest Karting, Aunay-les-Bois, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/winter-challenge-4h-biathlon-r6-2027-01-24-ouest-karting"
+  },
+  {
+   "id": "ouest-karting-winter-challenge-2027-02-06-winter-challenge-4-h",
+   "seriesId": "ouest-karting-winter-challenge",
+   "title": "Winter Challenge 4 Hours Round 7",
+   "start": "2027-02-06",
+   "end": "2027-02-06",
+   "location": "Ouest Karting, Aunay-les-Bois, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/winter-challenge-4h-r7-2027-02-06-ouest-karting"
+  },
+  {
+   "id": "ouest-karting-winter-challenge-2027-02-20-winter-challenge-4-h",
+   "seriesId": "ouest-karting-winter-challenge",
+   "title": "Winter Challenge 4 Hours Round 8",
+   "start": "2027-02-20",
+   "end": "2027-02-20",
+   "location": "Ouest Karting, Aunay-les-Bois, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/winter-challenge-4h-r8-2027-02-20-ouest-karting"
+  },
+  {
+   "id": "ouest-karting-winter-challenge-2027-02-21-winter-challenge-4-h",
+   "seriesId": "ouest-karting-winter-challenge",
+   "title": "Winter Challenge 4 Hours (+Biathlon) Round 9",
+   "start": "2027-02-21",
+   "end": "2027-02-21",
+   "location": "Ouest Karting, Aunay-les-Bois, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/winter-challenge-4h-biathlon-r9-2027-02-21-ouest-karting"
+  },
+  {
+   "id": "ouest-karting-winter-challenge-2027-03-13-winter-challenge-7-hours-endurance-final",
+   "seriesId": "ouest-karting-winter-challenge",
+   "title": "Winter Challenge 7 Hours Endurance Final",
+   "start": "2027-03-13",
+   "end": "2027-03-13",
+   "location": "Ouest Karting, Aunay-les-Bois, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/winter-challenge-7h-final-r10-2027-03-13-ouest-karting"
   }
  ]
 }
