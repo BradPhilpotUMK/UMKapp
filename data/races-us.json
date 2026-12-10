@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T06:06Z",
+ "updated": "2026-12-10T06:07Z",
  "country": "us",
  "series": [
   {
@@ -1111,7 +1111,7 @@
    "book": "https://monzakarting.com/race-league-2",
    "phone": "860-396-7223",
    "color": "#E3342F",
-   "checked": 1793599755234
+   "checked": 1796882826528
   },
   {
    "id": "gotime-karting",
@@ -1122,7 +1122,7 @@
    "note": "Pro Karting race leagues offered; dates not published",
    "book": "https://gotime.us/on-track-karting/",
    "color": "#3BD16F",
-   "checked": 1793599755234
+   "checked": 1796882826528
   },
   {
    "id": "prokart-indoor",
@@ -1134,7 +1134,7 @@
    "book": "https://prokartindoor.com/",
    "phone": "952-808-7223",
    "color": "#E040C8",
-   "checked": 1793599755234
+   "checked": 1796882826528
   },
   {
    "id": "high-voltage",
@@ -1146,7 +1146,7 @@
    "book": "https://www.highvoltagekarting.com/",
    "phone": "330-333-9000",
    "color": "#4C8DFF",
-   "checked": 1793599755234
+   "checked": 1796882826528
   },
   {
    "id": "lorain-kartplex",
@@ -1157,7 +1157,7 @@
    "note": "Rental kart leagues; 2026 season wrapped, leagues return in 2027 (dates TBA)",
    "book": "https://www.lorainkartplex.com/outdoor-karting",
    "color": "#F5A623",
-   "checked": 1793599755234
+   "checked": 1796882826528
   },
   {
    "id": "kart-circuit-autobahn",
@@ -1168,7 +1168,7 @@
    "note": "Fall 2026 rental league ended Oct 7; 2027 league/Ironman dates not published yet",
    "book": "https://kartcircuitautobahn.com/",
    "color": "#16C5D9",
-   "checked": 1793599755234
+   "checked": 1796882826528
   },
   {
    "id": "nitro-city",
@@ -1180,7 +1180,7 @@
    "book": "https://www.nitrocityracing.com/",
    "phone": "707-800-4900",
    "color": "#F5C542",
-   "checked": 1793599755234
+   "checked": 1796882826528
   },
   {
    "id": "pgp-motorsport-park",
@@ -1192,7 +1192,7 @@
    "book": "https://pacificgp.com/racing",
    "phone": "253-639-7223",
    "color": "#B36BFF",
-   "checked": 1793599755234
+   "checked": 1796882826528
   },
   {
    "id": "pats-acres",
@@ -1204,7 +1204,7 @@
    "book": "https://patsacres.com/rental-kart-league-night",
    "phone": "503-266-7287",
    "color": "#FF6B6B",
-   "checked": 1793599755234
+   "checked": 1796882826528
   },
   {
    "id": "kart-idaho",
@@ -1216,7 +1216,7 @@
    "book": "https://kartidaho.com/arrive-and-drive-schedule-and-pricing",
    "phone": "208-991-7231",
    "color": "#9BD13B",
-   "checked": 1793599755234
+   "checked": 1796882826528
   },
   {
    "id": "sykart-tigard",
