@@ -1566,11 +1566,11 @@
    "venue": "Bispingen, Germany",
    "kind": "rtrack",
    "short": "RSK",
-   "note": "Rookie Race 3 Nov and RS Zweistuender finale 30 Dec; 2027 series dates not published yet",
+   "note": "RS Zweistünder finale 30 Dec; Kart Masters Nord GP 22 May 2027; 2027 RS series dates not published yet",
    "book": "https://rs-kartcenter.de/",
    "phone": "+49 5194 982050",
    "color": "#9BD13B",
-   "checked": 1793599755234
+   "checked": 1796882444494
   },
   {
    "id": "kartcenter-emsburen",
@@ -1578,10 +1578,10 @@
    "venue": "Emsbüren, Germany",
    "kind": "rtrack",
    "short": "KCE",
-   "note": "KCE SprintCup WinterCup rounds confirmed; 2027 not published yet",
+   "note": "KCE Wintercup finale 13 Dec and Oliebollen 2H 19 Dec; 2027 not published yet",
    "book": "https://www.kartcenteremsbueren.de",
    "color": "#22C3B0",
-   "checked": 1793599755234
+   "checked": 1796882444494
   },
   {
    "id": "daytona-essen",
@@ -1589,10 +1589,10 @@
    "venue": "Essen, Germany",
    "kind": "rtrack",
    "short": "DAY",
-   "note": "Monthly Liga and 3H Team races through Dec 2026; 2027 not published yet",
+   "note": "Daytona Liga 17 Dec and 3H Team 19 Dec confirmed; 2027 not published yet",
    "book": "https://www.daytona-kartbahn.de",
    "color": "#8B6CF0",
-   "checked": 1793599755234
+   "checked": 1796882444494
   },
   {
    "id": "cockpit-kartarena-bocholt",
@@ -1600,10 +1600,10 @@
    "venue": "Bocholt, Germany",
    "kind": "rtrack",
    "short": "CKA",
-   "note": "CKA Team Cup 3H R9/R10 remain; 2027 not published yet",
+   "note": "CKA Team Cup 2026 ended 5 Dec; 2027 not published yet",
    "book": "https://www.cockpit-kartarena.de/",
    "color": "#E3342F",
-   "checked": 1793599755234
+   "checked": 1796882444494
   },
   {
    "id": "kart-center-grimma",
@@ -1611,10 +1611,10 @@
    "venue": "Grimma, Germany",
    "kind": "rtrack",
    "short": "GRM",
-   "note": "Christmas Race 25 Dec 2026; GRKS covered separately; 2027 dates not published yet",
+   "note": "GIKC 24-25 Apr and 25H 4-5 Sep 2027; GRKS rounds under their own series",
    "book": "https://linktr.ee/kartcentergrimma",
    "color": "#3BD16F",
-   "checked": 1793599755234
+   "checked": 1796882444494
   },
   {
    "id": "kartbahn-kirchlengern",
@@ -1622,10 +1622,10 @@
    "venue": "Kirchlengern, Germany",
    "kind": "rtrack",
    "short": "K2K",
-   "note": "2026 season ends Nov; 2027 dates not published yet",
+   "note": "Winter Cup 12 Dec; Kart Masters Nord GP 11 Apr 2027",
    "book": "https://www.kart2000-online.de/",
    "color": "#E040C8",
-   "checked": 1793599755234
+   "checked": 1796882444494
   },
   {
    "id": "ms-kartcenter-hattingen",
@@ -1633,10 +1633,10 @@
    "venue": "Hattingen, Germany",
    "kind": "rtrack",
    "short": "MSH",
-   "note": "Open races and Junior Cup Nov-Dec 2026 listed",
+   "note": "No further dated race events published",
    "book": "https://ms-kartcenter-hattingen.de/",
    "color": "#4C8DFF",
-   "checked": 1793599755234
+   "checked": 1796882444494
   },
   {
    "id": "kartbahn-luneburg",
@@ -1644,10 +1644,10 @@
    "venue": "Embsen, Germany",
    "kind": "rtrack",
    "short": "LUN",
-   "note": "Fortnightly Community Race (no dated list); 2027 Kart Masters Nord dates not published yet",
+   "note": "2027 Kart Masters Nord GPs 8 May and 17 Oct; Community Race dates not listed",
    "book": "https://www.kartbahn-lueneburg.de/",
    "color": "#F5A623",
-   "checked": 1793599755234
+   "checked": 1796882444494
   },
   {
    "id": "ms-kartcenter-kerpen",
@@ -1655,11 +1655,11 @@
    "venue": "Kerpen, Germany",
    "kind": "rtrack",
    "short": "MSK",
-   "note": "No dated public race events published for the period",
+   "note": "No dated public race events published",
    "book": "https://www.ms-kartcenter.de/en",
    "phone": "+49 2273 60190",
    "color": "#16C5D9",
-   "checked": 1793599755234
+   "checked": 1796882444494
   },
   {
    "id": "erftlandring-kerpen",
@@ -1667,10 +1667,10 @@
    "venue": "Kerpen, Germany",
    "kind": "rtrack",
    "short": "ERF",
-   "note": "Club circuit; no rental-kart race events published for the period",
+   "note": "Club circuit; no rental-kart race events published",
    "book": "https://www.kart-club-kerpen.de/dates",
    "color": "#F5C542",
-   "checked": 1793599755234
+   "checked": 1796882444494
   },
   {
    "id": "prokart-raceland-wackersdorf",
@@ -3706,16 +3706,6 @@
    "source": "https://kartradar.eu/events/trofeo-kart-go-r10-2026-12-13-kart-go"
   },
   {
-   "id": "kartcenter-emsburen-2026-12-13-kce-sprint-cup-r4",
-   "seriesId": "kartcenter-emsburen",
-   "title": "KCE Sprint Cup / R4",
-   "start": "2026-12-13",
-   "end": "2026-12-13",
-   "location": "Kartcenter Emsbüren, Emsbüren, Germany",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/kce-sprint-cup-r4-2026-12-13-kartcenter-emsburen"
-  },
-  {
    "id": "karting-belval-2026-12-13-belval-final-cup",
    "seriesId": "karting-belval",
    "title": "Belval Final Cup",
@@ -3946,16 +3936,6 @@
    "source": "https://kartradar.eu/events/eupen-autumn-series-r12-2026-12-22-experience-factory-eupen"
   },
   {
-   "id": "kart-center-grimma-2026-12-25-christmas-race-grimma",
-   "seriesId": "kart-center-grimma",
-   "title": "Christmas Race Grimma",
-   "start": "2026-12-25",
-   "end": "2026-12-25",
-   "location": "Kart Center Grimma, Grimma, Germany",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/christmas-race-grimma-2026-12-25-grimma-kart-center"
-  },
-  {
    "id": "experience-factory-eupen-2026-12-29-eupen-autumn-series-grand-finale",
    "seriesId": "experience-factory-eupen",
    "title": "Eupen Autumn Series Grand Finale",
@@ -3964,16 +3944,6 @@
    "location": "Experience Factory Eupen, Eupen, Belgium",
    "kind": "race",
    "source": "https://kartradar.eu/events/eupen-autumn-series-grand-finale-2026-12-29-experience-factory-eupen"
-  },
-  {
-   "id": "rs-kartcenter-bispingen-2026-12-30-rs-zweist-nder-finale-indoor",
-   "seriesId": "rs-kartcenter-bispingen",
-   "title": "RS Zweistünder: Finale (indoor)",
-   "start": "2026-12-30",
-   "end": "2026-12-30",
-   "location": "Ralf Schumacher Kartcenter, Bispingen, Germany",
-   "kind": "race",
-   "source": "https://rs-kartcenter.de/event/rs-zweistuender-finale-2026/"
   },
   {
    "id": "henakart-2027-01-02-kings-race",
@@ -7583,6 +7553,116 @@
    "location": "Kartbahn Ampfing, Ampfing, Germany",
    "kind": "race",
    "source": "https://kartshop-ampfing.de/collections/leihkart-rennen"
+  },
+  {
+   "id": "rs-kartcenter-bispingen-2026-12-30-rs-zweist-nder-finale-indoor",
+   "seriesId": "rs-kartcenter-bispingen",
+   "title": "RS Zweistünder: Finale (indoor)",
+   "start": "2026-12-30",
+   "end": "2026-12-30",
+   "location": "Ralf Schumacher Kartcenter, Bispingen, Germany",
+   "kind": "race",
+   "source": "https://rs-kartcenter.de/event/rs-zweistuender-finale-2026/"
+  },
+  {
+   "id": "rs-kartcenter-bispingen-2027-05-22-kart-masters-nord-bi",
+   "seriesId": "rs-kartcenter-bispingen",
+   "title": "Kart Masters Nord Bispingen GP",
+   "start": "2027-05-22",
+   "end": "2027-05-22",
+   "location": "Ralf Schumacher Kartcenter, Bispingen, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/kart-masters-nord-bispingen-gp-2027-05-22-kartbahn-luneburg"
+  },
+  {
+   "id": "kartcenter-emsburen-2026-12-13-kce-sprint-cup-r4",
+   "seriesId": "kartcenter-emsburen",
+   "title": "KCE Sprint Cup / R4",
+   "start": "2026-12-13",
+   "end": "2026-12-13",
+   "location": "Kartcenter Emsbüren, Emsbüren, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/kce-sprint-cup-r4-2026-12-13-kartcenter-emsburen"
+  },
+  {
+   "id": "kartcenter-emsburen-2026-12-19-2h-oliebollen-race",
+   "seriesId": "kartcenter-emsburen",
+   "title": "2H Oliebollen Race",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "location": "Kartcenter Emsbüren, Emsbüren, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/2h-oliebollen-race-emsburen-2026-12-19-kartcenter-emsburen"
+  },
+  {
+   "id": "kart-center-grimma-2026-12-25-christmas-race-grimma",
+   "seriesId": "kart-center-grimma",
+   "title": "Christmas Race Grimma",
+   "start": "2026-12-25",
+   "end": "2026-12-25",
+   "location": "Grimma Kart Center, Grimma, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/christmas-race-grimma-2026-12-25-grimma-kart-center"
+  },
+  {
+   "id": "kart-center-grimma-2027-04-24-gikc-2027--german-in",
+   "seriesId": "kart-center-grimma",
+   "title": "GIKC 2027 (German Indoor Kart Championship)",
+   "start": "2027-04-24",
+   "end": "2027-04-25",
+   "location": "Grimma Kart Center, Grimma, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/gikc-2027-2027-04-24-grimma-kart-center"
+  },
+  {
+   "id": "kart-center-grimma-2027-09-04-25h-grimma",
+   "seriesId": "kart-center-grimma",
+   "title": "25H Grimma",
+   "start": "2027-09-04",
+   "end": "2027-09-05",
+   "location": "Grimma Kart Center, Grimma, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/25h-grimma-2027-09-04-grimma-kart-center"
+  },
+  {
+   "id": "kartbahn-kirchlengern-2026-12-12-winter-cup-kirchleng",
+   "seriesId": "kartbahn-kirchlengern",
+   "title": "Winter Cup Kirchlengern",
+   "start": "2026-12-12",
+   "end": "2026-12-12",
+   "location": "Kartbahn Kirchlengern, Kirchlengern, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/winter-cup-kirchlengern-2026-12-12-kartbahn-kirchlengern-kart-2000"
+  },
+  {
+   "id": "kartbahn-kirchlengern-2027-04-11-kart-masters-nord-ki",
+   "seriesId": "kartbahn-kirchlengern",
+   "title": "Kart Masters Nord Kirchlengern GP",
+   "start": "2027-04-11",
+   "end": "2027-04-11",
+   "location": "Kartbahn Kirchlengern, Kirchlengern, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/kart-masters-nord-kirchlengern-gp-2027-04-11-kartbahn-kirchlengern-kart-2000"
+  },
+  {
+   "id": "kartbahn-luneburg-2027-05-08-kart-masters-nord-l-",
+   "seriesId": "kartbahn-luneburg",
+   "title": "Kart Masters Nord Lüneburg GP",
+   "start": "2027-05-08",
+   "end": "2027-05-08",
+   "location": "Kartbahn Lüneburg, Embsen, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/kart-masters-nord-luneburg-gp-2027-05-08-kartbahn-luneburg"
+  },
+  {
+   "id": "kartbahn-luneburg-2027-10-17-kart-masters-nord-l-",
+   "seriesId": "kartbahn-luneburg",
+   "title": "Kart Masters Nord Lüneburg Reversed GP",
+   "start": "2027-10-17",
+   "end": "2027-10-17",
+   "location": "Kartbahn Lüneburg, Embsen, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/kart-masters-nord-luneburg-reversed-gp-2027-10-17-kartbahn-luneburg"
   }
  ]
 }
