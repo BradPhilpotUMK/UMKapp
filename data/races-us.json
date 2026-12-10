@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T06:07Z",
+ "updated": "2026-12-10T06:11Z",
  "country": "us",
  "series": [
   {
@@ -12,7 +12,7 @@
    "book": "https://www.superkartsusa.com/national/skusa-supernationals.html",
    "phone": "(951) 491-0808",
    "color": "#3BD16F",
-   "checked": 1796277967814
+   "checked": 1796883103162
   },
   {
    "id": "skusa-winter-series",
@@ -24,7 +24,7 @@
    "book": "https://www.superkartsusa.com/national/skusa-winter-series.html",
    "phone": "(951) 491-0808",
    "color": "#E040C8",
-   "checked": 1796277967814
+   "checked": 1796883103162
   },
   {
    "id": "skusa-pro-tour",
@@ -36,7 +36,7 @@
    "book": "https://www.superkartsusa.com/national/skusa-pro-tour.html",
    "phone": "(951) 491-0808",
    "color": "#4C8DFF",
-   "checked": 1796277967814
+   "checked": 1796883103162
   },
   {
    "id": "skusa-california-pkc",
@@ -48,7 +48,7 @@
    "book": "https://www.superkartsusa.com/regional/california-pkc.html",
    "phone": "(951) 491-0808",
    "color": "#F5A623",
-   "checked": 1796277967814
+   "checked": 1796883103162
   },
   {
    "id": "texas-sprint-racing-series",
@@ -59,7 +59,7 @@
    "note": "2027 calendar published; all five venues confirmed.",
    "book": "https://raceselect.com/tsrs",
    "color": "#16C5D9",
-   "checked": 1796277967814
+   "checked": 1796883103162
   },
   {
    "id": "rok-florida-winter-tour",
@@ -71,7 +71,7 @@
    "book": "https://fwt.rokcup.com/en",
    "phone": "(407) 476-5635",
    "color": "#F5C542",
-   "checked": 1796277967814
+   "checked": 1796883103162
   },
   {
    "id": "rok-vegas",
