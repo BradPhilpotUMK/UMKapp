@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T06:11Z",
+ "updated": "2026-12-10T06:12Z",
  "country": "us",
  "series": [
   {
@@ -83,7 +83,7 @@
    "book": "https://rokcupusa.com/rok-vegas/",
    "phone": "(407) 476-5635",
    "color": "#B36BFF",
-   "checked": 1796277967814
+   "checked": 1796883121240
   },
   {
    "id": "rok-sonoma",
@@ -95,7 +95,7 @@
    "book": "https://rokcupusa.com/rok-sonoma/",
    "phone": "(407) 476-5635",
    "color": "#FF6B6B",
-   "checked": 1796277967814
+   "checked": 1796883121240
   },
   {
    "id": "uspks",
@@ -107,7 +107,7 @@
    "book": "https://www.uspks.com/schedule/",
    "phone": "217-652-6275",
    "color": "#9BD13B",
-   "checked": 1796277967814
+   "checked": 1796883121240
   },
   {
    "id": "rotax-max-challenge-usa",
@@ -118,7 +118,7 @@
    "note": "2027 venues confirmed: Orlando (Winter Trophy), NOLA and MCC (America's Trophy), New Castle (US Trophy Final).",
    "book": "https://racerotax.com/",
    "color": "#22C3B0",
-   "checked": 1796277967814
+   "checked": 1796883121240
   },
   {
    "id": "wka-manufacturers-cup",
@@ -130,7 +130,7 @@
    "book": "https://www.worldkarting.com/series/manufacturers-cup/",
    "phone": "704-455-1606",
    "color": "#8B6CF0",
-   "checked": 1796278000719
+   "checked": 1796883121240
   },
   {
    "id": "wka-road-racing",
@@ -185,11 +185,11 @@
    "venue": "US, multiple venues",
    "kind": "national",
    "short": "CKNA",
-   "note": "2027 Winter Nationals 1-3 Jan (Jacksonville) open on RaceSelect; rest of 2027 schedule not readable yet.",
+   "note": "2027 schedule published (US events; Canada rounds omitted).",
    "book": "https://www.cupkarts.com/schedule/",
    "phone": "812-598-6704",
    "color": "#F5A623",
-   "checked": 1796278000719
+   "checked": 1796883121240
   },
   {
    "id": "cascadia-karting-cup",
@@ -211,7 +211,7 @@
    "note": "2027 dates not published yet.",
    "book": "https://www.challengekarting.com/",
    "color": "#F5C542",
-   "checked": 1796278000719
+   "checked": 1796883121240
   },
   {
    "id": "florida-karting-championship",
@@ -222,7 +222,7 @@
    "note": "2026 Rounds 9 & 10 (Miami Grand Final) Dec 4-6 at AMR; 2027 dates not published yet (season pass on sale).",
    "book": "https://floridakarting.com/",
    "color": "#B36BFF",
-   "checked": 1796278000719
+   "checked": 1796883121240
   },
   {
    "id": "t4-series-usa",
@@ -233,7 +233,7 @@
    "note": "T4 Night Shootout Dec 12, 2026 confirmed; 2027 dates not published yet.",
    "book": "https://t4seriesusa.com/",
    "color": "#FF6B6B",
-   "checked": 1796278000719
+   "checked": 1796883121240
   },
   {
    "id": "ikf-sprint-grand-nationals",
@@ -2052,16 +2052,6 @@
    "location": "Daytona International Speedway, Daytona Beach, FL",
    "kind": "race",
    "source": "https://raceselect.com/wka/2027"
-  },
-  {
-   "id": "cup-karts-north-america-2027-01-01-ckna-winter-nationals",
-   "seriesId": "cup-karts-north-america",
-   "title": "CKNA Winter Nationals",
-   "start": "2027-01-01",
-   "end": "2027-01-03",
-   "location": "103rd Street Sports Complex, Jacksonville, FL",
-   "kind": "race",
-   "source": "https://www.cupkarts.com/ckna-news/reflecting-on-grandsx-and-the-start-of-2027/"
   },
   {
    "id": "pkra-2027-01-10-round-5-full-track-ccw",
@@ -3912,6 +3902,86 @@
    "location": "Houston Karting Complex, Conroe, TX",
    "kind": "race",
    "source": "https://www.houstonkartingcomplex.com/leagues"
+  },
+  {
+   "id": "cup-karts-north-america-2027-01-01-ckna-winter-nationals",
+   "seriesId": "cup-karts-north-america",
+   "title": "CKNA Winter Nationals",
+   "start": "2027-01-01",
+   "end": "2027-01-03",
+   "location": "103rd Street Sports Complex, Jacksonville, FL",
+   "kind": "race",
+   "source": "https://www.cupkarts.com/schedule"
+  },
+  {
+   "id": "cup-karts-north-america-2027-03-05-spring-nationals",
+   "seriesId": "cup-karts-north-america",
+   "title": "Spring Nationals",
+   "start": "2027-03-05",
+   "end": "2027-03-07",
+   "location": "Charlotte Motor Speedway, Concord, NC",
+   "kind": "race",
+   "source": "https://www.cupkarts.com/schedule"
+  },
+  {
+   "id": "cup-karts-north-america-2027-05-14-east-round-1",
+   "seriesId": "cup-karts-north-america",
+   "title": "East Round 1",
+   "start": "2027-05-14",
+   "end": "2027-05-16",
+   "location": "Quaker City Motorsports Park, Salem, OH",
+   "kind": "race",
+   "source": "https://www.cupkarts.com/schedule"
+  },
+  {
+   "id": "cup-karts-north-america-2027-06-18-east-round-2",
+   "seriesId": "cup-karts-north-america",
+   "title": "East Round 2",
+   "start": "2027-06-18",
+   "end": "2027-06-20",
+   "location": "Kelly's Motorsports Park, Batavia, NY",
+   "kind": "race",
+   "source": "https://www.cupkarts.com/schedule"
+  },
+  {
+   "id": "cup-karts-north-america-2027-07-16-east-round-3",
+   "seriesId": "cup-karts-north-america",
+   "title": "East Round 3",
+   "start": "2027-07-16",
+   "end": "2027-07-18",
+   "location": "Lafayette Motorsports Park, Lafayette, NY",
+   "kind": "race",
+   "source": "https://www.cupkarts.com/schedule"
+  },
+  {
+   "id": "cup-karts-north-america-2027-07-30-summer-nationals",
+   "seriesId": "cup-karts-north-america",
+   "title": "Summer Nationals",
+   "start": "2027-07-30",
+   "end": "2027-08-01",
+   "location": "Lorain Ohio Kartplex, Lorain, OH",
+   "kind": "race",
+   "source": "https://www.cupkarts.com/schedule"
+  },
+  {
+   "id": "cup-karts-north-america-2027-08-20-east-round-4",
+   "seriesId": "cup-karts-north-america",
+   "title": "East Round 4",
+   "start": "2027-08-20",
+   "end": "2027-08-22",
+   "location": "Oakland Valley Race Park, Cuddebackville, NY",
+   "kind": "race",
+   "source": "https://www.cupkarts.com/schedule"
+  },
+  {
+   "id": "cup-karts-north-america-2027-10-01-grand-nationals-11",
+   "seriesId": "cup-karts-north-america",
+   "title": "Grand Nationals 11",
+   "start": "2027-10-01",
+   "end": "2027-10-04",
+   "location": "New Castle Motorsports Park, New Castle, IN",
+   "kind": "race",
+   "source": "https://www.cupkarts.com/schedule"
   }
  ]
 }
