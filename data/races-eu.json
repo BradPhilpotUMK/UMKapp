@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T06:05Z",
+ "updated": "2026-12-10T05:57Z",
  "country": "eu",
  "series": [
   {
@@ -857,10 +857,10 @@
    "venue": "Karting des Fagnes, Mariembourg, Belgium",
    "kind": "club",
    "short": "KDF",
-   "note": "Track calendar shows no further club events (only GK4, listed under its own series). 2027 not yet published.",
+   "note": "Track calendar shows no further club events (IAME Benelux, BNL, KCL and GK4 are under their own series). 2027 club dates not published yet.",
    "book": "https://kartingdesfagnes.be/en/calendar/",
    "color": "#16C5D9",
-   "checked": 1793599755234
+   "checked": 1796882240544
   },
   {
    "id": "dk-danish-karting-league",
@@ -934,10 +934,10 @@
    "venue": "Třinec / Vysoké Mýto / Slovakiaring / Bruck",
    "kind": "club",
    "short": "MP",
-   "note": "2026 season over. 2027 dates not yet published.",
+   "note": "2027 MP/MSR/RMC calendar released 19 Nov 2026 as an image only; dates not yet published in text.",
    "book": "https://www.autoklub.cz/serial/moravsky-pohar-4/",
    "color": "#E3342F",
-   "checked": 1793599755234
+   "checked": 1796882240544
   },
   {
    "id": "cz-pohar-acr-karting",
@@ -945,10 +945,10 @@
    "venue": "Cheb / Vysoké Mýto / Písek / Třinec, Czech Republic",
    "kind": "club",
    "short": "PACR",
-   "note": "2026 season over. 2027 dates not yet published.",
+   "note": "2027 Czech Kart Open: 6 weekends (Apr Vysoké Mýto to Sep Wackersdorf, Třinec twice); only the opener is dated so far.",
    "book": "https://www.autoklub.cz/serial/pohar-acr-v-kartingu-6/",
    "color": "#3BD16F",
-   "checked": 1793599755234
+   "checked": 1796882240544
   },
   {
    "id": "at-amf-karting-pokal",
@@ -959,7 +959,7 @@
    "note": "2026 season over. 2027 dates not yet published.",
    "book": "https://austria-motorsport.at/events",
    "color": "#E040C8",
-   "checked": 1793599755234
+   "checked": 1796882240544
   },
   {
    "id": "eu-rmc-central-europe",
@@ -992,7 +992,7 @@
    "note": "2026 season over. 2027 dates not yet published.",
    "book": "https://pzm.pl/",
    "color": "#16C5D9",
-   "checked": 1793599755234
+   "checked": 1796882240544
   },
   {
    "id": "sws-international-finals",
@@ -1014,7 +1014,7 @@
    "note": "21st edition at Kart Center Campillos, 26-31 Jul 2027; qualify via KWC qualifiers.",
    "book": "https://www.kartworldchampionship.com/",
    "color": "#B36BFF",
-   "checked": 1793599755234
+   "checked": 1796882240544
   },
   {
    "id": "24-hour-karting-championship",
@@ -1071,7 +1071,7 @@
    "note": "24-hour team race with Sodi RT10 390cc; 2027 edition 24-25 Apr.",
    "book": "https://kartingdesfagnes.be/en/24h",
    "color": "#E3342F",
-   "checked": 1793599755234
+   "checked": 1796882240544
   },
   {
    "id": "belgian-karting-series",
@@ -1079,10 +1079,10 @@
    "venue": "Europe, multiple venues",
    "kind": "rental",
    "short": "BKS",
-   "note": "R9 finale confirmed; 2027 dates not published yet",
+   "note": "2026 season ended 15 Nov (Mariembourg 6H); 2027 dates not published yet",
    "book": "https://belgiankartingseries.com/",
    "color": "#3BD16F",
-   "checked": 1793599755234
+   "checked": 1796882240544
   },
   {
    "id": "dutch-24h-lelystad",
@@ -1101,10 +1101,10 @@
    "venue": "Europe, multiple venues",
    "kind": "rental",
    "short": "DRS",
-   "note": "GP9/GP10 confirmed; 2027 calendar not published yet",
+   "note": "2026 season over; 2027 GP venues being announced on social media, dates not published yet",
    "book": "https://www.dutchracingseries.nl/",
    "color": "#4C8DFF",
-   "checked": 1793599755234
+   "checked": 1796882240544
   },
   {
    "id": "formula-karting-nederland",
@@ -1112,10 +1112,10 @@
    "venue": "Europe, multiple venues",
    "kind": "rental",
    "short": "FKN",
-   "note": "R8-R10 confirmed (season ends Dec 13); 2027 calendar not published yet",
+   "note": "R10 Lelystad 13 Dec 2026 confirmed; 2027 calendar not published yet",
    "book": "https://www.fknederland.nl/",
    "color": "#F5A623",
-   "checked": 1793599755234
+   "checked": 1796882240544
   },
   {
    "id": "formula-karting-belgium",
@@ -6753,6 +6753,16 @@
    "location": "Circuito di Pomposa, Italy",
    "kind": "race",
    "source": "https://www.sodiwseries.com/en-gb/news/announcement-of-the-dates-for-the-sws-international-endurance-finals-2027-197.html"
+  },
+  {
+   "id": "cz-pohar-acr-karting-2027-04-16-czech-kart-open-roun",
+   "seriesId": "cz-pohar-acr-karting",
+   "title": "Czech Kart Open Round 1",
+   "start": "2027-04-16",
+   "end": "2027-04-18",
+   "location": "Autodrom Vysoké Mýto, Vysoké Mýto, Czech Republic",
+   "kind": "race",
+   "source": "https://www.poharcr.cz/"
   }
  ]
 }
