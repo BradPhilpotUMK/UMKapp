@@ -1343,10 +1343,10 @@
    "venue": "E1GOKART, Chorzów, Poland",
    "kind": "rental",
    "short": "CHO",
-   "note": "Stored dates unchanged (kartradar listing); 2027 not published yet",
+   "note": "12 Dec 2026 edition confirmed; 2027 not published yet",
    "book": "https://chorzow.e1gokart.pl/kup-bilet/",
    "color": "#3BD16F",
-   "checked": 1793599755234
+   "checked": 1796882374333
   },
   {
    "id": "vrs-endurance-cup",
@@ -1354,10 +1354,10 @@
    "venue": "Circuito de Villafranca, Villafranca de Córdoba, Spain",
    "kind": "rental",
    "short": "VRS",
-   "note": "Stored dates unchanged (kartradar listing); 2027 not published yet",
+   "note": "2026-27 R3 13 Dec; 2027-28 season dated from 19 Sep 2027",
    "book": "https://kartingescaperoomcordoba.com/karting-villafranca/inicio.html",
    "color": "#E040C8",
-   "checked": 1793599755234
+   "checked": 1796882374333
   },
   {
    "id": "24h-la-conca",
@@ -1365,10 +1365,10 @@
    "venue": "World Circuit La Conca, Muro Leccese, Italy",
    "kind": "rental",
    "short": "LCO",
-   "note": "Stored dates unchanged (kartradar listing); 2027 not published yet",
+   "note": "19-20 Dec 2026 edition confirmed; 2027 not published yet",
    "book": "https://www.kartodromotouchandgo.it/post/24h-la-conca",
    "color": "#4C8DFF",
-   "checked": 1793599755234
+   "checked": 1796882374333
   },
   {
    "id": "24h-messina",
@@ -1376,10 +1376,10 @@
    "venue": "Karting Club Messina, Messina, Italy",
    "kind": "rental",
    "short": "MES",
-   "note": "Stored dates unchanged (kartradar listing incl. 2027 dates); nothing newer found",
+   "note": "8th edition 6-7 Mar 2027 (WEK 2027 National Series)",
    "book": "https://www.kartingclubmessina.it/",
    "color": "#F5A623",
-   "checked": 1793599755234
+   "checked": 1796882374333
   },
   {
    "id": "48h-iron-kart",
@@ -1387,10 +1387,10 @@
    "venue": "Karting Roussillon, Rivesaltes, France",
    "kind": "rental",
    "short": "IRON",
-   "note": "Stored dates unchanged (kartradar listing incl. 2027 dates); nothing newer found",
+   "note": "2027 edition 1-4 Apr confirmed",
    "book": "https://www.kartingroussillon.com",
    "color": "#16C5D9",
-   "checked": 1793599755234
+   "checked": 1796882374333
   },
   {
    "id": "events-karts-series",
@@ -1398,10 +1398,10 @@
    "venue": "Karting Cardedeu, Cardedeu, Spain",
    "kind": "rental",
    "short": "EKS",
-   "note": "Stored dates unchanged (kartradar listing incl. 2027 dates); nothing newer found",
+   "note": "24H Cardedeu 8-9 May 2027 (provisional organiser calendar)",
    "book": "https://eventskartsseries.es",
    "color": "#F5C542",
-   "checked": 1793599755234
+   "checked": 1796882374333
   },
   {
    "id": "26h-saintes",
@@ -1409,10 +1409,10 @@
    "venue": "Karting de Saintes, Les Gonds, France",
    "kind": "rental",
    "short": "SAI",
-   "note": "Stored dates unchanged (kartradar listing incl. 2027 dates); nothing newer found",
+   "note": "Two 2027 editions: 15-16 May and Chapter II 12-13 Jun",
    "book": "https://kartingdesaintes.com/",
    "color": "#B36BFF",
-   "checked": 1793599755234
+   "checked": 1796882374333
   },
   {
    "id": "25h-rkc-paris",
@@ -1420,10 +1420,10 @@
    "venue": "RKC Karting Paris, Grisy-les-Plâtres, France",
    "kind": "rental",
    "short": "RKC25",
-   "note": "Stored dates unchanged (kartradar listing incl. 2027 dates); nothing newer found",
+   "note": "2027 edition 5-6 Jun confirmed",
    "book": "https://rkc-karting-paris.com/",
    "color": "#FF6B6B",
-   "checked": 1793599755234
+   "checked": 1796882374333
   },
   {
    "id": "13h-oriokart",
@@ -1431,10 +1431,10 @@
    "venue": "Oriokart, Orio, Spain",
    "kind": "rental",
    "short": "ORIO",
-   "note": "Stored dates unchanged (kartradar listing incl. 2027 dates); nothing newer found",
+   "note": "2027 edition 14 Aug confirmed",
    "book": "https://www.oriokart.com/",
    "color": "#9BD13B",
-   "checked": 1793599755234
+   "checked": 1796882374333
   },
   {
    "id": "karting-genk",
@@ -1442,10 +1442,10 @@
    "venue": "Genk, Belgium",
    "kind": "rtrack",
    "short": "GNK",
-   "note": "Last 2026 100 Miles/KGEC and Clubhouse on 21 Nov; 2027 calendar not published yet",
+   "note": "2027 own race calendar not published yet (24H, BNL, IAME, RMC, FIA under their own series)",
    "book": "https://www.kartinggenk.be/en",
    "color": "#22C3B0",
-   "checked": 1793599755234
+   "checked": 1796882374333
   },
   {
    "id": "karting-des-fagnes",
@@ -3786,16 +3786,6 @@
    "source": "https://kartradar.eu/events/2h-endurance-theway-vicenza-2026-12-13-theway-vicenza"
   },
   {
-   "id": "vrs-endurance-cup-2026-12-13-vrs-endurance-cup-6-hours-round-3",
-   "seriesId": "vrs-endurance-cup",
-   "title": "VRS Endurance Cup 6 Hours Round 3",
-   "start": "2026-12-13",
-   "end": "2026-12-13",
-   "location": "Circuito de Villafranca, Villafranca de Córdoba, Spain",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/vrs-endurance-cup-6h-r3-2026-12-13-circuito-de-villafranca"
-  },
-  {
    "id": "experience-factory-eupen-2026-12-15-eupen-autumn-series-r11",
    "seriesId": "experience-factory-eupen",
    "title": "Eupen Autumn Series / R11",
@@ -4206,16 +4196,6 @@
    "source": "https://www.motorsport-xl.de/news/2026/German-Karting-Series/German-Karting-Series-2027-Eine-Serie-ein-Konzept-mehr-Kartsport-fuer-Fahrer-und-Teams-61536.html"
   },
   {
-   "id": "24h-messina-2027-03-06-24-hours-of-messina",
-   "seriesId": "24h-messina",
-   "title": "24 Hours of Messina",
-   "start": "2027-03-06",
-   "end": "2027-03-06",
-   "location": "Karting Club Messina, Messina, Italy",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/24-hours-of-messina-8th-edition-2027-03-06-karting-club-messina"
-  },
-  {
    "id": "henakart-2027-03-06-henakart-individual-1h-r2",
    "seriesId": "henakart",
    "title": "Henakart Individual 1H / R2",
@@ -4604,16 +4584,6 @@
    "location": "Aunay-les-Bois, France",
    "kind": "race",
    "source": "https://www.mondial-karting.com/evenements2027/SaisonKarting2027.pdf"
-  },
-  {
-   "id": "26h-saintes-2027-05-15-26-hours-of-saintes",
-   "seriesId": "26h-saintes",
-   "title": "26 Hours of Saintes",
-   "start": "2027-05-15",
-   "end": "2027-05-16",
-   "location": "Karting de Saintes, Les Gonds, France",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/26h-of-saintes-2027-05-15-karting-de-saintes"
   },
   {
    "id": "henakart-2027-05-15-henakart-individual-1h-r3",
@@ -7173,6 +7143,96 @@
    "location": "Ouest Karting, Aunay-les-Bois, France",
    "kind": "race",
    "source": "https://kartradar.eu/events/winter-challenge-7h-final-r10-2027-03-13-ouest-karting"
+  },
+  {
+   "id": "vrs-endurance-cup-2026-12-13-vrs-endurance-cup-6-hours-round-3",
+   "seriesId": "vrs-endurance-cup",
+   "title": "VRS Endurance Cup 6 Hours Round 3",
+   "start": "2026-12-13",
+   "end": "2026-12-13",
+   "location": "Circuito de Villafranca, Villafranca de Córdoba, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/vrs-endurance-cup-6h-r3-2026-12-13-circuito-de-villafranca"
+  },
+  {
+   "id": "vrs-endurance-cup-2027-09-19-vrs-endurance-cup-ro",
+   "seriesId": "vrs-endurance-cup",
+   "title": "VRS Endurance Cup Round 1",
+   "start": "2027-09-19",
+   "end": "2027-09-19",
+   "location": "Circuito de Villafranca, Villafranca de Córdoba, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/vrs-endurance-cup-r1-2027-09-19-circuito-de-villafranca"
+  },
+  {
+   "id": "vrs-endurance-cup-2027-10-24-vrs-endurance-cup-ro",
+   "seriesId": "vrs-endurance-cup",
+   "title": "VRS Endurance Cup Round 2",
+   "start": "2027-10-24",
+   "end": "2027-10-24",
+   "location": "Circuito de Villafranca, Villafranca de Córdoba, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/vrs-endurance-cup-r2-2027-10-24-circuito-de-villafranca"
+  },
+  {
+   "id": "vrs-endurance-cup-2027-11-21-vrs-endurance-cup-ro",
+   "seriesId": "vrs-endurance-cup",
+   "title": "VRS Endurance Cup Round 3",
+   "start": "2027-11-21",
+   "end": "2027-11-21",
+   "location": "Circuito de Villafranca, Villafranca de Córdoba, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/vrs-endurance-cup-r3-2027-11-21-circuito-de-villafranca"
+  },
+  {
+   "id": "vrs-endurance-cup-2027-12-12-vrs-endurance-cup-ro",
+   "seriesId": "vrs-endurance-cup",
+   "title": "VRS Endurance Cup Round 4",
+   "start": "2027-12-12",
+   "end": "2027-12-12",
+   "location": "Circuito de Villafranca, Villafranca de Córdoba, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/vrs-endurance-cup-r4-2027-12-12-circuito-de-villafranca"
+  },
+  {
+   "id": "24h-messina-2027-03-06-24-hours-of-messina",
+   "seriesId": "24h-messina",
+   "title": "24 Hours of Messina",
+   "start": "2027-03-06",
+   "end": "2027-03-07",
+   "location": "Karting Club Messina, Messina, Italy",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/24-hours-of-messina-8th-edition-2027-03-06-karting-club-messina"
+  },
+  {
+   "id": "26h-saintes-2027-05-15-26-hours-of-saintes",
+   "seriesId": "26h-saintes",
+   "title": "26 Hours of Saintes",
+   "start": "2027-05-15",
+   "end": "2027-05-16",
+   "location": "Karting de Saintes, Les Gonds, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/26h-of-saintes-2027-05-15-karting-de-saintes"
+  },
+  {
+   "id": "26h-saintes-2027-06-12-26-hours-of-saintes-",
+   "seriesId": "26h-saintes",
+   "title": "26 Hours of Saintes Chapter II",
+   "start": "2027-06-12",
+   "end": "2027-06-13",
+   "location": "Karting de Saintes, Les Gonds, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/26h-of-saintes-chapter-ii-2027-2027-06-12-karting-de-saintes"
+  },
+  {
+   "id": "karting-genk-2026-12-13-nk-huurkarten-round-",
+   "seriesId": "karting-genk",
+   "title": "NK Huurkarten Round 10",
+   "start": "2026-12-13",
+   "end": "2026-12-13",
+   "location": "Karting Genk, Genk, Belgium",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/nkh-10-genk-2026-12-13-karting-genk"
   }
  ]
 }
