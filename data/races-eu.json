@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T06:02Z",
+ "updated": "2026-12-10T06:03Z",
  "country": "eu",
  "series": [
   {
@@ -2038,10 +2038,10 @@
    "venue": "Baltar, Portugal",
    "kind": "rtrack",
    "short": "BAL",
-   "note": "Baltar Trophy R4 14 Nov 2026 listed; 2027 not published yet",
+   "note": "Baltar Trophy 2026 ended 14 Nov; 2027 not published yet",
    "book": "https://kartodromodebaltar.pt/",
    "color": "#4C8DFF",
-   "checked": 1793599755234
+   "checked": 1796882593750
   },
   {
    "id": "kartodromo-algarve",
@@ -2049,11 +2049,11 @@
    "venue": "Portimão, Portugal",
    "kind": "rtrack",
    "short": "KIA",
-   "note": "No dated rental competitions published for the period",
+   "note": "No dated rental competitions published",
    "book": "https://autodromodoalgarve.com/driving-experiences/go-kart-rental/",
    "phone": "+351 282 405 650",
    "color": "#F5A623",
-   "checked": 1793599755234
+   "checked": 1796882593750
   },
   {
    "id": "karting-vuiteboeuf",
@@ -2061,10 +2061,10 @@
    "venue": "Vuiteboeuf, Switzerland",
    "kind": "rtrack",
    "short": "VUI",
-   "note": "Iron Championship and Junior Cup rounds to Dec 2026 confirmed; 2027 not published yet",
+   "note": "Junior Cup R12 13 Dec and Iron Championship R6 19 Dec 2026; 2027 not published yet",
    "book": "https://www.kartingvuiteboeuf.ch",
    "color": "#16C5D9",
-   "checked": 1793599755234
+   "checked": 1796882593750
   },
   {
    "id": "kartbahn-lyss",
@@ -2075,7 +2075,7 @@
    "note": "No race events",
    "book": "https://kartbahnlyss.ch/",
    "color": "#F5C542",
-   "checked": 1793599755234
+   "checked": 1796882593750
   },
   {
    "id": "kartplanet-prague",
@@ -2086,7 +2086,7 @@
    "note": "Autumn 2026 season ended 31 Oct; 2027 dates not published yet",
    "book": "https://www.kartplanet.cz/",
    "color": "#B36BFF",
-   "checked": 1793599755234
+   "checked": 1796882593750
   },
   {
    "id": "e1gokart-chorzow",
@@ -2094,10 +2094,10 @@
    "venue": "Chorzów, Poland",
    "kind": "rtrack",
    "short": "E1G",
-   "note": "Slaska Liga autumn rounds confirmed (13H Reverse covered separately); 2027 not published yet",
+   "note": "Slaska Liga autumn finals 15-16 Dec (13H Reverse under own series); 2027 not published yet",
    "book": "https://chorzow.e1gokart.pl/",
    "color": "#FF6B6B",
-   "checked": 1793599755234
+   "checked": 1796882593750
   },
   {
    "id": "racehall-stockholm",
@@ -2105,10 +2105,10 @@
    "venue": "Stockholm, Sweden",
    "kind": "rtrack",
    "short": "RHS",
-   "note": "Hosts SRKC 2027 (19 Mar, covered under srkc); no other dated races",
+   "note": "Hosts SRKC 2027 (19-21 Mar, under srkc); no other dated races",
    "book": "https://racehall.com/en/srkc-swedish-rental-kart-championship/",
    "color": "#9BD13B",
-   "checked": 1793599755234
+   "checked": 1796882593750
   },
   {
    "id": "lange-motokeskus",
@@ -2116,10 +2116,10 @@
    "venue": "Estonia",
    "kind": "rtrack",
    "short": "LAN",
-   "note": "Dual Power Series R11 held 1 Nov 2026; final round and 2027 dates not found",
+   "note": "Dual Power Series 2026 final round 13 Dec; 2027 not published yet",
    "book": "https://langemotokeskus.com/",
    "color": "#22C3B0",
-   "checked": 1793599755234
+   "checked": 1796882593750
   },
   {
    "id": "racehall-copenhagen",
@@ -2127,10 +2127,10 @@
    "venue": "Copenhagen, Denmark",
    "kind": "rtrack",
    "short": "RHC",
-   "note": "No public dated championship found for the period",
+   "note": "No public dated championship found",
    "book": "https://racehall.com/",
    "color": "#8B6CF0",
-   "checked": 1793599755234
+   "checked": 1796882593750
   },
   {
    "id": "speedarena-austria",
@@ -2138,10 +2138,10 @@
    "venue": "Rechnitz, Austria",
    "kind": "rtrack",
    "short": "SPD",
-   "note": "SWS winter cup ran Oct 2026; no further dated races found",
+   "note": "No further dated races found; 2027 not published yet",
    "book": "https://www.speedarena.at/",
    "color": "#E3342F",
-   "checked": 1793599755234
+   "checked": 1796882593750
   }
  ],
  "events": [
@@ -3704,16 +3704,6 @@
    "location": "Experience Factory Eupen, Eupen, Belgium",
    "kind": "race",
    "source": "https://kartradar.eu/events/eupen-autumn-series-r11-2026-12-15-experience-factory-eupen"
-  },
-  {
-   "id": "e1gokart-chorzow-2026-12-16-slaska-liga-kartingowa-r6",
-   "seriesId": "e1gokart-chorzow",
-   "title": "Slaska Liga Kartingowa / R6",
-   "start": "2026-12-16",
-   "end": "2026-12-16",
-   "location": "E1GOKART Chorzów, Chorzów, Poland",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/slaska-liga-kartingowa-r6-2026-12-16-e1gokart-chorzow"
   },
   {
    "id": "daytona-essen-2026-12-17-daytona-liga-essen",
@@ -8183,6 +8173,36 @@
    "location": "Kartódromo de Abrantes, Abrantes, Portugal",
    "kind": "race",
    "source": "https://kartradar.eu/events/joker-lap-trophy-r3-2027-01-16-kartodromo-de-abrantes"
+  },
+  {
+   "id": "e1gokart-chorzow-2026-12-15-slaska-liga-kartingo",
+   "seriesId": "e1gokart-chorzow",
+   "title": "Slaska Liga Kartingowa Junior / R7-8",
+   "start": "2026-12-15",
+   "end": "2026-12-15",
+   "location": "E1GOKART Chorzów, Chorzów, Poland",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/slaska-liga-kartingowa-junior-r7-8-2026-12-15-e1gokart-chorzow"
+  },
+  {
+   "id": "e1gokart-chorzow-2026-12-16-slaska-liga-kartingowa-r6",
+   "seriesId": "e1gokart-chorzow",
+   "title": "Slaska Liga Kartingowa / R6",
+   "start": "2026-12-16",
+   "end": "2026-12-16",
+   "location": "E1GOKART Chorzów, Chorzów, Poland",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/slaska-liga-kartingowa-r6-2026-12-16-e1gokart-chorzow"
+  },
+  {
+   "id": "lange-motokeskus-2026-12-13-dual-power-series-r1",
+   "seriesId": "lange-motokeskus",
+   "title": "Dual Power Series R12",
+   "start": "2026-12-13",
+   "end": "2026-12-13",
+   "location": "Lange Motokeskus, Estonia",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/dual-power-series-r12-2026-12-13-lange-motokeskus"
   }
  ]
 }
