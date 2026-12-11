@@ -12,6 +12,8 @@
     return out;
   }
   var CAMO = camo();
+  var XMAS = new Date().getMonth() === 11 || /[?&]xmas=1/.test(location.search);
+  var HAT = '<g class="xhat"><path d="M52 44C60 6 120-14 168 2c14 5 22 16 26 30-10-8-22-12-34-12-30 0-68 12-108 24z" fill="#D7192B"/><path d="M168 2c14 5 22 16 26 30" stroke="#9e0f1d" stroke-width="3" fill="none"/><path d="M44 40c40-14 80-22 120-20 6 0 9 4 9 9s-4 9-9 9c-38-2-76 6-114 20-6 2-11-1-12-6s1-10 6-12z" fill="#fff"/><circle cx="196" cy="34" r="12" fill="#fff"/></g>';
   var EYES = {
     happy: '<path d="M70 104q9-10 18 0M112 104q9-10 18 0" stroke="#1a1a1a" stroke-width="5" fill="none" stroke-linecap="round"/>',
     think: '<ellipse cx="80" cy="103" rx="6" ry="7.5" fill="#1a1a1a"/><ellipse cx="121" cy="103" rx="6" ry="7.5" fill="#1a1a1a"/><circle cx="82.5" cy="100" r="2.2" fill="#fff"/><circle cx="123.5" cy="100" r="2.2" fill="#fff"/><path d="M68 90l20 3M112 92l20-5" stroke="#3a2a20" stroke-width="4" stroke-linecap="round"/>',
@@ -22,7 +24,7 @@
   window.coachSVG = function (mood) {
     mood = EYES[mood] ? mood : "happy";
     var eyes = mood === "happy" ? '<g class="eyes"><ellipse cx="80" cy="103" rx="6.5" ry="8" fill="#1a1a1a"/><ellipse cx="121" cy="103" rx="6.5" ry="8" fill="#1a1a1a"/><circle cx="83" cy="100" r="2.4" fill="#fff"/><circle cx="124" cy="100" r="2.4" fill="#fff"/></g><path d="M69 90q11-5 22 0M110 90q11-5 22 0" stroke="#3a2a20" stroke-width="4" fill="none" stroke-linecap="round"/>' : EYES[mood];
-    return '<svg class="coachsvg mood-' + mood + '" viewBox="0 0 200 230" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">' +
+    return '<svg class="coachsvg mood-' + mood + '" viewBox="' + (XMAS ? '-4 -16 212 246' : '0 0 200 230') + '" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">' +
       '<defs>' +
       '<clipPath id="cbShell"><path d="M100 14C52 14 22 48 22 96c0 26 6 46 18 62 10 13 30 20 60 20s50-7 60-20c12-16 18-36 18-62 0-48-30-82-78-82z"/></clipPath>' +
       '<linearGradient id="cbVisor" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#2FE07A"/><stop offset=".45" stop-color="#3A6BFF"/><stop offset="1" stop-color="#C040E0"/></linearGradient>' +
@@ -59,6 +61,7 @@
       '<path d="M70 26c-18 6-30 18-36 34" stroke="#fff" stroke-opacity=".45" stroke-width="6" fill="none" stroke-linecap="round"/>' +
       (mood === "think" ? '<g class="dots"><circle cx="176" cy="30" r="5" fill="#fff"/><circle cx="188" cy="16" r="7" fill="#fff"/></g>' : "") +
       (mood === "cheer" ? '<g fill="#F5C542"><path d="M176 30l3 7 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/><path d="M20 26l2 5 5 1-4 3 1 5-4-2-4 2 1-5-4-3 5-1z"/></g>' : "") +
+      (XMAS ? HAT : '') +
       '</svg>';
   };
 })();

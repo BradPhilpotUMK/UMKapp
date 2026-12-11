@@ -1,11 +1,11 @@
 /* Season Planner offline support.
    Pages and race data: try the network first (so updates show straight away), fall back to the saved copy when offline.
    Logos, icons and fonts: use the saved copy, refresh it in the background. */
-const CACHE = "umk-planner-v126";
+const CACHE = "umk-planner-v127";
 const CORE = [
   "./", "index.html", "manifest.webmanifest", "version.json",
   "data/races.json", "data/brad.json",
-  "gate.js", "install.js", "sync.js", "img/carbon.png", "img/carbon-weave.png", "brad-logo.png", "img/store-merch.png", "img/camo.png", "img/logo-stacked.png", "img/splat-green.png", "img/splat-pink.png", "img/store-window-2.webp", "img/umk.png", "logos/sponsors/kkc.png", "logos/sponsors/customracewear.png", "favicon.png", "apple-touch-icon.png", "icon-192.png", "icon-512.png", "logo.png",
+  "gate.js", "install.js", "sync.js", "xmas.js", "img/carbon.png", "img/carbon-weave.png", "brad-logo.png", "img/store-merch.png", "img/camo.png", "img/logo-stacked.png", "img/splat-green.png", "img/splat-pink.png", "img/store-window-2.webp", "img/umk.png", "logos/sponsors/kkc.png", "logos/sponsors/customracewear.png", "favicon.png", "apple-touch-icon.png", "icon-192.png", "icon-512.png", "logo.png",
   "logos/sponsors/helmet28.png", "logos/sponsors/xenduri.png", "fonts/f1.ttf",
   "team/", "team/index.html", "sponsor/", "sponsor/lib/html2canvas.min.js", "sponsor/lib/jspdf.umd.min.js", "budget/", "teams/", "post/", "logos/sponsors/valor.png", "team/manifest.webmanifest", "team/wm.png", "team/icon-180.png", "team/icon-192.png"
 ];
@@ -72,7 +72,7 @@ self.addEventListener("fetch", e => {
       e.respondWith(page(req, key)); return;
     }
     /* race data, sign-ups, YouTube etc: always try the network first (the site lives under /season-planner/ on GitHub Pages) */
-    if (/(^|\/)version\.json$/.test(p) || /(^|\/)data\//.test(p) || /(^|\/)(install|gate|sync)\.js$/.test(p)) { e.respondWith(fresh(req, url.pathname.slice(1))); return; }
+    if (/(^|\/)version\.json$/.test(p) || /(^|\/)data\//.test(p) || /(^|\/)(install|gate|sync|xmas|setup/coach)\.js$/.test(p)) { e.respondWith(fresh(req, url.pathname.slice(1))); return; }
     e.respondWith(saved(req));
     return;
   }
