@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T05:57Z",
+ "updated": "2026-12-14T05:58Z",
  "series": [
   {
    "id": "access-karting",
@@ -308,8 +308,8 @@
    "venue": "National championship",
    "kind": "national",
    "color": "#3BB3E0",
-   "checked": 1796623073042,
-   "note": "2027 calendar published (britishkartchampionships.org)",
+   "checked": 1797227891534,
+   "note": "2027 calendar per britishkartchampionships.org (IAME/KZ2 Event 1 at Warden Law; Honda R3 Warden Law 25-27 Jun)",
    "logoUrl": "logos/wera-tools-british-kart-championships.png",
    "book": "https://britishkartchampionships.org/events"
   },
@@ -319,7 +319,7 @@
    "venue": "National event",
    "kind": "national",
    "color": "#8B6CF0",
-   "checked": 1796623073042,
+   "checked": 1797227891534,
    "note": "2027 date published (TVKC / Motorsport Timing)",
    "logoUrl": "logos/kartmasters-british-grand-prix.png",
    "book": "https://tvkc.co.uk/race-calendar"
@@ -330,7 +330,7 @@
    "venue": "Teesside Autodrome, Middlesbrough",
    "kind": "club",
    "color": "#F26B3A",
-   "checked": 1796623073042,
+   "checked": 1797227891534,
    "note": "2027 NRG Owner Sprint calendar announced but dates not published yet; winter events under own series",
    "book": "https://teessidemotorsports.co.uk/karting/owner-driver/owner-driver-dates",
    "phone": "01642 231117",
@@ -3343,16 +3343,6 @@
    "source": "https://www.rye-house.co.uk/pages/junior-rye-house-drivers-club-2027"
   },
   {
-   "id": "wera-tools-british-kart-championships-2027-02-12-rotax-o-plate",
-   "seriesId": "wera-tools-british-kart-championships",
-   "title": "Rotax O Plate",
-   "start": "2027-02-12",
-   "end": "2027-02-14",
-   "location": "Whilton Mill",
-   "kind": "race",
-   "source": "https://www.motorsport-timing.co.uk/calendar/"
-  },
-  {
    "id": "rye-house-rental-2027-02-12-spa-cup-winter-cup",
    "seriesId": "rye-house-rental",
    "title": "Spa Cup Winter Cup",
@@ -3511,16 +3501,6 @@
    "source": "https://kartcup.co.uk/"
   },
   {
-   "id": "wera-tools-british-kart-championships-2027-03-19-iame-o-plate",
-   "seriesId": "wera-tools-british-kart-championships",
-   "title": "IAME O Plate",
-   "start": "2027-03-19",
-   "end": "2027-03-21",
-   "location": "Kart Silverstone",
-   "kind": "race",
-   "source": "https://www.motorsport-timing.co.uk/calendar/"
-  },
-  {
    "id": "st-eval-kart-circuit-2027-03-21-spring-team-enduranc",
    "seriesId": "st-eval-kart-circuit",
    "title": "Spring Team Endurance",
@@ -3529,16 +3509,6 @@
    "location": "St Eval Kart Circuit",
    "kind": "race",
    "source": "https://www.stevalkartcircuit.com/open-races/"
-  },
-  {
-   "id": "wera-tools-british-kart-championships-2027-03-26-event-1---rotax",
-   "seriesId": "wera-tools-british-kart-championships",
-   "title": "Event 1 - Rotax",
-   "start": "2027-03-26",
-   "end": "2027-03-28",
-   "location": "Warden Law",
-   "kind": "race",
-   "source": "https://www.motorsport-timing.co.uk/calendar/"
   },
   {
    "id": "super-one-series-2027-03-27--o--plate",
@@ -3587,16 +3557,6 @@
    "location": "Rye House Kart Raceway",
    "kind": "race",
    "source": "https://www.rye-house.co.uk/pages/junior-rye-house-drivers-club-2027"
-  },
-  {
-   "id": "wera-tools-british-kart-championships-2027-04-08-event-2---iame--kz2-",
-   "seriesId": "wera-tools-british-kart-championships",
-   "title": "Event 2 - IAME, KZ2, Honda",
-   "start": "2027-04-08",
-   "end": "2027-04-10",
-   "location": "Kart Silverstone",
-   "kind": "race",
-   "source": "https://www.motorsport-timing.co.uk/calendar/"
   },
   {
    "id": "rye-house-rental-2027-04-08-imola-cup-r2",
@@ -3806,16 +3766,6 @@
    "source": "https://club100.co.uk/2027-calendars-new-venues-senior-sprints-national-expansion-for-cj-north/"
   },
   {
-   "id": "wera-tools-british-kart-championships-2027-05-28-event-3---rotax",
-   "seriesId": "wera-tools-british-kart-championships",
-   "title": "Event 3 - Rotax",
-   "start": "2027-05-28",
-   "end": "2027-05-30",
-   "location": "Whilton Mill",
-   "kind": "race",
-   "source": "https://www.motorsport-timing.co.uk/calendar/"
-  },
-  {
    "id": "rye-house-rental-2027-06-01-fangio-cup-r4",
    "seriesId": "rye-house-rental",
    "title": "Fangio Cup R4",
@@ -3834,16 +3784,6 @@
    "location": "Rye House Kart Raceway",
    "kind": "race",
    "source": "https://www.rye-house.co.uk/pages/junior-rye-house-drivers-club-2027"
-  },
-  {
-   "id": "wera-tools-british-kart-championships-2027-06-04-event-4---iame--hond",
-   "seriesId": "wera-tools-british-kart-championships",
-   "title": "Event 4 - IAME, Honda",
-   "start": "2027-06-04",
-   "end": "2027-06-06",
-   "location": "Whilton Mill",
-   "kind": "race",
-   "source": "https://www.motorsport-timing.co.uk/calendar/"
   },
   {
    "id": "rye-house-rental-2027-06-04-monza-cup-r4",
@@ -3925,16 +3865,6 @@
    "source": "https://kartcup.co.uk/"
   },
   {
-   "id": "wera-tools-british-kart-championships-2027-06-18-event-5---rotax",
-   "seriesId": "wera-tools-british-kart-championships",
-   "title": "Event 5 - Rotax",
-   "start": "2027-06-18",
-   "end": "2027-06-20",
-   "location": "PF International",
-   "kind": "race",
-   "source": "https://www.motorsport-timing.co.uk/calendar/"
-  },
-  {
    "id": "club100-sprint-championship-2027-06-20-senior-sprint-nation",
    "seriesId": "club100-sprint-championship",
    "title": "Senior Sprint National Round 4",
@@ -3992,16 +3922,6 @@
    "location": "Rye House Kart Raceway",
    "kind": "race",
    "source": "https://www.rye-house.co.uk/pages/junior-rye-house-drivers-club-2027"
-  },
-  {
-   "id": "wera-tools-british-kart-championships-2027-07-08-event-6---iame--kz2-",
-   "seriesId": "wera-tools-british-kart-championships",
-   "title": "Event 6 - IAME, KZ2, Honda",
-   "start": "2027-07-08",
-   "end": "2027-07-10",
-   "location": "Warden Law",
-   "kind": "race",
-   "source": "https://www.motorsport-timing.co.uk/calendar/"
   },
   {
    "id": "rye-house-rental-2027-07-08-imola-cup-r5",
@@ -4111,16 +4031,6 @@
    "kind": "race"
   },
   {
-   "id": "wera-tools-british-kart-championships-2027-08-06-event-7---iame--hond",
-   "seriesId": "wera-tools-british-kart-championships",
-   "title": "Event 7 - IAME, Honda, KZ2",
-   "start": "2027-08-06",
-   "end": "2027-08-08",
-   "location": "Kimbolton",
-   "kind": "race",
-   "source": "https://www.motorsport-timing.co.uk/calendar/"
-  },
-  {
    "id": "rye-house-rental-2027-08-06-monza-cup-r6",
    "seriesId": "rye-house-rental",
    "title": "Monza Cup R6",
@@ -4169,16 +4079,6 @@
    "location": "Glan y Gors",
    "kind": "race",
    "source": "https://kartcup.co.uk/"
-  },
-  {
-   "id": "wera-tools-british-kart-championships-2027-08-13-event-8---rotax",
-   "seriesId": "wera-tools-british-kart-championships",
-   "title": "Event 8 - Rotax",
-   "start": "2027-08-13",
-   "end": "2027-08-15",
-   "location": "Larkhall",
-   "kind": "race",
-   "source": "https://www.motorsport-timing.co.uk/calendar/"
   },
   {
    "id": "rye-house-rental-2027-08-13-spa-cup-r6",
@@ -4319,16 +4219,6 @@
    "source": "https://www.rye-house.co.uk/pages/junior-rye-house-drivers-club-2027"
   },
   {
-   "id": "wera-tools-british-kart-championships-2027-09-17-event-9---iame--hond",
-   "seriesId": "wera-tools-british-kart-championships",
-   "title": "Event 9 - IAME, Honda",
-   "start": "2027-09-17",
-   "end": "2027-09-19",
-   "location": "PF International",
-   "kind": "race",
-   "source": "https://www.motorsport-timing.co.uk/calendar/"
-  },
-  {
    "id": "national-kart-cup-2027-09-25-round-6",
    "seriesId": "national-kart-cup",
    "title": "Round 6",
@@ -4397,16 +4287,6 @@
    "location": "Rye House Kart Raceway",
    "kind": "race",
    "source": "https://www.rye-house.co.uk/pages/junior-rye-house-drivers-club-2027"
-  },
-  {
-   "id": "wera-tools-british-kart-championships-2027-10-14-event-10---rotax--kz",
-   "seriesId": "wera-tools-british-kart-championships",
-   "title": "Event 10 - Rotax, KZ2",
-   "start": "2027-10-14",
-   "end": "2027-10-16",
-   "location": "Kart Silverstone",
-   "kind": "race",
-   "source": "https://www.motorsport-timing.co.uk/calendar/"
   },
   {
    "id": "rye-house-rental-2027-10-14-imola-cup-r8",
@@ -7825,6 +7705,126 @@
    "location": "Warden Law, Sunderland",
    "kind": "race",
    "source": "https://wardenlawmotorsports.com/2027-racing-calendar"
+  },
+  {
+   "id": "wera-tools-british-kart-championships-2027-02-12-rotax-o-plate",
+   "seriesId": "wera-tools-british-kart-championships",
+   "title": "Rotax O Plate",
+   "start": "2027-02-12",
+   "end": "2027-02-14",
+   "location": "Whilton Mill",
+   "kind": "race",
+   "source": "https://www.motorsport-timing.co.uk/calendar/"
+  },
+  {
+   "id": "wera-tools-british-kart-championships-2027-03-19-event-1---iame--kz2",
+   "seriesId": "wera-tools-british-kart-championships",
+   "title": "Event 1 - IAME, KZ2",
+   "start": "2027-03-19",
+   "end": "2027-03-21",
+   "location": "Warden Law",
+   "kind": "race",
+   "source": "https://britishkartchampionships.org/events/warden-law-march-2027-19/"
+  },
+  {
+   "id": "wera-tools-british-kart-championships-2027-03-26-event-2---rotax",
+   "seriesId": "wera-tools-british-kart-championships",
+   "title": "Event 2 - Rotax",
+   "start": "2027-03-26",
+   "end": "2027-03-28",
+   "location": "Warden Law",
+   "kind": "race",
+   "source": "https://britishkartchampionships.org/"
+  },
+  {
+   "id": "wera-tools-british-kart-championships-2027-04-08-event-3---iame--kz2-",
+   "seriesId": "wera-tools-british-kart-championships",
+   "title": "Event 3 - IAME, KZ2, Honda",
+   "start": "2027-04-08",
+   "end": "2027-04-10",
+   "location": "Kart Silverstone",
+   "kind": "race",
+   "source": "https://britishkartchampionships.org/"
+  },
+  {
+   "id": "wera-tools-british-kart-championships-2027-05-28-event-4---rotax",
+   "seriesId": "wera-tools-british-kart-championships",
+   "title": "Event 4 - Rotax",
+   "start": "2027-05-28",
+   "end": "2027-05-30",
+   "location": "Whilton Mill",
+   "kind": "race",
+   "source": "https://britishkartchampionships.org/"
+  },
+  {
+   "id": "wera-tools-british-kart-championships-2027-06-04-event-5---iame--hond",
+   "seriesId": "wera-tools-british-kart-championships",
+   "title": "Event 5 - IAME, Honda",
+   "start": "2027-06-04",
+   "end": "2027-06-06",
+   "location": "Whilton Mill",
+   "kind": "race",
+   "source": "https://britishkartchampionships.org/"
+  },
+  {
+   "id": "wera-tools-british-kart-championships-2027-06-18-event-6---rotax",
+   "seriesId": "wera-tools-british-kart-championships",
+   "title": "Event 6 - Rotax",
+   "start": "2027-06-18",
+   "end": "2027-06-20",
+   "location": "PF International",
+   "kind": "race",
+   "source": "https://britishkartchampionships.org/"
+  },
+  {
+   "id": "wera-tools-british-kart-championships-2027-06-25-honda-round-3",
+   "seriesId": "wera-tools-british-kart-championships",
+   "title": "Honda Round 3",
+   "start": "2027-06-25",
+   "end": "2027-06-27",
+   "location": "Warden Law",
+   "kind": "race",
+   "source": "https://britishkartchampionships.org/events/warden-law-june-2027/"
+  },
+  {
+   "id": "wera-tools-british-kart-championships-2027-08-06-event-7---iame--hond",
+   "seriesId": "wera-tools-british-kart-championships",
+   "title": "Event 7 - IAME, Honda, KZ2",
+   "start": "2027-08-06",
+   "end": "2027-08-08",
+   "location": "Kimbolton",
+   "kind": "race",
+   "source": "https://www.motorsport-timing.co.uk/calendar/"
+  },
+  {
+   "id": "wera-tools-british-kart-championships-2027-08-13-event-8---rotax",
+   "seriesId": "wera-tools-british-kart-championships",
+   "title": "Event 8 - Rotax",
+   "start": "2027-08-13",
+   "end": "2027-08-15",
+   "location": "Larkhall",
+   "kind": "race",
+   "source": "https://www.motorsport-timing.co.uk/calendar/"
+  },
+  {
+   "id": "wera-tools-british-kart-championships-2027-09-17-event-9---iame--hond",
+   "seriesId": "wera-tools-british-kart-championships",
+   "title": "Event 9 - IAME, Honda",
+   "start": "2027-09-17",
+   "end": "2027-09-19",
+   "location": "PF International",
+   "kind": "race",
+   "source": "https://www.motorsport-timing.co.uk/calendar/"
+  },
+  {
+   "id": "wera-tools-british-kart-championships-2027-10-14-event-10---rotax--kz",
+   "seriesId": "wera-tools-british-kart-championships",
+   "title": "Event 10 - Rotax, KZ2",
+   "start": "2027-10-14",
+   "end": "2027-10-16",
+   "location": "Kart Silverstone",
+   "kind": "race",
+   "source": "https://www.motorsport-timing.co.uk/calendar/"
   }
  ],
  "restore": [
