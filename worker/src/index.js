@@ -410,7 +410,7 @@ async function clipsRoute(env, origin) {
   return json(await postClips(env, 10), 200, origin);
 }
 
-/* ---------- Race Ninja shares: new sessions on race.ninja/showcase posted into the shares channel ----------
+/* ---------- Race Ninja shares (switched off for now; not called anywhere): new sessions on race.ninja/showcase posted into the shares channel ----------
    Needs the secret DISCORD_NINJA_WEBHOOK. Discord shows each link with the onboard frame, driver, track and best lap.
    The first run only remembers what's already there, so the channel isn't flooded with old sessions. */
 async function ninjaShowcase() {
@@ -467,7 +467,6 @@ export default {
       if (route === "discord-events") return await discordEventsRoute(env, origin);
       if (route === "brad-races") return await bradRacesRoute(env, origin);
       if (route === "clips") return await clipsRoute(env, origin);
-      if (route === "race-ninja") return await ninjaRoute(env, origin, url);
       if (route === "race-entry") return json({ error: "discord" }, 410, origin);
       if (route === "" || route === "health") return json({ ok: true, service: "umk-api" }, 200, origin);
       return json({ error: "not found" }, 404, origin);
@@ -476,8 +475,8 @@ export default {
   /* every 6 hours: tidy up old sign-in sessions and sync Brad's races to the Discord Events tab */
   async scheduled(ev, env, ctx) {
     await setup(env);
-    if (ev.cron === "41 */2 * * *") {  /* every 2 hours: a few karting clips, and new Race Ninja shares */
-      ctx.waitUntil(postClips(env, 8).catch(() => {}).then(() => postNinja(env, 8, false)).catch(() => {}));
+    if (ev.cron === "41 */2 * * *") {  /* every 2 hours: a few karting clips (Race Ninja shares are switched off for now) */
+      ctx.waitUntil(postClips(env, 8).catch(() => {}));
       return;
     }
     await env.DB.prepare("DELETE FROM kv WHERE exp IS NOT NULL AND exp < ?").bind(Date.now()).run();
