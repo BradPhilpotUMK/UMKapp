@@ -410,6 +410,50 @@ async function clipsRoute(env, origin) {
   return json(await postClips(env, 10), 200, origin);
 }
 
+/* ---------- Race Ninja shares: new sessions on race.ninja/showcase posted into the shares channel ----------
+   Needs the secret DISCORD_NINJA_WEBHOOK. Discord shows each link with the onboard frame, driver, track and best lap.
+   The first run only remembers what's already there, so the channel isn't flooded with old sessions. */
+async function ninjaShowcase() {
+  const r = await fetch("https://race.ninja/showcase", { headers: { "User-Agent": "UseMoreKerb-Discord/1.0 (+https://usemorekerb.com)" } });
+  if (!r.ok) return null;
+  const html = await r.text(), seen = new Set(), list = [];
+  const re = /href="(?:https?:\/\/(?:www\.)?race\.ninja)?\/showcase\/([A-Za-z0-9]{6,12})"[^>]*>([\s\S]*?)<\/a>/g;
+  let m;
+  while ((m = re.exec(html))) {
+    if (seen.has(m[1])) continue; seen.add(m[1]);
+    list.push({ id: m[1], text: m[2].replace(/<[^>]+>/g, " ").replace(/&amp;/g, "&").replace(/&#39;/g, "'").replace(/\s+/g, " ").trim() });
+  }
+  return list;
+}
+async function postNinja(env, max, dry) {
+  const list = await ninjaShowcase();
+  if (!list) return { error: "could not read race.ninja/showcase" };
+  if (dry) return { found: list.length, sample: list.slice(0, 5) };
+  if (!env.DISCORD_NINJA_WEBHOOK) return { error: "DISCORD_NINJA_WEBHOOK secret is not set yet", found: list.length };
+  const known = new Set(((await env.DB.prepare("SELECT k FROM kv WHERE k LIKE 'ninja:%'").all()).results || []).map(x => x.k.slice(6)));
+  const first = !(await env.DB.prepare("SELECT v FROM kv WHERE k = 'ninja-started'").first());
+  const out = { posted: 0, remembered: 0, errors: [] };
+  const fresh = list.filter(x => !known.has(x.id)).reverse();  /* oldest first */
+  for (const x of fresh) {
+    if (!first && out.posted < max) {
+      const p = await fetch(env.DISCORD_NINJA_WEBHOOK + "?wait=true", { method: "POST", headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ content: "🥷 **New on the Race Ninja Showcase**" + (x.text ? ": " + x.text.slice(0, 160) : "") + "\nhttps://race.ninja/showcase/" + x.id, username: "UMK x Race Ninja", avatar_url: "https://usemorekerb.com/img/umk-bot.png", allowed_mentions: { parse: [] } }) });
+      if (!p.ok) { out.errors.push(x.id + ": " + p.status); if (p.status === 429) break; continue; }
+      out.posted++;
+    } else if (!first) break; else out.remembered++;
+    await env.DB.prepare("INSERT OR REPLACE INTO kv (k, v, exp) VALUES (?, ?, NULL)").bind("ninja:" + x.id, String(Date.now())).run();
+  }
+  if (first) await env.DB.prepare("INSERT OR REPLACE INTO kv (k, v, exp) VALUES ('ninja-started', ?, NULL)").bind(String(Date.now())).run();
+  return out;
+}
+async function ninjaRoute(env, origin, url) {
+  if (url.searchParams.get("check") === "1") return json(await postNinja(env, 0, true), 200, origin);
+  const k = "ninja-run", t = await env.DB.prepare("SELECT v FROM kv WHERE k = ?").bind(k).first();
+  if (t && Date.now() - +t.v < 60000) return json({ error: "just ran, try again in a minute" }, 429, origin);
+  await env.DB.prepare("INSERT OR REPLACE INTO kv (k, v, exp) VALUES (?, ?, ?)").bind(k, String(Date.now()), Date.now() + 864e5).run();
+  return json(await postNinja(env, 8, false), 200, origin);
+}
+
 export default {
   async fetch(req, env) {
     const url = new URL(req.url), origin = req.headers.get("origin");
@@ -423,6 +467,7 @@ export default {
       if (route === "discord-events") return await discordEventsRoute(env, origin);
       if (route === "brad-races") return await bradRacesRoute(env, origin);
       if (route === "clips") return await clipsRoute(env, origin);
+      if (route === "race-ninja") return await ninjaRoute(env, origin, url);
       if (route === "race-entry") return json({ error: "discord" }, 410, origin);
       if (route === "" || route === "health") return json({ ok: true, service: "umk-api" }, 200, origin);
       return json({ error: "not found" }, 404, origin);
@@ -431,7 +476,10 @@ export default {
   /* every 6 hours: tidy up old sign-in sessions and sync Brad's races to the Discord Events tab */
   async scheduled(ev, env, ctx) {
     await setup(env);
-    if (ev.cron === "41 */2 * * *") { ctx.waitUntil(postClips(env, 8).catch(() => {})); return; }  /* clips: a few every 2 hours */
+    if (ev.cron === "41 */2 * * *") {  /* every 2 hours: a few karting clips, and new Race Ninja shares */
+      ctx.waitUntil(postClips(env, 8).catch(() => {}).then(() => postNinja(env, 8, false)).catch(() => {}));
+      return;
+    }
     await env.DB.prepare("DELETE FROM kv WHERE exp IS NOT NULL AND exp < ?").bind(Date.now()).run();
     ctx.waitUntil(discordEvents(env).catch(() => {}));
   }
