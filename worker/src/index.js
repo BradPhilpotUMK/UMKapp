@@ -464,8 +464,12 @@ async function clipsUndo(env) {
   const mine = (ms.j || []).filter(m => m.webhook_id === wh.id);
   let deleted = 0;
   for (const m of mine) {
-    const d = await fetch(env.DISCORD_CLIPS_WEBHOOK + "/messages/" + m.id, { method: "DELETE" });
-    if (d.ok || d.status === 404) deleted++;
+    for (let i = 0; i < 3; i++) {
+      const d = await fetch(env.DISCORD_CLIPS_WEBHOOK + "/messages/" + m.id, { method: "DELETE" });
+      if (d.ok || d.status === 404) { deleted++; break; }
+      if (d.status === 429) { const j = await d.json().catch(() => ({})); await new Promise(r => setTimeout(r, Math.min(5, j.retry_after || 1) * 1000 + 300)); continue; }
+      break;
+    }
   }
   await env.DB.prepare("DELETE FROM kv WHERE k LIKE 'clip:%'").run();
   return { found: mine.length, deleted };
@@ -484,7 +488,7 @@ export default {
       if (route === "discord-events") return await discordEventsRoute(env, origin);
       if (route === "brad-races") return await bradRacesRoute(env, origin);
       if (route === "clips") return await clipsRoute(env, origin);
-      if (route === "clips-undo") { const t = await env.DB.prepare("SELECT v FROM kv WHERE k = 'clips-undo'").first(); if (t) return json({ error: "already done" }, 429, origin); await env.DB.prepare("INSERT OR REPLACE INTO kv (k, v, exp) VALUES ('clips-undo', ?, ?)").bind(String(Date.now()), Date.now() + 36e5).run(); return json(await clipsUndo(env), 200, origin); }
+      if (route === "clips-undo") { const t = await env.DB.prepare("SELECT v FROM kv WHERE k = 'clips-undo'").first(); if (t && +t.v > Date.now() - 6e4) return json({ error: "just ran" }, 429, origin); await env.DB.prepare("INSERT OR REPLACE INTO kv (k, v, exp) VALUES ('clips-undo', ?, ?)").bind(String(Date.now()), Date.now() + 6e4).run(); return json(await clipsUndo(env), 200, origin); }
       if (route === "race-entry") return json({ error: "discord" }, 410, origin);
       if (route === "" || route === "health") return json({ ok: true, service: "umk-api" }, 200, origin);
       return json({ error: "not found" }, 404, origin);
