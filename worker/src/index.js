@@ -407,7 +407,7 @@ async function clipsRoute(env, origin) {
   const k = "clips-run", t = await env.DB.prepare("SELECT v FROM kv WHERE k = ?").bind(k).first();
   if (t && Date.now() - +t.v < 60000) return json({ error: "just posted, try again in a minute" }, 429, origin);
   await env.DB.prepare("INSERT OR REPLACE INTO kv (k, v, exp) VALUES (?, ?, ?)").bind(k, String(Date.now()), Date.now() + 864e5).run();
-  return json(await postClips(env, 10), 200, origin);
+  return json(await postClips(env, 1), 200, origin);
 }
 
 /* ---------- Race Ninja shares (switched off for now; not called anywhere): new sessions on race.ninja/showcase posted into the shares channel ----------
@@ -476,7 +476,8 @@ export default {
   async scheduled(ev, env, ctx) {
     await setup(env);
     if (ev.cron === "41 */2 * * *") {  /* every 2 hours: a few karting clips (Race Ninja shares are switched off for now) */
-      ctx.waitUntil(postClips(env, 8).catch(() => {}));
+      const ukHour = new Date(Date.now() + ukOffset(new Date()) * 60000).getUTCHours();
+      if (ukHour >= 9 && ukHour < 21) ctx.waitUntil(postClips(env, 1).catch(() => {}));  /* one clip at a time, daytime only */
       return;
     }
     await env.DB.prepare("DELETE FROM kv WHERE exp IS NOT NULL AND exp < ?").bind(Date.now()).run();
