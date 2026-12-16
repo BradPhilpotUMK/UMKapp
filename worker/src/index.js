@@ -396,7 +396,7 @@ async function postClips(env, max) {
       url
     ].filter(Boolean);
     const p = await fetch(env.DISCORD_CLIPS_WEBHOOK + "?wait=true", { method: "POST", headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ content: lines.join("\n").slice(0, 1900), username: "UMK Clips", avatar_url: "https://usemorekerb.com/img/umk-bot.png", allowed_mentions: { parse: [] } }) });
+      body: JSON.stringify({ content: lines.join("\n").slice(0, 1900), username: "UMK Clips", avatar_url: "https://usemorekerb.com/img/umk-clips.png", allowed_mentions: { parse: [] } }) });
     if (p.ok) { out.posted++; await env.DB.prepare("INSERT OR REPLACE INTO kv (k, v, exp) VALUES (?, ?, NULL)").bind("clip:" + c.id, String(Date.now())).run(); }
     else if (p.status === 429) { out.waiting++; break; }
     else out.errors.push(c.id + ": " + p.status);
