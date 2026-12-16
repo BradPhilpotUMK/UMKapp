@@ -319,7 +319,10 @@ async function discordEvents(env) {
   const map = new Map(rows.map(x => [x.k.slice(5), JSON.parse(x.v)]));
   const wantIds = new Set(want.map(x => x.id));
   let covers = {}; try { const ci = await fetch("https://usemorekerb.com/data/covers/index.json?t=" + Math.floor(now / 3e5)); if (ci.ok) covers = await ci.json(); } catch (e) {}
-  let ops = 0; out.pending = 0;
+  let ops = 0; out.pending = 0; out.botEvents = live.size;
+  /* tidy up: events this bot made that aren't linked to any race (e.g. from an interrupted run) */
+  const linked = new Set([...map.values()].map(x => x.e));
+  for (const [id, ev] of live) if (!linked.has(id) && ev.status === 1 && ops < 6) { ops++; const d = await dc(env, "DELETE", "/guilds/" + g + "/scheduled-events/" + id); if (d.ok) { out.removed++; live.delete(id); } }
   for (const race of want) {
     const body = raceEvent(race);
     /* cover picture drawn by tools/event_covers.py (GitHub job every 6 hours); index.json says which exist */
