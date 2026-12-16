@@ -235,6 +235,91 @@ async function coach(req, env, origin) {
   } catch { return json({ error: "The AI coach is unavailable right now." }, 502, origin); }
 }
 
+
+/* ---------- Discord events: mirror "Where's Brad racing" into the server's Events tab ----------
+   Needs the secret DISCORD_BOT_TOKEN (the bot of the UMK Discord app, invited with Create/Manage Events).
+   Reads https://usemorekerb.com/data/brad.json, adds the next races as external events, updates them when
+   dates or places change and removes events for races Brad has dropped. Only touches events this bot made. */
+const DC_API = "https://discord.com/api/v10";
+const DC_DAYS = 120, DC_MAX = 20;
+function ukOffset(d) { /* minutes UK is ahead of UTC on date d: BST from last Sunday of March to last Sunday of October */
+  const y = d.getUTCFullYear(), last = m => { const x = new Date(Date.UTC(y, m + 1, 0)); return Date.UTC(y, m, x.getUTCDate() - x.getUTCDay(), 1); };
+  return d.getTime() >= last(2) && d.getTime() < last(9) ? 60 : 0;
+}
+function ukTime(day, hh) { const t = new Date(day + "T" + String(hh).padStart(2, "0") + ":00:00Z"); return new Date(t.getTime() - ukOffset(t) * 60000); }
+async function dc(env, method, path, body) {
+  for (let i = 0; i < 4; i++) {
+    const r = await fetch(DC_API + path, { method, headers: { Authorization: "Bot " + env.DISCORD_BOT_TOKEN, "Content-Type": "application/json", "User-Agent": "DiscordBot (https://usemorekerb.com, 1)" }, body: body ? JSON.stringify(body) : undefined });
+    if (r.status === 429) { const j = await r.json().catch(() => ({})); await new Promise(res => setTimeout(res, Math.min(10, (j.retry_after || 1)) * 1000 + 250)); continue; }
+    if (r.status === 204) return { ok: true, status: 204 };
+    const j = await r.json().catch(() => ({}));
+    return { ok: r.ok, status: r.status, j };
+  }
+  return { ok: false, status: 429, j: {} };
+}
+function raceEvent(r) {
+  const series = (r.series || "").trim(), title = (r.title || "").trim();
+  let name = !series || title.toLowerCase().includes(series.toLowerCase()) ? title : series + ": " + title;
+  name = ("🏁 Brad racing: " + name).slice(0, 100);
+  const where = (r.location || "").trim() || "Venue TBC";
+  const start = ukTime(r.start, 8), end = ukTime(r.end || r.start, 18);
+  const desc = ("Brad's racing " + (series && !title.toLowerCase().includes(series.toLowerCase()) ? title + " in the " + series : title) + (r.location ? " at " + r.location.trim() : "") + ".\n\n" +
+    "Coming along? Say hello in the paddock. Can't make it? Follow along on the channel: https://www.youtube.com/@BradPhilpot\n\n" +
+    "Brad's full race calendar: https://usemorekerb.com/brad/").slice(0, 1000);
+  return { name, description: desc, privacy_level: 2, entity_type: 3, entity_metadata: { location: where.slice(0, 100) }, scheduled_start_time: start.toISOString(), scheduled_end_time: end.toISOString() };
+}
+async function hashOf(s) { const b = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(s)); return [...new Uint8Array(b)].slice(0, 8).map(x => x.toString(16).padStart(2, "0")).join(""); }
+async function discordEvents(env) {
+  if (!env.DISCORD_BOT_TOKEN) return { error: "DISCORD_BOT_TOKEN secret is not set yet" };
+  const g = env.DISCORD_GUILD_ID, out = { created: 0, updated: 0, removed: 0, kept: 0, skipped: 0, errors: [] };
+  const me = await dc(env, "GET", "/users/@me"); if (!me.ok) return { error: "bot token rejected (" + me.status + ")" };
+  const r = await fetch("https://usemorekerb.com/data/brad.json", { cf: { cacheTtl: 300 } }); if (!r.ok) return { error: "could not read brad.json" };
+  const races = ((await r.json()).races || []);
+  const now = Date.now(), limit = now + DC_DAYS * 864e5;
+  const want = races.filter(x => x.start && ukTime(x.end || x.start, 18).getTime() > now + 15 * 60000 && ukTime(x.start, 8).getTime() < limit)
+    .sort((a, b) => a.start.localeCompare(b.start)).slice(0, DC_MAX);
+  const ex = await dc(env, "GET", "/guilds/" + g + "/scheduled-events");
+  if (!ex.ok) return { error: "cannot read the server's events (" + ex.status + "): is the bot in the server with Manage Events?" };
+  const live = new Map((ex.j || []).filter(e => e.creator_id === me.j.id).map(e => [e.id, e]));
+  const rows = (await env.DB.prepare("SELECT k, v FROM kv WHERE k LIKE 'dcev:%'").all()).results || [];
+  const map = new Map(rows.map(x => [x.k.slice(5), JSON.parse(x.v)]));
+  const wantIds = new Set(want.map(x => x.id));
+  for (const race of want) {
+    const body = raceEvent(race), h = await hashOf(JSON.stringify(body)), m = map.get(race.id), ev = m && live.get(m.e);
+    if (ev && m.h === h) { out.kept++; continue; }
+    if (ev) {
+      const patch = Object.assign({}, body); if (ev.status === 2) { delete patch.scheduled_start_time; } /* already started */
+      const u = await dc(env, "PATCH", "/guilds/" + g + "/scheduled-events/" + ev.id, patch);
+      if (u.ok) { out.updated++; await env.DB.prepare("INSERT OR REPLACE INTO kv (k, v, exp) VALUES (?, ?, NULL)").bind("dcev:" + race.id, JSON.stringify({ e: ev.id, h })).run(); }
+      else out.errors.push(race.title + ": update " + u.status + " " + JSON.stringify(u.j).slice(0, 120));
+      continue;
+    }
+    if (new Date(body.scheduled_start_time).getTime() < now + 2 * 60000) body.scheduled_start_time = new Date(now + 5 * 60000).toISOString(); /* race already under way */
+    const c = await dc(env, "POST", "/guilds/" + g + "/scheduled-events", body);
+    if (c.ok) { out.created++; await env.DB.prepare("INSERT OR REPLACE INTO kv (k, v, exp) VALUES (?, ?, NULL)").bind("dcev:" + race.id, JSON.stringify({ e: c.j.id, h })).run(); }
+    else out.errors.push(race.title + ": create " + c.status + " " + JSON.stringify(c.j).slice(0, 160));
+  }
+  for (const [rid, m] of map) {
+    if (wantIds.has(rid)) continue;
+    const ev = live.get(m.e), dropped = !races.some(x => x.id === rid);
+    /* delete a not-yet-started event when Brad dropped the race, it moved out of range, or it is already over; keep one that is under way */
+    if (ev && ev.status === 1) {
+      const st = new Date(ev.scheduled_start_time).getTime(), en = new Date(ev.scheduled_end_time || ev.scheduled_start_time).getTime();
+      if (dropped || st > limit || en < now) { const d = await dc(env, "DELETE", "/guilds/" + g + "/scheduled-events/" + ev.id); if (d.ok) out.removed++; else { out.errors.push("delete " + d.status); continue; } }
+      else { out.skipped++; continue; }
+    } else if (ev && ev.status === 2) { out.skipped++; continue; }
+    await env.DB.prepare("DELETE FROM kv WHERE k = ?").bind("dcev:" + rid).run();
+  }
+  return out;
+}
+async function discordEventsRoute(env, origin) {
+  /* manual "sync now", at most once a minute */
+  const k = "dcev-run", t = await env.DB.prepare("SELECT v FROM kv WHERE k = ?").bind(k).first();
+  if (t && Date.now() - +t.v < 60000) return json({ error: "just synced, try again in a minute" }, 429, origin);
+  await env.DB.prepare("INSERT OR REPLACE INTO kv (k, v, exp) VALUES (?, ?, ?)").bind(k, String(Date.now()), Date.now() + 864e5).run();
+  return json(await discordEvents(env), 200, origin);
+}
+
 export default {
   async fetch(req, env) {
     const url = new URL(req.url), origin = req.headers.get("origin");
@@ -245,11 +330,16 @@ export default {
       if (route === "discord-auth") return await discordAuth(req, env, url, origin);
       if (route === "sync") return await syncRoute(req, env, origin);
       if (route === "coach") return await coach(req, env, origin);
+      if (route === "discord-events") return await discordEventsRoute(env, origin);
       if (route === "race-entry") return json({ error: "discord" }, 410, origin);
       if (route === "" || route === "health") return json({ ok: true, service: "umk-api" }, 200, origin);
       return json({ error: "not found" }, 404, origin);
     } catch (e) { return json({ error: "server", detail: String(e && e.message || e).slice(0, 200) }, 500, origin); }
   },
-  /* tidy up old sign-in sessions once a day */
-  async scheduled(ev, env) { await setup(env); await env.DB.prepare("DELETE FROM kv WHERE exp IS NOT NULL AND exp < ?").bind(Date.now()).run(); }
+  /* every 6 hours: tidy up old sign-in sessions and sync Brad's races to the Discord Events tab */
+  async scheduled(ev, env, ctx) {
+    await setup(env);
+    await env.DB.prepare("DELETE FROM kv WHERE exp IS NOT NULL AND exp < ?").bind(Date.now()).run();
+    ctx.waitUntil(discordEvents(env).catch(() => {}));
+  }
 };
