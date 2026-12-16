@@ -371,6 +371,45 @@ async function discordEventsRoute(env, origin) {
   return json(await discordEvents(env), 200, origin);
 }
 
+/* ---------- Karting clips channel: posts new picks from data/clips.json to the clips channel's webhook ----------
+   Needs the secret DISCORD_CLIPS_WEBHOOK (channel settings, Integrations, Webhooks, Copy URL). Picks are added to
+   data/clips.json by a weekly scheduled task; each one is posted once, oldest first, a few per run. */
+const CLIP_EMOJI = { crash: "💥", overtake: "⚔️", funny: "🤣" };
+const CLIP_LABEL = { crash: "Crash and chaos", overtake: "Overtakes and battles", funny: "Funny and bizarre" };
+function mmss(t) { t = Math.max(0, Math.round(+t || 0)); return Math.floor(t / 60) + ":" + String(t % 60).padStart(2, "0"); }
+async function postClips(env, max) {
+  if (!env.DISCORD_CLIPS_WEBHOOK) return { error: "DISCORD_CLIPS_WEBHOOK secret is not set yet" };
+  const r = await fetch("https://usemorekerb.com/data/clips.json?t=" + Math.floor(Date.now() / 3e5));
+  if (!r.ok) return { error: "could not read clips.json" };
+  const clips = ((await r.json()).clips || []).filter(c => c && c.id && c.url).sort((a, b) => String(a.published || "").localeCompare(String(b.published || "")));
+  const done = new Set(((await env.DB.prepare("SELECT k FROM kv WHERE k LIKE 'clip:%'").all()).results || []).map(x => x.k.slice(5)));
+  const out = { posted: 0, waiting: 0, errors: [] };
+  for (const c of clips) {
+    if (done.has(c.id)) continue;
+    if (out.posted >= max) { out.waiting++; continue; }
+    const url = c.t ? c.url + (c.url.includes("?") ? "&" : "?") + "t=" + Math.round(c.t) : c.url;
+    const when = c.published ? new Date(c.published + "T12:00:00Z").toLocaleDateString("en-GB", { month: "short", year: "numeric" }) : "";
+    const lines = [
+      (CLIP_EMOJI[c.cat] || "🏁") + " **" + String(c.title || "Karting clip").slice(0, 180) + "**",
+      c.note ? String(c.note).slice(0, 400) : "",
+      "📺 " + [c.channel, when, CLIP_LABEL[c.cat], c.t ? "jump to " + mmss(c.t) : ""].filter(Boolean).join(" · "),
+      url
+    ].filter(Boolean);
+    const p = await fetch(env.DISCORD_CLIPS_WEBHOOK + "?wait=true", { method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ content: lines.join("\n").slice(0, 1900), username: "UMK Clips", avatar_url: "https://usemorekerb.com/img/umk-bot.png", allowed_mentions: { parse: [] } }) });
+    if (p.ok) { out.posted++; await env.DB.prepare("INSERT OR REPLACE INTO kv (k, v, exp) VALUES (?, ?, NULL)").bind("clip:" + c.id, String(Date.now())).run(); }
+    else if (p.status === 429) { out.waiting++; break; }
+    else out.errors.push(c.id + ": " + p.status);
+  }
+  return out;
+}
+async function clipsRoute(env, origin) {
+  const k = "clips-run", t = await env.DB.prepare("SELECT v FROM kv WHERE k = ?").bind(k).first();
+  if (t && Date.now() - +t.v < 60000) return json({ error: "just posted, try again in a minute" }, 429, origin);
+  await env.DB.prepare("INSERT OR REPLACE INTO kv (k, v, exp) VALUES (?, ?, ?)").bind(k, String(Date.now()), Date.now() + 864e5).run();
+  return json(await postClips(env, 10), 200, origin);
+}
+
 export default {
   async fetch(req, env) {
     const url = new URL(req.url), origin = req.headers.get("origin");
@@ -383,6 +422,7 @@ export default {
       if (route === "coach") return await coach(req, env, origin);
       if (route === "discord-events") return await discordEventsRoute(env, origin);
       if (route === "brad-races") return await bradRacesRoute(env, origin);
+      if (route === "clips") return await clipsRoute(env, origin);
       if (route === "race-entry") return json({ error: "discord" }, 410, origin);
       if (route === "" || route === "health") return json({ ok: true, service: "umk-api" }, 200, origin);
       return json({ error: "not found" }, 404, origin);
@@ -391,6 +431,7 @@ export default {
   /* every 6 hours: tidy up old sign-in sessions and sync Brad's races to the Discord Events tab */
   async scheduled(ev, env, ctx) {
     await setup(env);
+    if (ev.cron === "41 */2 * * *") { ctx.waitUntil(postClips(env, 8).catch(() => {})); return; }  /* clips: a few every 2 hours */
     await env.DB.prepare("DELETE FROM kv WHERE exp IS NOT NULL AND exp < ?").bind(Date.now()).run();
     ctx.waitUntil(discordEvents(env).catch(() => {}));
   }

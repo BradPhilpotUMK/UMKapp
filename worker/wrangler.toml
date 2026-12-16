@@ -27,4 +27,4 @@ database_name = "umk"
 database_id = "7d025894-fd5a-4971-a128-afcbda9cb4af"
 
 [triggers]
-crons = ["17 */6 * * *"]
+crons = ["17 */6 * * *", "41 */2 * * *"]
