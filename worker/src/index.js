@@ -293,13 +293,14 @@ async function dc(env, method, path, body) {
   return { ok: false, status: 429, j: {} };
 }
 function raceEvent(r) {
-  const series = (r.series || "").trim(), title = (r.title || "").trim();
+  const series = (r.series || "").trim(), raw = (r.title || "").trim();
+  const tbc = /\((date )?(tbc|provisional)\)/i.test(raw), title = raw.replace(/\s*\((date )?(tbc|provisional)\)/ig, "").trim();
   let name = !series || title.toLowerCase().includes(series.toLowerCase()) ? title : series + ": " + title;
   name = ("🏁 Brad racing: " + name).slice(0, 100);
   const where = (r.location || "").trim() || "Venue TBC";
   const start = ukTime(r.start, 8), end = ukTime(r.end || r.start, 18);
   const desc = ("Brad's racing " + (series && !title.toLowerCase().includes(series.toLowerCase()) ? title + " in the " + series : title) + (r.location ? " at " + r.location.trim() : "") + ".\n\n" +
-    "Coming along? Say hello in the paddock. Can't make it? Follow along on the channel: https://www.youtube.com/@BradPhilpot\n\n" +
+    (tbc ? "Date to be confirmed by the organiser, so it may still move.\n\n" : "") + "Coming along? Say hello in the paddock. Can't make it? Follow along on the channel: https://www.youtube.com/@BradPhilpot\n\n" +
     "Brad's full race calendar: https://usemorekerb.com/brad/").slice(0, 1000);
   return { name, description: desc, privacy_level: 2, entity_type: 3, entity_metadata: { location: where.slice(0, 100) }, scheduled_start_time: start.toISOString(), scheduled_end_time: end.toISOString() };
 }

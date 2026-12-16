@@ -156,45 +156,63 @@ def cover(race, logos, tracks, geo):
         for i in range(-2, 40):
             x = i * 44
             d.polygon([(x, y0 + hgt), (x + 22, y0 + hgt), (x + 22 + hgt * .5, y0), (x + hgt * .5, y0)], fill=PINK if i % 2 else GREEN)
-    # right-hand panel
+    # right-hand panel. Discord's event list shows only a middle strip of the cover (about y 120 to 360),
+    # so everything that matters is laid out and centred inside that strip.
     X, R = 590, W - 50
-    y = 52
-    logo = logos.get(race.get("seriesId") or "")
-    if logo and (ROOT / logo).exists():
-        lg = Image.open(ROOT / logo).convert("RGBA").resize((104, 104), Image.LANCZOS)
-        m = Image.new("L", (104, 104), 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, 103, 103), 20, fill=255)
-        badge = Image.new("RGBA", (112, 112), (255, 255, 255, 255))
-        mm = Image.new("L", (112, 112), 0); ImageDraw.Draw(mm).rounded_rectangle((0, 0, 111, 111), 24, fill=255)
-        badge.putalpha(mm); badge.paste(lg, (4, 4), m)
-        img.alpha_composite(badge, (X, y))
-        tx = X + 132
-    else:
-        tx = X
-    d.text((tx, y + 14), "BRAD IS RACING", font=font("body", 26), fill=GREEN)
     series = (race.get("series") or "").strip()
     title = (race.get("title") or "").strip()
-    if series and series.lower() not in title.lower():
-        sub = series
-    else:
-        sub = ""
+    tbc = bool(re.search(r"\((date )?(tbc|provisional)\)", title, re.I))
+    title = re.sub(r"\s*\((date )?(tbc|provisional)\)", "", title, flags=re.I).strip()
+    sub = series if series and series.lower() not in title.lower() else ""
+    tf, lines = None, None
+    for size in (64, 58, 52, 46, 40):
+        f = font("display", size)
+        if d.textlength(title.upper(), font=f) <= R - X:
+            tf, lines = f, [title.upper()]; break
+    if not lines:
+        for size in (44, 40, 36, 32):
+            tf = font("display", size)
+            lines = wrap(d, title.upper(), tf, R - X, 2)
+            if lines: break
+    lines = lines or [title.upper()[:26]]
+    th = sum(int(tf.size * 1.1) for _ in lines)
+    total = 74 + 12 + th + 8 + 34 + 6 + 30
+    y = max(108, 234 - total // 2)
+    logo = logos.get(race.get("seriesId") or "")
+    tx = X
+    if logo and (ROOT / logo).exists():
+        lg = Image.open(ROOT / logo).convert("RGBA").resize((66, 66), Image.LANCZOS)
+        m = Image.new("L", (66, 66), 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, 65, 65), 13, fill=255)
+        badge = Image.new("RGBA", (74, 74), (255, 255, 255, 255))
+        mm = Image.new("L", (74, 74), 0); ImageDraw.Draw(mm).rounded_rectangle((0, 0, 73, 73), 16, fill=255)
+        badge.putalpha(mm); badge.paste(lg, (4, 4), m)
+        img.alpha_composite(badge, (X, y))
+        tx = X + 90
+    d.text((tx, y + (6 if sub else 22)), "BRAD IS RACING", font=font("body", 24), fill=GREEN)
     if sub:
-        sf = font("body", 26)
-        while d.textlength(sub, font=sf) > R - tx and sf.size > 16:
+        sf = font("body", 24)
+        while d.textlength(sub, font=sf) > R - tx and sf.size > 15:
             sf = font("body", sf.size - 2)
-        d.text((tx, y + 54), sub, font=sf, fill=(255, 255, 255, 200))
-    y = 200
-    for size in (64, 56, 50, 44, 38, 32):
-        tf = font("display", size)
-        lines = wrap(d, title.upper(), tf, R - X, 2)
-        if lines:
-            break
-    lines = lines or [title.upper()[:28]]
+        d.text((tx, y + 40), sub, font=sf, fill=(255, 255, 255, 210))
+    y += 74 + 12
     for ln in lines:
         d.text((X, y), ln, font=tf, fill=WHITE)
-        y += int(tf.size * 1.12)
-    y += 14
-    d.text((X, y), date_line(race["start"], race.get("end")), font=font("body", 28), fill=WHITE)
-    y += 42
+        y += int(tf.size * 1.1)
+    y += 8
+    dl = date_line(race["start"], race.get("end"))
+    df = font("body", 28)
+    room = R - X - (150 if tbc else 0)
+    if d.textlength(dl, font=df) > room:  # shorter month names when space is tight
+        d1 = datetime.date.fromisoformat(race["start"]); d2 = datetime.date.fromisoformat(race.get("end") or race["start"])
+        dl = (f"{d1:%a} {d1.day} to {d2:%a} {d2.day} {d2:%b %Y}" if d1.month == d2.month else f"{d1:%a} {d1.day} {d1:%b} to {d2:%a} {d2.day} {d2:%b %Y}") if d1 != d2 else f"{d1:%a} {d1.day} {d1:%b %Y}"
+    d.text((X, y), dl, font=df, fill=WHITE)
+    if tbc:
+        px = X + d.textlength(dl, font=df) + 14
+        tag = font("body", 20)
+        tw = d.textlength("DATE TBC", font=tag)
+        d.rounded_rectangle((px, y + 2, px + tw + 20, y + 32), 8, fill=PINK)
+        d.text((px + 10, y + 6), "DATE TBC", font=tag, fill=WHITE)
+    y += 38
     loc = (race.get("location") or "").strip()
     if loc:
         lf = font("body", 26)
