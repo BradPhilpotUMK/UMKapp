@@ -276,7 +276,7 @@ async function bradRacesRoute(env, origin) {
    Reads https://usemorekerb.com/data/brad.json, adds the next races as external events, updates them when
    dates or places change and removes events for races Brad has dropped. Only touches events this bot made. */
 const DC_API = "https://discord.com/api/v10";
-const DC_DAYS = 400, DC_MAX = 50;
+const DC_DAYS = 400, DC_MAX = 50, DC_OPS = 30;
 function ukOffset(d) { /* minutes UK is ahead of UTC on date d: BST from last Sunday of March to last Sunday of October */
   const y = d.getUTCFullYear(), last = m => { const x = new Date(Date.UTC(y, m + 1, 0)); return Date.UTC(y, m, x.getUTCDate() - x.getUTCDay(), 1); };
   return d.getTime() >= last(2) && d.getTime() < last(9) ? 60 : 0;
@@ -318,21 +318,22 @@ async function discordEvents(env) {
   const rows = (await env.DB.prepare("SELECT k, v FROM kv WHERE k LIKE 'dcev:%'").all()).results || [];
   const map = new Map(rows.map(x => [x.k.slice(5), JSON.parse(x.v)]));
   const wantIds = new Set(want.map(x => x.id));
+  let covers = {}; try { const ci = await fetch("https://usemorekerb.com/data/covers/index.json?t=" + Math.floor(now / 3e5)); if (ci.ok) covers = await ci.json(); } catch (e) {}
+  let ops = 0; out.pending = 0;
   for (const race of want) {
     const body = raceEvent(race);
-    /* cover picture drawn by tools/event_covers.py (GitHub job every 6 hours) */
-    let coverTag = "";
-    try {
-      const cr = await fetch("https://usemorekerb.com/data/covers/" + String(race.id).replace(/[^A-Za-z0-9_-]/g, "_") + ".jpg", { cf: { cacheTtl: 600 } });
-      if (cr.ok && (cr.headers.get("content-type") || "").includes("image")) {
-        const buf = new Uint8Array(await cr.arrayBuffer());
-        let bin = ""; for (let i = 0; i < buf.length; i += 0x8000) bin += String.fromCharCode.apply(null, buf.subarray(i, i + 0x8000));
-        body.image = "data:image/jpeg;base64," + btoa(bin);
-        coverTag = await hashOf(bin);
-      }
-    } catch (e) {}
+    /* cover picture drawn by tools/event_covers.py (GitHub job every 6 hours); index.json says which exist */
+    const cname = String(race.id).replace(/[^A-Za-z0-9_-]/g, "_"), coverTag = covers[cname] || "";
     const h = await hashOf(JSON.stringify(Object.assign({}, body, { image: coverTag }))), m = map.get(race.id), ev = m && live.get(m.e);
     if (ev && m.h === h) { out.kept++; continue; }
+    if (ops >= DC_OPS) { out.pending++; continue; }  /* free plan: limited requests per run, the rest go next time */
+    ops += coverTag ? 2 : 1;
+    if (coverTag) {
+      try {
+        const cr = await fetch("https://usemorekerb.com/data/covers/" + cname + ".jpg?v=" + coverTag);
+        if (cr.ok) { const buf = new Uint8Array(await cr.arrayBuffer()); let bin = ""; for (let i = 0; i < buf.length; i += 0x8000) bin += String.fromCharCode.apply(null, buf.subarray(i, i + 0x8000)); body.image = "data:image/jpeg;base64," + btoa(bin); }
+      } catch (e) {}
+    }
     if (ev) {
       const patch = Object.assign({}, body); if (ev.status === 2) { delete patch.scheduled_start_time; } /* already started */
       const u = await dc(env, "PATCH", "/guilds/" + g + "/scheduled-events/" + ev.id, patch);
@@ -351,7 +352,7 @@ async function discordEvents(env) {
     /* delete a not-yet-started event when Brad dropped the race, it moved out of range, or it is already over; keep one that is under way */
     if (ev && ev.status === 1) {
       const st = new Date(ev.scheduled_start_time).getTime(), en = new Date(ev.scheduled_end_time || ev.scheduled_start_time).getTime();
-      if (dropped || st > limit || en < now) { const d = await dc(env, "DELETE", "/guilds/" + g + "/scheduled-events/" + ev.id); if (d.ok) out.removed++; else { out.errors.push("delete " + d.status); continue; } }
+      if (dropped || st > limit || en < now) { if (ops >= DC_OPS + 6) { out.pending++; continue; } ops++; const d = await dc(env, "DELETE", "/guilds/" + g + "/scheduled-events/" + ev.id); if (d.ok) out.removed++; else { out.errors.push("delete " + d.status); continue; } }
       else { out.skipped++; continue; }
     } else if (ev && ev.status === 2) { out.skipped++; continue; }
     await env.DB.prepare("DELETE FROM kv WHERE k = ?").bind("dcev:" + rid).run();

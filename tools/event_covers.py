@@ -5,7 +5,7 @@ removes covers for races that have gone. Run by .github/workflows/event-covers.y
 
 Usage: python3 tools/event_covers.py [races.json]   (default: fetch the live list from the worker)
 """
-import datetime, io, json, pathlib, re, sys, urllib.request
+import datetime, hashlib, io, json, pathlib, re, sys, urllib.request
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -239,6 +239,9 @@ def main():
         if p.name not in keep:
             p.unlink()
             print("removed", p.name)
+    # list of covers and a fingerprint of each, so the worker only downloads the ones it needs
+    idx = {p.stem: hashlib.sha1(p.read_bytes()).hexdigest()[:12] for p in sorted(OUT.glob("*.jpg"))}
+    (OUT / "index.json").write_text(json.dumps(idx, indent=1) + "\n")
 
 
 if __name__ == "__main__":
