@@ -1,0 +1,36 @@
+# Cover pictures for Brad's races in the Discord Events tab: redraws data/covers/*.jpg from his live race list
+# every 6 hours (a few minutes before the worker's Discord sync at :17), and whenever the drawing script changes.
+name: Discord event covers
+
+on:
+  schedule:
+    - cron: "3 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["tools/event_covers.py", "data/tracks-geo.json", "logos/**"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: event-covers
+  cancel-in-progress: false
+
+jobs:
+  covers:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet pillow
+      - run: python3 tools/event_covers.py
+      - name: Publish if anything changed
+        run: |
+          git add -A data/covers
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "Claude"
+          git config user.email "noreply@anthropic.com"
+          git commit -m "Discord event covers"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0; sleep 5; done
+          exit 1

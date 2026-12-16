@@ -88,7 +88,8 @@ const until=(a,b)=>{const n=dn(a)-TODAY;if(n<=0&&dn(b||a)>=TODAY)return"Racing n
 const range=r=>r.end&&r.end!==r.start?(f(r.start,{month:"short"})===f(r.end,{month:"short"})?f(r.start,{day:"numeric"})+"–"+f(r.end,{day:"numeric",month:"short"}):f(r.start,{day:"numeric",month:"short"})+" – "+f(r.end,{day:"numeric",month:"short"})):f(r.start,{weekday:"short",day:"numeric",month:"short"});
 const name=r=>r.series&&r.series!==r.title?r.series+": "+r.title:r.title;
 (async()=>{
-  let R=[];try{const r=await fetch("../data/brad.json",{cache:"no-cache"});R=(await r.json()).races||[]}catch(e){}
+  let R=null;try{const r=await fetch("https://umk-api.bradleyphilpotid.workers.dev/brad-races");if(r.ok)R=(await r.json()).races}catch(e){}
+  if(!R){R=[];try{const r=await fetch("../data/brad.json",{cache:"no-cache"});R=(await r.json()).races||[]}catch(e){}}
   R=R.filter(r=>dn(r.end||r.start)>=TODAY).sort((a,b)=>dn(a.start)-dn(b.start));
   if(!R.length){$("#list").innerHTML=`<p class="none">No races booked right now. Check back soon.</p>`;return}
   const n=R[0];let h=`<div class="next"><img class="st" src="../brad-logo.png" alt=""><span class="l">Brad's next race</span><div class="cd">${until(n.start,n.end)}</div><b>${esc(name(n))}</b><p>${esc(range(n))}${n.location?" · "+esc(n.location):""}</p></div>`;

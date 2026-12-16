@@ -236,12 +236,47 @@ async function coach(req, env, origin) {
 }
 
 
+/* Brad's upcoming races, live from his own Season Planner (saved by sync.js against his Discord sign-in).
+   Same rules as tools/update_brad.py. Falls back to data/brad.json if his planner isn't saved yet. */
+const CLUB_KINDS = new Set(["club", "national", "rental", "rtrack"]);
+async function bradRaces(env) {
+  const uid = env.BRAD_USER_ID || "692509650058346506";
+  const row = await env.DB.prepare("SELECT data, at FROM sync WHERE u = ?").bind(uid).first();
+  try {
+    const it = row && JSON.parse(row.data).items["umk-season-planner-web-v1"];
+    const raw = it && it.v && JSON.parse(it.v);
+    const data = raw && (raw.data || raw);
+    if (data && Array.isArray(data.events)) {
+      const series = new Map((data.series || []).map(x => [x.id, x])), hidden = new Set(data.hidden || []);
+      const today = new Date(Date.now() + ukOffset(new Date()) * 60000).toISOString().slice(0, 10);
+      const races = [];
+      for (const e of data.events) {
+        const sr = series.get(e.seriesId);
+        if (!e.start || e.kind === "release" || hidden.has(e.seriesId)) continue;
+        const r = e.racing, racing = r === true || (r == null && (!sr || !CLUB_KINDS.has(sr.kind) || sr.racing));
+        const end = e.end || e.start;
+        if (!racing || end < today) continue;
+        races.push({ id: e.id, seriesId: e.seriesId || "", series: (sr && sr.name) || "", color: (sr && sr.color) || "#E5007E", title: e.title || "", start: e.start, end, location: e.location || (sr && sr.venue) || "" });
+      }
+      races.sort((a, b) => (a.start + a.title).localeCompare(b.start + b.title));
+      return { updated: new Date(it.t).toISOString(), source: "planner", races };
+    }
+  } catch (e) {}
+  const f = await fetch("https://usemorekerb.com/data/brad.json", { cf: { cacheTtl: 300 } });
+  const j = f.ok ? await f.json() : { races: [] };
+  return { updated: j.updated, source: "file", races: j.races || [] };
+}
+async function bradRacesRoute(env, origin) {
+  const d = await bradRaces(env);
+  return new Response(JSON.stringify(d), { status: 200, headers: { ...cors(origin), "Content-Type": "application/json", "Cache-Control": "public, max-age=300" } });
+}
+
 /* ---------- Discord events: mirror "Where's Brad racing" into the server's Events tab ----------
    Needs the secret DISCORD_BOT_TOKEN (the bot of the UMK Discord app, invited with Create/Manage Events).
    Reads https://usemorekerb.com/data/brad.json, adds the next races as external events, updates them when
    dates or places change and removes events for races Brad has dropped. Only touches events this bot made. */
 const DC_API = "https://discord.com/api/v10";
-const DC_DAYS = 120, DC_MAX = 20;
+const DC_DAYS = 400, DC_MAX = 50;
 function ukOffset(d) { /* minutes UK is ahead of UTC on date d: BST from last Sunday of March to last Sunday of October */
   const y = d.getUTCFullYear(), last = m => { const x = new Date(Date.UTC(y, m + 1, 0)); return Date.UTC(y, m, x.getUTCDate() - x.getUTCDay(), 1); };
   return d.getTime() >= last(2) && d.getTime() < last(9) ? 60 : 0;
@@ -273,8 +308,7 @@ async function discordEvents(env) {
   if (!env.DISCORD_BOT_TOKEN) return { error: "DISCORD_BOT_TOKEN secret is not set yet" };
   const g = env.DISCORD_GUILD_ID, out = { created: 0, updated: 0, removed: 0, kept: 0, skipped: 0, errors: [] };
   const me = await dc(env, "GET", "/users/@me"); if (!me.ok) return { error: "bot token rejected (" + me.status + ")" };
-  const r = await fetch("https://usemorekerb.com/data/brad.json", { cf: { cacheTtl: 300 } }); if (!r.ok) return { error: "could not read brad.json" };
-  const races = ((await r.json()).races || []);
+  const BR = await bradRaces(env), races = BR.races || []; out.source = BR.source;
   const now = Date.now(), limit = now + DC_DAYS * 864e5;
   const want = races.filter(x => x.start && ukTime(x.end || x.start, 18).getTime() > now + 15 * 60000 && ukTime(x.start, 8).getTime() < limit)
     .sort((a, b) => a.start.localeCompare(b.start)).slice(0, DC_MAX);
@@ -285,7 +319,19 @@ async function discordEvents(env) {
   const map = new Map(rows.map(x => [x.k.slice(5), JSON.parse(x.v)]));
   const wantIds = new Set(want.map(x => x.id));
   for (const race of want) {
-    const body = raceEvent(race), h = await hashOf(JSON.stringify(body)), m = map.get(race.id), ev = m && live.get(m.e);
+    const body = raceEvent(race);
+    /* cover picture drawn by tools/event_covers.py (GitHub job every 6 hours) */
+    let coverTag = "";
+    try {
+      const cr = await fetch("https://usemorekerb.com/data/covers/" + String(race.id).replace(/[^A-Za-z0-9_-]/g, "_") + ".jpg", { cf: { cacheTtl: 600 } });
+      if (cr.ok && (cr.headers.get("content-type") || "").includes("image")) {
+        const buf = new Uint8Array(await cr.arrayBuffer());
+        let bin = ""; for (let i = 0; i < buf.length; i += 0x8000) bin += String.fromCharCode.apply(null, buf.subarray(i, i + 0x8000));
+        body.image = "data:image/jpeg;base64," + btoa(bin);
+        coverTag = await hashOf(bin);
+      }
+    } catch (e) {}
+    const h = await hashOf(JSON.stringify(Object.assign({}, body, { image: coverTag }))), m = map.get(race.id), ev = m && live.get(m.e);
     if (ev && m.h === h) { out.kept++; continue; }
     if (ev) {
       const patch = Object.assign({}, body); if (ev.status === 2) { delete patch.scheduled_start_time; } /* already started */
@@ -331,6 +377,7 @@ export default {
       if (route === "sync") return await syncRoute(req, env, origin);
       if (route === "coach") return await coach(req, env, origin);
       if (route === "discord-events") return await discordEventsRoute(env, origin);
+      if (route === "brad-races") return await bradRacesRoute(env, origin);
       if (route === "race-entry") return json({ error: "discord" }, 410, origin);
       if (route === "" || route === "health") return json({ ok: true, service: "umk-api" }, 200, origin);
       return json({ error: "not found" }, 404, origin);
