@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T05:57:47Z",
+ "updated": "2026-12-17T05:59:33Z",
  "country": "eu",
  "series": [
   {
@@ -1189,10 +1189,10 @@
    "venue": "Kart Center Campillos, Campillos, Spain",
    "kind": "rental",
    "short": "SPL",
-   "note": "30H Karting Campillos 9-10 Oct 2027; 2027 Spanish Cup / World Cup dates not published yet",
+   "note": "2H Endurance 27 Dec 2026; 2027 Superpole dates not published (30H under Kartcenter Campillos)",
    "book": "https://superpole.es/",
    "color": "#8B6CF0",
-   "checked": 1797487067419
+   "checked": 1797487173299
   },
   {
    "id": "henakart-endurance",
@@ -8763,16 +8763,6 @@
    "location": "Circuit Beausoleil, Laval, France",
    "kind": "race",
    "source": "https://www.agendaautomoto.fr/karting-6-heures-laval/"
-  },
-  {
-   "id": "superpole-campillos-2027-10-09-30h-karting-campillo",
-   "seriesId": "superpole-campillos",
-   "title": "30H Karting Campillos",
-   "start": "2027-10-09",
-   "end": "2027-10-10",
-   "location": "KartCenter Campillos, Campillos, Spain",
-   "kind": "race",
-   "source": "https://kartradar.eu/events/30h-karting-campillos-2027-10-09-kartcenter-campillos"
   }
  ]
 }
