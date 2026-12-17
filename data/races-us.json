@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T06:05:54Z",
+ "updated": "2026-12-17T06:05:57Z",
  "country": "us",
  "series": [
   {
@@ -577,7 +577,7 @@
    "note": "Tentative 2027 schedule posted as an image on Facebook only; dates not published in text yet.",
    "book": "https://www.badgerkartclub.com/",
    "color": "#E040C8",
-   "checked": 1796882692535
+   "checked": 1797487557108
   },
   {
    "id": "kca-karting-challenge",
@@ -589,7 +589,7 @@
    "book": "https://kartcircuitautobahn.com/karting-challenge/",
    "phone": "(833) 527-8222",
    "color": "#4C8DFF",
-   "checked": 1796882692535
+   "checked": 1797487557108
   },
   {
    "id": "mid-state-kart-club",
@@ -601,7 +601,7 @@
    "book": "https://www.midstatekartclub.com/",
    "phone": "(309) 241-0504",
    "color": "#F5A623",
-   "checked": 1796882692535
+   "checked": 1797487557108
   },
   {
    "id": "gateway-kartplex",
@@ -613,7 +613,7 @@
    "book": "https://www.gatewaykartplex.com/schedule",
    "phone": "618-219-8515",
    "color": "#16C5D9",
-   "checked": 1796882692535
+   "checked": 1797487557108
   },
   {
    "id": "black-river-kart-club",
@@ -624,7 +624,7 @@
    "note": "2027 season (12 rounds, Feb-Dec) announced; round dates not yet readable on the club calendar.",
    "book": "https://www.blackriverkartclub.com/",
    "color": "#F5C542",
-   "checked": 1796882692535
+   "checked": 1797487557108
   },
   {
    "id": "ignite-karting-nebraska",
@@ -635,7 +635,7 @@
    "note": "2026 season complete (Apr-Oct). 2027 schedule not published yet.",
    "book": "https://racemph.com/karting/",
    "color": "#B36BFF",
-   "checked": 1796882692535
+   "checked": 1797487557108
   },
   {
    "id": "kart-idaho-racing-series",
@@ -647,7 +647,7 @@
    "book": "https://kartidaho.com/schedule/",
    "phone": "(208) 991-7231",
    "color": "#FF6B6B",
-   "checked": 1796882711501
+   "checked": 1797487557108
   },
   {
    "id": "ukc-umc",
@@ -659,7 +659,7 @@
    "book": "https://www.utahmotorsportscampus.com/ukc-at-umc/",
    "phone": "(435) 277-8575",
    "color": "#9BD13B",
-   "checked": 1796882711501
+   "checked": 1797487557108
   },
   {
    "id": "colorado-karting-tour",
@@ -670,7 +670,7 @@
    "note": "2026 schedule shows no further dated rounds. 2027 schedule not published yet",
    "book": "https://www.coloradokartingtour.com/championship-schedule",
    "color": "#22C3B0",
-   "checked": 1796882711501
+   "checked": 1797487557108
   },
   {
    "id": "psgka",
@@ -681,7 +681,7 @@
    "note": "2026 club races complete. 2027 schedule not published yet",
    "book": "https://www.motorsportreg.com/orgs/puget-sound-go-kart-assoc-psgka",
    "color": "#8B6CF0",
-   "checked": 1796882711501
+   "checked": 1797487557108
   },
   {
    "id": "oskcs",
@@ -693,7 +693,7 @@
    "book": "https://patsacres.com/kart-racing/2025-oskcs-kart-racing/",
    "phone": "(503) 266-7287",
    "color": "#E3342F",
-   "checked": 1796882711501
+   "checked": 1797487557108
   },
   {
    "id": "endurance-karting",
@@ -701,10 +701,10 @@
    "venue": "US, multiple venues",
    "kind": "rental",
    "short": "EK",
-   "note": "12 Hours to ENDALZ (Dec 11-12) is the last 2026 race; 2027 pre-registration open, dated calendar not yet published in text",
+   "note": "2027 calendar published on RaceSelect (Feb-Dec).",
    "book": "https://www.endurancekarting.com/events-1",
    "color": "#3BD16F",
-   "checked": 1796882711501
+   "checked": 1797487557108
   },
   {
    "id": "amp-lo206-enduro",
@@ -716,7 +716,7 @@
    "book": "https://www.motorsportreg.com/events/2026-amp-briggs-lo206-4-hour-enduro-series-atlanta-motorsports-park-events-803709",
    "phone": "(678) 329-8051",
    "color": "#E040C8",
-   "checked": 1796882711501
+   "checked": 1797487557108
   },
   {
    "id": "lvgp-leagues-enduros",
@@ -728,7 +728,7 @@
    "book": "https://www.lehighvalleygrandprix.com/racing/leagues-and-enduro-races",
    "phone": "(610) 432-7223",
    "color": "#4C8DFF",
-   "checked": 1796882711501
+   "checked": 1797487557108
   },
   {
    "id": "k1-speed-us-championship",
@@ -736,10 +736,10 @@
    "venue": "K1 Circuit, Winchester, CA",
    "kind": "rental",
    "short": "K1WC",
-   "note": "2027 State and US/World E-Karting Championship dates not published yet",
+   "note": "2027 State Championships Jan 23-24; US/World E-Karting Championship dates not published yet",
    "book": "https://www.k1speed.com/k1-world-championship.html",
    "color": "#F5A623",
-   "checked": 1796882711501
+   "checked": 1797487557108
   },
   {
    "id": "okc-endurance-championship",
@@ -751,7 +751,7 @@
    "book": "https://orlandokartcenter.com/endurance-races/",
    "phone": "(407) 480-2477",
    "color": "#16C5D9",
-   "checked": 1796882711501
+   "checked": 1797487557108
   },
   {
    "id": "sodi-world-series-usa",
@@ -762,7 +762,7 @@
    "note": "No US-specific dated SWS rounds published (2027 SWS finals all in Europe)",
    "book": "https://www.sodiwseries.com/en-gb/",
    "color": "#F5C542",
-   "checked": 1796882741950
+   "checked": 1797487557108
   },
   {
    "id": "makes-kart-enduro",
@@ -3982,6 +3982,196 @@
    "location": "New Castle Motorsports Park, New Castle, IN",
    "kind": "race",
    "source": "https://www.cupkarts.com/schedule"
+  },
+  {
+   "id": "endurance-karting-2027-02-19-24-hours-of-america",
+   "seriesId": "endurance-karting",
+   "title": "24 Hours of America",
+   "start": "2027-02-19",
+   "end": "2027-02-20",
+   "location": "T4 KartPlex, Palmetto, FL",
+   "kind": "race",
+   "source": "https://raceselect.com/endurance-karting/2027"
+  },
+  {
+   "id": "endurance-karting-2027-03-19-the-trifecta-enduro-",
+   "seriesId": "endurance-karting",
+   "title": "The Trifecta Enduro South",
+   "start": "2027-03-19",
+   "end": "2027-03-20",
+   "location": "Charlotte Motor Speedway Kart Track, Concord, NC",
+   "kind": "race",
+   "source": "https://raceselect.com/endurance-karting/2027"
+  },
+  {
+   "id": "endurance-karting-2027-04-02-jacksonville-grand-p",
+   "seriesId": "endurance-karting",
+   "title": "Jacksonville Grand Prix",
+   "start": "2027-04-02",
+   "end": "2027-04-03",
+   "location": "103rd St Sports Complex, Jacksonville, FL",
+   "kind": "race",
+   "source": "https://raceselect.com/endurance-karting/2027"
+  },
+  {
+   "id": "endurance-karting-2027-04-23-6-hours-of-south-car",
+   "seriesId": "endurance-karting",
+   "title": "6 Hours of South Carolina",
+   "start": "2027-04-23",
+   "end": "2027-04-24",
+   "location": "Carolina Motorsports Park, Kershaw, SC",
+   "kind": "race",
+   "source": "https://raceselect.com/endurance-karting/2027"
+  },
+  {
+   "id": "endurance-karting-2027-05-07-8-hours-of-joisey",
+   "seriesId": "endurance-karting",
+   "title": "8 Hours of Joisey",
+   "start": "2027-05-07",
+   "end": "2027-05-08",
+   "location": "New Jersey Motorsports Park, Millville, NJ",
+   "kind": "race",
+   "source": "https://raceselect.com/endurance-karting/2027"
+  },
+  {
+   "id": "endurance-karting-2027-05-21-triple-90s",
+   "seriesId": "endurance-karting",
+   "title": "Triple 90s",
+   "start": "2027-05-21",
+   "end": "2027-05-22",
+   "location": "LaFayette Motorsports Park, LaFayette, NY",
+   "kind": "race",
+   "source": "https://raceselect.com/endurance-karting/2027"
+  },
+  {
+   "id": "endurance-karting-2027-06-11-6-hours-of-ohio",
+   "seriesId": "endurance-karting",
+   "title": "6 Hours of Ohio",
+   "start": "2027-06-11",
+   "end": "2027-06-12",
+   "location": "Quaker City Motorsports Park, Salem, OH",
+   "kind": "race",
+   "source": "https://raceselect.com/endurance-karting/2027"
+  },
+  {
+   "id": "endurance-karting-2027-06-25-chicagoland-grand-pr",
+   "seriesId": "endurance-karting",
+   "title": "Chicagoland Grand Prix",
+   "start": "2027-06-25",
+   "end": "2027-06-26",
+   "location": "Kart Circuit Autobahn, Joliet, IL",
+   "kind": "race",
+   "source": "https://raceselect.com/endurance-karting/2027"
+  },
+  {
+   "id": "endurance-karting-2027-07-09-super-8",
+   "seriesId": "endurance-karting",
+   "title": "Super 8",
+   "start": "2027-07-09",
+   "end": "2027-07-10",
+   "location": "Charlotte Motor Speedway Kart Track, Concord, NC",
+   "kind": "race",
+   "source": "https://raceselect.com/endurance-karting/2027"
+  },
+  {
+   "id": "endurance-karting-2027-07-23-6-hours-of-new-york",
+   "seriesId": "endurance-karting",
+   "title": "6 Hours of New York",
+   "start": "2027-07-23",
+   "end": "2027-07-24",
+   "location": "Oakland Valley Race Park, Cuddebackville, NY",
+   "kind": "race",
+   "source": "https://raceselect.com/endurance-karting/2027"
+  },
+  {
+   "id": "endurance-karting-2027-08-06-6-hours-of-virginia",
+   "seriesId": "endurance-karting",
+   "title": "6 Hours of Virginia",
+   "start": "2027-08-06",
+   "end": "2027-08-07",
+   "location": "Virginia International Raceway, Alton, VA",
+   "kind": "race",
+   "source": "https://raceselect.com/endurance-karting/2027"
+  },
+  {
+   "id": "endurance-karting-2027-08-27-fall-karting-classic",
+   "seriesId": "endurance-karting",
+   "title": "Fall Karting Classic",
+   "start": "2027-08-27",
+   "end": "2027-08-28",
+   "location": "Lime Rock Park, Salisbury, CT",
+   "kind": "race",
+   "source": "https://raceselect.com/endurance-karting/2027"
+  },
+  {
+   "id": "endurance-karting-2027-09-24-6-hours-of-new-engla",
+   "seriesId": "endurance-karting",
+   "title": "6 Hours of New England",
+   "start": "2027-09-24",
+   "end": "2027-09-25",
+   "location": "Club Motorsports, Tamworth, NH",
+   "kind": "race",
+   "source": "https://raceselect.com/endurance-karting/2027"
+  },
+  {
+   "id": "endurance-karting-2027-09-26-one-more-lap-charity",
+   "seriesId": "endurance-karting",
+   "title": "One More Lap Charity Event",
+   "start": "2027-09-26",
+   "end": "2027-09-26",
+   "location": "Club Motorsports, Tamworth, NH",
+   "kind": "race",
+   "source": "https://raceselect.com/endurance-karting/2027"
+  },
+  {
+   "id": "endurance-karting-2027-10-08-the-trifecta-enduro-",
+   "seriesId": "endurance-karting",
+   "title": "The Trifecta Enduro North",
+   "start": "2027-10-08",
+   "end": "2027-10-09",
+   "location": "New Jersey Motorsports Park, Millville, NJ",
+   "kind": "race",
+   "source": "https://raceselect.com/endurance-karting/2027"
+  },
+  {
+   "id": "endurance-karting-2027-10-22-lucky-7-hour",
+   "seriesId": "endurance-karting",
+   "title": "Lucky 7 Hour",
+   "start": "2027-10-22",
+   "end": "2027-10-23",
+   "location": "Music City Kartplex, Shelbyville, TN",
+   "kind": "race",
+   "source": "https://raceselect.com/endurance-karting/2027"
+  },
+  {
+   "id": "endurance-karting-2027-11-05-6-hours-of-atlanta",
+   "seriesId": "endurance-karting",
+   "title": "6 Hours of Atlanta",
+   "start": "2027-11-05",
+   "end": "2027-11-06",
+   "location": "Atlanta Motorsports Park, Dawsonville, GA",
+   "kind": "race",
+   "source": "https://raceselect.com/endurance-karting/2027"
+  },
+  {
+   "id": "endurance-karting-2027-12-10-endalz-12-hour",
+   "seriesId": "endurance-karting",
+   "title": "ENDALZ 12 Hour",
+   "start": "2027-12-10",
+   "end": "2027-12-11",
+   "location": "103rd St Sports Complex, Jacksonville, FL",
+   "kind": "race",
+   "source": "https://raceselect.com/endurance-karting/2027"
+  },
+  {
+   "id": "k1-speed-us-championship-2027-01-23-state-championships",
+   "seriesId": "k1-speed-us-championship",
+   "title": "State Championships",
+   "start": "2027-01-23",
+   "end": "2027-01-24",
+   "location": "K1 Speed centers, multiple states, USA",
+   "kind": "race",
+   "source": "https://www.k1speed.com/state-championships.html"
   }
  ]
 }
