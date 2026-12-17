@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T06:03:25Z",
+ "updated": "2026-12-17T06:03:39Z",
  "country": "eu",
  "series": [
   {
@@ -374,10 +374,10 @@
    "venue": "Spain, multiple venues",
    "kind": "national",
    "short": "CEK",
-   "note": "2027: MotorLand Aragon round 26-27 Jun confirmed by circuit; RFEDA provisional calendar pending approval, other rounds not clearly identified.",
+   "note": "2027 provisional calendar (RFEDA, 15 Dec 2026): 4 rounds, pending General Assembly approval.",
    "book": "https://cek.rfeda.es/",
    "color": "#22C3B0",
-   "checked": 1796883060462
+   "checked": 1797487419610
   },
   {
    "id": "portugal-karting",
@@ -534,7 +534,7 @@
    "book": "https://racing.southgardakarting.it/calendario",
    "phone": "+39 0309919958",
    "color": "#E3342F",
-   "checked": 1796883045554
+   "checked": 1797487419610
   },
   {
    "id": "it-aci-coppa-italia-di-zona",
@@ -542,11 +542,11 @@
    "venue": "Various circuits, Italy",
    "kind": "club",
    "short": "CIZ",
-   "note": "2026 season closed with Coppa dei Campioni at Sarno (30 Oct-1 Nov). 2027 zone calendar not yet published.",
+   "note": "2027 Coppa Italia di Zona draft circuit list published by ACI Sport (23 Nov 2026), no dates yet.",
    "book": "https://circuitointernazionalenapoli.com/event/coppa-dei-campioni-aci-sport/",
    "phone": "+39 375 697 7160",
    "color": "#3BD16F",
-   "checked": 1796883045554
+   "checked": 1797487419610
   },
   {
    "id": "it-trofeo-invernale-ayrton-senna",
@@ -558,7 +558,7 @@
    "book": "https://circuitointernazionalenapoli.com/calendario-stagione-corse-2026/",
    "phone": "+39 375 697 7160",
    "color": "#E040C8",
-   "checked": 1796883045554
+   "checked": 1797487419610
   },
   {
    "id": "it-7-laghi-club-races",
@@ -569,7 +569,7 @@
    "note": "2026 programme ended in October. 2027 calendar not yet published.",
    "book": "https://7laghikartitalia.it/calendario-gare",
    "color": "#4C8DFF",
-   "checked": 1796883045554
+   "checked": 1797487419610
   },
   {
    "id": "fr-kart-mag-organisation",
@@ -580,7 +580,7 @@
    "note": "2027 Kart Mag calendar published (4 events).",
    "book": "https://www.kartmag.fr/epreuves-kmo-des-courses-de-reference",
    "color": "#F5A623",
-   "checked": 1796883045554
+   "checked": 1797487419610
   },
   {
    "id": "fr-atlantic-trophee",
@@ -591,7 +591,7 @@
    "note": "2027 calendar: 7 events, all dated (media-kart 2027 calendar)",
    "book": "https://karting-aquitaine.fr/",
    "color": "#16C5D9",
-   "checked": 1796883045554
+   "checked": 1797487419610
   },
   {
    "id": "fr-seranne-trophy",
@@ -602,7 +602,7 @@
    "note": "2027 dates not yet published.",
    "book": "https://www.karting-sud.com/",
    "color": "#F5C542",
-   "checked": 1796883060462
+   "checked": 1797487419610
   },
   {
    "id": "fr-trophee-mathieu-ruckebusch",
@@ -613,7 +613,7 @@
    "note": "2027 dates not yet published.",
    "book": "https://media-kart.com/calendrier-2026-dates",
    "color": "#B36BFF",
-   "checked": 1796883060462
+   "checked": 1797487419610
   },
   {
    "id": "fr-endurance-relax-max-salbris",
@@ -624,7 +624,7 @@
    "note": "2026 edition held 28-29 Nov at Salbris; 2027 date not yet published.",
    "book": "https://media-kart.com/calendrier-2026-dates",
    "color": "#FF6B6B",
-   "checked": 1796883060462
+   "checked": 1797487419610
   },
   {
    "id": "fr-nsk-3mk",
@@ -636,7 +636,7 @@
    "book": "https://www.3mkevents.com/",
    "phone": "+33 240 384 388",
    "color": "#9BD13B",
-   "checked": 1796883060462
+   "checked": 1797487419610
   },
   {
    "id": "fr-roger-gaillard-trophy",
@@ -647,7 +647,7 @@
    "note": "2027 dates not yet published.",
    "book": "https://www.ask-ancenis.fr/",
    "color": "#22C3B0",
-   "checked": 1796883060462
+   "checked": 1797487419610
   },
   {
    "id": "fr-ligue-idf-championnat",
@@ -658,7 +658,7 @@
    "note": "2027 rounds 1, 3 and 4 dated on media-kart calendar; other rounds not shown yet",
    "book": "https://www.ligue-de-karting-idf.fr/",
    "color": "#8B6CF0",
-   "checked": 1796883045554
+   "checked": 1797487419610
   },
   {
    "id": "es-campionat-catalunya-karting",
@@ -669,7 +669,7 @@
    "note": "2027 dates not yet published.",
    "book": "https://www.fca.cat/ca/karting",
    "color": "#E3342F",
-   "checked": 1796883060462
+   "checked": 1797487419610
   },
   {
    "id": "es-ckcv-comunitat-valenciana",
@@ -680,7 +680,7 @@
    "note": "2027 round at MotorLand Aragon 12-13 Jun (circuit calendar); other dates not yet published",
    "book": "https://fedacv.com/karting/",
    "color": "#3BD16F",
-   "checked": 1796883060462
+   "checked": 1797487419610
   },
   {
    "id": "es-campeonato-andalucia-karting",
@@ -702,7 +702,7 @@
    "note": "2027 joint CAK-CMK rounds (Recas 26 Sep, Campillos 24 Oct) listed under Campeonato de Andalucia; other dates not yet published.",
    "book": "https://fmautomovilismo.com/karting",
    "color": "#4C8DFF",
-   "checked": 1796883060462
+   "checked": 1797487419610
   },
   {
    "id": "es-campeonato-castilla-leon-karting",
@@ -713,7 +713,7 @@
    "note": "2027 dates not yet published.",
    "book": "https://facyl.com/campeonatos/karting",
    "color": "#F5A623",
-   "checked": 1796883060462
+   "checked": 1797487419610
   },
   {
    "id": "es-campionato-galego-karting",
@@ -8305,16 +8305,6 @@
    "source": "http://www.motorlandaragon.com/"
   },
   {
-   "id": "campeonato-espana-karting-2027-06-26-cek-motorland-aragon",
-   "seriesId": "campeonato-espana-karting",
-   "title": "CEK MotorLand Aragon",
-   "start": "2027-06-26",
-   "end": "2027-06-27",
-   "location": "MotorLand Aragon Karting Circuit, Alcaniz, Spain",
-   "kind": "race",
-   "source": "http://www.motorlandaragon.com/"
-  },
-  {
    "id": "nl-united-karting-series-2027-11-06-round-6",
    "seriesId": "nl-united-karting-series",
    "title": "Round 6",
@@ -9023,6 +9013,46 @@
    "location": "South Garda Karting, Lonato del Garda, Italy",
    "kind": "race",
    "source": "https://www.trofeodelleindustrie.it/"
+  },
+  {
+   "id": "campeonato-espana-karting-2027-04-09-round-1",
+   "seriesId": "campeonato-espana-karting",
+   "title": "Round 1",
+   "start": "2027-04-09",
+   "end": "2027-04-11",
+   "location": "KartCenter Campillos, Campillos, Spain",
+   "kind": "race",
+   "source": "https://www.rfeda.es/noticias/c/0/i/99016468/el-cek-hyundai-presenta-su-calendario-provisional-para-2027"
+  },
+  {
+   "id": "campeonato-espana-karting-2027-05-21-round-2",
+   "seriesId": "campeonato-espana-karting",
+   "title": "Round 2",
+   "start": "2027-05-21",
+   "end": "2027-05-23",
+   "location": "Kartodromo Internacional Lucas Guerrero, Chiva, Spain",
+   "kind": "race",
+   "source": "https://www.rfeda.es/noticias/c/0/i/99016468/el-cek-hyundai-presenta-su-calendario-provisional-para-2027"
+  },
+  {
+   "id": "campeonato-espana-karting-2027-06-25-round-3",
+   "seriesId": "campeonato-espana-karting",
+   "title": "Round 3",
+   "start": "2027-06-25",
+   "end": "2027-06-27",
+   "location": "MotorLand Aragon Karting Circuit, Alcaniz, Spain",
+   "kind": "race",
+   "source": "https://www.rfeda.es/noticias/c/0/i/99016468/el-cek-hyundai-presenta-su-calendario-provisional-para-2027"
+  },
+  {
+   "id": "campeonato-espana-karting-2027-09-10-round-4",
+   "seriesId": "campeonato-espana-karting",
+   "title": "Round 4",
+   "start": "2027-09-10",
+   "end": "2027-09-12",
+   "location": "Circuito Internacional de Zuera, Zuera, Spain",
+   "kind": "race",
+   "source": "https://www.rfeda.es/noticias/c/0/i/99016468/el-cek-hyundai-presenta-su-calendario-provisional-para-2027"
   }
  ]
 }
