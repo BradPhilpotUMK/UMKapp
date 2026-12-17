@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T05:57:38Z",
+ "updated": "2026-12-17T05:57:41Z",
  "country": "eu",
  "series": [
   {
@@ -1566,11 +1566,11 @@
    "venue": "Bispingen, Germany",
    "kind": "rtrack",
    "short": "RSK",
-   "note": "RS Zweistünder finale 30 Dec; Kart Masters Nord GP 22 May 2027; 2027 RS series dates not published yet",
+   "note": "RS Zweistünder 2027 (5 rounds) and Kart Masters Nord GP 22 May 2027 dated",
    "book": "https://rs-kartcenter.de/",
    "phone": "+49 5194 982050",
    "color": "#9BD13B",
-   "checked": 1796882444494
+   "checked": 1797487061139
   },
   {
    "id": "kartcenter-emsburen",
@@ -1678,11 +1678,11 @@
    "venue": "Wackersdorf, Germany",
    "kind": "rtrack",
    "short": "PKR",
-   "note": "No rental race events dated for 2027 yet (RMC, FIA and IAME rounds under their own series)",
+   "note": "GTC 24H 30 Jul-1 Aug 2027 dated (RMC, FIA and IAME rounds under their own series)",
    "book": "https://www.prokart-raceland.com/",
    "phone": "+49 9431 75520",
    "color": "#B36BFF",
-   "checked": 1796882490278
+   "checked": 1797487061139
   },
   {
    "id": "racing-kart-jpr",
@@ -8503,6 +8503,66 @@
    "location": "Kartódromo de Alcanede, Alcanede, Portugal",
    "kind": "race",
    "source": "https://www.kartalcanede.com/"
+  },
+  {
+   "id": "rs-kartcenter-bispingen-2027-02-17-rs-zweist-nder-round",
+   "seriesId": "rs-kartcenter-bispingen",
+   "title": "RS Zweistünder Round 1 (indoor)",
+   "start": "2027-02-17",
+   "end": "2027-02-17",
+   "location": "Ralf Schumacher Kartcenter, Bispingen, Germany",
+   "kind": "race",
+   "source": "https://rs-kartcenter.de/event/rs-zweistuender-1-wertungsrennen-2027/"
+  },
+  {
+   "id": "rs-kartcenter-bispingen-2027-04-07-rs-zweist-nder-round",
+   "seriesId": "rs-kartcenter-bispingen",
+   "title": "RS Zweistünder Round 2",
+   "start": "2027-04-07",
+   "end": "2027-04-07",
+   "location": "Ralf Schumacher Kartcenter, Bispingen, Germany",
+   "kind": "race",
+   "source": "https://rs-kartcenter.de/event/rs-zweistuender-2-wertungsrennen-2027/"
+  },
+  {
+   "id": "rs-kartcenter-bispingen-2027-08-24-rs-zweist-nder-round",
+   "seriesId": "rs-kartcenter-bispingen",
+   "title": "RS Zweistünder Round 3",
+   "start": "2027-08-24",
+   "end": "2027-08-24",
+   "location": "Ralf Schumacher Kartcenter, Bispingen, Germany",
+   "kind": "race",
+   "source": "https://rs-kartcenter.de/event/rs-zweistuender-3-wertungsrennen-2027/"
+  },
+  {
+   "id": "rs-kartcenter-bispingen-2027-10-13-rs-zweist-nder-round",
+   "seriesId": "rs-kartcenter-bispingen",
+   "title": "RS Zweistünder Round 4",
+   "start": "2027-10-13",
+   "end": "2027-10-13",
+   "location": "Ralf Schumacher Kartcenter, Bispingen, Germany",
+   "kind": "race",
+   "source": "https://rs-kartcenter.de/event/rs-zweistuender-4-wertungsrennen-2027/"
+  },
+  {
+   "id": "rs-kartcenter-bispingen-2027-12-30-rs-zweist-nder-final",
+   "seriesId": "rs-kartcenter-bispingen",
+   "title": "RS Zweistünder Finale (indoor)",
+   "start": "2027-12-30",
+   "end": "2027-12-30",
+   "location": "Ralf Schumacher Kartcenter, Bispingen, Germany",
+   "kind": "race",
+   "source": "https://rs-kartcenter.de/event/rs-zweistuender-finale-2027/"
+  },
+  {
+   "id": "prokart-raceland-wackersdorf-2027-07-30-gtc-24h-rennen",
+   "seriesId": "prokart-raceland-wackersdorf",
+   "title": "GTC 24H Rennen",
+   "start": "2027-07-30",
+   "end": "2027-08-01",
+   "location": "Prokart Raceland, Wackersdorf, Germany",
+   "kind": "race",
+   "source": "https://www.prokart-raceland.com/"
   }
  ]
 }
