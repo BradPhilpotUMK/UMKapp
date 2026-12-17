@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T06:00:52Z",
+ "updated": "2026-12-17T06:00:55Z",
  "country": "eu",
  "series": [
   {
@@ -1203,7 +1203,7 @@
    "note": "2027 Henakart 3H Endurance R1-R7, 1H Individual R1-R7, 11H and Madrid Championship dated (kartradar)",
    "book": "https://www.henakart.com",
    "color": "#E3342F",
-   "checked": 1796882577258
+   "checked": 1797487255402
   },
   {
    "id": "rkc-asi",
@@ -1468,7 +1468,7 @@
    "book": "https://www.francorchamps-karting.be/",
    "phone": "+32 87 27 58 54",
    "color": "#E3342F",
-   "checked": 1796882577258
+   "checked": 1797487255402
   },
   {
    "id": "experience-factory-eupen",
@@ -1895,7 +1895,7 @@
    "note": "24H International Cup 8-9 May 2027; Winter Cup 2026 ended 6 Dec",
    "book": "https://www.lignanocircuit.com",
    "color": "#E040C8",
-   "checked": 1796882514355
+   "checked": 1797487255402
   },
   {
    "id": "south-milano-karting",
@@ -1906,7 +1906,7 @@
    "note": "Winter Cup and IRK Race of Champions held 5-6 Dec; 2027 not published yet",
    "book": "https://www.southmilanokarting.com/campionati-rental-kart",
    "color": "#4C8DFF",
-   "checked": 1796882514355
+   "checked": 1797487255402
   },
   {
    "id": "theway-vicenza",
@@ -1914,10 +1914,10 @@
    "venue": "Vicenza, Italy",
    "kind": "rtrack",
    "short": "TWV",
-   "note": "2H Endurance 13 Dec 2026 confirmed; 2027 not published yet",
+   "note": "2H Endurance Time 17 Jan 2027 published; further 2027 dates not published yet",
    "book": "https://www.thewaykart.com/",
    "color": "#F5A623",
-   "checked": 1796882514355
+   "checked": 1797487255402
   },
   {
    "id": "pista-azzurra-jesolo",
@@ -1928,7 +1928,7 @@
    "note": "No dated rental races besides 24H/25H Jesolo and KCE Cup (under KCE/WEK and own series)",
    "book": "https://pista-azzurra.com/en/noleggio",
    "color": "#16C5D9",
-   "checked": 1796882577258
+   "checked": 1797487255402
   },
   {
    "id": "kartcenter-campillos",
@@ -1940,7 +1940,7 @@
    "book": "https://kartingcampillos.com/en/",
    "phone": "+34 951 163 120",
    "color": "#F5C542",
-   "checked": 1796882577258
+   "checked": 1797487255402
   },
   {
    "id": "henakart",
@@ -1952,7 +1952,7 @@
    "book": "https://www.henakart.com",
    "phone": "+34 606 150 066",
    "color": "#B36BFF",
-   "checked": 1796882577258
+   "checked": 1797487255402
   },
   {
    "id": "karting-angel-burgueno",
@@ -1964,7 +1964,7 @@
    "book": "https://www.kartingangelburgueno.com/campeonatos/",
    "phone": "+34 918 433 571",
    "color": "#FF6B6B",
-   "checked": 1796882577258
+   "checked": 1797487255402
   },
   {
    "id": "karting-sevilla",
@@ -1975,7 +1975,7 @@
    "note": "Record Day 26 Dec and 24H Lights Off 22-24 Jan 2027",
    "book": "https://www.kartingsevilla.com/",
    "color": "#9BD13B",
-   "checked": 1796882577258
+   "checked": 1797487255402
   },
   {
    "id": "karting-villafranca",
@@ -1986,7 +1986,7 @@
    "note": "VRS Sprint Cup R1-R4 2027 dated; VRS Endurance Cup under its own series",
    "book": "https://kartingescaperoomcordoba.com/karting-villafranca/inicio.html",
    "color": "#22C3B0",
-   "checked": 1796882577258
+   "checked": 1797487255402
   },
   {
    "id": "ariza-racing",
@@ -1997,7 +1997,7 @@
    "note": "European Championship Qualifier 20-21 Feb 2027",
    "book": "https://arizaracing.com/",
    "color": "#8B6CF0",
-   "checked": 1796882577258
+   "checked": 1797487255402
   },
   {
    "id": "lucas-guerrero-chiva",
@@ -2008,7 +2008,7 @@
    "note": "6H Christmas 19 Dec; GP Piston rounds Apr and Aug 2027",
    "book": "https://kartodromovalencia.com/servicios/karts-de-alquiler/",
    "color": "#E3342F",
-   "checked": 1796882577258
+   "checked": 1797487255402
   },
   {
    "id": "kartodromo-alcanede",
@@ -2019,7 +2019,7 @@
    "note": "Stone Soup Trophy R4 20 Dec 2026 (Endurance Cup under its own series); 2027 not published yet",
    "book": "https://www.kartalcanede.com/",
    "color": "#3BD16F",
-   "checked": 1796882577258
+   "checked": 1797487255402
   },
   {
    "id": "kartodromo-abrantes",
@@ -2030,7 +2030,7 @@
    "note": "Joker Lap Trophy R2-R3 dated",
    "book": "https://kartodromo-abrantes.com/",
    "color": "#E040C8",
-   "checked": 1796882577258
+   "checked": 1797487255402
   },
   {
    "id": "kartodromo-baltar",
@@ -2041,7 +2041,7 @@
    "note": "Baltar Trophy 2026 ended 14 Nov; 2027 not published yet",
    "book": "https://kartodromodebaltar.pt/",
    "color": "#4C8DFF",
-   "checked": 1796882593750
+   "checked": 1797487255402
   },
   {
    "id": "kartodromo-algarve",
@@ -2053,7 +2053,7 @@
    "book": "https://autodromodoalgarve.com/driving-experiences/go-kart-rental/",
    "phone": "+351 282 405 650",
    "color": "#F5A623",
-   "checked": 1796882593750
+   "checked": 1797487255402
   },
   {
    "id": "karting-vuiteboeuf",
@@ -9003,6 +9003,16 @@
    "location": "Kartcentrum Lelystad, Lelystad, Netherlands",
    "kind": "race",
    "source": "https://www.kartcentrumlelystad.nl/en/race-calendar"
+  },
+  {
+   "id": "theway-vicenza-2027-01-17-2h-endurance-time-th",
+   "seriesId": "theway-vicenza",
+   "title": "2H Endurance Time Theway",
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "location": "Theway Vicenza, Vicenza, Italy",
+   "kind": "race",
+   "source": "https://www.thewaykart.com/"
   }
  ]
 }
