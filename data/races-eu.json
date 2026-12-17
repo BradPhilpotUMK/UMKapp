@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T06:04:09Z",
+ "updated": "2026-12-17T06:04:46Z",
  "country": "eu",
  "series": [
   {
@@ -344,7 +344,7 @@
    "note": "2027 FFSA calendar confirmed (Oct 2026); single-event titles per category group.",
    "book": "https://www.ffsakarting.org/",
    "color": "#B36BFF",
-   "checked": 1796883010476
+   "checked": 1797487486283
   },
   {
    "id": "ffsa-championnat-de-france-junior",
@@ -355,7 +355,7 @@
    "note": "2027 FFSA calendar confirmed (Oct 2026); 5 rounds.",
    "book": "https://www.ffsakarting.org/",
    "color": "#FF6B6B",
-   "checked": 1796883010476
+   "checked": 1797487486283
   },
   {
    "id": "ffsa-coupe-de-france",
@@ -366,7 +366,7 @@
    "note": "2027 FFSA calendar confirmed (Oct 2026); single event.",
    "book": "https://www.ffsakarting.org/",
    "color": "#9BD13B",
-   "checked": 1796883010476
+   "checked": 1797487486283
   },
   {
    "id": "campeonato-espana-karting",
@@ -388,7 +388,7 @@
    "note": "Taca de Portugal 21-22 Nov 2026 confirmed on FPAK calendar. 2027 calendar not published yet.",
    "book": "https://www.fpak.pt/calendario",
    "color": "#8B6CF0",
-   "checked": 1796883023343
+   "checked": 1797487486283
   },
   {
    "id": "nk-iame-netherlands",
@@ -399,7 +399,7 @@
    "note": "2027 calendar not published yet.",
    "book": "https://www.nkiame.nl/",
    "color": "#E3342F",
-   "checked": 1796883023343
+   "checked": 1797487486283
   },
   {
    "id": "iame-series-benelux",
@@ -407,10 +407,10 @@
    "venue": "Belgium, multiple venues",
    "kind": "national",
    "short": "IAMBX",
-   "note": "2027 calendar published on IAME site (6 rounds)",
+   "note": "2027 calendar published on IAME site (7 events incl. GK4 round at Eindhoven)",
    "book": "https://www.iame-motorsport.com/iame-series-benelux",
    "color": "#3BD16F",
-   "checked": 1796883010476
+   "checked": 1797487486283
   },
   {
    "id": "dasu-dm-karting",
@@ -418,10 +418,10 @@
    "venue": "Denmark, multiple venues",
    "kind": "national",
    "short": "DM",
-   "note": "2027 calendar not published yet.",
+   "note": "2027 preliminary DASU calendar (hearing ended 30 Nov 2026): DM at Grindsted 28-29 Aug.",
    "book": "https://www.dasu.dk/sportsgrene/karting/kartingkalender-2027",
    "color": "#E040C8",
-   "checked": 1796883023343
+   "checked": 1797487486283
   },
   {
    "id": "sm-karting-sweden",
@@ -432,7 +432,7 @@
    "note": "2027 calendar not published yet.",
    "book": "https://www.sbf.se/",
    "color": "#4C8DFF",
-   "checked": 1796883023343
+   "checked": 1797487486283
   },
   {
    "id": "nm-karting-norway",
@@ -443,7 +443,7 @@
    "note": "2027 NM 25-27 Jun at Andebu (gokarting.no calendar); not yet seen on NBF site.",
    "book": "https://bilsport.no/",
    "color": "#F5A623",
-   "checked": 1796883023343
+   "checked": 1797487486283
   },
   {
    "id": "sm-karting-finland",
@@ -451,10 +451,10 @@
    "venue": "Finland, multiple venues",
    "kind": "national",
    "short": "SMFI",
-   "note": "2027 calendar not published yet.",
+   "note": "Preliminary 2027 SM calendar (AKK, Oct 2026): 5 weekends, venues TBA.",
    "book": "https://kartingsm.fi/",
    "color": "#16C5D9",
-   "checked": 1796883023343
+   "checked": 1797487486283
   },
   {
    "id": "mmcr-karting",
@@ -465,7 +465,7 @@
    "note": "2027 calendar not published yet.",
    "book": "https://www.autoklub.cz/",
    "color": "#F5C542",
-   "checked": 1796883023343
+   "checked": 1797487486283
   },
   {
    "id": "austria-kart-staatsmeisterschaft",
@@ -473,10 +473,10 @@
    "venue": "Austria, multiple venues",
    "kind": "national",
    "short": "AKSM",
-   "note": "2027 calendar not published yet.",
+   "note": "2027 AMF Staatsmeisterschaft regulations (Oct/Nov 2026) list 7 events.",
    "book": "https://www.austria-motorsport.at/events",
    "color": "#B36BFF",
-   "checked": 1796883023343
+   "checked": 1797487486284
   },
   {
    "id": "swiss-kart-championship",
@@ -487,7 +487,7 @@
    "note": "2027 provisional calendar (Oct 2026), pending NSK approval; 2 rounds each in Italy and France.",
    "book": "https://motorsport.ch/de/kartsport/rennkalender",
    "color": "#FF6B6B",
-   "checked": 1796883023343
+   "checked": 1797487486284
   },
   {
    "id": "hungary-karting",
@@ -498,7 +498,7 @@
    "note": "2027 calendar not published yet.",
    "book": "https://www.mnasz.hu/",
    "color": "#9BD13B",
-   "checked": 1796883045554
+   "checked": 1797487486284
   },
   {
    "id": "it-kartsport-circuit-ksc",
@@ -510,7 +510,7 @@
    "book": "https://www.franciacortakartingtrack.com/",
    "phone": "+39 030 7040677",
    "color": "#22C3B0",
-   "checked": 1796883045554
+   "checked": 1797487486284
   },
   {
    "id": "it-franciacorta-winter-trophies",
@@ -522,7 +522,7 @@
    "book": "https://www.franciacortakartingtrack.com/",
    "phone": "+39 030 7040677",
    "color": "#8B6CF0",
-   "checked": 1796883045554
+   "checked": 1797487486284
   },
   {
    "id": "it-trofeo-di-primavera",
@@ -691,7 +691,7 @@
    "note": "2027 CAK calendar published by FAA (4 Dec 2026), 5 rounds",
    "book": "https://www.faa.net/karting/",
    "color": "#E040C8",
-   "checked": 1796883010476
+   "checked": 1797487486283
   },
   {
    "id": "es-campeonato-madrileno-karting",
@@ -9243,6 +9243,146 @@
    "location": "Vuollerims Kart Ring, Vuollerim, Sweden",
    "kind": "race",
    "source": "https://datapolen.se/wp-content/uploads/2026/12/tavlingsdatum26_27-lots.pdf"
+  },
+  {
+   "id": "iame-series-benelux-2027-09-05-round-gk4",
+   "seriesId": "iame-series-benelux",
+   "title": "Round GK4",
+   "start": "2027-09-05",
+   "end": "2027-09-05",
+   "location": "Kartcircuit De Landsard, Eindhoven, Netherlands",
+   "kind": "race",
+   "source": "https://www.iame-motorsport.com/iame-series-benelux/round-gk4-2027"
+  },
+  {
+   "id": "dasu-dm-karting-2027-08-28-dif-dm-grindsted",
+   "seriesId": "dasu-dm-karting",
+   "title": "DIF DM Grindsted",
+   "start": "2027-08-28",
+   "end": "2027-08-29",
+   "location": "Grindsted, Denmark",
+   "kind": "race",
+   "source": "https://www.dasu.dk/sportsgrene/karting/kartingkalender-2027"
+  },
+  {
+   "id": "sm-karting-finland-2027-05-08-karting-sm-1",
+   "seriesId": "sm-karting-finland",
+   "title": "Karting SM 1",
+   "start": "2027-05-08",
+   "end": "2027-05-09",
+   "location": "TBA, Finland",
+   "kind": "race",
+   "source": "https://www.autourheilu.fi/site/assets/files/64101/karting_lajipaivat_2026.pdf"
+  },
+  {
+   "id": "sm-karting-finland-2027-05-29-karting-sm-2",
+   "seriesId": "sm-karting-finland",
+   "title": "Karting SM 2",
+   "start": "2027-05-29",
+   "end": "2027-05-30",
+   "location": "TBA, Finland",
+   "kind": "race",
+   "source": "https://www.autourheilu.fi/site/assets/files/64101/karting_lajipaivat_2026.pdf"
+  },
+  {
+   "id": "sm-karting-finland-2027-07-03-karting-sm-3",
+   "seriesId": "sm-karting-finland",
+   "title": "Karting SM 3",
+   "start": "2027-07-03",
+   "end": "2027-07-04",
+   "location": "TBA, Finland",
+   "kind": "race",
+   "source": "https://www.autourheilu.fi/site/assets/files/64101/karting_lajipaivat_2026.pdf"
+  },
+  {
+   "id": "sm-karting-finland-2027-07-24-karting-sm-4",
+   "seriesId": "sm-karting-finland",
+   "title": "Karting SM 4",
+   "start": "2027-07-24",
+   "end": "2027-07-25",
+   "location": "TBA, Finland",
+   "kind": "race",
+   "source": "https://www.autourheilu.fi/site/assets/files/64101/karting_lajipaivat_2026.pdf"
+  },
+  {
+   "id": "sm-karting-finland-2027-08-21-karting-sm-5",
+   "seriesId": "sm-karting-finland",
+   "title": "Karting SM 5",
+   "start": "2027-08-21",
+   "end": "2027-08-22",
+   "location": "TBA, Finland",
+   "kind": "race",
+   "source": "https://www.autourheilu.fi/site/assets/files/64101/karting_lajipaivat_2026.pdf"
+  },
+  {
+   "id": "austria-kart-staatsmeisterschaft-2027-03-12-round-1",
+   "seriesId": "austria-kart-staatsmeisterschaft",
+   "title": "Round 1",
+   "start": "2027-03-12",
+   "end": "2027-03-14",
+   "location": "Jesolo, Italy",
+   "kind": "race",
+   "source": "https://austria-motorsport.at/jart/prj3/amf/data/uploads/dokumente/2027_Meisterschaften/Kart/Karting_Reglement_2027_FINAL_04.11.2026.pdf"
+  },
+  {
+   "id": "austria-kart-staatsmeisterschaft-2027-04-09-round-2",
+   "seriesId": "austria-kart-staatsmeisterschaft",
+   "title": "Round 2",
+   "start": "2027-04-09",
+   "end": "2027-04-11",
+   "location": "Prokart Raceland, Wackersdorf, Germany",
+   "kind": "race",
+   "source": "https://austria-motorsport.at/jart/prj3/amf/data/uploads/dokumente/2027_Meisterschaften/Kart/Karting_Reglement_2027_FINAL_04.11.2026.pdf"
+  },
+  {
+   "id": "austria-kart-staatsmeisterschaft-2027-04-30-round-3",
+   "seriesId": "austria-kart-staatsmeisterschaft",
+   "title": "Round 3",
+   "start": "2027-04-30",
+   "end": "2027-05-02",
+   "location": "Slovakiaring, Slovakia",
+   "kind": "race",
+   "source": "https://austria-motorsport.at/jart/prj3/amf/data/uploads/dokumente/2027_Meisterschaften/Kart/Karting_Reglement_2027_FINAL_04.11.2026.pdf"
+  },
+  {
+   "id": "austria-kart-staatsmeisterschaft-2027-06-04-round-4",
+   "seriesId": "austria-kart-staatsmeisterschaft",
+   "title": "Round 4",
+   "start": "2027-06-04",
+   "end": "2027-06-13",
+   "location": "Ptuj, Slovenia",
+   "kind": "race",
+   "source": "https://austria-motorsport.at/jart/prj3/amf/data/uploads/dokumente/2027_Meisterschaften/Kart/Karting_Reglement_2027_FINAL_04.11.2026.pdf"
+  },
+  {
+   "id": "austria-kart-staatsmeisterschaft-2027-07-23-round-5",
+   "seriesId": "austria-kart-staatsmeisterschaft",
+   "title": "Round 5",
+   "start": "2027-07-23",
+   "end": "2027-07-25",
+   "location": "Vransko, Slovenia",
+   "kind": "race",
+   "source": "https://austria-motorsport.at/jart/prj3/amf/data/uploads/dokumente/2027_Meisterschaften/Kart/Karting_Reglement_2027_FINAL_04.11.2026.pdf"
+  },
+  {
+   "id": "austria-kart-staatsmeisterschaft-2027-09-10-round-6",
+   "seriesId": "austria-kart-staatsmeisterschaft",
+   "title": "Round 6",
+   "start": "2027-09-10",
+   "end": "2027-09-12",
+   "location": "Kecskemet, Hungary",
+   "kind": "race",
+   "source": "https://austria-motorsport.at/jart/prj3/amf/data/uploads/dokumente/2027_Meisterschaften/Kart/Karting_Reglement_2027_FINAL_04.11.2026.pdf"
+  },
+  {
+   "id": "austria-kart-staatsmeisterschaft-2027-10-15-round-7",
+   "seriesId": "austria-kart-staatsmeisterschaft",
+   "title": "Round 7",
+   "start": "2027-10-15",
+   "end": "2027-10-17",
+   "location": "Speedworld, Pachfurth, Austria",
+   "kind": "race",
+   "source": "https://austria-motorsport.at/jart/prj3/amf/data/uploads/dokumente/2027_Meisterschaften/Kart/Karting_Reglement_2027_FINAL_04.11.2026.pdf"
   }
  ]
 }
