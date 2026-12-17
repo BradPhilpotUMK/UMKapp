@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T06:04:46Z",
+ "updated": "2026-12-17T06:05:17Z",
  "country": "eu",
  "series": [
   {
@@ -956,10 +956,10 @@
    "venue": "Various circuits, Austria / Hungary / Slovenia",
    "kind": "club",
    "short": "AMF",
-   "note": "2027 Austrian Karting Championship / AMF Pokal: 7 meetings dated (AMF regulation, 4 Nov 2026).",
+   "note": "2027 Pokal runs with the Staatsmeisterschaft rounds, listed under that series",
    "book": "https://austria-motorsport.at/events",
    "color": "#E040C8",
-   "checked": 1797487437580
+   "checked": 1797487517479
   },
   {
    "id": "eu-rmc-central-europe",
@@ -9053,76 +9053,6 @@
    "location": "Circuito Internacional de Zuera, Zuera, Spain",
    "kind": "race",
    "source": "https://www.rfeda.es/noticias/c/0/i/99016468/el-cek-hyundai-presenta-su-calendario-provisional-para-2027"
-  },
-  {
-   "id": "at-amf-karting-pokal-2027-03-12-round-1",
-   "seriesId": "at-amf-karting-pokal",
-   "title": "Round 1",
-   "start": "2027-03-12",
-   "end": "2027-03-14",
-   "location": "Jesolo, Italy",
-   "kind": "race",
-   "source": "https://austria-motorsport.at/jart/prj3/amf/data/uploads/dokumente/2027_Meisterschaften/Kart/Karting_Reglement_2027_FINAL_04.11.2026.pdf"
-  },
-  {
-   "id": "at-amf-karting-pokal-2027-04-09-round-2",
-   "seriesId": "at-amf-karting-pokal",
-   "title": "Round 2",
-   "start": "2027-04-09",
-   "end": "2027-04-11",
-   "location": "Prokart Raceland, Wackersdorf, Germany",
-   "kind": "race",
-   "source": "https://austria-motorsport.at/jart/prj3/amf/data/uploads/dokumente/2027_Meisterschaften/Kart/Karting_Reglement_2027_FINAL_04.11.2026.pdf"
-  },
-  {
-   "id": "at-amf-karting-pokal-2027-04-30-round-3",
-   "seriesId": "at-amf-karting-pokal",
-   "title": "Round 3",
-   "start": "2027-04-30",
-   "end": "2027-05-02",
-   "location": "Slovakiaring, Orechová Potôň, Slovakia",
-   "kind": "race",
-   "source": "https://austria-motorsport.at/jart/prj3/amf/data/uploads/dokumente/2027_Meisterschaften/Kart/Karting_Reglement_2027_FINAL_04.11.2026.pdf"
-  },
-  {
-   "id": "at-amf-karting-pokal-2027-06-04-round-4",
-   "seriesId": "at-amf-karting-pokal",
-   "title": "Round 4",
-   "start": "2027-06-04",
-   "end": "2027-06-04",
-   "location": "Ptuj, Slovenia",
-   "kind": "race",
-   "source": "https://austria-motorsport.at/jart/prj3/amf/data/uploads/dokumente/2027_Meisterschaften/Kart/Karting_Reglement_2027_FINAL_04.11.2026.pdf"
-  },
-  {
-   "id": "at-amf-karting-pokal-2027-07-23-round-5",
-   "seriesId": "at-amf-karting-pokal",
-   "title": "Round 5",
-   "start": "2027-07-23",
-   "end": "2027-07-25",
-   "location": "Vransko, Slovenia",
-   "kind": "race",
-   "source": "https://austria-motorsport.at/jart/prj3/amf/data/uploads/dokumente/2027_Meisterschaften/Kart/Karting_Reglement_2027_FINAL_04.11.2026.pdf"
-  },
-  {
-   "id": "at-amf-karting-pokal-2027-09-10-round-6",
-   "seriesId": "at-amf-karting-pokal",
-   "title": "Round 6",
-   "start": "2027-09-10",
-   "end": "2027-09-12",
-   "location": "Kecskemét, Hungary",
-   "kind": "race",
-   "source": "https://austria-motorsport.at/jart/prj3/amf/data/uploads/dokumente/2027_Meisterschaften/Kart/Karting_Reglement_2027_FINAL_04.11.2026.pdf"
-  },
-  {
-   "id": "at-amf-karting-pokal-2027-10-15-round-7",
-   "seriesId": "at-amf-karting-pokal",
-   "title": "Round 7",
-   "start": "2027-10-15",
-   "end": "2027-10-17",
-   "location": "Speedworld, Pachfurth, Austria",
-   "kind": "race",
-   "source": "https://austria-motorsport.at/jart/prj3/amf/data/uploads/dokumente/2027_Meisterschaften/Kart/Karting_Reglement_2027_FINAL_04.11.2026.pdf"
   },
   {
    "id": "de-eifel-erft-cup-2027-04-04-round-1",
