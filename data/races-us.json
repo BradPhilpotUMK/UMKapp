@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T06:05:57Z",
+ "updated": "2026-12-17T06:06:28Z",
  "country": "us",
  "series": [
   {
@@ -380,7 +380,7 @@
    "note": "2026 Fall Series ended Nov 7; 2027 schedule not published yet (TSRS Round 2 at NTK Apr 2-4, 2027 is a separate series).",
    "book": "https://www.ntkarters.com/",
    "color": "#9BD13B",
-   "checked": 1796882647794
+   "checked": 1797487588171
   },
   {
    "id": "heart-of-texas-kart-club",
@@ -391,7 +391,7 @@
    "note": "2026 season over; 2027 schedule not published yet.",
    "book": "https://heartoftexaskartclub.com/2026-schedule",
    "color": "#22C3B0",
-   "checked": 1796882647794
+   "checked": 1797487588171
   },
   {
    "id": "hill-country-kart-club",
@@ -402,7 +402,7 @@
    "note": "2026 season ended Dec 5; club says 2027 schedule will be announced in January.",
    "book": "https://hillcountrykartclub.com/",
    "color": "#8B6CF0",
-   "checked": 1796882647794
+   "checked": 1797487588171
   },
   {
    "id": "dkc-club-racing",
@@ -414,7 +414,7 @@
    "book": "https://dallaskartingcomplex.com/club-racing",
    "phone": "(903) 527-5278",
    "color": "#E3342F",
-   "checked": 1796882669270
+   "checked": 1797487588171
   },
   {
    "id": "gulf-coast-karters",
@@ -425,7 +425,7 @@
    "note": "No GCKI club dates published (track hosts GHRS and TKL series). 2027 schedule not published yet.",
    "book": "https://www.racekarts.com/",
    "color": "#3BD16F",
-   "checked": 1796882669270
+   "checked": 1797487588171
   },
   {
    "id": "nfkc",
@@ -433,10 +433,10 @@
    "venue": "103rd Street Sports Complex, Jacksonville, FL",
    "kind": "club",
    "short": "NFKC",
-   "note": "2026 season over; 2027 season (60th anniversary) opens Jan 16, 2027; full schedule not yet listed.",
+   "note": "2027 season (60th anniversary): 13 rounds announced; dates beyond the highlights not yet seen in full.",
    "book": "https://www.northflkarting.com/club-schedule/",
    "color": "#E040C8",
-   "checked": 1796882669270
+   "checked": 1797487588171
   },
   {
    "id": "amr-karting-challenge",
@@ -447,7 +447,7 @@
    "note": "Round 11 (Dec 20) + banquet confirmed. 2027 schedule not published yet.",
    "book": "https://www.amrmotorplex.com/race-events/kart-owner-events/amr-motorplex-karting-challenge-2026",
    "color": "#4C8DFF",
-   "checked": 1796882669270
+   "checked": 1797487588171
   },
   {
    "id": "bushnell-cks",
@@ -455,11 +455,11 @@
    "venue": "Bushnell Motorsports Park, Bushnell, FL",
    "kind": "club",
    "short": "BCKS",
-   "note": "2026 series ended Nov 14; 2027 championship dates not published yet (Spring 2027 Saturday league dates are a separate league).",
+   "note": "2027 Championship Kart Series: 8 dates published (Feb 6 - Nov 13).",
    "book": "https://bushnellmotorsportspark.com/championship-kart-series-2",
    "phone": "352-568-0778",
    "color": "#F5A623",
-   "checked": 1796882669270
+   "checked": 1797487588172
   },
   {
    "id": "orlando-cup",
@@ -471,7 +471,7 @@
    "book": "https://orlandokartcenter.com/orlando-cup",
    "phone": "(407) 480-2477",
    "color": "#16C5D9",
-   "checked": 1796882669270
+   "checked": 1797487588172
   },
   {
    "id": "trackhouse-karting-challenge",
@@ -483,7 +483,7 @@
    "book": "https://trackhousemotorplex.com/events/2026-karting-challenge",
    "phone": "704-696-2926",
    "color": "#F5C542",
-   "checked": 1796882669270
+   "checked": 1797487588172
   },
   {
    "id": "amp-kart-championship",
@@ -495,7 +495,7 @@
    "book": "https://www.atlantamotorsportspark.com/race-series",
    "phone": "(678) 941-1679",
    "color": "#B36BFF",
-   "checked": 1796882669270
+   "checked": 1797487588172
   },
   {
    "id": "sandy-hook-club-kart",
@@ -503,11 +503,11 @@
    "venue": "Sandy Hook Speedway, Street, MD",
    "kind": "club",
    "short": "SHS",
-   "note": "2026 season complete; 2027 schedule due around Jan 1.",
+   "note": "2026 season complete; 2027 schedule to be released around Jan 1 (Champions Week from Dec 26).",
    "book": "https://www.sandyhookspeedway.com/",
    "phone": "717-615-1820",
    "color": "#FF6B6B",
-   "checked": 1796882669270
+   "checked": 1797487588172
   },
   {
    "id": "pittrace-prks",
@@ -515,11 +515,11 @@
    "venue": "Pittsburgh International Race Complex, Wampum, PA",
    "kind": "club",
    "short": "PRKS",
-   "note": "No future dates published. 2027 schedule not published yet.",
+   "note": "Pitt Race closed permanently after the 2025 season; no race events.",
    "book": "https://www.pittrace.com/prks",
    "phone": "724-535-1000",
    "color": "#9BD13B",
-   "checked": 1796882669270
+   "checked": 1797487588172
   },
   {
    "id": "oreville-kart-club",
@@ -531,7 +531,7 @@
    "book": "https://orevillekartclub.org/",
    "phone": "610-381-3787",
    "color": "#22C3B0",
-   "checked": 1796882692535
+   "checked": 1797487588172
   },
   {
    "id": "ovrp-kart-club",
@@ -543,7 +543,7 @@
    "book": "https://ovrp.net/kart-club-members/",
    "phone": "845-754-8500",
    "color": "#8B6CF0",
-   "checked": 1796882692535
+   "checked": 1797487588172
   },
   {
    "id": "kra-new-castle",
@@ -555,7 +555,7 @@
    "book": "https://newcastlemotorsportspark.com/schedule",
    "phone": "765-987-8090",
    "color": "#E3342F",
-   "checked": 1796882692535
+   "checked": 1797487588172
   },
   {
    "id": "road-america-karting-club",
@@ -566,7 +566,7 @@
    "note": "2026 season complete (banquet). 2027 schedule not published yet.",
    "book": "https://www.roadamerica.com/karting-club",
    "color": "#3BD16F",
-   "checked": 1796882692535
+   "checked": 1797487588172
   },
   {
    "id": "badger-kart-club",
@@ -4172,6 +4172,136 @@
    "location": "K1 Speed centers, multiple states, USA",
    "kind": "race",
    "source": "https://www.k1speed.com/state-championships.html"
+  },
+  {
+   "id": "nfkc-2027-02-13-round--vka-special-g",
+   "seriesId": "nfkc",
+   "title": "Round (VKA special guests)",
+   "start": "2027-02-13",
+   "end": "2027-02-13",
+   "location": "103rd Street Sports Complex, Jacksonville, FL",
+   "kind": "race",
+   "source": "https://www.instagram.com/p/Dfzc4M_oPml"
+  },
+  {
+   "id": "nfkc-2027-04-17-206-masters-florida-",
+   "seriesId": "nfkc",
+   "title": "206 Masters Florida State Championship",
+   "start": "2027-04-17",
+   "end": "2027-04-18",
+   "location": "103rd Street Sports Complex, Jacksonville, FL",
+   "kind": "race",
+   "source": "https://www.instagram.com/p/Dfzc4M_oPml"
+  },
+  {
+   "id": "nfkc-2027-06-19-60th-anniversary-wee",
+   "seriesId": "nfkc",
+   "title": "60th Anniversary Weekend",
+   "start": "2027-06-19",
+   "end": "2027-06-19",
+   "location": "103rd Street Sports Complex, Jacksonville, FL",
+   "kind": "race",
+   "source": "https://www.instagram.com/p/Dfzc4M_oPml"
+  },
+  {
+   "id": "nfkc-2027-10-30-track-and-treat",
+   "seriesId": "nfkc",
+   "title": "Track and Treat",
+   "start": "2027-10-30",
+   "end": "2027-10-30",
+   "location": "103rd Street Sports Complex, Jacksonville, FL",
+   "kind": "race",
+   "source": "https://www.instagram.com/p/Dfzc4M_oPml"
+  },
+  {
+   "id": "nfkc-2027-11-20-206-senior-fall-braw",
+   "seriesId": "nfkc",
+   "title": "206 Senior Fall Brawl",
+   "start": "2027-11-20",
+   "end": "2027-11-21",
+   "location": "103rd Street Sports Complex, Jacksonville, FL",
+   "kind": "race",
+   "source": "https://www.instagram.com/p/Dfzc4M_oPml"
+  },
+  {
+   "id": "bushnell-cks-2027-02-06-round-1---2026-award",
+   "seriesId": "bushnell-cks",
+   "title": "Round 1 + 2026 Awards Banquet",
+   "start": "2027-02-06",
+   "end": "2027-02-06",
+   "location": "Bushnell Motorsports Park, Bushnell, FL",
+   "kind": "race",
+   "source": "https://bushnellmotorsportspark.com/championship-kart-series-2"
+  },
+  {
+   "id": "bushnell-cks-2027-03-13-round-2",
+   "seriesId": "bushnell-cks",
+   "title": "Round 2",
+   "start": "2027-03-13",
+   "end": "2027-03-13",
+   "location": "Bushnell Motorsports Park, Bushnell, FL",
+   "kind": "race",
+   "source": "https://bushnellmotorsportspark.com/championship-kart-series-2"
+  },
+  {
+   "id": "bushnell-cks-2027-04-10-round-3",
+   "seriesId": "bushnell-cks",
+   "title": "Round 3",
+   "start": "2027-04-10",
+   "end": "2027-04-10",
+   "location": "Bushnell Motorsports Park, Bushnell, FL",
+   "kind": "race",
+   "source": "https://bushnellmotorsportspark.com/championship-kart-series-2"
+  },
+  {
+   "id": "bushnell-cks-2027-05-08-round-4",
+   "seriesId": "bushnell-cks",
+   "title": "Round 4",
+   "start": "2027-05-08",
+   "end": "2027-05-08",
+   "location": "Bushnell Motorsports Park, Bushnell, FL",
+   "kind": "race",
+   "source": "https://bushnellmotorsportspark.com/championship-kart-series-2"
+  },
+  {
+   "id": "bushnell-cks-2027-06-05-round-5",
+   "seriesId": "bushnell-cks",
+   "title": "Round 5",
+   "start": "2027-06-05",
+   "end": "2027-06-05",
+   "location": "Bushnell Motorsports Park, Bushnell, FL",
+   "kind": "race",
+   "source": "https://bushnellmotorsportspark.com/championship-kart-series-2"
+  },
+  {
+   "id": "bushnell-cks-2027-09-11-round-6",
+   "seriesId": "bushnell-cks",
+   "title": "Round 6",
+   "start": "2027-09-11",
+   "end": "2027-09-11",
+   "location": "Bushnell Motorsports Park, Bushnell, FL",
+   "kind": "race",
+   "source": "https://bushnellmotorsportspark.com/championship-kart-series-2"
+  },
+  {
+   "id": "bushnell-cks-2027-10-16-round-7",
+   "seriesId": "bushnell-cks",
+   "title": "Round 7",
+   "start": "2027-10-16",
+   "end": "2027-10-16",
+   "location": "Bushnell Motorsports Park, Bushnell, FL",
+   "kind": "race",
+   "source": "https://bushnellmotorsportspark.com/championship-kart-series-2"
+  },
+  {
+   "id": "bushnell-cks-2027-11-13-round-8",
+   "seriesId": "bushnell-cks",
+   "title": "Round 8",
+   "start": "2027-11-13",
+   "end": "2027-11-13",
+   "location": "Bushnell Motorsports Park, Bushnell, FL",
+   "kind": "race",
+   "source": "https://bushnellmotorsportspark.com/championship-kart-series-2"
   }
  ]
 }
