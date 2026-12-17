@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T06:12Z",
+ "updated": "2026-12-17T05:57:27Z",
  "country": "eu",
  "series": [
   {
@@ -110,7 +110,7 @@
    "note": "2027 calendar published Oct 2026 (Winter Cup + 4 rounds); race day only; pending FIA/ASN.",
    "book": "https://www.rotaxmaxchallenge-eurotrophy.com/",
    "color": "#22C3B0",
-   "checked": 1796882958061
+   "checked": 1797487047643
   },
   {
    "id": "rotax-max-grand-finals",
@@ -162,10 +162,10 @@
    "venue": "Poland, multiple venues",
    "kind": "national",
    "short": "RMCPL",
-   "note": "2027 calendar not published yet.",
+   "note": "2027 calendar published on organiser site (7 rounds); dates may change.",
    "book": "https://pzm.pl/kalendarz",
    "color": "#4C8DFF",
-   "checked": 1796882958061
+   "checked": 1797487047644
   },
   {
    "id": "bnl-karting-series",
@@ -222,7 +222,7 @@
    "book": "https://www.championskartingacademy.com/",
    "phone": "+41 81 302 74 48",
    "color": "#FF6B6B",
-   "checked": 1796882979137
+   "checked": 1797487047643
   },
   {
    "id": "champions-of-the-future-euro-series",
@@ -234,7 +234,7 @@
    "book": "https://www.rgmmc.com/",
    "phone": "+41 81 302 74 48",
    "color": "#9BD13B",
-   "checked": 1796882979137
+   "checked": 1797487047643
   },
   {
    "id": "rok-cup-superfinal",
@@ -8413,6 +8413,76 @@
    "location": "Leopard Circuit, Viterbo, Italy",
    "kind": "race",
    "source": "https://www.kce-racing.it/24h-viterbo-2027/"
+  },
+  {
+   "id": "rotax-max-challenge-poland-2027-04-01-round-1",
+   "seriesId": "rotax-max-challenge-poland",
+   "title": "Round 1",
+   "start": "2027-04-01",
+   "end": "2027-04-04",
+   "location": "Racing Arena Torun, Torun, Poland",
+   "kind": "race",
+   "source": "https://rotaxmaxchallenge.pl/"
+  },
+  {
+   "id": "rotax-max-challenge-poland-2027-05-13-round-2",
+   "seriesId": "rotax-max-challenge-poland",
+   "title": "Round 2",
+   "start": "2027-05-13",
+   "end": "2027-05-16",
+   "location": "Autodrom Slomczyn, Slomczyn, Poland",
+   "kind": "race",
+   "source": "https://rotaxmaxchallenge.pl/"
+  },
+  {
+   "id": "rotax-max-challenge-poland-2027-06-03-round-3",
+   "seriesId": "rotax-max-challenge-poland",
+   "title": "Round 3",
+   "start": "2027-06-03",
+   "end": "2027-06-06",
+   "location": "Autodrom Slomczyn, Slomczyn, Poland",
+   "kind": "race",
+   "source": "https://rotaxmaxchallenge.pl/"
+  },
+  {
+   "id": "rotax-max-challenge-poland-2027-06-24-round-4",
+   "seriesId": "rotax-max-challenge-poland",
+   "title": "Round 4",
+   "start": "2027-06-24",
+   "end": "2027-06-27",
+   "location": "Wallrav Race Center, Zielona Gora, Poland",
+   "kind": "race",
+   "source": "https://rotaxmaxchallenge.pl/"
+  },
+  {
+   "id": "rotax-max-challenge-poland-2027-07-22-round-5",
+   "seriesId": "rotax-max-challenge-poland",
+   "title": "Round 5",
+   "start": "2027-07-22",
+   "end": "2027-07-25",
+   "location": "Autodrom Bilgoraj, Bilgoraj, Poland",
+   "kind": "race",
+   "source": "https://rotaxmaxchallenge.pl/"
+  },
+  {
+   "id": "rotax-max-challenge-poland-2027-08-26-round-6",
+   "seriesId": "rotax-max-challenge-poland",
+   "title": "Round 6",
+   "start": "2027-08-26",
+   "end": "2027-08-29",
+   "location": "Kartodrom Bydgoszcz, Bydgoszcz, Poland",
+   "kind": "race",
+   "source": "https://rotaxmaxchallenge.pl/"
+  },
+  {
+   "id": "rotax-max-challenge-poland-2027-09-09-round-7",
+   "seriesId": "rotax-max-challenge-poland",
+   "title": "Round 7",
+   "start": "2027-09-09",
+   "end": "2027-09-12",
+   "location": "Autodrom Bilgoraj, Bilgoraj, Poland",
+   "kind": "race",
+   "source": "https://rotaxmaxchallenge.pl/"
   }
  ]
 }
