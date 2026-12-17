@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T05:57:41Z",
+ "updated": "2026-12-17T05:57:47Z",
  "country": "eu",
  "series": [
   {
@@ -1126,7 +1126,7 @@
    "note": "2026 season over; 2027 calendar not published yet",
    "book": "https://www.formulakarting.be/formula-karting-belgium/",
    "color": "#16C5D9",
-   "checked": 1796882298828
+   "checked": 1797487067419
   },
   {
    "id": "benelux-national-kart-championship",
@@ -1137,7 +1137,7 @@
    "note": "BNKC 2027 set for 18-19 Sep at Goodwill Karting",
    "book": "https://www.bnkc-official.be/register/",
    "color": "#F5C542",
-   "checked": 1796882298828
+   "checked": 1797487067419
   },
   {
    "id": "nikc",
@@ -1148,7 +1148,7 @@
    "note": "2026 edition held 5 Dec; 2027 date not published yet",
    "book": "https://nikc.nl/",
    "color": "#B36BFF",
-   "checked": 1796882298828
+   "checked": 1797487067419
   },
   {
    "id": "frkc",
@@ -1159,7 +1159,7 @@
    "note": "FRKC Indoor 5-7 Feb 2027 (Metz); Outdoor 2027 date TBA",
    "book": "https://docs.google.com/forms/d/e/1FAIpQLScVU0KiImPS5QY01NS0LFQV4knQF2JSY9Y1dn7dnT8LZW_ezA/viewform",
    "color": "#FF6B6B",
-   "checked": 1796882298828
+   "checked": 1797487067419
   },
   {
    "id": "srkc",
@@ -1170,7 +1170,7 @@
    "note": "SRKC 2027 at Racehall Stockholm, 19-21 Mar",
    "book": "https://racehall.com/en/srkc-swedish-rental-kart-championship/",
    "color": "#9BD13B",
-   "checked": 1796882298828
+   "checked": 1797487067419
   },
   {
    "id": "slovak-rental-karting-championship",
@@ -1189,10 +1189,10 @@
    "venue": "Kart Center Campillos, Campillos, Spain",
    "kind": "rental",
    "short": "SPL",
-   "note": "Earlier 2027 Superpole listings withdrawn; 2027 Spanish Cup / World Cup dates not published yet",
+   "note": "30H Karting Campillos 9-10 Oct 2027; 2027 Spanish Cup / World Cup dates not published yet",
    "book": "https://superpole.es/",
    "color": "#8B6CF0",
-   "checked": 1796882298828
+   "checked": 1797487067419
   },
   {
    "id": "henakart-endurance",
@@ -1225,7 +1225,7 @@
    "note": "The Finals 2026 held 13-15 Nov (rescheduled); 2027 edition not dated yet",
    "book": "https://irkpromotion.com/en/subscriptions/the-finals-2026/",
    "color": "#E040C8",
-   "checked": 1796882298828
+   "checked": 1797487067419
   },
   {
    "id": "romagna-rental-karting-championship",
@@ -1299,10 +1299,10 @@
    "venue": "Karting des 24 Heures, Le Mans, France",
    "kind": "rental",
    "short": "LM",
-   "note": "4H Open Kart 12 Dec 2026 confirmed; 2027 endurance dates not published yet",
+   "note": "2027 endurance dates published (2H-24H Open Kart, Mar-Dec 2027)",
    "book": "https://www.lemans-karting.com/karting/open-kart/",
    "color": "#9BD13B",
-   "checked": 1796882342021
+   "checked": 1797487067419
   },
   {
    "id": "7h-osona",
@@ -1321,10 +1321,10 @@
    "venue": "Circuit Beausoleil, Laval, France",
    "kind": "rental",
    "short": "LAV",
-   "note": "No 2027 6H date published yet",
+   "note": "6 Hours of Laval 20 Mar 2027 (French endurance round 1)",
    "book": "https://www.karting-laval.fr",
    "color": "#8B6CF0",
-   "checked": 1796882342021
+   "checked": 1797487067419
   },
   {
    "id": "25h-gran-canaria",
@@ -1335,7 +1335,7 @@
    "note": "2026 edition held 5-6 Dec; 2027 not published yet",
    "book": "https://parquedelmotor.com/producto/endurance-25h-sws-05-12-2026/",
    "color": "#E3342F",
-   "checked": 1796882342021
+   "checked": 1797487067419
   },
   {
    "id": "13h-reverse-chorzow",
@@ -1368,7 +1368,7 @@
    "note": "19-20 Dec 2026 edition confirmed; 2027 not published yet",
    "book": "https://www.kartodromotouchandgo.it/post/24h-la-conca",
    "color": "#4C8DFF",
-   "checked": 1796882374333
+   "checked": 1797487067419
   },
   {
    "id": "24h-messina",
@@ -1379,7 +1379,7 @@
    "note": "8th edition 6-7 Mar 2027 (WEK 2027 National Series)",
    "book": "https://www.kartingclubmessina.it/",
    "color": "#F5A623",
-   "checked": 1796882374333
+   "checked": 1797487067419
   },
   {
    "id": "48h-iron-kart",
@@ -8563,6 +8563,216 @@
    "location": "Prokart Raceland, Wackersdorf, Germany",
    "kind": "race",
    "source": "https://www.prokart-raceland.com/"
+  },
+  {
+   "id": "le-mans-karting-endurance-2027-01-17-2h-open-kart-junior",
+   "seriesId": "le-mans-karting-endurance",
+   "title": "2H Open Kart Junior",
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "location": "Circuit Alain Prost, Karting des 24 Heures, Le Mans, France",
+   "kind": "race",
+   "source": "https://www.lemans-karting.com/karting/open-kart/"
+  },
+  {
+   "id": "le-mans-karting-endurance-2027-01-24-3h-open-kart-390cc",
+   "seriesId": "le-mans-karting-endurance",
+   "title": "3H Open Kart 390cc",
+   "start": "2027-01-24",
+   "end": "2027-01-24",
+   "location": "Circuit International de Karting, Karting des 24 Heures, Le Mans, France",
+   "kind": "race",
+   "source": "https://www.lemans-karting.com/karting/open-kart/"
+  },
+  {
+   "id": "le-mans-karting-endurance-2027-02-07-3h-open-kart-270cc",
+   "seriesId": "le-mans-karting-endurance",
+   "title": "3H Open Kart 270cc",
+   "start": "2027-02-07",
+   "end": "2027-02-07",
+   "location": "Circuit Alain Prost, Karting des 24 Heures, Le Mans, France",
+   "kind": "race",
+   "source": "https://www.lemans-karting.com/karting/open-kart/"
+  },
+  {
+   "id": "le-mans-karting-endurance-2027-03-14-6h-open-kart-270cc",
+   "seriesId": "le-mans-karting-endurance",
+   "title": "6H Open Kart 270cc",
+   "start": "2027-03-14",
+   "end": "2027-03-14",
+   "location": "Circuit Alain Prost, Karting des 24 Heures, Le Mans, France",
+   "kind": "race",
+   "source": "https://www.lemans-karting.com/karting/open-kart/"
+  },
+  {
+   "id": "le-mans-karting-endurance-2027-03-21-6h-open-kart-390cc",
+   "seriesId": "le-mans-karting-endurance",
+   "title": "6H Open Kart 390cc",
+   "start": "2027-03-21",
+   "end": "2027-03-21",
+   "location": "Circuit Alain Prost, Karting des 24 Heures, Le Mans, France",
+   "kind": "race",
+   "source": "https://www.lemans-karting.com/karting/open-kart/"
+  },
+  {
+   "id": "le-mans-karting-endurance-2027-04-03-6h-open-kart-270cc",
+   "seriesId": "le-mans-karting-endurance",
+   "title": "6H Open Kart 270cc",
+   "start": "2027-04-03",
+   "end": "2027-04-03",
+   "location": "Circuit Alain Prost, Karting des 24 Heures, Le Mans, France",
+   "kind": "race",
+   "source": "https://www.lemans-karting.com/karting/open-kart/"
+  },
+  {
+   "id": "le-mans-karting-endurance-2027-04-18-6h-open-kart-390cc",
+   "seriesId": "le-mans-karting-endurance",
+   "title": "6H Open Kart 390cc",
+   "start": "2027-04-18",
+   "end": "2027-04-18",
+   "location": "Circuit Alain Prost, Karting des 24 Heures, Le Mans, France",
+   "kind": "race",
+   "source": "https://www.lemans-karting.com/karting/open-kart/"
+  },
+  {
+   "id": "le-mans-karting-endurance-2027-05-01-6h-open-kart-390cc",
+   "seriesId": "le-mans-karting-endurance",
+   "title": "6H Open Kart 390cc",
+   "start": "2027-05-01",
+   "end": "2027-05-01",
+   "location": "Circuit Alain Prost, Karting des 24 Heures, Le Mans, France",
+   "kind": "race",
+   "source": "https://www.lemans-karting.com/karting/open-kart/"
+  },
+  {
+   "id": "le-mans-karting-endurance-2027-05-21-24h-open-kart-390cc",
+   "seriesId": "le-mans-karting-endurance",
+   "title": "24H Open Kart 390cc",
+   "start": "2027-05-21",
+   "end": "2027-05-23",
+   "location": "Circuit Alain Prost, Karting des 24 Heures, Le Mans, France",
+   "kind": "race",
+   "source": "https://www.lemans-karting.com/karting/open-kart/"
+  },
+  {
+   "id": "le-mans-karting-endurance-2027-06-26-4h-open-kart-390cc",
+   "seriesId": "le-mans-karting-endurance",
+   "title": "4H Open Kart 390cc",
+   "start": "2027-06-26",
+   "end": "2027-06-26",
+   "location": "Circuit International de Karting, Karting des 24 Heures, Le Mans, France",
+   "kind": "race",
+   "source": "https://www.lemans-karting.com/karting/open-kart/"
+  },
+  {
+   "id": "le-mans-karting-endurance-2027-08-20-24h-open-kart-270cc",
+   "seriesId": "le-mans-karting-endurance",
+   "title": "24H Open Kart 270cc",
+   "start": "2027-08-20",
+   "end": "2027-08-22",
+   "location": "Circuit Alain Prost, Karting des 24 Heures, Le Mans, France",
+   "kind": "race",
+   "source": "https://www.lemans-karting.com/karting/open-kart/"
+  },
+  {
+   "id": "le-mans-karting-endurance-2027-08-28-4h-open-kart-390cc",
+   "seriesId": "le-mans-karting-endurance",
+   "title": "4H Open Kart 390cc",
+   "start": "2027-08-28",
+   "end": "2027-08-28",
+   "location": "Circuit International de Karting, Karting des 24 Heures, Le Mans, France",
+   "kind": "race",
+   "source": "https://www.lemans-karting.com/karting/open-kart/"
+  },
+  {
+   "id": "le-mans-karting-endurance-2027-09-04-6h-open-kart-270cc",
+   "seriesId": "le-mans-karting-endurance",
+   "title": "6H Open Kart 270cc",
+   "start": "2027-09-04",
+   "end": "2027-09-04",
+   "location": "Circuit Alain Prost, Karting des 24 Heures, Le Mans, France",
+   "kind": "race",
+   "source": "https://www.lemans-karting.com/karting/open-kart/"
+  },
+  {
+   "id": "le-mans-karting-endurance-2027-09-19-6h-open-kart-390cc",
+   "seriesId": "le-mans-karting-endurance",
+   "title": "6H Open Kart 390cc",
+   "start": "2027-09-19",
+   "end": "2027-09-19",
+   "location": "Circuit Alain Prost, Karting des 24 Heures, Le Mans, France",
+   "kind": "race",
+   "source": "https://www.lemans-karting.com/karting/open-kart/"
+  },
+  {
+   "id": "le-mans-karting-endurance-2027-09-24-24h-open-kart-390cc",
+   "seriesId": "le-mans-karting-endurance",
+   "title": "24H Open Kart 390cc",
+   "start": "2027-09-24",
+   "end": "2027-09-26",
+   "location": "Circuit International de Karting, Karting des 24 Heures, Le Mans, France",
+   "kind": "race",
+   "source": "https://www.lemans-karting.com/karting/open-kart/"
+  },
+  {
+   "id": "le-mans-karting-endurance-2027-10-10-6h-open-kart-390cc",
+   "seriesId": "le-mans-karting-endurance",
+   "title": "6H Open Kart 390cc",
+   "start": "2027-10-10",
+   "end": "2027-10-10",
+   "location": "Circuit Alain Prost, Karting des 24 Heures, Le Mans, France",
+   "kind": "race",
+   "source": "https://www.lemans-karting.com/karting/open-kart/"
+  },
+  {
+   "id": "le-mans-karting-endurance-2027-10-24-6h-open-kart-270cc",
+   "seriesId": "le-mans-karting-endurance",
+   "title": "6H Open Kart 270cc",
+   "start": "2027-10-24",
+   "end": "2027-10-24",
+   "location": "Circuit Alain Prost, Karting des 24 Heures, Le Mans, France",
+   "kind": "race",
+   "source": "https://www.lemans-karting.com/karting/open-kart/"
+  },
+  {
+   "id": "le-mans-karting-endurance-2027-11-20-4h-open-kart-270cc",
+   "seriesId": "le-mans-karting-endurance",
+   "title": "4H Open Kart 270cc",
+   "start": "2027-11-20",
+   "end": "2027-11-20",
+   "location": "Circuit Alain Prost, Karting des 24 Heures, Le Mans, France",
+   "kind": "race",
+   "source": "https://www.lemans-karting.com/karting/open-kart/"
+  },
+  {
+   "id": "le-mans-karting-endurance-2027-12-11-4h-open-kart-270cc",
+   "seriesId": "le-mans-karting-endurance",
+   "title": "4H Open Kart 270cc",
+   "start": "2027-12-11",
+   "end": "2027-12-11",
+   "location": "Circuit Alain Prost, Karting des 24 Heures, Le Mans, France",
+   "kind": "race",
+   "source": "https://www.lemans-karting.com/karting/open-kart/"
+  },
+  {
+   "id": "6h-beausoleil-laval-2027-03-20-6-hours-of-laval",
+   "seriesId": "6h-beausoleil-laval",
+   "title": "6 Hours of Laval",
+   "start": "2027-03-20",
+   "end": "2027-03-20",
+   "location": "Circuit Beausoleil, Laval, France",
+   "kind": "race",
+   "source": "https://www.agendaautomoto.fr/karting-6-heures-laval/"
+  },
+  {
+   "id": "superpole-campillos-2027-10-09-30h-karting-campillo",
+   "seriesId": "superpole-campillos",
+   "title": "30H Karting Campillos",
+   "start": "2027-10-09",
+   "end": "2027-10-10",
+   "location": "KartCenter Campillos, Campillos, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/30h-karting-campillos-2027-10-09-kartcenter-campillos"
   }
  ]
 }
