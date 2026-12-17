@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T05:56:21Z",
+ "updated": "2026-12-17T05:59:28Z",
  "series": [
   {
    "id": "access-karting",
@@ -650,8 +650,8 @@
    "kind": "rtrack",
    "color": "#F26B3A",
    "short": "TS",
-   "checked": 1796882874828,
-   "note": "Grid Series returns for 2027; round dates not clearly published (BIKC under its own series)",
+   "checked": 1797487168691,
+   "note": "2027 Grid Series: 6 monthly rounds Jan-Jun at TeamSport venues; R4-R6 booking not open yet",
    "book": "https://www.team-sport.co.uk/",
    "logoUrl": "logos/teamsport-go-karting-all-venues.png"
   },
@@ -795,8 +795,8 @@
    "kind": "rtrack",
    "color": "#FF5C8A",
    "short": "BM",
-   "checked": 1796882893035,
-   "note": "Winter Cup dates to Mar 2027 and Christmas Cup 28 Dec published",
+   "checked": 1797487168691,
+   "note": "SuperPro Winter Cup and 2027 Summer Championship, plus 2027 open races, published",
    "book": "https://bayfordmeadows.co.uk/",
    "logoUrl": "logos/bayford-meadows-rental.png"
   },
@@ -807,8 +807,8 @@
    "kind": "rtrack",
    "color": "#FF5C8A",
    "short": "SCK",
-   "checked": 1796882893035,
-   "note": "Summer series ended 29 Nov 2026; winter series dates not published yet",
+   "checked": 1797487168690,
+   "note": "2027 Adult, Junior (R1-R7, R10) and Cadet championship dates published",
    "book": "https://www.southcoastkarting.co.uk/",
    "phone": "01202 577733",
    "logoUrl": "logos/south-coast-karting.png"
@@ -845,8 +845,8 @@
    "kind": "rtrack",
    "color": "#F2A93B",
    "short": "RL",
-   "checked": 1796882893035,
-   "note": "Club2000 2027 championship (12 rounds, incl. Club270 RLK karts) published",
+   "checked": 1797487168691,
+   "note": "2027 Club2000 (12 rounds) and Formula270 (10 rounds, Tue/Wed by weight class) published",
    "book": "https://www.redlodgekarting.com/racing",
    "phone": "01638 552316",
    "logoUrl": "logos/red-lodge-karting.png"
@@ -935,8 +935,8 @@
    "kind": "rtrack",
    "color": "#FF5C8A",
    "short": "CC",
-   "checked": 1796882909274,
-   "note": "2027 Castle Combe Karting Championship dates TBC",
+   "checked": 1797487168690,
+   "note": "2027 adult championship (10 rounds) published; 2027 junior dates not yet",
    "book": "https://castlecombekarting.co.uk/",
    "logoUrl": "logos/castle-combe-karting.png"
   },
@@ -1217,9 +1217,9 @@
    "color": "#D7262E",
    "short": "DAY END",
    "logoUrl": "logos/daytona.png",
-   "note": "2027 calendar from Daytona Motorsport",
+   "note": "2027 calendar from Daytona Motorsport; Round 1 now 23 Jan per daytona.co.uk",
    "book": "https://www.daytona.co.uk",
-   "checked": 1796882930316
+   "checked": 1797487168691
   },
   {
    "id": "jamie-chadwick-series",
@@ -5591,16 +5591,6 @@
    "source": "https://cpkc.alphatiming.co.uk/entrylist"
   },
   {
-   "id": "daytona-endurance-2027-01-16-round-1--3-hr-",
-   "seriesId": "daytona-endurance",
-   "title": "Round 1 (3 hr)",
-   "start": "2027-01-16",
-   "end": "2027-01-16",
-   "location": "Daytona Sandown Park, Esher",
-   "kind": "race",
-   "source": "https://www.instagram.com/daytonamsport/"
-  },
-  {
    "id": "daytona-endurance-2027-02-27-round-2--3-hr-",
    "seriesId": "daytona-endurance",
    "title": "Round 2 (3 hr)",
@@ -7825,6 +7815,726 @@
    "location": "Kart Silverstone",
    "kind": "race",
    "source": "https://www.motorsport-timing.co.uk/calendar/"
+  },
+  {
+   "id": "south-coast-karting-2027-02-17-adult-wednesday-cham",
+   "seriesId": "south-coast-karting",
+   "title": "Adult Wednesday Championship Round 1",
+   "start": "2027-02-17",
+   "end": "2027-02-17",
+   "location": "South Coast Karting, Christchurch, Dorset",
+   "kind": "race",
+   "source": "https://www.southcoastkarting.co.uk/adult-championships"
+  },
+  {
+   "id": "south-coast-karting-2027-03-24-adult-wednesday-cham",
+   "seriesId": "south-coast-karting",
+   "title": "Adult Wednesday Championship Round 2",
+   "start": "2027-03-24",
+   "end": "2027-03-24",
+   "location": "South Coast Karting, Christchurch, Dorset",
+   "kind": "race",
+   "source": "https://www.southcoastkarting.co.uk/adult-championships"
+  },
+  {
+   "id": "south-coast-karting-2027-04-21-adult-wednesday-cham",
+   "seriesId": "south-coast-karting",
+   "title": "Adult Wednesday Championship Round 3",
+   "start": "2027-04-21",
+   "end": "2027-04-21",
+   "location": "South Coast Karting, Christchurch, Dorset",
+   "kind": "race",
+   "source": "https://www.southcoastkarting.co.uk/adult-championships"
+  },
+  {
+   "id": "south-coast-karting-2027-05-19-adult-wednesday-cham",
+   "seriesId": "south-coast-karting",
+   "title": "Adult Wednesday Championship Round 4",
+   "start": "2027-05-19",
+   "end": "2027-05-19",
+   "location": "South Coast Karting, Christchurch, Dorset",
+   "kind": "race",
+   "source": "https://www.southcoastkarting.co.uk/adult-championships"
+  },
+  {
+   "id": "south-coast-karting-2027-06-23-adult-wednesday-cham",
+   "seriesId": "south-coast-karting",
+   "title": "Adult Wednesday Championship Round 5",
+   "start": "2027-06-23",
+   "end": "2027-06-23",
+   "location": "South Coast Karting, Christchurch, Dorset",
+   "kind": "race",
+   "source": "https://www.southcoastkarting.co.uk/adult-championships"
+  },
+  {
+   "id": "south-coast-karting-2027-07-21-adult-wednesday-cham",
+   "seriesId": "south-coast-karting",
+   "title": "Adult Wednesday Championship Round 6",
+   "start": "2027-07-21",
+   "end": "2027-07-21",
+   "location": "South Coast Karting, Christchurch, Dorset",
+   "kind": "race",
+   "source": "https://www.southcoastkarting.co.uk/adult-championships"
+  },
+  {
+   "id": "south-coast-karting-2027-08-18-adult-wednesday-cham",
+   "seriesId": "south-coast-karting",
+   "title": "Adult Wednesday Championship Round 7",
+   "start": "2027-08-18",
+   "end": "2027-08-18",
+   "location": "South Coast Karting, Christchurch, Dorset",
+   "kind": "race",
+   "source": "https://www.southcoastkarting.co.uk/adult-championships"
+  },
+  {
+   "id": "south-coast-karting-2027-09-22-adult-wednesday-cham",
+   "seriesId": "south-coast-karting",
+   "title": "Adult Wednesday Championship Round 8",
+   "start": "2027-09-22",
+   "end": "2027-09-22",
+   "location": "South Coast Karting, Christchurch, Dorset",
+   "kind": "race",
+   "source": "https://www.southcoastkarting.co.uk/adult-championships"
+  },
+  {
+   "id": "south-coast-karting-2027-10-13-adult-wednesday-cham",
+   "seriesId": "south-coast-karting",
+   "title": "Adult Wednesday Championship Round 9",
+   "start": "2027-10-13",
+   "end": "2027-10-13",
+   "location": "South Coast Karting, Christchurch, Dorset",
+   "kind": "race",
+   "source": "https://www.southcoastkarting.co.uk/adult-championships"
+  },
+  {
+   "id": "south-coast-karting-2027-11-17-adult-wednesday-cham",
+   "seriesId": "south-coast-karting",
+   "title": "Adult Wednesday Championship Round 10",
+   "start": "2027-11-17",
+   "end": "2027-11-17",
+   "location": "South Coast Karting, Christchurch, Dorset",
+   "kind": "race",
+   "source": "https://www.southcoastkarting.co.uk/adult-championships"
+  },
+  {
+   "id": "south-coast-karting-2027-02-21-junior-championship-",
+   "seriesId": "south-coast-karting",
+   "title": "Junior Championship Round 1",
+   "start": "2027-02-21",
+   "end": "2027-02-21",
+   "location": "South Coast Karting, Christchurch, Dorset",
+   "kind": "race",
+   "source": "https://www.southcoastkarting.co.uk/junior-championships"
+  },
+  {
+   "id": "south-coast-karting-2027-03-28-junior-championship-",
+   "seriesId": "south-coast-karting",
+   "title": "Junior Championship Round 2",
+   "start": "2027-03-28",
+   "end": "2027-03-28",
+   "location": "South Coast Karting, Christchurch, Dorset",
+   "kind": "race",
+   "source": "https://www.southcoastkarting.co.uk/junior-championships"
+  },
+  {
+   "id": "south-coast-karting-2027-04-25-junior-championship-",
+   "seriesId": "south-coast-karting",
+   "title": "Junior Championship Round 3",
+   "start": "2027-04-25",
+   "end": "2027-04-25",
+   "location": "South Coast Karting, Christchurch, Dorset",
+   "kind": "race",
+   "source": "https://www.southcoastkarting.co.uk/junior-championships"
+  },
+  {
+   "id": "south-coast-karting-2027-05-23-junior-championship-",
+   "seriesId": "south-coast-karting",
+   "title": "Junior Championship Round 4",
+   "start": "2027-05-23",
+   "end": "2027-05-23",
+   "location": "South Coast Karting, Christchurch, Dorset",
+   "kind": "race",
+   "source": "https://www.southcoastkarting.co.uk/junior-championships"
+  },
+  {
+   "id": "south-coast-karting-2027-06-27-junior-championship-",
+   "seriesId": "south-coast-karting",
+   "title": "Junior Championship Round 5",
+   "start": "2027-06-27",
+   "end": "2027-06-27",
+   "location": "South Coast Karting, Christchurch, Dorset",
+   "kind": "race",
+   "source": "https://www.southcoastkarting.co.uk/junior-championships"
+  },
+  {
+   "id": "south-coast-karting-2027-07-25-junior-championship-",
+   "seriesId": "south-coast-karting",
+   "title": "Junior Championship Round 6",
+   "start": "2027-07-25",
+   "end": "2027-07-25",
+   "location": "South Coast Karting, Christchurch, Dorset",
+   "kind": "race",
+   "source": "https://www.southcoastkarting.co.uk/junior-championships"
+  },
+  {
+   "id": "south-coast-karting-2027-08-22-junior-championship-",
+   "seriesId": "south-coast-karting",
+   "title": "Junior Championship Round 7",
+   "start": "2027-08-22",
+   "end": "2027-08-22",
+   "location": "South Coast Karting, Christchurch, Dorset",
+   "kind": "race",
+   "source": "https://www.southcoastkarting.co.uk/junior-championships"
+  },
+  {
+   "id": "south-coast-karting-2027-11-21-junior-championship-",
+   "seriesId": "south-coast-karting",
+   "title": "Junior Championship Round 10",
+   "start": "2027-11-21",
+   "end": "2027-11-21",
+   "location": "South Coast Karting, Christchurch, Dorset",
+   "kind": "race",
+   "source": "https://www.southcoastkarting.co.uk/junior-championships"
+  },
+  {
+   "id": "south-coast-karting-2027-02-07-cadet-championship-r",
+   "seriesId": "south-coast-karting",
+   "title": "Cadet Championship Round 1",
+   "start": "2027-02-07",
+   "end": "2027-02-07",
+   "location": "South Coast Karting, Christchurch, Dorset",
+   "kind": "race",
+   "source": "https://www.southcoastkarting.co.uk/cadet-championships"
+  },
+  {
+   "id": "south-coast-karting-2027-03-14-cadet-championship-r",
+   "seriesId": "south-coast-karting",
+   "title": "Cadet Championship Round 2",
+   "start": "2027-03-14",
+   "end": "2027-03-14",
+   "location": "South Coast Karting, Christchurch, Dorset",
+   "kind": "race",
+   "source": "https://www.southcoastkarting.co.uk/cadet-championships"
+  },
+  {
+   "id": "south-coast-karting-2027-04-18-cadet-championship-r",
+   "seriesId": "south-coast-karting",
+   "title": "Cadet Championship Round 3",
+   "start": "2027-04-18",
+   "end": "2027-04-18",
+   "location": "South Coast Karting, Christchurch, Dorset",
+   "kind": "race",
+   "source": "https://www.southcoastkarting.co.uk/cadet-championships"
+  },
+  {
+   "id": "south-coast-karting-2027-05-16-cadet-championship-r",
+   "seriesId": "south-coast-karting",
+   "title": "Cadet Championship Round 4",
+   "start": "2027-05-16",
+   "end": "2027-05-16",
+   "location": "South Coast Karting, Christchurch, Dorset",
+   "kind": "race",
+   "source": "https://www.southcoastkarting.co.uk/cadet-championships"
+  },
+  {
+   "id": "south-coast-karting-2027-06-20-cadet-championship-r",
+   "seriesId": "south-coast-karting",
+   "title": "Cadet Championship Round 5",
+   "start": "2027-06-20",
+   "end": "2027-06-20",
+   "location": "South Coast Karting, Christchurch, Dorset",
+   "kind": "race",
+   "source": "https://www.southcoastkarting.co.uk/cadet-championships"
+  },
+  {
+   "id": "south-coast-karting-2027-07-18-cadet-championship-r",
+   "seriesId": "south-coast-karting",
+   "title": "Cadet Championship Round 6",
+   "start": "2027-07-18",
+   "end": "2027-07-18",
+   "location": "South Coast Karting, Christchurch, Dorset",
+   "kind": "race",
+   "source": "https://www.southcoastkarting.co.uk/cadet-championships"
+  },
+  {
+   "id": "south-coast-karting-2027-08-15-cadet-championship-r",
+   "seriesId": "south-coast-karting",
+   "title": "Cadet Championship Round 7",
+   "start": "2027-08-15",
+   "end": "2027-08-15",
+   "location": "South Coast Karting, Christchurch, Dorset",
+   "kind": "race",
+   "source": "https://www.southcoastkarting.co.uk/cadet-championships"
+  },
+  {
+   "id": "south-coast-karting-2027-09-12-cadet-championship-r",
+   "seriesId": "south-coast-karting",
+   "title": "Cadet Championship Round 8",
+   "start": "2027-09-12",
+   "end": "2027-09-12",
+   "location": "South Coast Karting, Christchurch, Dorset",
+   "kind": "race",
+   "source": "https://www.southcoastkarting.co.uk/cadet-championships"
+  },
+  {
+   "id": "south-coast-karting-2027-10-10-cadet-championship-r",
+   "seriesId": "south-coast-karting",
+   "title": "Cadet Championship Round 9",
+   "start": "2027-10-10",
+   "end": "2027-10-10",
+   "location": "South Coast Karting, Christchurch, Dorset",
+   "kind": "race",
+   "source": "https://www.southcoastkarting.co.uk/cadet-championships"
+  },
+  {
+   "id": "south-coast-karting-2027-11-07-cadet-championship-r",
+   "seriesId": "south-coast-karting",
+   "title": "Cadet Championship Round 10",
+   "start": "2027-11-07",
+   "end": "2027-11-07",
+   "location": "South Coast Karting, Christchurch, Dorset",
+   "kind": "race",
+   "source": "https://www.southcoastkarting.co.uk/cadet-championships"
+  },
+  {
+   "id": "castle-combe-karting-2027-03-14-championship-round-1",
+   "seriesId": "castle-combe-karting",
+   "title": "Championship Round 1",
+   "start": "2027-03-14",
+   "end": "2027-03-14",
+   "location": "Castle Combe Karting, Chippenham",
+   "kind": "race",
+   "source": "https://castlecombekarting.co.uk/"
+  },
+  {
+   "id": "castle-combe-karting-2027-03-28-championship-round-2",
+   "seriesId": "castle-combe-karting",
+   "title": "Championship Round 2",
+   "start": "2027-03-28",
+   "end": "2027-03-28",
+   "location": "Castle Combe Karting, Chippenham",
+   "kind": "race",
+   "source": "https://castlecombekarting.co.uk/"
+  },
+  {
+   "id": "castle-combe-karting-2027-04-25-championship-round-3",
+   "seriesId": "castle-combe-karting",
+   "title": "Championship Round 3",
+   "start": "2027-04-25",
+   "end": "2027-04-25",
+   "location": "Castle Combe Karting, Chippenham",
+   "kind": "race",
+   "source": "https://castlecombekarting.co.uk/"
+  },
+  {
+   "id": "castle-combe-karting-2027-05-23-championship-round-4",
+   "seriesId": "castle-combe-karting",
+   "title": "Championship Round 4",
+   "start": "2027-05-23",
+   "end": "2027-05-23",
+   "location": "Castle Combe Karting, Chippenham",
+   "kind": "race",
+   "source": "https://castlecombekarting.co.uk/"
+  },
+  {
+   "id": "castle-combe-karting-2027-06-27-championship-round-5",
+   "seriesId": "castle-combe-karting",
+   "title": "Championship Round 5",
+   "start": "2027-06-27",
+   "end": "2027-06-27",
+   "location": "Castle Combe Karting, Chippenham",
+   "kind": "race",
+   "source": "https://castlecombekarting.co.uk/"
+  },
+  {
+   "id": "castle-combe-karting-2027-07-25-championship-round-6",
+   "seriesId": "castle-combe-karting",
+   "title": "Championship Round 6",
+   "start": "2027-07-25",
+   "end": "2027-07-25",
+   "location": "Castle Combe Karting, Chippenham",
+   "kind": "race",
+   "source": "https://castlecombekarting.co.uk/"
+  },
+  {
+   "id": "castle-combe-karting-2027-08-22-championship-round-7",
+   "seriesId": "castle-combe-karting",
+   "title": "Championship Round 7",
+   "start": "2027-08-22",
+   "end": "2027-08-22",
+   "location": "Castle Combe Karting, Chippenham",
+   "kind": "race",
+   "source": "https://castlecombekarting.co.uk/"
+  },
+  {
+   "id": "castle-combe-karting-2027-09-26-championship-round-8",
+   "seriesId": "castle-combe-karting",
+   "title": "Championship Round 8",
+   "start": "2027-09-26",
+   "end": "2027-09-26",
+   "location": "Castle Combe Karting, Chippenham",
+   "kind": "race",
+   "source": "https://castlecombekarting.co.uk/"
+  },
+  {
+   "id": "castle-combe-karting-2027-10-16-championship-round-9",
+   "seriesId": "castle-combe-karting",
+   "title": "Championship Round 9",
+   "start": "2027-10-16",
+   "end": "2027-10-16",
+   "location": "Castle Combe Karting, Chippenham",
+   "kind": "race",
+   "source": "https://castlecombekarting.co.uk/"
+  },
+  {
+   "id": "castle-combe-karting-2027-11-28-championship-round-1",
+   "seriesId": "castle-combe-karting",
+   "title": "Championship Round 10",
+   "start": "2027-11-28",
+   "end": "2027-11-28",
+   "location": "Castle Combe Karting, Chippenham",
+   "kind": "race",
+   "source": "https://castlecombekarting.co.uk/"
+  },
+  {
+   "id": "bayford-meadows-rental-2027-04-03-superpro-summer-cham",
+   "seriesId": "bayford-meadows-rental",
+   "title": "SuperPro Summer Championship Round 1",
+   "start": "2027-04-03",
+   "end": "2027-04-03",
+   "location": "Bayford Meadows",
+   "kind": "race",
+   "source": "https://bayfordmeadows.co.uk/adult-karting/superpro-summer-cup"
+  },
+  {
+   "id": "bayford-meadows-rental-2027-05-01-superpro-summer-cham",
+   "seriesId": "bayford-meadows-rental",
+   "title": "SuperPro Summer Championship Round 2",
+   "start": "2027-05-01",
+   "end": "2027-05-01",
+   "location": "Bayford Meadows",
+   "kind": "race",
+   "source": "https://bayfordmeadows.co.uk/adult-karting/superpro-summer-cup"
+  },
+  {
+   "id": "bayford-meadows-rental-2027-06-05-superpro-summer-cham",
+   "seriesId": "bayford-meadows-rental",
+   "title": "SuperPro Summer Championship Round 3",
+   "start": "2027-06-05",
+   "end": "2027-06-05",
+   "location": "Bayford Meadows",
+   "kind": "race",
+   "source": "https://bayfordmeadows.co.uk/adult-karting/superpro-summer-cup"
+  },
+  {
+   "id": "bayford-meadows-rental-2027-07-03-superpro-summer-cham",
+   "seriesId": "bayford-meadows-rental",
+   "title": "SuperPro Summer Championship Round 4",
+   "start": "2027-07-03",
+   "end": "2027-07-03",
+   "location": "Bayford Meadows",
+   "kind": "race",
+   "source": "https://bayfordmeadows.co.uk/adult-karting/superpro-summer-cup"
+  },
+  {
+   "id": "bayford-meadows-rental-2027-07-31-superpro-summer-cham",
+   "seriesId": "bayford-meadows-rental",
+   "title": "SuperPro Summer Championship Round 5",
+   "start": "2027-07-31",
+   "end": "2027-07-31",
+   "location": "Bayford Meadows",
+   "kind": "race",
+   "source": "https://bayfordmeadows.co.uk/adult-karting/superpro-summer-cup"
+  },
+  {
+   "id": "bayford-meadows-rental-2027-09-04-superpro-summer-cham",
+   "seriesId": "bayford-meadows-rental",
+   "title": "SuperPro Summer Championship Round 6",
+   "start": "2027-09-04",
+   "end": "2027-09-04",
+   "location": "Bayford Meadows",
+   "kind": "race",
+   "source": "https://bayfordmeadows.co.uk/adult-karting/superpro-summer-cup"
+  },
+  {
+   "id": "bayford-meadows-rental-2027-10-02-superpro-summer-cham",
+   "seriesId": "bayford-meadows-rental",
+   "title": "SuperPro Summer Championship Round 7",
+   "start": "2027-10-02",
+   "end": "2027-10-02",
+   "location": "Bayford Meadows",
+   "kind": "race",
+   "source": "https://bayfordmeadows.co.uk/adult-karting/superpro-summer-cup"
+  },
+  {
+   "id": "bayford-meadows-rental-2027-11-06-superpro-summer-cham",
+   "seriesId": "bayford-meadows-rental",
+   "title": "SuperPro Summer Championship Round 8",
+   "start": "2027-11-06",
+   "end": "2027-11-06",
+   "location": "Bayford Meadows",
+   "kind": "race",
+   "source": "https://bayfordmeadows.co.uk/adult-karting/superpro-summer-cup"
+  },
+  {
+   "id": "bayford-meadows-rental-2027-02-20-mini-endurance",
+   "seriesId": "bayford-meadows-rental",
+   "title": "Mini Endurance",
+   "start": "2027-02-20",
+   "end": "2027-02-20",
+   "location": "Bayford Meadows",
+   "kind": "race",
+   "source": "https://bayfordmeadows.co.uk/adult-karting/seasonal-races"
+  },
+  {
+   "id": "bayford-meadows-rental-2027-06-19-fathers-day-race",
+   "seriesId": "bayford-meadows-rental",
+   "title": "Fathers Day Race",
+   "start": "2027-06-19",
+   "end": "2027-06-19",
+   "location": "Bayford Meadows",
+   "kind": "race",
+   "source": "https://bayfordmeadows.co.uk/adult-karting/seasonal-races"
+  },
+  {
+   "id": "bayford-meadows-rental-2027-10-16-mini-endurance",
+   "seriesId": "bayford-meadows-rental",
+   "title": "Mini Endurance",
+   "start": "2027-10-16",
+   "end": "2027-10-16",
+   "location": "Bayford Meadows",
+   "kind": "race",
+   "source": "https://bayfordmeadows.co.uk/adult-karting/seasonal-races"
+  },
+  {
+   "id": "red-lodge-karting-2027-02-02-formula270-round-1",
+   "seriesId": "red-lodge-karting",
+   "title": "Formula270 Round 1",
+   "start": "2027-02-02",
+   "end": "2027-02-03",
+   "location": "Red Lodge Karting, Bury St Edmunds",
+   "kind": "race",
+   "source": "https://www.redlodgekarting.com/formula270"
+  },
+  {
+   "id": "red-lodge-karting-2027-03-02-formula270-round-2",
+   "seriesId": "red-lodge-karting",
+   "title": "Formula270 Round 2",
+   "start": "2027-03-02",
+   "end": "2027-03-03",
+   "location": "Red Lodge Karting, Bury St Edmunds",
+   "kind": "race",
+   "source": "https://www.redlodgekarting.com/formula270"
+  },
+  {
+   "id": "red-lodge-karting-2027-04-06-formula270-round-3",
+   "seriesId": "red-lodge-karting",
+   "title": "Formula270 Round 3",
+   "start": "2027-04-06",
+   "end": "2027-04-07",
+   "location": "Red Lodge Karting, Bury St Edmunds",
+   "kind": "race",
+   "source": "https://www.redlodgekarting.com/formula270"
+  },
+  {
+   "id": "red-lodge-karting-2027-05-04-formula270-round-4",
+   "seriesId": "red-lodge-karting",
+   "title": "Formula270 Round 4",
+   "start": "2027-05-04",
+   "end": "2027-05-05",
+   "location": "Red Lodge Karting, Bury St Edmunds",
+   "kind": "race",
+   "source": "https://www.redlodgekarting.com/formula270"
+  },
+  {
+   "id": "red-lodge-karting-2027-06-01-formula270-round-5",
+   "seriesId": "red-lodge-karting",
+   "title": "Formula270 Round 5",
+   "start": "2027-06-01",
+   "end": "2027-06-02",
+   "location": "Red Lodge Karting, Bury St Edmunds",
+   "kind": "race",
+   "source": "https://www.redlodgekarting.com/formula270"
+  },
+  {
+   "id": "red-lodge-karting-2027-07-06-formula270-round-6",
+   "seriesId": "red-lodge-karting",
+   "title": "Formula270 Round 6",
+   "start": "2027-07-06",
+   "end": "2027-07-07",
+   "location": "Red Lodge Karting, Bury St Edmunds",
+   "kind": "race",
+   "source": "https://www.redlodgekarting.com/formula270"
+  },
+  {
+   "id": "red-lodge-karting-2027-08-03-formula270-round-7",
+   "seriesId": "red-lodge-karting",
+   "title": "Formula270 Round 7",
+   "start": "2027-08-03",
+   "end": "2027-08-04",
+   "location": "Red Lodge Karting, Bury St Edmunds",
+   "kind": "race",
+   "source": "https://www.redlodgekarting.com/formula270"
+  },
+  {
+   "id": "red-lodge-karting-2027-08-31-formula270-round-8",
+   "seriesId": "red-lodge-karting",
+   "title": "Formula270 Round 8",
+   "start": "2027-08-31",
+   "end": "2027-09-01",
+   "location": "Red Lodge Karting, Bury St Edmunds",
+   "kind": "race",
+   "source": "https://www.redlodgekarting.com/formula270"
+  },
+  {
+   "id": "red-lodge-karting-2027-10-05-formula270-round-9",
+   "seriesId": "red-lodge-karting",
+   "title": "Formula270 Round 9",
+   "start": "2027-10-05",
+   "end": "2027-10-06",
+   "location": "Red Lodge Karting, Bury St Edmunds",
+   "kind": "race",
+   "source": "https://www.redlodgekarting.com/formula270"
+  },
+  {
+   "id": "red-lodge-karting-2027-11-02-formula270-round-10",
+   "seriesId": "red-lodge-karting",
+   "title": "Formula270 Round 10",
+   "start": "2027-11-02",
+   "end": "2027-11-03",
+   "location": "Red Lodge Karting, Bury St Edmunds",
+   "kind": "race",
+   "source": "https://www.redlodgekarting.com/formula270"
+  },
+  {
+   "id": "teamsport-go-karting-all-venues-2027-01-18-grid-series-cadet---",
+   "seriesId": "teamsport-go-karting-all-venues",
+   "title": "Grid Series Cadet & Junior Round 1",
+   "start": "2027-01-18",
+   "end": "2027-01-18",
+   "location": "TeamSport venues, UK",
+   "kind": "race",
+   "source": "https://www.team-sport.co.uk/membership/grid-series"
+  },
+  {
+   "id": "teamsport-go-karting-all-venues-2027-02-08-grid-series-cadet---",
+   "seriesId": "teamsport-go-karting-all-venues",
+   "title": "Grid Series Cadet & Junior Round 2",
+   "start": "2027-02-08",
+   "end": "2027-02-08",
+   "location": "TeamSport venues, UK",
+   "kind": "race",
+   "source": "https://www.team-sport.co.uk/membership/grid-series"
+  },
+  {
+   "id": "teamsport-go-karting-all-venues-2027-03-15-grid-series-cadet---",
+   "seriesId": "teamsport-go-karting-all-venues",
+   "title": "Grid Series Cadet & Junior Round 3",
+   "start": "2027-03-15",
+   "end": "2027-03-15",
+   "location": "TeamSport venues, UK",
+   "kind": "race",
+   "source": "https://www.team-sport.co.uk/membership/grid-series"
+  },
+  {
+   "id": "teamsport-go-karting-all-venues-2027-04-12-grid-series-cadet---",
+   "seriesId": "teamsport-go-karting-all-venues",
+   "title": "Grid Series Cadet & Junior Round 4",
+   "start": "2027-04-12",
+   "end": "2027-04-12",
+   "location": "TeamSport venues, UK",
+   "kind": "race",
+   "source": "https://www.team-sport.co.uk/membership/grid-series"
+  },
+  {
+   "id": "teamsport-go-karting-all-venues-2027-05-10-grid-series-cadet---",
+   "seriesId": "teamsport-go-karting-all-venues",
+   "title": "Grid Series Cadet & Junior Round 5",
+   "start": "2027-05-10",
+   "end": "2027-05-10",
+   "location": "TeamSport venues, UK",
+   "kind": "race",
+   "source": "https://www.team-sport.co.uk/membership/grid-series"
+  },
+  {
+   "id": "teamsport-go-karting-all-venues-2027-06-07-grid-series-cadet---",
+   "seriesId": "teamsport-go-karting-all-venues",
+   "title": "Grid Series Cadet & Junior Round 6",
+   "start": "2027-06-07",
+   "end": "2027-06-07",
+   "location": "TeamSport venues, UK",
+   "kind": "race",
+   "source": "https://www.team-sport.co.uk/membership/grid-series"
+  },
+  {
+   "id": "teamsport-go-karting-all-venues-2027-01-21-grid-series-adult-ro",
+   "seriesId": "teamsport-go-karting-all-venues",
+   "title": "Grid Series Adult Round 1",
+   "start": "2027-01-21",
+   "end": "2027-01-21",
+   "location": "TeamSport venues, UK",
+   "kind": "race",
+   "source": "https://www.team-sport.co.uk/membership/grid-series"
+  },
+  {
+   "id": "teamsport-go-karting-all-venues-2027-02-11-grid-series-adult-ro",
+   "seriesId": "teamsport-go-karting-all-venues",
+   "title": "Grid Series Adult Round 2",
+   "start": "2027-02-11",
+   "end": "2027-02-11",
+   "location": "TeamSport venues, UK",
+   "kind": "race",
+   "source": "https://www.team-sport.co.uk/membership/grid-series"
+  },
+  {
+   "id": "teamsport-go-karting-all-venues-2027-03-18-grid-series-adult-ro",
+   "seriesId": "teamsport-go-karting-all-venues",
+   "title": "Grid Series Adult Round 3",
+   "start": "2027-03-18",
+   "end": "2027-03-18",
+   "location": "TeamSport venues, UK",
+   "kind": "race",
+   "source": "https://www.team-sport.co.uk/membership/grid-series"
+  },
+  {
+   "id": "teamsport-go-karting-all-venues-2027-04-15-grid-series-adult-ro",
+   "seriesId": "teamsport-go-karting-all-venues",
+   "title": "Grid Series Adult Round 4",
+   "start": "2027-04-15",
+   "end": "2027-04-15",
+   "location": "TeamSport venues, UK",
+   "kind": "race",
+   "source": "https://www.team-sport.co.uk/membership/grid-series"
+  },
+  {
+   "id": "teamsport-go-karting-all-venues-2027-05-13-grid-series-adult-ro",
+   "seriesId": "teamsport-go-karting-all-venues",
+   "title": "Grid Series Adult Round 5",
+   "start": "2027-05-13",
+   "end": "2027-05-13",
+   "location": "TeamSport venues, UK",
+   "kind": "race",
+   "source": "https://www.team-sport.co.uk/membership/grid-series"
+  },
+  {
+   "id": "teamsport-go-karting-all-venues-2027-06-10-grid-series-adult-ro",
+   "seriesId": "teamsport-go-karting-all-venues",
+   "title": "Grid Series Adult Round 6",
+   "start": "2027-06-10",
+   "end": "2027-06-10",
+   "location": "TeamSport venues, UK",
+   "kind": "race",
+   "source": "https://www.team-sport.co.uk/membership/grid-series"
+  },
+  {
+   "id": "daytona-endurance-2027-01-23-round-1--3-hr-",
+   "seriesId": "daytona-endurance",
+   "title": "Round 1 (3 hr)",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "location": "Daytona Sandown Park, Esher",
+   "kind": "race",
+   "source": "https://daytona.co.uk/championships/"
   }
  ],
  "restore": [
