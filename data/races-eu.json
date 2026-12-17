@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T05:57:27Z",
+ "updated": "2026-12-17T05:57:38Z",
  "country": "eu",
  "series": [
   {
@@ -1269,7 +1269,7 @@
    "note": "7H Endurance Cup R4 12 Dec 2026 confirmed; 2027 not published yet",
    "book": "https://www.kartalcanede.com/",
    "color": "#F5C542",
-   "checked": 1796882342021
+   "checked": 1797487058858
   },
   {
    "id": "25h-of-greece",
@@ -1773,7 +1773,7 @@
    "note": "Dec races and Scuderia Varoise R5 (31 Jan 2027) dated",
    "book": "https://brignoleskartingloisir.com/challengesloisirs/",
    "color": "#4C8DFF",
-   "checked": 1796882490278
+   "checked": 1797487058858
   },
   {
    "id": "circuit-beausoleil-laval",
@@ -8483,6 +8483,26 @@
    "location": "Autodrom Bilgoraj, Bilgoraj, Poland",
    "kind": "race",
    "source": "https://rotaxmaxchallenge.pl/"
+  },
+  {
+   "id": "brignoles-karting-2026-12-27-sprint-55-laps",
+   "seriesId": "brignoles-karting",
+   "title": "Sprint 55 Laps",
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "location": "Brignoles Karting Loisir, Brignoles, France",
+   "kind": "race",
+   "source": "https://brignoleskartingloisir.com/challengesloisirs/"
+  },
+  {
+   "id": "alcanede-endurance-2027-05-01-25h-alcanede",
+   "seriesId": "alcanede-endurance",
+   "title": "25H Alcanede",
+   "start": "2027-05-01",
+   "end": "2027-05-02",
+   "location": "Kartódromo de Alcanede, Alcanede, Portugal",
+   "kind": "race",
+   "source": "https://www.kartalcanede.com/"
   }
  ]
 }
