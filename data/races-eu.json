@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T06:05:17Z",
+ "updated": "2026-12-17T06:07:02Z",
  "country": "eu",
  "series": [
   {
@@ -476,7 +476,7 @@
    "note": "2027 AMF Staatsmeisterschaft regulations (Oct/Nov 2026) list 7 events.",
    "book": "https://www.austria-motorsport.at/events",
    "color": "#B36BFF",
-   "checked": 1797487486284
+   "checked": 1797487622652
   },
   {
    "id": "swiss-kart-championship",
@@ -9279,10 +9279,10 @@
    "seriesId": "austria-kart-staatsmeisterschaft",
    "title": "Round 4",
    "start": "2027-06-04",
-   "end": "2027-06-13",
+   "end": "2027-06-06",
    "location": "Ptuj, Slovenia",
    "kind": "race",
-   "source": "https://austria-motorsport.at/jart/prj3/amf/data/uploads/dokumente/2027_Meisterschaften/Kart/Karting_Reglement_2027_FINAL_04.11.2026.pdf"
+   "source": "http://www.amzs.si/sport/novice/2026-11-24-koledar-dirk-drzavnega-prvenstva-v-kartingu-v-letu-2027"
   },
   {
    "id": "austria-kart-staatsmeisterschaft-2027-07-23-round-5",
