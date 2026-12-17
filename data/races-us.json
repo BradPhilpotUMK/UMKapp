@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T06:12Z",
+ "updated": "2026-12-17T06:05:48Z",
  "country": "us",
  "series": [
   {
@@ -773,7 +773,7 @@
    "note": "2026 races complete (Oct 17). 2027 dates not published yet",
    "book": "https://kartenduro.com/",
    "color": "#B36BFF",
-   "checked": 1796882741950
+   "checked": 1797487548935
   },
   {
    "id": "k1-speed",
@@ -784,7 +784,7 @@
    "note": "2027 Adult (Sundays) and Teen (Tuesdays) Challenge GP dates published; Junior dates not listed",
    "book": "https://www.k1speed.com/racing-leagues.html",
    "color": "#FF6B6B",
-   "checked": 1796882741950
+   "checked": 1797487548935
   },
   {
    "id": "k1-canton",
@@ -795,7 +795,7 @@
    "note": "Endurance Championship Season Nine (Dec 2026-Feb 2027) confirmed",
    "book": "https://www.k1speed.com/canton-location/canton-leagues.html",
    "color": "#9BD13B",
-   "checked": 1796882741950
+   "checked": 1797487548935
   },
   {
    "id": "k1-concord",
@@ -806,7 +806,7 @@
    "note": "No upcoming endurance race dates published",
    "book": "https://www.k1speed.com/endurance-race.html",
    "color": "#22C3B0",
-   "checked": 1796882741950
+   "checked": 1797487548935
   },
   {
    "id": "k1-circuit",
@@ -817,7 +817,7 @@
    "note": "2027 Semi-Pro Senior (L/H class) and Semi-Pro Mini calendars published; K1 US/World Champs dates TBD",
    "book": "https://www.k1circuit.com/",
    "color": "#8B6CF0",
-   "checked": 1796882741950
+   "checked": 1797487548935
   },
   {
    "id": "andretti",
@@ -828,7 +828,7 @@
    "note": "No race events",
    "book": "https://andrettikarting.com/race",
    "color": "#E3342F",
-   "checked": 1796882741950
+   "checked": 1797487548935
   },
   {
    "id": "supercharged-nj",
@@ -840,7 +840,7 @@
    "book": "https://www.superchargednj.com/racing-league",
    "phone": "908-624-8242",
    "color": "#3BD16F",
-   "checked": 1796882741950
+   "checked": 1797487548935
   },
   {
    "id": "supercharged-ct",
@@ -852,7 +852,7 @@
    "book": "https://superchargedracing.com/",
    "phone": "860-444-7700",
    "color": "#E040C8",
-   "checked": 1796882741950
+   "checked": 1797487548935
   },
   {
    "id": "supercharged-ma",
@@ -864,7 +864,7 @@
    "book": "https://superchargedma.com/",
    "phone": "774-847-9010",
    "color": "#4C8DFF",
-   "checked": 1796882741950
+   "checked": 1797487548935
   },
   {
    "id": "rpm-raceway",
@@ -875,7 +875,7 @@
    "note": "Leagues offered per location; no dated league schedule published",
    "book": "https://www.rpmraceway.com/leagues-lessons-and-camps",
    "color": "#F5A623",
-   "checked": 1796882798054
+   "checked": 1797487548935
   },
   {
    "id": "pole-position",
@@ -887,7 +887,7 @@
    "book": "https://www.polepositionraceway.com/",
    "phone": "702-227-7223",
    "color": "#16C5D9",
-   "checked": 1796882798054
+   "checked": 1797487548935
   },
   {
    "id": "mb2-raceway",
@@ -899,7 +899,7 @@
    "book": "https://mb2raceway.com/info",
    "phone": "818-364-8000",
    "color": "#F5C542",
-   "checked": 1796882798054
+   "checked": 1797487548935
   },
   {
    "id": "gpny",
@@ -910,7 +910,7 @@
    "note": "Now part of K1 Speed (Mount Kisco); Challenge GP covered under K1 Speed series; no own dated events",
    "book": "https://www.gpny.com/",
    "color": "#B36BFF",
-   "checked": 1796882798054
+   "checked": 1797487548935
   },
   {
    "id": "unser-karting",
@@ -922,7 +922,7 @@
    "book": "https://unserkarting.com/",
    "phone": "720-282-5000",
    "color": "#FF6B6B",
-   "checked": 1796882798054
+   "checked": 1797487548935
   },
   {
    "id": "octane-raceway",
@@ -934,7 +934,7 @@
    "book": "https://octaneraceway.com/leagues/",
    "phone": "602-302-7223",
    "color": "#9BD13B",
-   "checked": 1796882798054
+   "checked": 1797487548935
   },
   {
    "id": "speed-factory",
@@ -946,7 +946,7 @@
    "book": "https://www.motorsportreg.com/orgs/speed-factory-indoor-karting",
    "phone": "864-412-3323",
    "color": "#22C3B0",
-   "checked": 1796882798054
+   "checked": 1797487548935
   },
   {
    "id": "njmp-tempest",
@@ -958,7 +958,7 @@
    "book": "https://www.motorsportreg.com/orgs/njmp/karting",
    "phone": "856-327-7223",
    "color": "#8B6CF0",
-   "checked": 1796882798054
+   "checked": 1797487548935
   },
   {
    "id": "amp-karting",
