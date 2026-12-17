@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T06:00:46Z",
+ "updated": "2026-12-17T06:00:52Z",
  "country": "eu",
  "series": [
   {
@@ -1487,10 +1487,10 @@
    "venue": "Fléron, Belgium",
    "kind": "rtrack",
    "short": "JMK",
-   "note": "JMK Sprint 12 Dec 2026 confirmed; 2027 not published yet",
+   "note": "JMK Liège Challenge 2027: 10 sprint dates plus 1H By Night endurance 29 Jan published",
    "book": "https://www.jmkarting.com/",
    "color": "#E040C8",
-   "checked": 1796882416130
+   "checked": 1797487252969
   },
   {
    "id": "goodwill-karting",
@@ -1513,7 +1513,7 @@
    "book": "https://www.kartcentrumlelystad.nl/en/race-calendar",
    "phone": "+31 320 284 021",
    "color": "#F5A623",
-   "checked": 1796882416130
+   "checked": 1797487252969
   },
   {
    "id": "kartbaan-oldenzaal",
@@ -8873,6 +8873,136 @@
    "location": "Karting du Bugey, Bugey, France",
    "kind": "race",
    "source": "https://www.kartingdubugey.com/championnat-sws"
+  },
+  {
+   "id": "jmk-liege-2027-01-21-jeudredi-du-kart-spr",
+   "seriesId": "jmk-liege",
+   "title": "Jeudredi du Kart Sprints",
+   "start": "2027-01-21",
+   "end": "2027-01-21",
+   "location": "JMK Liège Fléron, Fléron, Belgium",
+   "kind": "race",
+   "source": "https://jmkarting.com/liege/wp-content/uploads/sites/3/2026/11/JMK-LIEGE-Challenge-2027-Infos.pdf"
+  },
+  {
+   "id": "jmk-liege-2027-03-25-jeudredi-du-kart-spr",
+   "seriesId": "jmk-liege",
+   "title": "Jeudredi du Kart Sprints",
+   "start": "2027-03-25",
+   "end": "2027-03-25",
+   "location": "JMK Liège Fléron, Fléron, Belgium",
+   "kind": "race",
+   "source": "https://jmkarting.com/liege/wp-content/uploads/sites/3/2026/11/JMK-LIEGE-Challenge-2027-Infos.pdf"
+  },
+  {
+   "id": "jmk-liege-2027-05-20-jeudredi-du-kart-spr",
+   "seriesId": "jmk-liege",
+   "title": "Jeudredi du Kart Sprints",
+   "start": "2027-05-20",
+   "end": "2027-05-20",
+   "location": "JMK Liège Fléron, Fléron, Belgium",
+   "kind": "race",
+   "source": "https://jmkarting.com/liege/wp-content/uploads/sites/3/2026/11/JMK-LIEGE-Challenge-2027-Infos.pdf"
+  },
+  {
+   "id": "jmk-liege-2027-09-09-jeudredi-du-kart-spr",
+   "seriesId": "jmk-liege",
+   "title": "Jeudredi du Kart Sprints",
+   "start": "2027-09-09",
+   "end": "2027-09-09",
+   "location": "JMK Liège Fléron, Fléron, Belgium",
+   "kind": "race",
+   "source": "https://jmkarting.com/liege/wp-content/uploads/sites/3/2026/11/JMK-LIEGE-Challenge-2027-Infos.pdf"
+  },
+  {
+   "id": "jmk-liege-2027-11-18-jeudredi-du-kart-spr",
+   "seriesId": "jmk-liege",
+   "title": "Jeudredi du Kart Sprints",
+   "start": "2027-11-18",
+   "end": "2027-11-18",
+   "location": "JMK Liège Fléron, Fléron, Belgium",
+   "kind": "race",
+   "source": "https://jmkarting.com/liege/wp-content/uploads/sites/3/2026/11/JMK-LIEGE-Challenge-2027-Infos.pdf"
+  },
+  {
+   "id": "jmk-liege-2027-02-13--a-me-di-du-kart-spr",
+   "seriesId": "jmk-liege",
+   "title": "Ça-me-di du Kart Sprint",
+   "start": "2027-02-13",
+   "end": "2027-02-13",
+   "location": "JMK Liège Fléron, Fléron, Belgium",
+   "kind": "race",
+   "source": "https://jmkarting.com/liege/wp-content/uploads/sites/3/2026/11/JMK-LIEGE-Challenge-2027-Infos.pdf"
+  },
+  {
+   "id": "jmk-liege-2027-04-17--a-me-di-du-kart-spr",
+   "seriesId": "jmk-liege",
+   "title": "Ça-me-di du Kart Sprint",
+   "start": "2027-04-17",
+   "end": "2027-04-17",
+   "location": "JMK Liège Fléron, Fléron, Belgium",
+   "kind": "race",
+   "source": "https://jmkarting.com/liege/wp-content/uploads/sites/3/2026/11/JMK-LIEGE-Challenge-2027-Infos.pdf"
+  },
+  {
+   "id": "jmk-liege-2027-06-26--a-me-di-du-kart-spr",
+   "seriesId": "jmk-liege",
+   "title": "Ça-me-di du Kart Sprint",
+   "start": "2027-06-26",
+   "end": "2027-06-26",
+   "location": "JMK Liège Fléron, Fléron, Belgium",
+   "kind": "race",
+   "source": "https://jmkarting.com/liege/wp-content/uploads/sites/3/2026/11/JMK-LIEGE-Challenge-2027-Infos.pdf"
+  },
+  {
+   "id": "jmk-liege-2027-10-09--a-me-di-du-kart-spr",
+   "seriesId": "jmk-liege",
+   "title": "Ça-me-di du Kart Sprint",
+   "start": "2027-10-09",
+   "end": "2027-10-09",
+   "location": "JMK Liège Fléron, Fléron, Belgium",
+   "kind": "race",
+   "source": "https://jmkarting.com/liege/wp-content/uploads/sites/3/2026/11/JMK-LIEGE-Challenge-2027-Infos.pdf"
+  },
+  {
+   "id": "jmk-liege-2027-12-11--a-me-di-du-kart-spr",
+   "seriesId": "jmk-liege",
+   "title": "Ça-me-di du Kart Sprint",
+   "start": "2027-12-11",
+   "end": "2027-12-11",
+   "location": "JMK Liège Fléron, Fléron, Belgium",
+   "kind": "race",
+   "source": "https://jmkarting.com/liege/wp-content/uploads/sites/3/2026/11/JMK-LIEGE-Challenge-2027-Infos.pdf"
+  },
+  {
+   "id": "jmk-liege-2027-01-29-endurance-1h-by-nigh",
+   "seriesId": "jmk-liege",
+   "title": "Endurance 1H By Night",
+   "start": "2027-01-29",
+   "end": "2027-01-29",
+   "location": "JMK Liège Fléron, Fléron, Belgium",
+   "kind": "race",
+   "source": "https://jmkarting.com/liege/evenements"
+  },
+  {
+   "id": "kartcentrum-lelystad-2027-01-17-1-hour-race",
+   "seriesId": "kartcentrum-lelystad",
+   "title": "1-Hour Race",
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "location": "Kartcentrum Lelystad, Lelystad, Netherlands",
+   "kind": "race",
+   "source": "https://www.kartcentrumlelystad.nl/en/race-calendar"
+  },
+  {
+   "id": "kartcentrum-lelystad-2027-01-23-2-hour-race",
+   "seriesId": "kartcentrum-lelystad",
+   "title": "2-Hour Race",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "location": "Kartcentrum Lelystad, Lelystad, Netherlands",
+   "kind": "race",
+   "source": "https://www.kartcentrumlelystad.nl/en/race-calendar"
   }
  ]
 }
