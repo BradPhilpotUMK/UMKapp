@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T06:01:09Z",
+ "updated": "2026-12-17T06:01:38Z",
  "country": "eu",
  "series": [
   {
@@ -1479,7 +1479,7 @@
    "note": "Autumn Series R11-R12 and Grand Finale (29 Dec) confirmed; 2027 series not published yet",
    "book": "https://www.experience-factory.com/eupen/",
    "color": "#3BD16F",
-   "checked": 1796882416130
+   "checked": 1797487298412
   },
   {
    "id": "jmk-liege",
@@ -1501,7 +1501,7 @@
    "note": "No own race events dated; BNKC 2027 (18-19 Sep) under its own series",
    "book": "https://www.goodwillkarting.be/en",
    "color": "#4C8DFF",
-   "checked": 1796882416130
+   "checked": 1797487298412
   },
   {
    "id": "kartcentrum-lelystad",
@@ -1524,7 +1524,7 @@
    "note": "Holiday endurance races and Oct 2027 Kart Masters GPs dated; KBO Cup 2027 not published",
    "book": "https://kartbaanoldenzaal.nl/en/",
    "color": "#16C5D9",
-   "checked": 1796882416130
+   "checked": 1797487298412
   },
   {
    "id": "circuit-de-landsard",
@@ -1535,7 +1535,7 @@
    "note": "1H New Year GP 3 Jan 2027; no other dated events",
    "book": "https://outdoorkarting.nl/",
    "color": "#F5C542",
-   "checked": 1796882416130
+   "checked": 1797487298412
   },
   {
    "id": "euro-indoorkarting-swalmen",
@@ -1546,7 +1546,7 @@
    "note": "KM Winter Cup 9 Jan 2027; Euro Cup 2027 dates not published; NIKC under own series",
    "book": "https://kartcentrum.nl/",
    "color": "#B36BFF",
-   "checked": 1796882416130
+   "checked": 1797487298412
   },
   {
    "id": "kartbahn-ampfing",
@@ -1558,7 +1558,7 @@
    "book": "https://kartshop-ampfing.de/pages/leihkart-kartbahn",
    "phone": "+49 8636 983190",
    "color": "#FF6B6B",
-   "checked": 1796882416130
+   "checked": 1797487298412
   },
   {
    "id": "rs-kartcenter-bispingen",
@@ -1581,7 +1581,7 @@
    "note": "KCE Wintercup finale 13 Dec and Oliebollen 2H 19 Dec; 2027 not published yet",
    "book": "https://www.kartcenteremsbueren.de",
    "color": "#22C3B0",
-   "checked": 1796882444494
+   "checked": 1797487298412
   },
   {
    "id": "daytona-essen",
@@ -1592,7 +1592,7 @@
    "note": "Daytona Liga 17 Dec and 3H Team 19 Dec confirmed; 2027 not published yet",
    "book": "https://www.daytona-kartbahn.de",
    "color": "#8B6CF0",
-   "checked": 1796882444494
+   "checked": 1797487298412
   },
   {
    "id": "cockpit-kartarena-bocholt",
@@ -1603,7 +1603,7 @@
    "note": "CKA Team Cup 2026 ended 5 Dec; 2027 not published yet",
    "book": "https://www.cockpit-kartarena.de/",
    "color": "#E3342F",
-   "checked": 1796882444494
+   "checked": 1797487298412
   },
   {
    "id": "kart-center-grimma",
@@ -1614,7 +1614,7 @@
    "note": "GIKC 24-25 Apr and 25H 4-5 Sep 2027; GRKS rounds under their own series",
    "book": "https://linktr.ee/kartcentergrimma",
    "color": "#3BD16F",
-   "checked": 1796882444494
+   "checked": 1797487298412
   },
   {
    "id": "kartbahn-kirchlengern",
@@ -1625,7 +1625,7 @@
    "note": "Winter Cup 12 Dec; Kart Masters Nord GP 11 Apr 2027",
    "book": "https://www.kart2000-online.de/",
    "color": "#E040C8",
-   "checked": 1796882444494
+   "checked": 1797487298412
   },
   {
    "id": "ms-kartcenter-hattingen",
@@ -1636,7 +1636,7 @@
    "note": "No further dated race events published",
    "book": "https://ms-kartcenter-hattingen.de/",
    "color": "#4C8DFF",
-   "checked": 1796882444494
+   "checked": 1797487298412
   },
   {
    "id": "kartbahn-luneburg",
@@ -1647,7 +1647,7 @@
    "note": "2027 Kart Masters Nord GPs 8 May and 17 Oct; Community Race dates not listed",
    "book": "https://www.kartbahn-lueneburg.de/",
    "color": "#F5A623",
-   "checked": 1796882444494
+   "checked": 1797487298412
   },
   {
    "id": "ms-kartcenter-kerpen",
@@ -1659,7 +1659,7 @@
    "book": "https://www.ms-kartcenter.de/en",
    "phone": "+49 2273 60190",
    "color": "#16C5D9",
-   "checked": 1796882444494
+   "checked": 1797487298412
   },
   {
    "id": "erftlandring-kerpen",
@@ -1670,7 +1670,7 @@
    "note": "Club circuit; no rental-kart race events published",
    "book": "https://www.kart-club-kerpen.de/dates",
    "color": "#F5C542",
-   "checked": 1796882444494
+   "checked": 1797487298412
   },
   {
    "id": "prokart-raceland-wackersdorf",
@@ -9013,6 +9013,16 @@
    "location": "Theway Vicenza, Vicenza, Italy",
    "kind": "race",
    "source": "https://www.thewaykart.com/"
+  },
+  {
+   "id": "experience-factory-eupen-2027-05-29-curbies-cup-race-6",
+   "seriesId": "experience-factory-eupen",
+   "title": "Curbies Cup Race 6",
+   "start": "2027-05-29",
+   "end": "2027-05-29",
+   "location": "Experience Factory Eupen, Eupen, Belgium",
+   "kind": "race",
+   "source": "http://www.curbies.be/"
   }
  ]
 }
