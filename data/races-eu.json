@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T06:02:22Z",
+ "updated": "2026-12-17T06:03:25Z",
  "country": "eu",
  "series": [
   {
@@ -121,7 +121,7 @@
    "note": "2027 Grand Finals at Kartodromo Las Perdices, Melipilla, Chile (27 Nov-4 Dec), outside Europe.",
    "book": "https://grandfinals.rotax-racing.com/",
    "color": "#8B6CF0",
-   "checked": 1796882958061
+   "checked": 1797487405327
   },
   {
    "id": "rotax-max-challenge-switzerland",
@@ -132,7 +132,7 @@
    "note": "2027 provisional V4 (Bulletin 28 Oct 2026); 6 rounds incl. Italy/France plus Wohlen cups; race day only.",
    "book": "https://www.rotaxmax.ch/",
    "color": "#E3342F",
-   "checked": 1796883010476
+   "checked": 1797487405327
   },
   {
    "id": "rotax-max-challenge-germany",
@@ -143,7 +143,7 @@
    "note": "2027 calendar complete (Oct 2026). Two-day weekends.",
    "book": "https://www.rotax-racing.com/events",
    "color": "#3BD16F",
-   "checked": 1796882958061
+   "checked": 1797487405327
   },
   {
    "id": "rmc-central-europe",
@@ -154,7 +154,7 @@
    "note": "2027 calendar published (Oct 2026): Bonus Cup, 5 rounds and Mojo Cup.",
    "book": "https://rmc-ce.com/calendar",
    "color": "#E040C8",
-   "checked": 1796882958061
+   "checked": 1797487405327
   },
   {
    "id": "rotax-max-challenge-poland",
@@ -176,7 +176,7 @@
    "note": "2027 calendar published (4 rounds), Fri-Sun weekends.",
    "book": "https://www.bnlkartingseries.com/",
    "color": "#F5A623",
-   "checked": 1796883010476
+   "checked": 1797487405327
   },
   {
    "id": "iame-euro-series",
@@ -184,11 +184,11 @@
    "venue": "Europe, multiple venues",
    "kind": "national",
    "short": "IAMES",
-   "note": "2027 provisional calendar (Sep 2026), Wed-Sat format. Genk per RGMMC release 25-28 Aug (an Instagram post shows 26-29 Aug).",
+   "note": "2027 calendar (Sep 2026): Winter Cup 17-20 Feb (corrected by organiser), 4 rounds, Wed-Sat format. Genk 25-28 Aug.",
    "book": "https://www.iameeuroseries.com/",
    "phone": "+41 81 302 74 48",
    "color": "#16C5D9",
-   "checked": 1796882958061
+   "checked": 1797487405327
   },
   {
    "id": "iame-warriors-final",
@@ -199,7 +199,7 @@
    "note": "IWF27 at Viterbo 25-30 Oct 2027 (IAME and Viterbo circuit calendars)",
    "book": "https://www.iame-motorsport.com/iwf",
    "color": "#F5C542",
-   "checked": 1796882979137
+   "checked": 1797487405327
   },
   {
    "id": "iame-final-games",
@@ -210,7 +210,7 @@
    "note": "Not on the 2027 IAME calendar yet; 2027 date not published.",
    "book": "https://www.iame-motorsport.com/iame-series-italy",
    "color": "#B36BFF",
-   "checked": 1796882979137
+   "checked": 1797487405327
   },
   {
    "id": "champions-of-the-future-academy",
@@ -245,7 +245,7 @@
    "note": "2027 edition 12-16 Oct (provisional).",
    "book": "https://superfinal.rokcup.com/",
    "color": "#22C3B0",
-   "checked": 1796882979137
+   "checked": 1797487405327
   },
   {
    "id": "rok-cup-italia",
@@ -256,7 +256,7 @@
    "note": "2027 calendar (Dec 2026 change): Winter Trophy, 8 rounds, Festival; provisional.",
    "book": "https://italy.rokcup.com/",
    "color": "#8B6CF0",
-   "checked": 1796882979137
+   "checked": 1797487405327
   },
   {
    "id": "trofeo-delle-industrie",
@@ -264,10 +264,10 @@
    "venue": "South Garda Karting, Lonato del Garda, Italy",
    "kind": "national",
    "short": "TDI",
-   "note": "55th edition weekend of 13-14 Nov 2027 (media-kart calendar)",
+   "note": "55th edition 11-14 Nov 2027 (official site)",
    "book": "https://www.trofeodelleindustrie.it/",
    "color": "#E3342F",
-   "checked": 1796882979137
+   "checked": 1797487405327
   },
   {
    "id": "trofeo-andrea-margutti",
@@ -278,7 +278,7 @@
    "note": "38th edition 19-21 Mar 2027 (Lonato)",
    "book": "https://www.acisport.it/it/cik/home",
    "color": "#3BD16F",
-   "checked": 1796882979137
+   "checked": 1797487405327
   },
   {
    "id": "aci-karting-italian-championship",
@@ -289,7 +289,7 @@
    "note": "2027 dates and circuits approved by ACI (Nov 2026); Coppa dei Campioni circuit TBA.",
    "book": "https://www.acisport.it/en/cik/home",
    "color": "#E040C8",
-   "checked": 1796882979137
+   "checked": 1797487405327
   },
   {
    "id": "dkm",
@@ -300,7 +300,7 @@
    "note": "2027 calendar published by ADAC (Oct 2026), Germany + Czech Republic; subject to change.",
    "book": "https://www.adac-motorsport.de/en/deutsche-kart-meisterschaft/",
    "color": "#4C8DFF",
-   "checked": 1796882979137
+   "checked": 1797487405327
   },
   {
    "id": "adac-kart-masters",
@@ -311,7 +311,7 @@
    "note": "2027 dates published (Oct 2026); new ADAC Mini Academy class.",
    "book": "https://www.adac-motorsport.de/",
    "color": "#F5A623",
-   "checked": 1796883010476
+   "checked": 1797487405327
   },
   {
    "id": "sueddeutscher-adac-kart-cup",
@@ -322,7 +322,7 @@
    "note": "2027 calendar published (Oct 2026). One-day events.",
    "book": "https://www.sakc.de/",
    "color": "#16C5D9",
-   "checked": 1796883010476
+   "checked": 1797487405327
   },
   {
    "id": "german-karting-series",
@@ -333,7 +333,7 @@
    "note": "2027 calendar published (Oct 2026); Light and Pro merged into one series.",
    "book": "https://www.german-karting-series.de/",
    "color": "#F5C542",
-   "checked": 1796883010476
+   "checked": 1797487405327
   },
   {
    "id": "ffsa-championnat-de-france",
@@ -3814,16 +3814,6 @@
    "location": "South Garda Karting, Lonato del Garda, Italy",
    "kind": "race",
    "source": "https://www.rotaxmaxchallenge-eurotrophy.com/news/the-2027-rmc-euro-trophy-calendar-is-out"
-  },
-  {
-   "id": "iame-euro-series-2027-02-10-kartodromo-internacional-lucas",
-   "seriesId": "iame-euro-series",
-   "title": "IAME Winter Cup",
-   "start": "2027-02-10",
-   "end": "2027-02-13",
-   "location": "Kartodromo Internacional Lucas Guerrero, Chiva (Valencia), Spain",
-   "kind": "race",
-   "source": "https://www.kartxpress.com/ReadMore/2027-iame-euro-series-calendar-revealed-five-events-three-countries-another-season-to-remember"
   },
   {
    "id": "karting-de-rennes-2027-02-14-karting-cup-malo-season-2-r3",
@@ -8135,16 +8125,6 @@
    "source": "https://www.motorsport-xl.de/kalender/kartsport-termine-2027.html"
   },
   {
-   "id": "trofeo-delle-industrie-2027-11-13-55th-trofeo-delle-in",
-   "seriesId": "trofeo-delle-industrie",
-   "title": "55th Trofeo delle Industrie",
-   "start": "2027-11-13",
-   "end": "2027-11-14",
-   "location": "South Garda Karting, Lonato del Garda, Italy",
-   "kind": "race",
-   "source": "https://media-kart.com/calendrier-2027-mois/"
-  },
-  {
    "id": "iame-warriors-final-2027-10-25-iame-warriors-final-",
    "seriesId": "iame-warriors-final",
    "title": "IAME Warriors Final 2027",
@@ -9023,6 +9003,26 @@
    "location": "Experience Factory Eupen, Eupen, Belgium",
    "kind": "race",
    "source": "http://www.curbies.be/"
+  },
+  {
+   "id": "iame-euro-series-2027-02-17-iame-winter-cup",
+   "seriesId": "iame-euro-series",
+   "title": "IAME Winter Cup",
+   "start": "2027-02-17",
+   "end": "2027-02-20",
+   "location": "Kartodromo Internacional Lucas Guerrero, Chiva (Valencia), Spain",
+   "kind": "race",
+   "source": "https://www.iameeuroseries.com/winter-cup/"
+  },
+  {
+   "id": "trofeo-delle-industrie-2027-11-11-55th-trofeo-delle-in",
+   "seriesId": "trofeo-delle-industrie",
+   "title": "55th Trofeo delle Industrie",
+   "start": "2027-11-11",
+   "end": "2027-11-14",
+   "location": "South Garda Karting, Lonato del Garda, Italy",
+   "kind": "race",
+   "source": "https://www.trofeodelleindustrie.it/"
   }
  ]
 }
