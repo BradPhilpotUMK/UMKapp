@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T06:06:28Z",
+ "updated": "2026-12-17T06:06:38Z",
  "country": "us",
  "series": [
   {
@@ -12,7 +12,7 @@
    "book": "https://www.superkartsusa.com/national/skusa-supernationals.html",
    "phone": "(951) 491-0808",
    "color": "#3BD16F",
-   "checked": 1796883103162
+   "checked": 1797487598567
   },
   {
    "id": "skusa-winter-series",
@@ -24,7 +24,7 @@
    "book": "https://www.superkartsusa.com/national/skusa-winter-series.html",
    "phone": "(951) 491-0808",
    "color": "#E040C8",
-   "checked": 1796883103162
+   "checked": 1797487598567
   },
   {
    "id": "skusa-pro-tour",
@@ -36,7 +36,7 @@
    "book": "https://www.superkartsusa.com/national/skusa-pro-tour.html",
    "phone": "(951) 491-0808",
    "color": "#4C8DFF",
-   "checked": 1796883103162
+   "checked": 1797487598567
   },
   {
    "id": "skusa-california-pkc",
@@ -48,7 +48,7 @@
    "book": "https://www.superkartsusa.com/regional/california-pkc.html",
    "phone": "(951) 491-0808",
    "color": "#F5A623",
-   "checked": 1796883103162
+   "checked": 1797487598567
   },
   {
    "id": "texas-sprint-racing-series",
@@ -59,7 +59,7 @@
    "note": "2027 calendar published; all five venues confirmed.",
    "book": "https://raceselect.com/tsrs",
    "color": "#16C5D9",
-   "checked": 1796883103162
+   "checked": 1797487598567
   },
   {
    "id": "rok-florida-winter-tour",
@@ -71,7 +71,7 @@
    "book": "https://fwt.rokcup.com/en",
    "phone": "(407) 476-5635",
    "color": "#F5C542",
-   "checked": 1796883103162
+   "checked": 1797487598567
   },
   {
    "id": "rok-vegas",
@@ -83,7 +83,7 @@
    "book": "https://rokcupusa.com/rok-vegas/",
    "phone": "(407) 476-5635",
    "color": "#B36BFF",
-   "checked": 1796883121240
+   "checked": 1797487598567
   },
   {
    "id": "rok-sonoma",
@@ -95,7 +95,7 @@
    "book": "https://rokcupusa.com/rok-sonoma/",
    "phone": "(407) 476-5635",
    "color": "#FF6B6B",
-   "checked": 1796883121240
+   "checked": 1797487598567
   },
   {
    "id": "uspks",
@@ -107,7 +107,7 @@
    "book": "https://www.uspks.com/schedule/",
    "phone": "217-652-6275",
    "color": "#9BD13B",
-   "checked": 1796883121240
+   "checked": 1797487598567
   },
   {
    "id": "rotax-max-challenge-usa",
@@ -118,7 +118,7 @@
    "note": "2027 venues confirmed: Orlando (Winter Trophy), NOLA and MCC (America's Trophy), New Castle (US Trophy Final).",
    "book": "https://racerotax.com/",
    "color": "#22C3B0",
-   "checked": 1796883121240
+   "checked": 1797487598567
   },
   {
    "id": "wka-manufacturers-cup",
@@ -130,7 +130,7 @@
    "book": "https://www.worldkarting.com/series/manufacturers-cup/",
    "phone": "704-455-1606",
    "color": "#8B6CF0",
-   "checked": 1796883121240
+   "checked": 1797487598567
   },
   {
    "id": "wka-road-racing",
@@ -189,7 +189,7 @@
    "book": "https://www.cupkarts.com/schedule/",
    "phone": "812-598-6704",
    "color": "#F5A623",
-   "checked": 1796883121240
+   "checked": 1797487598567
   },
   {
    "id": "cascadia-karting-cup",
@@ -211,7 +211,7 @@
    "note": "2027 dates not published yet.",
    "book": "https://www.challengekarting.com/",
    "color": "#F5C542",
-   "checked": 1796883121240
+   "checked": 1797487598567
   },
   {
    "id": "florida-karting-championship",
@@ -219,10 +219,10 @@
    "venue": "US, multiple venues (FL)",
    "kind": "national",
    "short": "FLKC",
-   "note": "2026 Rounds 9 & 10 (Miami Grand Final) Dec 4-6 at AMR; 2027 dates not published yet (season pass on sale).",
+   "note": "2027: five race weekends published on FLKC schedule (Orlando Kart Center opener Feb 5-7).",
    "book": "https://floridakarting.com/",
    "color": "#B36BFF",
-   "checked": 1796883121240
+   "checked": 1797487598567
   },
   {
    "id": "t4-series-usa",
@@ -233,7 +233,7 @@
    "note": "T4 Night Shootout Dec 12, 2026 confirmed; 2027 dates not published yet.",
    "book": "https://t4seriesusa.com/",
    "color": "#FF6B6B",
-   "checked": 1796883121240
+   "checked": 1797487598567
   },
   {
    "id": "ikf-sprint-grand-nationals",
@@ -1165,10 +1165,10 @@
    "venue": "Joliet, IL",
    "kind": "rtrack",
    "short": "KCA",
-   "note": "Fall 2026 rental league ended Oct 7; 2027 league/Ironman dates not published yet",
+   "note": "Closed for the season; reopens April 2027. 2027 league/Ironman dates not published yet",
    "book": "https://kartcircuitautobahn.com/",
    "color": "#16C5D9",
-   "checked": 1796882826528
+   "checked": 1797487598567
   },
   {
    "id": "nitro-city",
@@ -1180,7 +1180,7 @@
    "book": "https://www.nitrocityracing.com/",
    "phone": "707-800-4900",
    "color": "#F5C542",
-   "checked": 1796882826528
+   "checked": 1797487598567
   },
   {
    "id": "pgp-motorsport-park",
@@ -1188,11 +1188,11 @@
    "venue": "Kent, WA",
    "kind": "rtrack",
    "short": "PGP",
-   "note": "6-round Saturday Rental League and 90-min Ironman/Team endurance; 2027 dates TBA",
+   "note": "Saturday Rental League, 90-min endurance and Sunday LO206 series dates per PGP calendar (through Mar 2027); later 2027 TBA",
    "book": "https://pacificgp.com/racing",
    "phone": "253-639-7223",
    "color": "#B36BFF",
-   "checked": 1796882826528
+   "checked": 1797487598567
   },
   {
    "id": "pats-acres",
@@ -1204,7 +1204,7 @@
    "book": "https://patsacres.com/rental-kart-league-night",
    "phone": "503-266-7287",
    "color": "#FF6B6B",
-   "checked": 1796882826528
+   "checked": 1797487598567
   },
   {
    "id": "kart-idaho",
@@ -1212,11 +1212,11 @@
    "venue": "Eagle, ID",
    "kind": "rtrack",
    "short": "KID",
-   "note": "Arrive & Drive leagues and Kart Idaho 100 enduro (Oct 24) complete for 2026; 2027 TBA",
+   "note": "Closed for the season until Mar 2027; 2027 league/enduro schedule not published yet",
    "book": "https://kartidaho.com/arrive-and-drive-schedule-and-pricing",
    "phone": "208-991-7231",
    "color": "#9BD13B",
-   "checked": 1796882826528
+   "checked": 1797487598567
   },
   {
    "id": "sykart-tigard",
@@ -1228,7 +1228,7 @@
    "book": "https://sykart.com/tigard/endurance-racing",
    "phone": "503-684-5060",
    "color": "#22C3B0",
-   "checked": 1796882840559
+   "checked": 1797487598567
   },
   {
    "id": "eikr",
@@ -1239,7 +1239,7 @@
    "note": "Michigan's largest indoor track; leagues & special events, dates not published",
    "book": "https://eikr.net/racing-intro",
    "color": "#8B6CF0",
-   "checked": 1796882840559
+   "checked": 1797487598567
   }
  ],
  "events": [
@@ -4302,6 +4302,176 @@
    "location": "Bushnell Motorsports Park, Bushnell, FL",
    "kind": "race",
    "source": "https://bushnellmotorsportspark.com/championship-kart-series-2"
+  },
+  {
+   "id": "pgp-motorsport-park-2026-12-19-endurance-race",
+   "seriesId": "pgp-motorsport-park",
+   "title": "Endurance Race",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "location": "PGP Motorsport Park, Kent, WA",
+   "kind": "race",
+   "source": "https://pacificgp.com/calendar"
+  },
+  {
+   "id": "pgp-motorsport-park-2026-12-20-lo206-series-race",
+   "seriesId": "pgp-motorsport-park",
+   "title": "LO206 Series Race",
+   "start": "2026-12-20",
+   "end": "2026-12-20",
+   "location": "PGP Motorsport Park, Kent, WA",
+   "kind": "race",
+   "source": "https://pacificgp.com/calendar"
+  },
+  {
+   "id": "pgp-motorsport-park-2026-12-26-fall-rental-league",
+   "seriesId": "pgp-motorsport-park",
+   "title": "Fall Rental League",
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "location": "PGP Motorsport Park, Kent, WA",
+   "kind": "race",
+   "source": "https://pacificgp.com/calendar"
+  },
+  {
+   "id": "pgp-motorsport-park-2027-01-02-endurance-race",
+   "seriesId": "pgp-motorsport-park",
+   "title": "Endurance Race",
+   "start": "2027-01-02",
+   "end": "2027-01-02",
+   "location": "PGP Motorsport Park, Kent, WA",
+   "kind": "race",
+   "source": "https://pacificgp.com/calendar"
+  },
+  {
+   "id": "pgp-motorsport-park-2027-01-09-fall-rental-league",
+   "seriesId": "pgp-motorsport-park",
+   "title": "Fall Rental League",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "location": "PGP Motorsport Park, Kent, WA",
+   "kind": "race",
+   "source": "https://pacificgp.com/calendar"
+  },
+  {
+   "id": "pgp-motorsport-park-2027-01-16-endurance-race",
+   "seriesId": "pgp-motorsport-park",
+   "title": "Endurance Race",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "location": "PGP Motorsport Park, Kent, WA",
+   "kind": "race",
+   "source": "https://pacificgp.com/calendar"
+  },
+  {
+   "id": "pgp-motorsport-park-2027-01-24-lo206-series-race--4",
+   "seriesId": "pgp-motorsport-park",
+   "title": "LO206 Series Race #4",
+   "start": "2027-01-24",
+   "end": "2027-01-24",
+   "location": "PGP Motorsport Park, Kent, WA",
+   "kind": "race",
+   "source": "https://pacificgp.com/calendar"
+  },
+  {
+   "id": "pgp-motorsport-park-2027-01-30-endurance-race",
+   "seriesId": "pgp-motorsport-park",
+   "title": "Endurance Race",
+   "start": "2027-01-30",
+   "end": "2027-01-30",
+   "location": "PGP Motorsport Park, Kent, WA",
+   "kind": "race",
+   "source": "https://pacificgp.com/calendar"
+  },
+  {
+   "id": "pgp-motorsport-park-2027-02-13-endurance-race",
+   "seriesId": "pgp-motorsport-park",
+   "title": "Endurance Race",
+   "start": "2027-02-13",
+   "end": "2027-02-13",
+   "location": "PGP Motorsport Park, Kent, WA",
+   "kind": "race",
+   "source": "https://pacificgp.com/calendar"
+  },
+  {
+   "id": "pgp-motorsport-park-2027-02-21-lo206-series-race",
+   "seriesId": "pgp-motorsport-park",
+   "title": "LO206 Series Race",
+   "start": "2027-02-21",
+   "end": "2027-02-21",
+   "location": "PGP Motorsport Park, Kent, WA",
+   "kind": "race",
+   "source": "https://pacificgp.com/calendar"
+  },
+  {
+   "id": "pgp-motorsport-park-2027-02-27-endurance-race",
+   "seriesId": "pgp-motorsport-park",
+   "title": "Endurance Race",
+   "start": "2027-02-27",
+   "end": "2027-02-27",
+   "location": "PGP Motorsport Park, Kent, WA",
+   "kind": "race",
+   "source": "https://pacificgp.com/calendar"
+  },
+  {
+   "id": "pgp-motorsport-park-2027-03-07-lo206-series-race",
+   "seriesId": "pgp-motorsport-park",
+   "title": "LO206 Series Race",
+   "start": "2027-03-07",
+   "end": "2027-03-07",
+   "location": "PGP Motorsport Park, Kent, WA",
+   "kind": "race",
+   "source": "https://pacificgp.com/calendar"
+  },
+  {
+   "id": "florida-karting-championship-2027-02-05-season-opener",
+   "seriesId": "florida-karting-championship",
+   "title": "Season Opener",
+   "start": "2027-02-05",
+   "end": "2027-02-07",
+   "location": "Orlando Kart Center, Orlando, FL",
+   "kind": "race",
+   "source": "https://floridakarting.com/schedule"
+  },
+  {
+   "id": "florida-karting-championship-2027-04-24-weekend-2",
+   "seriesId": "florida-karting-championship",
+   "title": "Weekend 2",
+   "start": "2027-04-24",
+   "end": "2027-04-25",
+   "location": "Monticello Karting and Motor Club, Monticello, FL",
+   "kind": "race",
+   "source": "https://floridakarting.com/schedule"
+  },
+  {
+   "id": "florida-karting-championship-2027-07-10-weekend-3",
+   "seriesId": "florida-karting-championship",
+   "title": "Weekend 3",
+   "start": "2027-07-10",
+   "end": "2027-07-11",
+   "location": "T4 KartPlex, Palmetto, FL",
+   "kind": "race",
+   "source": "https://floridakarting.com/schedule"
+  },
+  {
+   "id": "florida-karting-championship-2027-09-18-weekend-4",
+   "seriesId": "florida-karting-championship",
+   "title": "Weekend 4",
+   "start": "2027-09-18",
+   "end": "2027-09-19",
+   "location": "Daytona International Speedway, Daytona Beach, FL",
+   "kind": "race",
+   "source": "https://floridakarting.com/schedule"
+  },
+  {
+   "id": "florida-karting-championship-2027-12-04-weekend-5",
+   "seriesId": "florida-karting-championship",
+   "title": "Weekend 5",
+   "start": "2027-12-04",
+   "end": "2027-12-05",
+   "location": "AMR Motorplex, Homestead, FL",
+   "kind": "race",
+   "source": "https://floridakarting.com/schedule"
   }
  ]
 }
