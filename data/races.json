@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T06:00:08Z",
+ "updated": "2026-12-17T06:07:20Z",
  "series": [
   {
    "id": "access-karting",
@@ -674,7 +674,7 @@
    "kind": "rtrack",
    "color": "#FF5C8A",
    "short": "FE",
-   "checked": 1796882874828,
+   "checked": 1797487640221,
    "note": "No race events",
    "book": "https://fekc.co.uk/"
   },
