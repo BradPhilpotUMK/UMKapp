@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T05:59:31Z",
+ "updated": "2026-12-17T05:59:52Z",
  "series": [
   {
    "id": "access-karting",
@@ -500,7 +500,7 @@
    "kind": "rental",
    "color": "#50E3C2",
    "short": "JE25",
-   "checked": 1796882852741,
+   "checked": 1797487192845,
    "note": "2027 edition 11-12 Sep",
    "book": "https://pista-azzurra.com/en/eventi",
    "logoUrl": "logos/wek-25-hours-jesolo.png"
@@ -697,7 +697,7 @@
    "kind": "rtrack",
    "color": "#E040C8",
    "short": "EP",
-   "checked": 1796882874828,
+   "checked": 1797487192845,
    "note": "League nights to Dec 2026; 2027 league dates not published yet",
    "book": "https://flow.alphatiming.co.uk/elloughpark",
    "phone": "01502 717718",
@@ -783,8 +783,8 @@
    "kind": "rtrack",
    "color": "#D9D23A",
    "short": "LCI",
-   "checked": 1796882893035,
-   "note": "Rental Championship endurance 6 Dec 2026; 2027 not published",
+   "checked": 1797487192845,
+   "note": "2027 rental championship dates not published yet",
    "book": "https://booking.larkhallcircuit.com/",
    "logoUrl": "logos/mansell-raceway-rental.png"
   },
@@ -820,7 +820,7 @@
    "kind": "rtrack",
    "color": "#D9D23A",
    "short": "STR",
-   "checked": 1796882909274,
+   "checked": 1797487192845,
    "note": "SCSS R9 22 Nov 2026; 2027 dates not published yet",
    "book": "https://flow.alphatiming.co.uk/stretton-circuit",
    "logoUrl": "logos/stretton-circuit.png"
@@ -947,7 +947,7 @@
    "kind": "rtrack",
    "color": "#FF5C8A",
    "short": "SEV",
-   "checked": 1796882909274,
+   "checked": 1797487192845,
    "note": "Monthly Pro Series open races (2nd Sat) undated; only Spring Team Endurance dated",
    "book": "https://www.stevalkartcircuit.com/booking"
   },
@@ -984,7 +984,7 @@
    "kind": "rtrack",
    "color": "#8B6CF0",
    "short": "XK",
-   "checked": 1796882918469,
+   "checked": 1797487192845,
    "note": "2026 Members Championship ended 1 Dec; 2027 not announced",
    "book": "https://xtremekarting.co.uk/",
    "logoUrl": "logos/xtreme-karting-edinburgh-falkirk.png"
@@ -996,7 +996,7 @@
    "kind": "rtrack",
    "color": "#4C7DFF",
    "short": "RW",
-   "checked": 1796882918469,
+   "checked": 1797487192845,
    "note": "Devon Kart Club monthly (first Tuesday, Aug 2026-Jul 2027); no dated calendar",
    "book": "https://www.raceworld-karting.co.uk/track-diary",
    "phone": "01395 233397",
@@ -1118,7 +1118,7 @@
    "kind": "rental",
    "color": "#4C7DFF",
    "short": "C73",
-   "checked": 1796882930316,
+   "checked": 1797487192845,
    "note": "2027 dates not published yet",
    "book": "https://www.club73karting.co.uk/book-now",
    "logoUrl": "logos/club73-karting-championships.png"
@@ -1252,7 +1252,7 @@
    "kind": "rental",
    "color": "#00A3E0",
    "short": "JSC",
-   "checked": 1796882945012,
+   "checked": 1797487192845,
    "note": "2027 date provisional, not confirmed yet",
    "book": "https://pista-azzurra.com/en/eventi"
   },
@@ -1263,7 +1263,7 @@
    "kind": "rental",
    "color": "#E8B21C",
    "short": "GSC",
-   "checked": 1796882945012,
+   "checked": 1797487192845,
    "note": "2027 edition weekend of 19 Aug"
   }
  ],
