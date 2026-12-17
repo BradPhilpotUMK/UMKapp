@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T05:58Z",
+ "updated": "2026-12-17T05:56:21Z",
  "series": [
   {
    "id": "access-karting",
@@ -356,7 +356,7 @@
    "kind": "rental",
    "color": "#22C3B0",
    "short": "BRKC",
-   "checked": 1796882840559,
+   "checked": 1797486981331,
    "note": "BRKC 2027 26-28 Feb confirmed",
    "book": "https://brkc.co.uk/enter-brkc",
    "phone": "01908 904111",
@@ -369,7 +369,7 @@
    "kind": "rental",
    "color": "#D9D23A",
    "short": "BIKC",
-   "checked": 1796882840559,
+   "checked": 1797486981331,
    "note": "2026 finished (National Finals 14-15 Nov); 2027 dates not published yet",
    "book": "https://www.team-sport.co.uk/go-kart-racing-events/bikc",
    "logoUrl": "logos/british-indoor-karting-championship.png"
@@ -381,7 +381,7 @@
    "kind": "rental",
    "color": "#FF5C8A",
    "short": "C100",
-   "checked": 1796882840559,
+   "checked": 1797486981331,
    "note": "2027 Senior Sprint National calendar (10 rounds)",
    "book": "https://club100.co.uk/",
    "logoUrl": "logos/club100-sprint-championship.png"
@@ -429,7 +429,7 @@
    "kind": "rental",
    "color": "#3BB3E0",
    "short": "24H",
-   "checked": 1796882840559,
+   "checked": 1797486981331,
    "note": "24H Karting Championship (Teesside Motorsports)",
    "book": "https://teessidemotorsports.co.uk/karting/24hr-karting/24hr-karts/",
    "phone": "01642 231117",
@@ -442,7 +442,7 @@
    "kind": "rental",
    "color": "#E10600",
    "short": "S25",
-   "checked": 1796882840559,
+   "checked": 1797486981331,
    "note": "No dated 2027 edition found"
   },
   {
@@ -476,7 +476,7 @@
    "kind": "rental",
    "color": "#4A90E2",
    "short": "NL24",
-   "checked": 1796882852741,
+   "checked": 1797486981331,
    "note": "2027 editions: 10-11 Apr and 9-10 Oct",
    "book": "https://www.kartcentrumlelystad.nl/en/dutch24h",
    "logoUrl": "logos/dutch-24h.png"
@@ -488,8 +488,8 @@
    "kind": "rental",
    "color": "#BD10E0",
    "short": "IT24",
-   "checked": 1796882852741,
-   "note": "2027 (10th edition) 10-11 Apr; circuit announcement due 10 Dec 2026, not yet seen",
+   "checked": 1797486981331,
+   "note": "10th edition 10-11 Apr 2027 at South Garda Karting, Lonato",
    "book": "https://kartcrg.com/",
    "logoUrl": "logos/crg-24-hours-karting-italy.png"
   },
@@ -6602,7 +6602,7 @@
    "title": "24 Hours Karting of Italy",
    "start": "2027-04-10",
    "end": "2027-04-11",
-   "location": "Circuit TBA, Italy",
+   "location": "South Garda Karting, Lonato del Garda, Italy",
    "kind": "race",
    "source": "https://kartcrg.com/2019/03/08/24-hours-of-italy"
   },
