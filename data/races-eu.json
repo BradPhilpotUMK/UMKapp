@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T06:03:57Z",
+ "updated": "2026-12-17T06:04:09Z",
  "country": "eu",
  "series": [
   {
@@ -724,7 +724,7 @@
    "note": "2027 dates not yet published.",
    "book": "https://www.fga.es/",
    "color": "#16C5D9",
-   "checked": 1796883060462
+   "checked": 1797487449703
   },
   {
    "id": "pt-trofeu-easykart-portugal",
@@ -735,7 +735,7 @@
    "note": "2027 dates not yet published.",
    "book": "https://www.fpak.pt/campeonatos/2026/karting/ekpt",
    "color": "#F5C542",
-   "checked": 1796883070567
+   "checked": 1797487449703
   },
   {
    "id": "pt-karting-madeira",
@@ -746,7 +746,7 @@
    "note": "Trofeu 2026 ended 1 Nov (Faial 5); Taca da Madeira 13 Dec 2026. 2027 not yet published.",
    "book": "https://www.fpak.pt/campeonatos/2026/karting/tfkm",
    "color": "#B36BFF",
-   "checked": 1796883070567
+   "checked": 1797487449703
   },
   {
    "id": "de-oakc",
@@ -757,7 +757,7 @@
    "note": "2027 calendar published (Nov 2026): 5 events incl. Cheb (CZ).",
    "book": "https://www.oakc.de/",
    "color": "#FF6B6B",
-   "checked": 1796883070567
+   "checked": 1797487449703
   },
   {
    "id": "de-wakc",
@@ -768,7 +768,7 @@
    "note": "2027 calendar published (Nov 2026): 5 rounds.",
    "book": "https://www.adac-motorsport.de/adac-kart-clubsport",
    "color": "#9BD13B",
-   "checked": 1796883070567
+   "checked": 1797487449703
   },
   {
    "id": "de-nakc",
@@ -779,7 +779,7 @@
    "note": "2027 dates not yet published.",
    "book": "https://www.nakc.de/",
    "color": "#22C3B0",
-   "checked": 1796883070567
+   "checked": 1797487449703
   },
   {
    "id": "de-eifel-erft-cup",
@@ -787,11 +787,11 @@
    "venue": "Erftlandring Kerpen / Dahlemer Binz, Germany",
    "kind": "club",
    "short": "EEC",
-   "note": "Series continues in 2027 (start and finish at Kerpen); dates not seen yet.",
+   "note": "2027 calendar published (Nov 2026): 4 rounds, Kerpen and Dahlem.",
    "book": "https://www.kcbb.de/index.php/meisterschaften/eifel-erft-cup-info",
    "phone": "+49 2275 913214",
    "color": "#8B6CF0",
-   "checked": 1796883070567
+   "checked": 1797487449703
   },
   {
    "id": "nl-united-karting-series",
@@ -803,7 +803,7 @@
    "book": "https://www.chrono.nl/",
    "phone": "+31 6 53 81 44 37",
    "color": "#E3342F",
-   "checked": 1796883070567
+   "checked": 1797487449703
   },
   {
    "id": "nl-nk-4-takt-karting",
@@ -811,11 +811,11 @@
    "venue": "Various circuits, Netherlands",
    "kind": "club",
    "short": "NK4T",
-   "note": "2027 Round 1 Genk 6-7 Mar (Rotax events calendar); later rounds not published yet.",
+   "note": "2027: becomes 4-Stroke Series, 8 rounds (Genk, Emmen, Mariembourg, Landsard, Kerpen, Strijen, Spa, Berghem); only Round 1 Genk dated so far.",
    "book": "https://www.chrono.nl/nk-4-takt/",
    "phone": "+31 6 53 81 44 37",
    "color": "#3BD16F",
-   "checked": 1796883070567
+   "checked": 1797487449703
   },
   {
    "id": "nl-chrono-open-winter-serie",
@@ -827,7 +827,7 @@
    "book": "https://www.chrono.nl/nk-4-takt/winter-serie-4-takt/",
    "phone": "+31 6 53 81 44 37",
    "color": "#E040C8",
-   "checked": 1796883070567
+   "checked": 1797487449703
   },
   {
    "id": "be-gk4-kart-series",
@@ -835,10 +835,10 @@
    "venue": "Mariembourg / Genk / Kerpen / Spa-Francorchamps",
    "kind": "club",
    "short": "GK4",
-   "note": "2027 dates not yet published.",
+   "note": "2027: renamed GK4 IAME, 7 rounds (Mariembourg, Kerpen, Landsard, Genk x2, Mariembourg x2); only Round 1 dated so far.",
    "book": "https://www.gk4-kartseries.com/",
    "color": "#4C8DFF",
-   "checked": 1796883070567
+   "checked": 1797487449704
   },
   {
    "id": "be-bnl-karting-series",
@@ -849,7 +849,7 @@
    "note": "2027 BNL calendar published; listed under BNL Karting Series.",
    "book": "https://www.bnlkartingseries.com/",
    "color": "#F5A623",
-   "checked": 1796883087503
+   "checked": 1797487449704
   },
   {
    "id": "be-karting-des-fagnes-club",
@@ -871,7 +871,7 @@
    "note": "2027 dates not yet published.",
    "book": "https://danishkartingleague.dk",
    "color": "#F5C542",
-   "checked": 1796883087503
+   "checked": 1797487449704
   },
   {
    "id": "se-skcc",
@@ -882,7 +882,7 @@
    "note": "2027 calendar (7 rounds) listed on gokarting.no.",
    "book": "https://skcc.se/",
    "color": "#B36BFF",
-   "checked": 1796883087503
+   "checked": 1797487449704
   },
   {
    "id": "se-kart-cup-vast",
@@ -890,10 +890,10 @@
    "venue": "Various circuits, western Sweden",
    "kind": "club",
    "short": "KCV",
-   "note": "2027 dates not yet published.",
+   "note": "2027 KCV 1 on 2 May at Goteborg; remaining dates not published yet.",
    "book": "https://kcv.nu/",
    "color": "#FF6B6B",
-   "checked": 1796883087503
+   "checked": 1797487449704
   },
   {
    "id": "se-mkr",
@@ -901,10 +901,10 @@
    "venue": "Various circuits, central Sweden",
    "kind": "club",
    "short": "MKR",
-   "note": "2027 dates not yet published.",
+   "note": "2027 calendar PDF lists MKR 1-8; only MKR 1 date readable so far.",
    "book": "https://mkr-karting.se/",
    "color": "#9BD13B",
-   "checked": 1796883087503
+   "checked": 1797487449704
   },
   {
    "id": "se-norrlandscupen",
@@ -912,10 +912,10 @@
    "venue": "Various circuits, northern Sweden",
    "kind": "club",
    "short": "NLC",
-   "note": "2027 dates not yet published.",
+   "note": "2027 dates from SBF competition list (partial).",
    "book": "https://norrlandscup.se/",
    "color": "#22C3B0",
-   "checked": 1796883087503
+   "checked": 1797487449704
   },
   {
    "id": "no-vestlandsmesterskapet",
@@ -9123,6 +9123,126 @@
    "location": "Speedworld, Pachfurth, Austria",
    "kind": "race",
    "source": "https://austria-motorsport.at/jart/prj3/amf/data/uploads/dokumente/2027_Meisterschaften/Kart/Karting_Reglement_2027_FINAL_04.11.2026.pdf"
+  },
+  {
+   "id": "de-eifel-erft-cup-2027-04-04-round-1",
+   "seriesId": "de-eifel-erft-cup",
+   "title": "Round 1",
+   "start": "2027-04-04",
+   "end": "2027-04-04",
+   "location": "Erftlandring, Kerpen, Germany",
+   "kind": "race",
+   "source": "https://www.motorsport-xl.de/news/2026/Kartsport-Allgemein/Eifel-Erft-Cup-2027-startet-und-endet-in-Kerpen-Termine-stehen-fest-61910.html"
+  },
+  {
+   "id": "de-eifel-erft-cup-2027-06-05-round-2",
+   "seriesId": "de-eifel-erft-cup",
+   "title": "Round 2",
+   "start": "2027-06-05",
+   "end": "2027-06-05",
+   "location": "Kartbahn Dahlemer Binz, Dahlem, Germany",
+   "kind": "race",
+   "source": "https://www.motorsport-xl.de/news/2026/Kartsport-Allgemein/Eifel-Erft-Cup-2027-startet-und-endet-in-Kerpen-Termine-stehen-fest-61910.html"
+  },
+  {
+   "id": "de-eifel-erft-cup-2027-08-28-round-3",
+   "seriesId": "de-eifel-erft-cup",
+   "title": "Round 3",
+   "start": "2027-08-28",
+   "end": "2027-08-28",
+   "location": "Kartbahn Dahlemer Binz, Dahlem, Germany",
+   "kind": "race",
+   "source": "https://www.motorsport-xl.de/news/2026/Kartsport-Allgemein/Eifel-Erft-Cup-2027-startet-und-endet-in-Kerpen-Termine-stehen-fest-61910.html"
+  },
+  {
+   "id": "de-eifel-erft-cup-2027-10-17-round-4--final-",
+   "seriesId": "de-eifel-erft-cup",
+   "title": "Round 4 (Final)",
+   "start": "2027-10-17",
+   "end": "2027-10-17",
+   "location": "Erftlandring, Kerpen, Germany",
+   "kind": "race",
+   "source": "https://www.motorsport-xl.de/news/2026/Kartsport-Allgemein/Eifel-Erft-Cup-2027-startet-und-endet-in-Kerpen-Termine-stehen-fest-61910.html"
+  },
+  {
+   "id": "be-gk4-kart-series-2027-03-20-round-1",
+   "seriesId": "be-gk4-kart-series",
+   "title": "Round 1",
+   "start": "2027-03-20",
+   "end": "2027-03-21",
+   "location": "Karting des Fagnes, Mariembourg, Belgium",
+   "kind": "race",
+   "source": "https://www.kartingchampionsleague.com/gk4iameinformation"
+  },
+  {
+   "id": "se-kart-cup-vast-2027-05-02-kcv-1",
+   "seriesId": "se-kart-cup-vast",
+   "title": "KCV 1",
+   "start": "2027-05-02",
+   "end": "2027-05-02",
+   "location": "Goteborgs Karting Ring, Gothenburg, Sweden",
+   "kind": "race",
+   "source": "https://datapolen.se/wp-content/uploads/2026/12/tavlingsdatum26_27-lots.pdf"
+  },
+  {
+   "id": "se-mkr-2027-05-08-mkr-1",
+   "seriesId": "se-mkr",
+   "title": "MKR 1",
+   "start": "2027-05-08",
+   "end": "2027-05-09",
+   "location": "Katrineholm, Sweden",
+   "kind": "race",
+   "source": "https://datapolen.se/wp-content/uploads/2026/12/tavlingsdatum26_27-lots.pdf"
+  },
+  {
+   "id": "se-norrlandscupen-2027-05-16-norrlandscupen--skel",
+   "seriesId": "se-norrlandscupen",
+   "title": "Norrlandscupen (Skellefteå)",
+   "start": "2027-05-16",
+   "end": "2027-05-16",
+   "location": "Skelleftea, Sweden",
+   "kind": "race",
+   "source": "https://datapolen.se/wp-content/uploads/2026/12/tavlingsdatum26_27-lots.pdf"
+  },
+  {
+   "id": "se-norrlandscupen-2027-05-29-nc-round-2",
+   "seriesId": "se-norrlandscupen",
+   "title": "NC Round 2",
+   "start": "2027-05-29",
+   "end": "2027-05-30",
+   "location": "Piteå Motorstadion, Pitea, Sweden",
+   "kind": "race",
+   "source": "https://datapolen.se/wp-content/uploads/2026/12/tavlingsdatum26_27-lots.pdf"
+  },
+  {
+   "id": "se-norrlandscupen-2027-06-20-nc-round-3",
+   "seriesId": "se-norrlandscupen",
+   "title": "NC Round 3",
+   "start": "2027-06-20",
+   "end": "2027-06-20",
+   "location": "Lulea, Sweden",
+   "kind": "race",
+   "source": "https://datapolen.se/wp-content/uploads/2026/12/tavlingsdatum26_27-lots.pdf"
+  },
+  {
+   "id": "se-norrlandscupen-2027-07-04-nc-lycksele",
+   "seriesId": "se-norrlandscupen",
+   "title": "NC Lycksele",
+   "start": "2027-07-04",
+   "end": "2027-07-04",
+   "location": "Lycksele, Sweden",
+   "kind": "race",
+   "source": "https://datapolen.se/wp-content/uploads/2026/12/tavlingsdatum26_27-lots.pdf"
+  },
+  {
+   "id": "se-norrlandscupen-2027-07-30-nc5-and-nc6",
+   "seriesId": "se-norrlandscupen",
+   "title": "NC5 and NC6",
+   "start": "2027-07-30",
+   "end": "2027-08-01",
+   "location": "Vuollerims Kart Ring, Vuollerim, Sweden",
+   "kind": "race",
+   "source": "https://datapolen.se/wp-content/uploads/2026/12/tavlingsdatum26_27-lots.pdf"
   }
  ]
 }
