@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T05:57:25Z",
+ "updated": "2026-12-21T05:58:32Z",
  "series": [
   {
    "id": "access-karting",
@@ -187,7 +187,7 @@
    "venue": "Hooton Park, Cheshire",
    "kind": "club",
    "color": "#F2A93B",
-   "checked": 1797227879745,
+   "checked": 1797832712803,
    "note": "No upcoming events on AlphaTiming; 2027 not published",
    "book": "https://chkrc.alphatiming.co.uk/register/events"
   },
@@ -197,7 +197,7 @@
    "venue": "Three Sisters, Wigan",
    "kind": "club",
    "color": "#3BB3E0",
-   "checked": 1797227879745,
+   "checked": 1797832712803,
    "note": "Only O/D test days listed; 3S120 Team Enduro is rental (under Three Sisters rental)",
    "book": "https://threesisterscircuit.co.uk/adults/owner-driver",
    "phone": "01942 719030",
@@ -209,7 +209,7 @@
    "venue": "Warden Law, Sunderland",
    "kind": "club",
    "color": "#8B6CF0",
-   "checked": 1797227879745,
+   "checked": 1797832712803,
    "note": "Warden Law Kart Club Winter Cup (26-28 Feb 2027) on the 2027 Warden Law calendar; other club dates not published",
    "book": "https://kartingnortheast.com/",
    "phone": "0191 521 4050"
@@ -220,7 +220,7 @@
    "venue": "Rowrah, Cumbria",
    "kind": "club",
    "color": "#F26B3A",
-   "checked": 1797227879745,
+   "checked": 1797832712803,
    "note": "2026 season ended with O Plate 28-29 Nov; 2027 dates not published yet",
    "book": "https://ckrc.alphatiming.co.uk/register/msa",
    "logoUrl": "logos/cumbria-kart-racing-club.png"
@@ -231,7 +231,7 @@
    "venue": "Glan y Gors, Wales",
    "kind": "club",
    "color": "#22C3B0",
-   "checked": 1797227879745,
+   "checked": 1797832712803,
    "note": "Dragon KC lists only test days; no club race meetings",
    "book": "https://gygkarting.com/dragon-kart-club-dkc",
    "logoUrl": "logos/glan-y-gors-kart-club.png"
@@ -242,7 +242,7 @@
    "venue": "Llandow, Wales",
    "kind": "club",
    "color": "#D9D23A",
-   "checked": 1797227879745,
+   "checked": 1797832712803,
    "note": "Only practice days listed; no club race meetings found",
    "book": "https://llandow.alphatiming.co.uk/",
    "phone": "01446 796460"
@@ -253,7 +253,7 @@
    "venue": "Larkhall Circuit International, Larkhall",
    "kind": "club",
    "color": "#FF5C8A",
-   "checked": 1797227879745,
+   "checked": 1797832712803,
    "note": "WSKC 2027 calendar announced 5 Dec (image only); dates not published in text yet",
    "book": "https://members.wskc.co.uk/register/",
    "logoUrl": "logos/larkhall-kart-club-racing.png"
@@ -264,7 +264,7 @@
    "venue": "Lochgelly, Fife",
    "kind": "club",
    "color": "#4C7DFF",
-   "checked": 1797227879745,
+   "checked": 1797832712803,
    "note": "Now Scottish Karting Academy; races at ESKC meetings, no own dates found",
    "book": "https://www.eskc.net/",
    "logoUrl": "logos/fife-kart-club.png"
@@ -275,7 +275,7 @@
    "venue": "Golspie, Highlands",
    "kind": "club",
    "color": "#E040C8",
-   "checked": 1797227879745,
+   "checked": 1797832712803,
    "note": "No NSKC upcoming events listed; 2027 not published",
    "book": "https://www.nskc.co.uk/"
   },
@@ -285,8 +285,8 @@
    "venue": "Nutts Corner, Northern Ireland",
    "kind": "club",
    "color": "#3BD16F",
-   "checked": 1797227879745,
-   "note": "Ulster KC 2026 rounds ended 31 Oct; 2027 dates not published yet",
+   "checked": 1797832712803,
+   "note": "2027 Ulster KC dates from the ANICC 2027 final fixture list",
    "book": "https://www.ulsterkarting.club/"
   },
   {
@@ -8535,6 +8535,96 @@
    "location": "Daytona Sandown Park, Esher",
    "kind": "race",
    "source": "https://daytona.co.uk/championships/"
+  },
+  {
+   "id": "nutts-corner-kart-club-racing-2027-03-20-ukc-race-meeting",
+   "seriesId": "nutts-corner-kart-club-racing",
+   "title": "UKC race meeting",
+   "start": "2027-03-20",
+   "end": "2027-03-20",
+   "location": "Nutts Corner, Northern Ireland",
+   "kind": "race",
+   "source": "https://www.motorsportni.org/wp-content/uploads/2026/11/7-FINAL-2027-CALENDAR-1.pdf"
+  },
+  {
+   "id": "nutts-corner-kart-club-racing-2027-05-22-ukc-race-meeting",
+   "seriesId": "nutts-corner-kart-club-racing",
+   "title": "UKC race meeting",
+   "start": "2027-05-22",
+   "end": "2027-05-22",
+   "location": "Nutts Corner, Northern Ireland",
+   "kind": "race",
+   "source": "https://www.motorsportni.org/wp-content/uploads/2026/11/7-FINAL-2027-CALENDAR-1.pdf"
+  },
+  {
+   "id": "nutts-corner-kart-club-racing-2027-06-19-ukc-race-meeting",
+   "seriesId": "nutts-corner-kart-club-racing",
+   "title": "UKC race meeting",
+   "start": "2027-06-19",
+   "end": "2027-06-19",
+   "location": "Nutts Corner, Northern Ireland",
+   "kind": "race",
+   "source": "https://www.motorsportni.org/wp-content/uploads/2026/11/7-FINAL-2027-CALENDAR-1.pdf"
+  },
+  {
+   "id": "nutts-corner-kart-club-racing-2027-07-17-ukc-race-meeting",
+   "seriesId": "nutts-corner-kart-club-racing",
+   "title": "UKC race meeting",
+   "start": "2027-07-17",
+   "end": "2027-07-17",
+   "location": "Nutts Corner, Northern Ireland",
+   "kind": "race",
+   "source": "https://www.motorsportni.org/wp-content/uploads/2026/11/7-FINAL-2027-CALENDAR-1.pdf"
+  },
+  {
+   "id": "nutts-corner-kart-club-racing-2027-08-14-ukc-race-meeting",
+   "seriesId": "nutts-corner-kart-club-racing",
+   "title": "UKC race meeting",
+   "start": "2027-08-14",
+   "end": "2027-08-15",
+   "location": "Nutts Corner, Northern Ireland",
+   "kind": "race",
+   "source": "https://www.motorsportni.org/wp-content/uploads/2026/11/7-FINAL-2027-CALENDAR-1.pdf"
+  },
+  {
+   "id": "nutts-corner-kart-club-racing-2027-09-11-ukc-race-meeting",
+   "seriesId": "nutts-corner-kart-club-racing",
+   "title": "UKC race meeting",
+   "start": "2027-09-11",
+   "end": "2027-09-11",
+   "location": "Nutts Corner, Northern Ireland",
+   "kind": "race",
+   "source": "https://www.motorsportni.org/wp-content/uploads/2026/11/7-FINAL-2027-CALENDAR-1.pdf"
+  },
+  {
+   "id": "nutts-corner-kart-club-racing-2027-09-25-ukc-race-meeting",
+   "seriesId": "nutts-corner-kart-club-racing",
+   "title": "UKC race meeting",
+   "start": "2027-09-25",
+   "end": "2027-09-25",
+   "location": "Nutts Corner, Northern Ireland",
+   "kind": "race",
+   "source": "https://www.motorsportni.org/wp-content/uploads/2026/11/7-FINAL-2027-CALENDAR-1.pdf"
+  },
+  {
+   "id": "nutts-corner-kart-club-racing-2027-10-16-ukc-race-meeting",
+   "seriesId": "nutts-corner-kart-club-racing",
+   "title": "UKC race meeting",
+   "start": "2027-10-16",
+   "end": "2027-10-16",
+   "location": "Nutts Corner, Northern Ireland",
+   "kind": "race",
+   "source": "https://www.motorsportni.org/wp-content/uploads/2026/11/7-FINAL-2027-CALENDAR-1.pdf"
+  },
+  {
+   "id": "nutts-corner-kart-club-racing-2027-11-06-ukc-race-meeting",
+   "seriesId": "nutts-corner-kart-club-racing",
+   "title": "UKC race meeting",
+   "start": "2027-11-06",
+   "end": "2027-11-06",
+   "location": "Nutts Corner, Northern Ireland",
+   "kind": "race",
+   "source": "https://www.motorsportni.org/wp-content/uploads/2026/11/7-FINAL-2027-CALENDAR-1.pdf"
   }
  ],
  "restore": [
