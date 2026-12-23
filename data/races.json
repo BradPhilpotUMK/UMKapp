@@ -1265,6 +1265,17 @@
    "short": "GSC",
    "checked": 1797487192845,
    "note": "2027 edition weekend of 19 Aug"
+  },
+  {
+   "id": "daytona-race-of-champions",
+   "name": "Daytona Race of Champions",
+   "venue": "Daytona Milton Keynes",
+   "kind": "rental",
+   "color": "#E2231A",
+   "short": "ROC",
+   "logoUrl": "logos/daytona.png",
+   "note": "2026/27 invitation-only final of all finals, all-day event, awards 19:00",
+   "checked": 1798021862879
   }
  ],
  "events": [
@@ -8625,6 +8636,15 @@
    "location": "Nutts Corner, Northern Ireland",
    "kind": "race",
    "source": "https://www.motorsportni.org/wp-content/uploads/2026/11/7-FINAL-2027-CALENDAR-1.pdf"
+  },
+  {
+   "id": "daytona-race-of-champions-2027-02-07-race-of-champions",
+   "seriesId": "daytona-race-of-champions",
+   "title": "Race of Champions",
+   "start": "2027-02-07",
+   "end": "2027-02-07",
+   "location": "Daytona Milton Keynes",
+   "kind": "race"
   }
  ],
  "restore": [
