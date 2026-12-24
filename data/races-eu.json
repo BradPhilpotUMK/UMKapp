@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:06:57Z",
+ "updated": "2026-12-24T06:07:43Z",
  "country": "eu",
  "series": [
   {
@@ -2083,10 +2083,10 @@
    "venue": "Prague, Czech Republic",
    "kind": "rtrack",
    "short": "KPP",
-   "note": "Autumn 2026 season ended 31 Oct; 2027 dates not published yet",
+   "note": "Track closed 21 Dec 2026-28 Feb 2027; 2027 race dates not published yet",
    "book": "https://www.kartplanet.cz/",
    "color": "#B36BFF",
-   "checked": 1797487269625
+   "checked": 1798092463862
   },
   {
    "id": "e1gokart-chorzow",
@@ -2130,7 +2130,7 @@
    "note": "No public dated championship found",
    "book": "https://racehall.com/",
    "color": "#8B6CF0",
-   "checked": 1797487269625
+   "checked": 1798092463862
   },
   {
    "id": "speedarena-austria",
@@ -2138,10 +2138,10 @@
    "venue": "Rechnitz, Austria",
    "kind": "rtrack",
    "short": "SPD",
-   "note": "No further dated races found; 2027 not published yet",
+   "note": "Alpen-Cup 2027: 10 Sprint, 8 Blitz Endu and 5 Endurance events dated (alpen-racing.com)",
    "book": "https://www.speedarena.at/",
    "color": "#E3342F",
-   "checked": 1797487269625
+   "checked": 1798092463862
   }
  ],
  "events": [
@@ -10063,6 +10063,236 @@
    "location": "Circuito Internacional de Zuera, Zuera, Spain",
    "kind": "race",
    "source": "https://www.dmsb.de/de/news/fia-karting-academy-trophy-2027-dmsb-sucht-zwei-deutsche-nachwuchsfahrer"
+  },
+  {
+   "id": "speedarena-austria-2027-02-27-alpen-cup-sprint-rou",
+   "seriesId": "speedarena-austria",
+   "title": "Alpen-Cup Sprint Round 1",
+   "start": "2027-02-27",
+   "end": "2027-02-27",
+   "location": "Speedarena, Rechnitz, Austria",
+   "kind": "race",
+   "source": "https://www.alpen-racing.com/en/termine/sprint-2027-lauf-1/"
+  },
+  {
+   "id": "speedarena-austria-2027-02-27-alpen-cup-blitz-endu",
+   "seriesId": "speedarena-austria",
+   "title": "Alpen-Cup Blitz Endu Round 1",
+   "start": "2027-02-27",
+   "end": "2027-02-27",
+   "location": "Speedarena, Rechnitz, Austria",
+   "kind": "race",
+   "source": "https://www.alpen-racing.com/en/termine/blitz-endu-2027-lauf-1/"
+  },
+  {
+   "id": "speedarena-austria-2027-03-19-alpen-cup-sprint-rou",
+   "seriesId": "speedarena-austria",
+   "title": "Alpen-Cup Sprint Round 2",
+   "start": "2027-03-19",
+   "end": "2027-03-19",
+   "location": "Speedarena, Rechnitz, Austria",
+   "kind": "race",
+   "source": "https://www.alpen-racing.com/en/termine/sprint-2027-lauf-2/"
+  },
+  {
+   "id": "speedarena-austria-2027-03-20-alpen-cup-sprint-rou",
+   "seriesId": "speedarena-austria",
+   "title": "Alpen-Cup Sprint Round 3",
+   "start": "2027-03-20",
+   "end": "2027-03-20",
+   "location": "Speedarena, Rechnitz, Austria",
+   "kind": "race",
+   "source": "https://www.alpen-racing.com/en/termine/sprint-2027-lauf-3/"
+  },
+  {
+   "id": "speedarena-austria-2027-03-20-alpen-cup-endurance-",
+   "seriesId": "speedarena-austria",
+   "title": "Alpen-Cup Endurance Round 1",
+   "start": "2027-03-20",
+   "end": "2027-03-20",
+   "location": "Speedarena, Rechnitz, Austria",
+   "kind": "race",
+   "source": "https://www.alpen-racing.com/en/termine/endurance-2027-lauf-1/"
+  },
+  {
+   "id": "speedarena-austria-2027-04-23-alpen-cup-blitz-endu",
+   "seriesId": "speedarena-austria",
+   "title": "Alpen-Cup Blitz Endu Round 2",
+   "start": "2027-04-23",
+   "end": "2027-04-23",
+   "location": "Speedarena, Rechnitz, Austria",
+   "kind": "race",
+   "source": "https://www.alpen-racing.com/en/termine/blitz-endu-2027-lauf-2/"
+  },
+  {
+   "id": "speedarena-austria-2027-04-24-alpen-cup-sprint-rou",
+   "seriesId": "speedarena-austria",
+   "title": "Alpen-Cup Sprint Round 4",
+   "start": "2027-04-24",
+   "end": "2027-04-24",
+   "location": "Speedarena, Rechnitz, Austria",
+   "kind": "race",
+   "source": "https://www.alpen-racing.com/en/termine/sprint-2027-lauf-4/"
+  },
+  {
+   "id": "speedarena-austria-2027-04-24-alpen-cup-endurance-",
+   "seriesId": "speedarena-austria",
+   "title": "Alpen-Cup Endurance Round 2",
+   "start": "2027-04-24",
+   "end": "2027-04-24",
+   "location": "Speedarena, Rechnitz, Austria",
+   "kind": "race",
+   "source": "https://www.alpen-racing.com/en/termine/endurance-2027-lauf-2/"
+  },
+  {
+   "id": "speedarena-austria-2027-05-15-alpen-cup-sprint-rou",
+   "seriesId": "speedarena-austria",
+   "title": "Alpen-Cup Sprint Round 5",
+   "start": "2027-05-15",
+   "end": "2027-05-15",
+   "location": "Speedarena, Rechnitz, Austria",
+   "kind": "race",
+   "source": "https://www.alpen-racing.com/en/termine/sprint-2027-lauf-5/"
+  },
+  {
+   "id": "speedarena-austria-2027-05-28-alpen-cup-blitz-endu",
+   "seriesId": "speedarena-austria",
+   "title": "Alpen-Cup Blitz Endu Round 3",
+   "start": "2027-05-28",
+   "end": "2027-05-28",
+   "location": "Speedarena, Rechnitz, Austria",
+   "kind": "race",
+   "source": "https://www.alpen-racing.com/en/termine/blitz-endu-2027-lauf-3/"
+  },
+  {
+   "id": "speedarena-austria-2027-05-29-alpen-cup-endurance-",
+   "seriesId": "speedarena-austria",
+   "title": "Alpen-Cup Endurance Round 3",
+   "start": "2027-05-29",
+   "end": "2027-05-29",
+   "location": "Speedarena, Rechnitz, Austria",
+   "kind": "race",
+   "source": "https://www.alpen-racing.com/en/termine/endurance-2027-lauf-3/"
+  },
+  {
+   "id": "speedarena-austria-2027-06-19-alpen-cup-sprint-rou",
+   "seriesId": "speedarena-austria",
+   "title": "Alpen-Cup Sprint Round 6",
+   "start": "2027-06-19",
+   "end": "2027-06-19",
+   "location": "Speedarena, Rechnitz, Austria",
+   "kind": "race",
+   "source": "https://www.alpen-racing.com/en/termine/sprint-2027-lauf-6/"
+  },
+  {
+   "id": "speedarena-austria-2027-06-19-alpen-cup-blitz-endu",
+   "seriesId": "speedarena-austria",
+   "title": "Alpen-Cup Blitz Endu Round 4",
+   "start": "2027-06-19",
+   "end": "2027-06-19",
+   "location": "Speedarena, Rechnitz, Austria",
+   "kind": "race",
+   "source": "https://www.alpen-racing.com/en/termine/blitz-endu-2027-lauf-4/"
+  },
+  {
+   "id": "speedarena-austria-2027-07-17-alpen-cup-sprint-rou",
+   "seriesId": "speedarena-austria",
+   "title": "Alpen-Cup Sprint Round 7",
+   "start": "2027-07-17",
+   "end": "2027-07-17",
+   "location": "Speedarena, Rechnitz, Austria",
+   "kind": "race",
+   "source": "https://www.alpen-racing.com/en/termine/sprint-2027-lauf-7/"
+  },
+  {
+   "id": "speedarena-austria-2027-07-17-alpen-cup-blitz-endu",
+   "seriesId": "speedarena-austria",
+   "title": "Alpen-Cup Blitz Endu Round 5",
+   "start": "2027-07-17",
+   "end": "2027-07-17",
+   "location": "Speedarena, Rechnitz, Austria",
+   "kind": "race",
+   "source": "https://www.alpen-racing.com/en/termine/blitz-endu-2027-lauf-5/"
+  },
+  {
+   "id": "speedarena-austria-2027-08-28-alpen-cup-sprint-rou",
+   "seriesId": "speedarena-austria",
+   "title": "Alpen-Cup Sprint Round 8",
+   "start": "2027-08-28",
+   "end": "2027-08-28",
+   "location": "Speedarena, Rechnitz, Austria",
+   "kind": "race",
+   "source": "https://www.alpen-racing.com/en/termine/sprint-2027-lauf-8/"
+  },
+  {
+   "id": "speedarena-austria-2027-08-28-alpen-cup-blitz-endu",
+   "seriesId": "speedarena-austria",
+   "title": "Alpen-Cup Blitz Endu Round 6",
+   "start": "2027-08-28",
+   "end": "2027-08-28",
+   "location": "Speedarena, Rechnitz, Austria",
+   "kind": "race",
+   "source": "https://www.alpen-racing.com/en/termine/blitz-endu-2027-lauf-6/"
+  },
+  {
+   "id": "speedarena-austria-2027-09-17-alpen-cup-blitz-endu",
+   "seriesId": "speedarena-austria",
+   "title": "Alpen-Cup Blitz Endu Round 7",
+   "start": "2027-09-17",
+   "end": "2027-09-17",
+   "location": "Speedarena, Rechnitz, Austria",
+   "kind": "race",
+   "source": "https://www.alpen-racing.com/en/termine/blitz-endu-2027-lauf-7/"
+  },
+  {
+   "id": "speedarena-austria-2027-09-18-alpen-cup-sprint-rou",
+   "seriesId": "speedarena-austria",
+   "title": "Alpen-Cup Sprint Round 9",
+   "start": "2027-09-18",
+   "end": "2027-09-18",
+   "location": "Speedarena, Rechnitz, Austria",
+   "kind": "race",
+   "source": "https://www.alpen-racing.com/en/termine/sprint-2027-lauf-9/"
+  },
+  {
+   "id": "speedarena-austria-2027-09-18-alpen-cup-endurance-",
+   "seriesId": "speedarena-austria",
+   "title": "Alpen-Cup Endurance Round 4",
+   "start": "2027-09-18",
+   "end": "2027-09-18",
+   "location": "Speedarena, Rechnitz, Austria",
+   "kind": "race",
+   "source": "https://www.alpen-racing.com/en/termine/endurance-2027-lauf-4/"
+  },
+  {
+   "id": "speedarena-austria-2027-10-23-alpen-cup-endurance-",
+   "seriesId": "speedarena-austria",
+   "title": "Alpen-Cup Endurance Final",
+   "start": "2027-10-23",
+   "end": "2027-10-23",
+   "location": "Speedarena, Rechnitz, Austria",
+   "kind": "race",
+   "source": "https://www.alpen-racing.com/en/termine/endurance-2027-finale/"
+  },
+  {
+   "id": "speedarena-austria-2027-10-24-alpen-cup-sprint-fin",
+   "seriesId": "speedarena-austria",
+   "title": "Alpen-Cup Sprint Final",
+   "start": "2027-10-24",
+   "end": "2027-10-24",
+   "location": "Speedarena, Rechnitz, Austria",
+   "kind": "race",
+   "source": "https://www.alpen-racing.com/en/termine/sprint-2027-finale/"
+  },
+  {
+   "id": "speedarena-austria-2027-10-24-alpen-cup-blitz-endu",
+   "seriesId": "speedarena-austria",
+   "title": "Alpen-Cup Blitz Endu Final",
+   "start": "2027-10-24",
+   "end": "2027-10-24",
+   "location": "Speedarena, Rechnitz, Austria",
+   "kind": "race",
+   "source": "https://www.alpen-racing.com/en/termine/blitz-endu-2027-finale/"
   }
  ]
 }
