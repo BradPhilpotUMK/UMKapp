@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T05:59:14Z",
+ "updated": "2026-12-24T05:59:49Z",
  "series": [
   {
    "id": "access-karting",
@@ -697,7 +697,7 @@
    "kind": "rtrack",
    "color": "#E040C8",
    "short": "EP",
-   "checked": 1797487192845,
+   "checked": 1798091989122,
    "note": "League nights to Dec 2026; 2027 league dates not published yet",
    "book": "https://flow.alphatiming.co.uk/elloughpark",
    "phone": "01502 717718",
@@ -783,7 +783,7 @@
    "kind": "rtrack",
    "color": "#D9D23A",
    "short": "LCI",
-   "checked": 1797487192845,
+   "checked": 1798091989122,
    "note": "2027 rental championship dates not published yet",
    "book": "https://booking.larkhallcircuit.com/",
    "logoUrl": "logos/mansell-raceway-rental.png"
@@ -820,7 +820,7 @@
    "kind": "rtrack",
    "color": "#D9D23A",
    "short": "STR",
-   "checked": 1797487192845,
+   "checked": 1798091989122,
    "note": "SCSS R9 22 Nov 2026; 2027 dates not published yet",
    "book": "https://flow.alphatiming.co.uk/stretton-circuit",
    "logoUrl": "logos/stretton-circuit.png"
@@ -947,7 +947,7 @@
    "kind": "rtrack",
    "color": "#FF5C8A",
    "short": "SEV",
-   "checked": 1797487192845,
+   "checked": 1798091989122,
    "note": "Monthly Pro Series open races (2nd Sat) undated; only Spring Team Endurance dated",
    "book": "https://www.stevalkartcircuit.com/booking"
   },
@@ -984,7 +984,7 @@
    "kind": "rtrack",
    "color": "#8B6CF0",
    "short": "XK",
-   "checked": 1797487192845,
+   "checked": 1798091989122,
    "note": "2026 Members Championship ended 1 Dec; 2027 not announced",
    "book": "https://xtremekarting.co.uk/",
    "logoUrl": "logos/xtreme-karting-edinburgh-falkirk.png"
@@ -996,7 +996,7 @@
    "kind": "rtrack",
    "color": "#4C7DFF",
    "short": "RW",
-   "checked": 1797487192845,
+   "checked": 1798091989122,
    "note": "Devon Kart Club monthly (first Tuesday, Aug 2026-Jul 2027); no dated calendar",
    "book": "https://www.raceworld-karting.co.uk/track-diary",
    "phone": "01395 233397",
@@ -1034,7 +1034,7 @@
    "kind": "rtrack",
    "color": "#4C7DFF",
    "short": "ISK",
-   "checked": 1797487208502,
+   "checked": 1798091989122,
    "note": "No race events",
    "book": "http://www.indoorsuperkarting.co.uk/"
   },
@@ -1118,7 +1118,7 @@
    "kind": "rental",
    "color": "#4C7DFF",
    "short": "C73",
-   "checked": 1797487192845,
+   "checked": 1798091989122,
    "note": "2027 dates not published yet",
    "book": "https://www.club73karting.co.uk/book-now",
    "logoUrl": "logos/club73-karting-championships.png"
@@ -1252,8 +1252,8 @@
    "kind": "rental",
    "color": "#00A3E0",
    "short": "JSC",
-   "checked": 1797487192845,
-   "note": "2027 date provisional, not confirmed yet",
+   "checked": 1798091989122,
+   "note": "2027 date confirmed by KCE Racing (10-11 Apr)",
    "book": "https://pista-azzurra.com/en/eventi"
   },
   {
@@ -1263,7 +1263,7 @@
    "kind": "rental",
    "color": "#E8B21C",
    "short": "GSC",
-   "checked": 1797487192845,
+   "checked": 1798091989122,
    "note": "2027 edition weekend of 19 Aug"
   },
   {
@@ -6440,15 +6440,6 @@
    "note": "Layout TBC"
   },
   {
-   "id": "jesolo-supercup-2027-04-09-jesolo-supercup",
-   "seriesId": "jesolo-supercup",
-   "title": "Jesolo Supercup (provisional)",
-   "start": "2027-04-09",
-   "end": "2027-04-11",
-   "location": "Pista Azzurra, Jesolo, Italy",
-   "kind": "race"
-  },
-  {
    "id": "garda-supercup-2027-08-19-garda-supercup",
    "seriesId": "garda-supercup",
    "title": "Garda Supercup",
@@ -8955,6 +8946,16 @@
    "location": "Glan y Gors",
    "kind": "race",
    "source": "https://danielricciardoseries.com/arrive-n-drive/shop"
+  },
+  {
+   "id": "jesolo-supercup-2027-04-10-jesolo-supercup",
+   "seriesId": "jesolo-supercup",
+   "title": "Jesolo Supercup",
+   "start": "2027-04-10",
+   "end": "2027-04-11",
+   "location": "Pista Azzurra, Jesolo, Italy",
+   "kind": "race",
+   "source": "https://www.kce-racing.it/24h-jesolo"
   }
  ],
  "restore": [
