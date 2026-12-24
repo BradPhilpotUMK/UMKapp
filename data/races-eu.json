@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:19:06Z",
+ "updated": "2026-12-24T06:22:15Z",
  "country": "eu",
  "series": [
   {
@@ -421,7 +421,7 @@
    "note": "2027 preliminary DASU calendar (hearing ended 30 Nov 2026): DM at Grindsted 28-29 Aug.",
    "book": "https://www.dasu.dk/sportsgrene/karting/kartingkalender-2027",
    "color": "#E040C8",
-   "checked": 1797487486283
+   "checked": 1798093335625
   },
   {
    "id": "sm-karting-sweden",
@@ -432,7 +432,7 @@
    "note": "2027 calendar not published yet.",
    "book": "https://www.sbf.se/",
    "color": "#4C8DFF",
-   "checked": 1797487486283
+   "checked": 1798093335625
   },
   {
    "id": "nm-karting-norway",
@@ -443,7 +443,7 @@
    "note": "2027 NM 25-27 Jun at Andebu (gokarting.no calendar); not yet seen on NBF site.",
    "book": "https://bilsport.no/",
    "color": "#F5A623",
-   "checked": 1797487486283
+   "checked": 1798093335625
   },
   {
    "id": "sm-karting-finland",
@@ -454,7 +454,7 @@
    "note": "Preliminary 2027 SM calendar (AKK, Oct 2026): 5 weekends, venues TBA.",
    "book": "https://kartingsm.fi/",
    "color": "#16C5D9",
-   "checked": 1797487486283
+   "checked": 1798093335625
   },
   {
    "id": "mmcr-karting",
@@ -757,7 +757,7 @@
    "note": "2027 calendar published (Nov 2026): 5 events incl. Cheb (CZ).",
    "book": "https://www.oakc.de/",
    "color": "#FF6B6B",
-   "checked": 1797487449703
+   "checked": 1798093281226
   },
   {
    "id": "de-wakc",
@@ -768,7 +768,7 @@
    "note": "2027 calendar published (Nov 2026): 5 rounds.",
    "book": "https://www.adac-motorsport.de/adac-kart-clubsport",
    "color": "#9BD13B",
-   "checked": 1797487449703
+   "checked": 1798093281226
   },
   {
    "id": "de-nakc",
@@ -779,7 +779,7 @@
    "note": "2027 dates not yet published.",
    "book": "https://www.nakc.de/",
    "color": "#22C3B0",
-   "checked": 1797487449703
+   "checked": 1798093281226
   },
   {
    "id": "de-eifel-erft-cup",
@@ -791,7 +791,7 @@
    "book": "https://www.kcbb.de/index.php/meisterschaften/eifel-erft-cup-info",
    "phone": "+49 2275 913214",
    "color": "#8B6CF0",
-   "checked": 1797487449703
+   "checked": 1798093281226
   },
   {
    "id": "nl-united-karting-series",
@@ -882,7 +882,7 @@
    "note": "2027 calendar (7 rounds) listed on gokarting.no.",
    "book": "https://skcc.se/",
    "color": "#B36BFF",
-   "checked": 1797487449704
+   "checked": 1798093335625
   },
   {
    "id": "se-kart-cup-vast",
@@ -904,7 +904,7 @@
    "note": "2027 calendar PDF lists MKR 1-8; only MKR 1 date readable so far.",
    "book": "https://mkr-karting.se/",
    "color": "#9BD13B",
-   "checked": 1797487449704
+   "checked": 1798093335625
   },
   {
    "id": "se-norrlandscupen",
@@ -912,10 +912,10 @@
    "venue": "Various circuits, northern Sweden",
    "kind": "club",
    "short": "NLC",
-   "note": "2027 dates from SBF competition list (partial).",
+   "note": "2027: 8 rounds and final dated (norrlandscup.se)",
    "book": "https://norrlandscup.se/",
    "color": "#22C3B0",
-   "checked": 1797487449704
+   "checked": 1798093335625
   },
   {
    "id": "no-vestlandsmesterskapet",
@@ -9085,56 +9085,6 @@
    "source": "https://datapolen.se/wp-content/uploads/2026/12/tavlingsdatum26_27-lots.pdf"
   },
   {
-   "id": "se-norrlandscupen-2027-05-16-norrlandscupen--skel",
-   "seriesId": "se-norrlandscupen",
-   "title": "Norrlandscupen (Skellefteå)",
-   "start": "2027-05-16",
-   "end": "2027-05-16",
-   "location": "Skelleftea, Sweden",
-   "kind": "race",
-   "source": "https://datapolen.se/wp-content/uploads/2026/12/tavlingsdatum26_27-lots.pdf"
-  },
-  {
-   "id": "se-norrlandscupen-2027-05-29-nc-round-2",
-   "seriesId": "se-norrlandscupen",
-   "title": "NC Round 2",
-   "start": "2027-05-29",
-   "end": "2027-05-30",
-   "location": "Piteå Motorstadion, Pitea, Sweden",
-   "kind": "race",
-   "source": "https://datapolen.se/wp-content/uploads/2026/12/tavlingsdatum26_27-lots.pdf"
-  },
-  {
-   "id": "se-norrlandscupen-2027-06-20-nc-round-3",
-   "seriesId": "se-norrlandscupen",
-   "title": "NC Round 3",
-   "start": "2027-06-20",
-   "end": "2027-06-20",
-   "location": "Lulea, Sweden",
-   "kind": "race",
-   "source": "https://datapolen.se/wp-content/uploads/2026/12/tavlingsdatum26_27-lots.pdf"
-  },
-  {
-   "id": "se-norrlandscupen-2027-07-04-nc-lycksele",
-   "seriesId": "se-norrlandscupen",
-   "title": "NC Lycksele",
-   "start": "2027-07-04",
-   "end": "2027-07-04",
-   "location": "Lycksele, Sweden",
-   "kind": "race",
-   "source": "https://datapolen.se/wp-content/uploads/2026/12/tavlingsdatum26_27-lots.pdf"
-  },
-  {
-   "id": "se-norrlandscupen-2027-07-30-nc5-and-nc6",
-   "seriesId": "se-norrlandscupen",
-   "title": "NC5 and NC6",
-   "start": "2027-07-30",
-   "end": "2027-08-01",
-   "location": "Vuollerims Kart Ring, Vuollerim, Sweden",
-   "kind": "race",
-   "source": "https://datapolen.se/wp-content/uploads/2026/12/tavlingsdatum26_27-lots.pdf"
-  },
-  {
    "id": "iame-series-benelux-2027-09-05-round-gk4",
    "seriesId": "iame-series-benelux",
    "title": "Round GK4",
@@ -10533,6 +10483,96 @@
    "location": "Kartodromo de Castelo Branco, Castelo Branco, Portugal",
    "kind": "race",
    "source": "https://iberianapex.com/en/events/2027/cpk-castelo-branco-2027/"
+  },
+  {
+   "id": "se-norrlandscupen-2027-05-16-nc-round-1",
+   "seriesId": "se-norrlandscupen",
+   "title": "NC Round 1",
+   "start": "2027-05-16",
+   "end": "2027-05-16",
+   "location": "Skelleftea, Sweden",
+   "kind": "race",
+   "source": "https://www.norrlandscup.se/comp/invitations.php"
+  },
+  {
+   "id": "se-norrlandscupen-2027-05-30-nc-round-2",
+   "seriesId": "se-norrlandscupen",
+   "title": "NC Round 2",
+   "start": "2027-05-30",
+   "end": "2027-05-30",
+   "location": "Pitea Motorstadion, Pitea, Sweden",
+   "kind": "race",
+   "source": "https://www.norrlandscup.se/comp/invitations.php"
+  },
+  {
+   "id": "se-norrlandscupen-2027-06-20-nc-round-3",
+   "seriesId": "se-norrlandscupen",
+   "title": "NC Round 3",
+   "start": "2027-06-20",
+   "end": "2027-06-20",
+   "location": "Lulea, Sweden",
+   "kind": "race",
+   "source": "https://www.norrlandscup.se/comp/invitations.php"
+  },
+  {
+   "id": "se-norrlandscupen-2027-07-03-nc-round-4",
+   "seriesId": "se-norrlandscupen",
+   "title": "NC Round 4",
+   "start": "2027-07-03",
+   "end": "2027-07-03",
+   "location": "Lycksele, Sweden",
+   "kind": "race",
+   "source": "https://www.norrlandscup.se/comp/invitations.php"
+  },
+  {
+   "id": "se-norrlandscupen-2027-07-31-nc-round-5",
+   "seriesId": "se-norrlandscupen",
+   "title": "NC Round 5",
+   "start": "2027-07-31",
+   "end": "2027-07-31",
+   "location": "Vuollerims Kart Ring, Vuollerim, Sweden",
+   "kind": "race",
+   "source": "https://www.norrlandscup.se/comp/invitations.php"
+  },
+  {
+   "id": "se-norrlandscupen-2027-08-01-nc-round-6",
+   "seriesId": "se-norrlandscupen",
+   "title": "NC Round 6",
+   "start": "2027-08-01",
+   "end": "2027-08-01",
+   "location": "Vuollerims Kart Ring, Vuollerim, Sweden",
+   "kind": "race",
+   "source": "https://www.norrlandscup.se/comp/invitations.php"
+  },
+  {
+   "id": "se-norrlandscupen-2027-08-21-nc-round-7",
+   "seriesId": "se-norrlandscupen",
+   "title": "NC Round 7",
+   "start": "2027-08-21",
+   "end": "2027-08-21",
+   "location": "Umea, Sweden",
+   "kind": "race",
+   "source": "https://www.norrlandscup.se/comp/invitations.php"
+  },
+  {
+   "id": "se-norrlandscupen-2027-08-22-nc-round-8",
+   "seriesId": "se-norrlandscupen",
+   "title": "NC Round 8",
+   "start": "2027-08-22",
+   "end": "2027-08-22",
+   "location": "Umea, Sweden",
+   "kind": "race",
+   "source": "https://www.norrlandscup.se/comp/invitations.php"
+  },
+  {
+   "id": "se-norrlandscupen-2027-09-04-nc-final",
+   "seriesId": "se-norrlandscupen",
+   "title": "NC Final",
+   "start": "2027-09-04",
+   "end": "2027-09-04",
+   "location": "Jamtlands MK, Ostersund, Sweden",
+   "kind": "race",
+   "source": "https://www.norrlandscup.se/comp/invitations.php"
   }
  ]
 }
