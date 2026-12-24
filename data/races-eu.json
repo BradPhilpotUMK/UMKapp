@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:04:58Z",
+ "updated": "2026-12-24T06:05:36Z",
  "country": "eu",
  "series": [
   {
@@ -1247,7 +1247,7 @@
    "note": "2027 GRKS Singlesprint, Amateursprint and endurance rounds published (kartradar); GIKC and 25H Grimma under the track",
    "book": "https://linktr.ee/kartcentergrimma",
    "color": "#F5A623",
-   "checked": 1797487342567
+   "checked": 1798092336236
   },
   {
    "id": "ouest-karting-winter-challenge",
@@ -1291,7 +1291,7 @@
    "note": "No 2027 edition published yet",
    "book": "https://kartbaanoldenzaal.nl/en/races/12-hour-race-2026/",
    "color": "#FF6B6B",
-   "checked": 1797487342567
+   "checked": 1798092336236
   },
   {
    "id": "le-mans-karting-endurance",
@@ -1513,7 +1513,7 @@
    "book": "https://www.kartcentrumlelystad.nl/en/race-calendar",
    "phone": "+31 320 284 021",
    "color": "#F5A623",
-   "checked": 1797487252969
+   "checked": 1798092336236
   },
   {
    "id": "kartbaan-oldenzaal",
@@ -1524,7 +1524,7 @@
    "note": "Holiday endurance races and Oct 2027 Kart Masters GPs dated; KBO Cup 2027 not published",
    "book": "https://kartbaanoldenzaal.nl/en/",
    "color": "#16C5D9",
-   "checked": 1797487298412
+   "checked": 1798092336236
   },
   {
    "id": "circuit-de-landsard",
@@ -1535,7 +1535,7 @@
    "note": "1H New Year GP 3 Jan 2027; no other dated events",
    "book": "https://outdoorkarting.nl/",
    "color": "#F5C542",
-   "checked": 1797487298412
+   "checked": 1798092336236
   },
   {
    "id": "euro-indoorkarting-swalmen",
@@ -1546,7 +1546,7 @@
    "note": "KM Winter Cup 9 Jan 2027; Euro Cup 2027 dates not published; NIKC under own series",
    "book": "https://kartcentrum.nl/",
    "color": "#B36BFF",
-   "checked": 1797487298412
+   "checked": 1798092336236
   },
   {
    "id": "kartbahn-ampfing",
@@ -1554,11 +1554,11 @@
    "venue": "Ampfing, Germany",
    "kind": "rtrack",
    "short": "AMP",
-   "note": "2027 SWS 4h/6h/12h/24h races on booking page",
+   "note": "SWS endurances (6h-24h) and 66 Lap Race R1 dated for 2027",
    "book": "https://kartshop-ampfing.de/pages/leihkart-kartbahn",
    "phone": "+49 8636 983190",
    "color": "#FF6B6B",
-   "checked": 1797487298412
+   "checked": 1798092336236
   },
   {
    "id": "rs-kartcenter-bispingen",
@@ -1581,7 +1581,7 @@
    "note": "KCE Wintercup finale 13 Dec and Oliebollen 2H 19 Dec; 2027 not published yet",
    "book": "https://www.kartcenteremsbueren.de",
    "color": "#22C3B0",
-   "checked": 1797487298412
+   "checked": 1798092336236
   },
   {
    "id": "daytona-essen",
@@ -1589,10 +1589,10 @@
    "venue": "Essen, Germany",
    "kind": "rtrack",
    "short": "DAY",
-   "note": "Daytona Liga 17 Dec and 3H Team 19 Dec confirmed; 2027 not published yet",
+   "note": "9H Race4Hospiz Charity Race 27 Feb 2027 dated",
    "book": "https://www.daytona-kartbahn.de",
    "color": "#8B6CF0",
-   "checked": 1797487298412
+   "checked": 1798092336236
   },
   {
    "id": "cockpit-kartarena-bocholt",
@@ -1600,10 +1600,10 @@
    "venue": "Bocholt, Germany",
    "kind": "rtrack",
    "short": "CKA",
-   "note": "CKA Team Cup 2026 ended 5 Dec; 2027 not published yet",
+   "note": "Legends of Karting R3 26 Jun 2027 dated",
    "book": "https://www.cockpit-kartarena.de/",
    "color": "#E3342F",
-   "checked": 1797487298412
+   "checked": 1798092336236
   },
   {
    "id": "kart-center-grimma",
@@ -1614,7 +1614,7 @@
    "note": "GIKC 24-25 Apr and 25H 4-5 Sep 2027; GRKS rounds under their own series",
    "book": "https://linktr.ee/kartcentergrimma",
    "color": "#3BD16F",
-   "checked": 1797487298412
+   "checked": 1798092336236
   },
   {
    "id": "kartbahn-kirchlengern",
@@ -1625,7 +1625,7 @@
    "note": "Winter Cup 12 Dec; Kart Masters Nord GP 11 Apr 2027",
    "book": "https://www.kart2000-online.de/",
    "color": "#E040C8",
-   "checked": 1797487298412
+   "checked": 1798092336236
   },
   {
    "id": "ms-kartcenter-hattingen",
@@ -1636,7 +1636,7 @@
    "note": "No further dated race events published",
    "book": "https://ms-kartcenter-hattingen.de/",
    "color": "#4C8DFF",
-   "checked": 1797487298412
+   "checked": 1798092336236
   },
   {
    "id": "kartbahn-luneburg",
@@ -1644,10 +1644,10 @@
    "venue": "Embsen, Germany",
    "kind": "rtrack",
    "short": "LUN",
-   "note": "2027 Kart Masters Nord GPs 8 May and 17 Oct; Community Race dates not listed",
+   "note": "BKR-Sprint 2027 R1-R10, Kart Masters Nord GPs and KM Endurance 6H R2 dated",
    "book": "https://www.kartbahn-lueneburg.de/",
    "color": "#F5A623",
-   "checked": 1797487298412
+   "checked": 1798092336236
   },
   {
    "id": "ms-kartcenter-kerpen",
@@ -1659,7 +1659,7 @@
    "book": "https://www.ms-kartcenter.de/en",
    "phone": "+49 2273 60190",
    "color": "#16C5D9",
-   "checked": 1797487298412
+   "checked": 1798092336236
   },
   {
    "id": "erftlandring-kerpen",
@@ -1670,7 +1670,7 @@
    "note": "Club circuit; no rental-kart race events published",
    "book": "https://www.kart-club-kerpen.de/dates",
    "color": "#F5C542",
-   "checked": 1797487298412
+   "checked": 1798092336236
   },
   {
    "id": "prokart-raceland-wackersdorf",
@@ -9753,6 +9753,156 @@
    "location": "Karting de Spa-Francorchamps, Stavelot, Belgium",
    "kind": "race",
    "source": "https://kartradar.eu/events/kart-masters-endurance-6h-belgium-r1-2027-04-11-karting-de-spa-francorchamps"
+  },
+  {
+   "id": "kartbahn-ampfing-2027-02-21-66-lap-race-ampfing-",
+   "seriesId": "kartbahn-ampfing",
+   "title": "66 Lap Race Ampfing R1",
+   "start": "2027-02-21",
+   "end": "2027-02-21",
+   "location": "Kartbahn Ampfing, Ampfing, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/66-lap-race-ampfing-r1-2027-02-21-schweppermannring"
+  },
+  {
+   "id": "daytona-essen-2027-02-27-9h-race4hospiz-chari",
+   "seriesId": "daytona-essen",
+   "title": "9H Race4Hospiz Charity Race",
+   "start": "2027-02-27",
+   "end": "2027-02-27",
+   "location": "Daytona Kartbahn Essen, Essen, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/9h-race4hospiz-charity-race-2027-02-27-daytona-kartbahn-essen"
+  },
+  {
+   "id": "cockpit-kartarena-bocholt-2027-06-26-legends-of-karting-r",
+   "seriesId": "cockpit-kartarena-bocholt",
+   "title": "Legends of Karting R3",
+   "start": "2027-06-26",
+   "end": "2027-06-26",
+   "location": "Cockpit Kartarena Bocholt, Bocholt, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/legends-of-karting-r3-2027-06-26-cockpit-kartarena-bocholt"
+  },
+  {
+   "id": "kartbahn-luneburg-2027-04-04-bkr-sprint-r1",
+   "seriesId": "kartbahn-luneburg",
+   "title": "BKR-Sprint R1",
+   "start": "2027-04-04",
+   "end": "2027-04-04",
+   "location": "Kartbahn Lüneburg, Embsen, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/bkr-sprint-r1-2027-04-04-kartbahn-luneburg"
+  },
+  {
+   "id": "kartbahn-luneburg-2027-05-02-bkr-sprint-r2",
+   "seriesId": "kartbahn-luneburg",
+   "title": "BKR-Sprint R2",
+   "start": "2027-05-02",
+   "end": "2027-05-02",
+   "location": "Kartbahn Lüneburg, Embsen, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/bkr-sprint-r2-2027-05-02-kartbahn-luneburg"
+  },
+  {
+   "id": "kartbahn-luneburg-2027-05-08-kart-masters-enduran",
+   "seriesId": "kartbahn-luneburg",
+   "title": "Kart Masters Endurance 6H Niedersachsen R2",
+   "start": "2027-05-08",
+   "end": "2027-05-08",
+   "location": "Kartbahn Lüneburg, Embsen, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/kart-masters-endurance-6h-niedersachsen-r2-2027-05-08-kartbahn-luneburg"
+  },
+  {
+   "id": "kartbahn-luneburg-2027-06-13-bkr-sprint-r3",
+   "seriesId": "kartbahn-luneburg",
+   "title": "BKR-Sprint R3",
+   "start": "2027-06-13",
+   "end": "2027-06-13",
+   "location": "Kartbahn Lüneburg, Embsen, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/bkr-sprint-r3-2027-06-13-kartbahn-luneburg"
+  },
+  {
+   "id": "kartbahn-luneburg-2027-06-27-bkr-sprint-r4",
+   "seriesId": "kartbahn-luneburg",
+   "title": "BKR-Sprint R4",
+   "start": "2027-06-27",
+   "end": "2027-06-27",
+   "location": "Kartbahn Lüneburg, Embsen, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/bkr-sprint-r4-2027-06-27-kartbahn-luneburg"
+  },
+  {
+   "id": "kartbahn-luneburg-2027-07-04-bkr-sprint-r5",
+   "seriesId": "kartbahn-luneburg",
+   "title": "BKR-Sprint R5",
+   "start": "2027-07-04",
+   "end": "2027-07-04",
+   "location": "Kartbahn Lüneburg, Embsen, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/bkr-sprint-r5-2027-07-04-kartbahn-luneburg"
+  },
+  {
+   "id": "kartbahn-luneburg-2027-07-18-bkr-sprint-r6",
+   "seriesId": "kartbahn-luneburg",
+   "title": "BKR-Sprint R6",
+   "start": "2027-07-18",
+   "end": "2027-07-18",
+   "location": "Kartbahn Lüneburg, Embsen, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/bkr-sprint-r6-2027-07-18-kartbahn-luneburg"
+  },
+  {
+   "id": "kartbahn-luneburg-2027-08-08-bkr-sprint-r7",
+   "seriesId": "kartbahn-luneburg",
+   "title": "BKR-Sprint R7",
+   "start": "2027-08-08",
+   "end": "2027-08-08",
+   "location": "Kartbahn Lüneburg, Embsen, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/bkr-sprint-r7-2027-08-08-kartbahn-luneburg"
+  },
+  {
+   "id": "kartbahn-luneburg-2027-08-29-bkr-sprint-r8",
+   "seriesId": "kartbahn-luneburg",
+   "title": "BKR-Sprint R8",
+   "start": "2027-08-29",
+   "end": "2027-08-29",
+   "location": "Kartbahn Lüneburg, Embsen, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/bkr-sprint-r8-2027-08-29-kartbahn-luneburg"
+  },
+  {
+   "id": "kartbahn-luneburg-2027-09-19-bkr-sprint-r9",
+   "seriesId": "kartbahn-luneburg",
+   "title": "BKR-Sprint R9",
+   "start": "2027-09-19",
+   "end": "2027-09-19",
+   "location": "Kartbahn Lüneburg, Embsen, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/bkr-sprint-r9-2027-09-19-kartbahn-luneburg"
+  },
+  {
+   "id": "kartbahn-luneburg-2027-10-31-bkr-sprint-r10",
+   "seriesId": "kartbahn-luneburg",
+   "title": "BKR-Sprint R10",
+   "start": "2027-10-31",
+   "end": "2027-10-31",
+   "location": "Kartbahn Lüneburg, Embsen, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/bkr-sprint-r10-2027-10-31-kartbahn-luneburg"
+  },
+  {
+   "id": "grimma-rental-karting-series-2026-12-30-6h-grks-season-tease",
+   "seriesId": "grimma-rental-karting-series",
+   "title": "6H GRKS Season Teaser 2027",
+   "start": "2026-12-30",
+   "end": "2026-12-30",
+   "location": "Grimma Kart Center, Grimma, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/6h-grks-season-teaser-2027-2026-12-30-grimma-kart-center"
   }
  ]
 }
