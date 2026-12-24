@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:31:20Z",
+ "updated": "2026-12-24T06:33:42Z",
  "country": "us",
  "series": [
   {
@@ -577,7 +577,7 @@
    "note": "Tentative 2027 schedule posted as an image on Facebook only; dates not published in text yet.",
    "book": "https://www.badgerkartclub.com/",
    "color": "#E040C8",
-   "checked": 1797487557108
+   "checked": 1798094022287
   },
   {
    "id": "kca-karting-challenge",
@@ -589,7 +589,7 @@
    "book": "https://kartcircuitautobahn.com/karting-challenge/",
    "phone": "(833) 527-8222",
    "color": "#4C8DFF",
-   "checked": 1797487557108
+   "checked": 1798094022287
   },
   {
    "id": "mid-state-kart-club",
@@ -601,7 +601,7 @@
    "book": "https://www.midstatekartclub.com/",
    "phone": "(309) 241-0504",
    "color": "#F5A623",
-   "checked": 1797487557108
+   "checked": 1798094022287
   },
   {
    "id": "gateway-kartplex",
@@ -613,7 +613,7 @@
    "book": "https://www.gatewaykartplex.com/schedule",
    "phone": "618-219-8515",
    "color": "#16C5D9",
-   "checked": 1797487557108
+   "checked": 1798094022287
   },
   {
    "id": "black-river-kart-club",
@@ -621,10 +621,10 @@
    "venue": "Lorain Ohio KartPlex, Lorain, OH",
    "kind": "club",
    "short": "BRKC",
-   "note": "2027 season (12 rounds, Feb-Dec) announced; round dates not yet readable on the club calendar.",
+   "note": "2027 season: 12 rounds dated (BRKC 2027 event calendar)",
    "book": "https://www.blackriverkartclub.com/",
    "color": "#F5C542",
-   "checked": 1797487557108
+   "checked": 1798094022287
   },
   {
    "id": "ignite-karting-nebraska",
@@ -4702,6 +4702,126 @@
    "location": "Carolina Motorsports Park, Kershaw, SC",
    "kind": "race",
    "source": "https://carolinamotorsportspark.com/events/"
+  },
+  {
+   "id": "black-river-kart-club-2027-04-17-round-1",
+   "seriesId": "black-river-kart-club",
+   "title": "Round 1",
+   "start": "2027-04-17",
+   "end": "2027-04-17",
+   "location": "Lorain Ohio KartPlex, Lorain, OH",
+   "kind": "race",
+   "source": "https://www.blackriverkartclub.com/BRKC-2027-Event-Calendar.pdf"
+  },
+  {
+   "id": "black-river-kart-club-2027-05-01-round-2",
+   "seriesId": "black-river-kart-club",
+   "title": "Round 2",
+   "start": "2027-05-01",
+   "end": "2027-05-01",
+   "location": "Lorain Ohio KartPlex, Lorain, OH",
+   "kind": "race",
+   "source": "https://www.blackriverkartclub.com/BRKC-2027-Event-Calendar.pdf"
+  },
+  {
+   "id": "black-river-kart-club-2027-05-02-round-3",
+   "seriesId": "black-river-kart-club",
+   "title": "Round 3",
+   "start": "2027-05-02",
+   "end": "2027-05-02",
+   "location": "Lorain Ohio KartPlex, Lorain, OH",
+   "kind": "race",
+   "source": "https://www.blackriverkartclub.com/BRKC-2027-Event-Calendar.pdf"
+  },
+  {
+   "id": "black-river-kart-club-2027-05-16-round-4",
+   "seriesId": "black-river-kart-club",
+   "title": "Round 4",
+   "start": "2027-05-16",
+   "end": "2027-05-16",
+   "location": "Lorain Ohio KartPlex, Lorain, OH",
+   "kind": "race",
+   "source": "https://www.blackriverkartclub.com/BRKC-2027-Event-Calendar.pdf"
+  },
+  {
+   "id": "black-river-kart-club-2027-06-12-round-5",
+   "seriesId": "black-river-kart-club",
+   "title": "Round 5",
+   "start": "2027-06-12",
+   "end": "2027-06-12",
+   "location": "Lorain Ohio KartPlex, Lorain, OH",
+   "kind": "race",
+   "source": "https://www.blackriverkartclub.com/BRKC-2027-Event-Calendar.pdf"
+  },
+  {
+   "id": "black-river-kart-club-2027-06-13-round-6",
+   "seriesId": "black-river-kart-club",
+   "title": "Round 6",
+   "start": "2027-06-13",
+   "end": "2027-06-13",
+   "location": "Lorain Ohio KartPlex, Lorain, OH",
+   "kind": "race",
+   "source": "https://www.blackriverkartclub.com/BRKC-2027-Event-Calendar.pdf"
+  },
+  {
+   "id": "black-river-kart-club-2027-07-10-round-7",
+   "seriesId": "black-river-kart-club",
+   "title": "Round 7",
+   "start": "2027-07-10",
+   "end": "2027-07-10",
+   "location": "Lorain Ohio KartPlex, Lorain, OH",
+   "kind": "race",
+   "source": "https://www.blackriverkartclub.com/BRKC-2027-Event-Calendar.pdf"
+  },
+  {
+   "id": "black-river-kart-club-2027-07-18-round-8",
+   "seriesId": "black-river-kart-club",
+   "title": "Round 8",
+   "start": "2027-07-18",
+   "end": "2027-07-18",
+   "location": "Lorain Ohio KartPlex, Lorain, OH",
+   "kind": "race",
+   "source": "https://www.blackriverkartclub.com/BRKC-2027-Event-Calendar.pdf"
+  },
+  {
+   "id": "black-river-kart-club-2027-08-14-round-9",
+   "seriesId": "black-river-kart-club",
+   "title": "Round 9",
+   "start": "2027-08-14",
+   "end": "2027-08-14",
+   "location": "Lorain Ohio KartPlex, Lorain, OH",
+   "kind": "race",
+   "source": "https://www.blackriverkartclub.com/BRKC-2027-Event-Calendar.pdf"
+  },
+  {
+   "id": "black-river-kart-club-2027-08-15-round-10",
+   "seriesId": "black-river-kart-club",
+   "title": "Round 10",
+   "start": "2027-08-15",
+   "end": "2027-08-15",
+   "location": "Lorain Ohio KartPlex, Lorain, OH",
+   "kind": "race",
+   "source": "https://www.blackriverkartclub.com/BRKC-2027-Event-Calendar.pdf"
+  },
+  {
+   "id": "black-river-kart-club-2027-09-19-round-11",
+   "seriesId": "black-river-kart-club",
+   "title": "Round 11",
+   "start": "2027-09-19",
+   "end": "2027-09-19",
+   "location": "Lorain Ohio KartPlex, Lorain, OH",
+   "kind": "race",
+   "source": "https://www.blackriverkartclub.com/BRKC-2027-Event-Calendar.pdf"
+  },
+  {
+   "id": "black-river-kart-club-2027-10-02-round-12",
+   "seriesId": "black-river-kart-club",
+   "title": "Round 12",
+   "start": "2027-10-02",
+   "end": "2027-10-02",
+   "location": "Lorain Ohio KartPlex, Lorain, OH",
+   "kind": "race",
+   "source": "https://www.blackriverkartclub.com/BRKC-2027-Event-Calendar.pdf"
   }
  ]
 }
