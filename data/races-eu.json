@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:04:29Z",
+ "updated": "2026-12-24T06:04:58Z",
  "country": "eu",
  "series": [
   {
@@ -1123,10 +1123,10 @@
    "venue": "Europe, multiple venues",
    "kind": "rental",
    "short": "FKB",
-   "note": "FK Belgium 2027 (10 race days) announced; dates not published yet",
+   "note": "FK Belgium 2027 rounds R1, R3-R6, R8-R12 and FK Wallonie/Vlaanderen dates (kartradar); R2 and R7 not listed",
    "book": "https://www.formulakarting.be/formula-karting-belgium/",
    "color": "#16C5D9",
-   "checked": 1798092182231
+   "checked": 1798092298427
   },
   {
    "id": "benelux-national-kart-championship",
@@ -1445,7 +1445,7 @@
    "note": "2027 own race calendar not published yet (24H, BNL, IAME, RMC, FIA under their own series)",
    "book": "https://www.kartinggenk.be/en",
    "color": "#22C3B0",
-   "checked": 1797487342567
+   "checked": 1798092298427
   },
   {
    "id": "karting-des-fagnes",
@@ -1456,7 +1456,7 @@
    "note": "2027 KFT Sprint and Endurance rounds published (kartradar); 24H KDF, BKS and BNL under own series",
    "book": "https://kartingdesfagnes.be/en/",
    "color": "#8B6CF0",
-   "checked": 1797487342567
+   "checked": 1798092298427
   },
   {
    "id": "karting-spa-francorchamps",
@@ -1464,11 +1464,11 @@
    "venue": "Stavelot, Belgium",
    "kind": "rtrack",
    "short": "SPA",
-   "note": "Kart Masters NRW 10 Apr 2027; 24H Spa (KCE) under KCE/WEK, Teesside Spa 24H under 24 Hour Series",
+   "note": "Kart Masters NRW 10 Apr and Kart Masters Endurance 6H R1 11 Apr 2027; 24H Spa (KCE) under KCE/WEK, Teesside Spa 24H under 24 Hour Series",
    "book": "https://www.francorchamps-karting.be/",
    "phone": "+32 87 27 58 54",
    "color": "#E3342F",
-   "checked": 1797487255402
+   "checked": 1798092298427
   },
   {
    "id": "experience-factory-eupen",
@@ -1476,10 +1476,10 @@
    "venue": "Eupen, Belgium",
    "kind": "rtrack",
    "short": "EUP",
-   "note": "Autumn Series R11-R12 and Grand Finale (29 Dec) confirmed; 2027 series not published yet",
+   "note": "Autumn Series Grand Finale 29 Dec and 12H by Night 10-11 Apr 2027 dated",
    "book": "https://www.experience-factory.com/eupen/",
    "color": "#3BD16F",
-   "checked": 1797487298412
+   "checked": 1798092298427
   },
   {
    "id": "jmk-liege",
@@ -1490,7 +1490,7 @@
    "note": "JMK Liège Challenge 2027: 10 sprint dates plus 1H By Night endurance 29 Jan published",
    "book": "https://www.jmkarting.com/",
    "color": "#E040C8",
-   "checked": 1797487252969
+   "checked": 1798092298427
   },
   {
    "id": "goodwill-karting",
@@ -1501,7 +1501,7 @@
    "note": "No own race events dated; BNKC 2027 (18-19 Sep) under its own series",
    "book": "https://www.goodwillkarting.be/en",
    "color": "#4C8DFF",
-   "checked": 1797487298412
+   "checked": 1798092298427
   },
   {
    "id": "kartcentrum-lelystad",
@@ -9613,6 +9613,146 @@
    "location": "Karting Cardedeu, Cardedeu, Spain",
    "kind": "race",
    "source": "https://kartradar.eu/events/events-karts-sprint-race-2027-01-09-karting-cardedeu"
+  },
+  {
+   "id": "formula-karting-belgium-2027-02-13-formula-karting-belg",
+   "seriesId": "formula-karting-belgium",
+   "title": "Formula Karting Belgium R1",
+   "start": "2027-02-13",
+   "end": "2027-02-13",
+   "location": "Fastlane Bilzen, Belgium",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/formula-karting-belgium-r1-2027-02-13-fastlane-bilzen"
+  },
+  {
+   "id": "formula-karting-belgium-2027-03-13-formula-karting-belg",
+   "seriesId": "formula-karting-belgium",
+   "title": "Formula Karting Belgium R3",
+   "start": "2027-03-13",
+   "end": "2027-03-13",
+   "location": "Karting Spa-Francorchamps, Belgium",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/formula-karting-belgium-r3-2027-03-13-karting-spa-francorchamps"
+  },
+  {
+   "id": "formula-karting-belgium-2027-04-03-formula-karting-belg",
+   "seriesId": "formula-karting-belgium",
+   "title": "Formula Karting Belgium R4",
+   "start": "2027-04-03",
+   "end": "2027-04-03",
+   "location": "Extreme Kart Herselt, Belgium",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/formula-karting-belgium-r4-2027-04-03-extreme-kart-herselt"
+  },
+  {
+   "id": "formula-karting-belgium-2027-04-17-formula-karting-belg",
+   "seriesId": "formula-karting-belgium",
+   "title": "Formula Karting Belgium R5",
+   "start": "2027-04-17",
+   "end": "2027-04-17",
+   "location": "HD Kart, Belgium",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/formula-karting-belgium-r5-2027-04-17-hd-kart"
+  },
+  {
+   "id": "formula-karting-belgium-2027-05-15-formula-karting-belg",
+   "seriesId": "formula-karting-belgium",
+   "title": "Formula Karting Belgium R6",
+   "start": "2027-05-15",
+   "end": "2027-05-15",
+   "location": "Worldkarts Sint-Niklaas, Belgium",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/formula-karting-belgium-r6-2027-05-15-worldkarts-sint-niklaas"
+  },
+  {
+   "id": "formula-karting-belgium-2027-06-13-formula-karting-belg",
+   "seriesId": "formula-karting-belgium",
+   "title": "Formula Karting Belgium R8",
+   "start": "2027-06-13",
+   "end": "2027-06-13",
+   "location": "Goodwill Karting Olen, Belgium",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/formula-karting-belgium-r8-2027-06-13-goodwill-karting-olen"
+  },
+  {
+   "id": "formula-karting-belgium-2027-07-03-formula-karting-wall",
+   "seriesId": "formula-karting-belgium",
+   "title": "Formula Karting Wallonie and Vlaanderen",
+   "start": "2027-07-03",
+   "end": "2027-07-03",
+   "location": "Karting Spa-Francorchamps, Belgium",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/formula-karting-wallonie-and-vlaanderen-2027-07-03-karting-spa-francorchamps"
+  },
+  {
+   "id": "formula-karting-belgium-2027-08-28-formula-karting-belg",
+   "seriesId": "formula-karting-belgium",
+   "title": "Formula Karting Belgium R9",
+   "start": "2027-08-28",
+   "end": "2027-08-28",
+   "location": "The District, Belgium",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/formula-karting-belgium-r9-2027-08-28-the-district"
+  },
+  {
+   "id": "formula-karting-belgium-2027-09-12-formula-karting-vlaa",
+   "seriesId": "formula-karting-belgium",
+   "title": "Formula Karting Vlaanderen",
+   "start": "2027-09-12",
+   "end": "2027-09-12",
+   "location": "Karting Spa-Francorchamps, Belgium",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/formula-karting-vlaanderen-2027-09-12-karting-spa-francorchamps"
+  },
+  {
+   "id": "formula-karting-belgium-2027-10-02-formula-karting-belg",
+   "seriesId": "formula-karting-belgium",
+   "title": "Formula Karting Belgium R10",
+   "start": "2027-10-02",
+   "end": "2027-10-02",
+   "location": "Liege Karting, Belgium",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/formula-karting-belgium-r10-2027-10-02-liege-karting"
+  },
+  {
+   "id": "formula-karting-belgium-2027-10-23-formula-karting-belg",
+   "seriesId": "formula-karting-belgium",
+   "title": "Formula Karting Belgium R11",
+   "start": "2027-10-23",
+   "end": "2027-10-23",
+   "location": "Worldkarts Kortrijk, Belgium",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/formula-karting-belgium-r11-2027-10-23-worldkarts-kortrijk"
+  },
+  {
+   "id": "formula-karting-belgium-2027-11-06-formula-karting-belg",
+   "seriesId": "formula-karting-belgium",
+   "title": "Formula Karting Belgium R12",
+   "start": "2027-11-06",
+   "end": "2027-11-06",
+   "location": "Karting Spa-Francorchamps, Belgium",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/formula-karting-belgium-r12-2027-11-06-karting-spa-francorchamps"
+  },
+  {
+   "id": "experience-factory-eupen-2027-04-10-12h-by-night",
+   "seriesId": "experience-factory-eupen",
+   "title": "12H by Night",
+   "start": "2027-04-10",
+   "end": "2027-04-11",
+   "location": "Experience Factory Eupen, Eupen, Belgium",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/12h-by-night-2027-2027-04-10-experience-factory-eupen"
+  },
+  {
+   "id": "karting-spa-francorchamps-2027-04-11-kart-masters-enduran",
+   "seriesId": "karting-spa-francorchamps",
+   "title": "Kart Masters Endurance 6H Belgium R1",
+   "start": "2027-04-11",
+   "end": "2027-04-11",
+   "location": "Karting de Spa-Francorchamps, Stavelot, Belgium",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/kart-masters-endurance-6h-belgium-r1-2027-04-11-karting-de-spa-francorchamps"
   }
  ]
 }
