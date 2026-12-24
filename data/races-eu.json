@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:17:02Z",
+ "updated": "2026-12-24T06:18:16Z",
  "country": "eu",
  "series": [
   {
@@ -385,10 +385,10 @@
    "venue": "Portugal, multiple venues",
    "kind": "national",
    "short": "CPK",
-   "note": "Taca de Portugal 21-22 Nov 2026 confirmed on FPAK calendar. 2027 calendar not published yet.",
+   "note": "2027 Campeonato de Portugal CPK1-CPK5 dated (FPAK calendar via Iberian Apex)",
    "book": "https://www.fpak.pt/calendario",
    "color": "#8B6CF0",
-   "checked": 1797487486283
+   "checked": 1798093096115
   },
   {
    "id": "nk-iame-netherlands",
@@ -465,7 +465,7 @@
    "note": "2027 calendar not published yet.",
    "book": "https://www.autoklub.cz/",
    "color": "#F5C542",
-   "checked": 1797487486283
+   "checked": 1798093096115
   },
   {
    "id": "austria-kart-staatsmeisterschaft",
@@ -498,7 +498,7 @@
    "note": "2027 calendar not published yet.",
    "book": "https://www.mnasz.hu/",
    "color": "#9BD13B",
-   "checked": 1797487486284
+   "checked": 1798093096115
   },
   {
    "id": "it-kartsport-circuit-ksc",
@@ -735,7 +735,7 @@
    "note": "2027 dates not yet published.",
    "book": "https://www.fpak.pt/campeonatos/2026/karting/ekpt",
    "color": "#F5C542",
-   "checked": 1797487449703
+   "checked": 1798093096115
   },
   {
    "id": "pt-karting-madeira",
@@ -746,7 +746,7 @@
    "note": "Trofeu 2026 ended 1 Nov (Faial 5); Taca da Madeira 13 Dec 2026. 2027 not yet published.",
    "book": "https://www.fpak.pt/campeonatos/2026/karting/tfkm",
    "color": "#B36BFF",
-   "checked": 1797487449703
+   "checked": 1798093096115
   },
   {
    "id": "de-oakc",
@@ -937,7 +937,7 @@
    "note": "2027 MP/MSR/RMC calendar released 19 Nov 2026 as an image only; dates not yet published in text.",
    "book": "https://www.autoklub.cz/serial/moravsky-pohar-4/",
    "color": "#E3342F",
-   "checked": 1797487437580
+   "checked": 1798093096115
   },
   {
    "id": "cz-pohar-acr-karting",
@@ -948,7 +948,7 @@
    "note": "2027 Czech Kart Open: 6 weekends (Apr Vysoké Mýto to Sep Wackersdorf, Třinec twice); only the opener is dated so far.",
    "book": "https://www.autoklub.cz/serial/pohar-acr-v-kartingu-6/",
    "color": "#3BD16F",
-   "checked": 1797487437580
+   "checked": 1798093096115
   },
   {
    "id": "at-amf-karting-pokal",
@@ -10483,6 +10483,56 @@
    "location": "Karting Spa-Francorchamps, Stavelot, Belgium",
    "kind": "race",
    "source": "https://www.fknederland.nl/kalender"
+  },
+  {
+   "id": "portugal-karting-2027-03-20-cpk1",
+   "seriesId": "portugal-karting",
+   "title": "CPK1",
+   "start": "2027-03-20",
+   "end": "2027-03-21",
+   "location": "Kartodromo de Viana do Castelo, Viana do Castelo, Portugal",
+   "kind": "race",
+   "source": "https://iberianapex.com/en/events/2027/cpk-viana-2027/"
+  },
+  {
+   "id": "portugal-karting-2027-05-08-cpk2",
+   "seriesId": "portugal-karting",
+   "title": "CPK2",
+   "start": "2027-05-08",
+   "end": "2027-05-09",
+   "location": "Kartodromo do Bombarral, Bombarral, Portugal",
+   "kind": "race",
+   "source": "https://iberianapex.com/en/events/2027/cpk-bombarral-2027/"
+  },
+  {
+   "id": "portugal-karting-2027-06-05-cpk3",
+   "seriesId": "portugal-karting",
+   "title": "CPK3",
+   "start": "2027-06-05",
+   "end": "2027-06-06",
+   "location": "Kartodromo Internacional de Braga, Braga, Portugal",
+   "kind": "race",
+   "source": "https://iberianapex.com/en/events/2027/cpk-braga-2027/"
+  },
+  {
+   "id": "portugal-karting-2027-07-10-cpk4",
+   "seriesId": "portugal-karting",
+   "title": "CPK4",
+   "start": "2027-07-10",
+   "end": "2027-07-11",
+   "location": "Kartodromo Internacional de Palmela, Palmela, Portugal",
+   "kind": "race",
+   "source": "https://iberianapex.com/en/events/2027/cpk-palmela-2027/"
+  },
+  {
+   "id": "portugal-karting-2027-10-02-cpk5",
+   "seriesId": "portugal-karting",
+   "title": "CPK5",
+   "start": "2027-10-02",
+   "end": "2027-10-03",
+   "location": "Kartodromo de Castelo Branco, Castelo Branco, Portugal",
+   "kind": "race",
+   "source": "https://iberianapex.com/en/events/2027/cpk-castelo-branco-2027/"
   }
  ]
 }
