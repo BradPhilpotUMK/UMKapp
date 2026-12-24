@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:38:33Z",
+ "updated": "2026-12-24T06:39:51Z",
  "country": "us",
  "series": [
   {
@@ -222,7 +222,7 @@
    "note": "2027: five race weekends published on FLKC schedule (Orlando Kart Center opener Feb 5-7).",
    "book": "https://floridakarting.com/",
    "color": "#B36BFF",
-   "checked": 1797487598567
+   "checked": 1798094391406
   },
   {
    "id": "t4-series-usa",
@@ -230,10 +230,10 @@
    "venue": "US, multiple venues",
    "kind": "national",
    "short": "T4",
-   "note": "T4 Night Shootout Dec 12, 2026 confirmed; 2027 dates not published yet.",
+   "note": "2027 T4 classes run within host championships (AMR Karting Challenge, TSRS, FLKC, Orlando Cup and others), listed under those series",
    "book": "https://t4seriesusa.com/",
    "color": "#FF6B6B",
-   "checked": 1797487598567
+   "checked": 1798094391406
   },
   {
    "id": "ikf-sprint-grand-nationals",
@@ -436,7 +436,7 @@
    "note": "2027 season (60th anniversary): 13 rounds announced; dates beyond the highlights not yet seen in full.",
    "book": "https://www.northflkarting.com/club-schedule/",
    "color": "#E040C8",
-   "checked": 1797487588171
+   "checked": 1798094391406
   },
   {
    "id": "amr-karting-challenge",
@@ -444,10 +444,10 @@
    "venue": "AMR Homestead-Miami Motorplex, Homestead, FL",
    "kind": "club",
    "short": "AMRKC",
-   "note": "Round 11 (Dec 20) + banquet confirmed. 2027 schedule not published yet.",
+   "note": "2027 Rounds 1 (10 Jan) and 2 (21 Feb) dated via T4 Series USA calendar (provisional)",
    "book": "https://www.amrmotorplex.com/race-events/kart-owner-events/amr-motorplex-karting-challenge-2026",
    "color": "#4C8DFF",
-   "checked": 1797487588171
+   "checked": 1798094391406
   },
   {
    "id": "bushnell-cks",
@@ -459,7 +459,7 @@
    "book": "https://bushnellmotorsportspark.com/championship-kart-series-2",
    "phone": "352-568-0778",
    "color": "#F5A623",
-   "checked": 1797487588172
+   "checked": 1798094391406
   },
   {
    "id": "orlando-cup",
@@ -467,11 +467,11 @@
    "venue": "Orlando Kart Center, Orlando, FL",
    "kind": "club",
    "short": "OKC",
-   "note": "No future dates published on OKC page.",
+   "note": "2027 Round 1 (4 Apr) dated via T4 Series USA calendar (provisional)",
    "book": "https://orlandokartcenter.com/orlando-cup",
    "phone": "(407) 480-2477",
    "color": "#16C5D9",
-   "checked": 1797487588172
+   "checked": 1798094391406
   },
   {
    "id": "trackhouse-karting-challenge",
@@ -483,7 +483,7 @@
    "book": "https://trackhousemotorplex.com/events/2026-karting-challenge",
    "phone": "704-696-2926",
    "color": "#F5C542",
-   "checked": 1797487588172
+   "checked": 1798094391406
   },
   {
    "id": "amp-kart-championship",
@@ -495,7 +495,7 @@
    "book": "https://www.atlantamotorsportspark.com/race-series",
    "phone": "(678) 941-1679",
    "color": "#B36BFF",
-   "checked": 1797487588172
+   "checked": 1798094391406
   },
   {
    "id": "sandy-hook-club-kart",
@@ -4822,6 +4822,36 @@
    "location": "K1 Speed centers, multiple states, USA",
    "kind": "race",
    "source": "https://www.k1speed.com/state-championships.html"
+  },
+  {
+   "id": "amr-karting-challenge-2027-01-10-round-1",
+   "seriesId": "amr-karting-challenge",
+   "title": "Round 1",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "location": "AMR Homestead-Miami Motorplex, Homestead, FL",
+   "kind": "race",
+   "source": "https://tillotson.ie/t4-series-usa/"
+  },
+  {
+   "id": "amr-karting-challenge-2027-02-21-round-2",
+   "seriesId": "amr-karting-challenge",
+   "title": "Round 2",
+   "start": "2027-02-21",
+   "end": "2027-02-21",
+   "location": "AMR Homestead-Miami Motorplex, Homestead, FL",
+   "kind": "race",
+   "source": "https://tillotson.ie/t4-series-usa/"
+  },
+  {
+   "id": "orlando-cup-2027-04-04-round-1",
+   "seriesId": "orlando-cup",
+   "title": "Round 1",
+   "start": "2027-04-04",
+   "end": "2027-04-04",
+   "location": "Orlando Kart Center, Orlando, FL",
+   "kind": "race",
+   "source": "https://tillotson.ie/t4-series-usa/"
   }
  ]
 }
