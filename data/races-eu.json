@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:22:15Z",
+ "updated": "2026-12-24T06:23:14Z",
  "country": "eu",
  "series": [
   {
@@ -377,7 +377,7 @@
    "note": "2027 provisional calendar (RFEDA, 15 Dec 2026): 4 rounds, pending General Assembly approval.",
    "book": "https://cek.rfeda.es/",
    "color": "#22C3B0",
-   "checked": 1797487419610
+   "checked": 1798093394054
   },
   {
    "id": "portugal-karting",
@@ -580,7 +580,7 @@
    "note": "2027 Kart Mag calendar published (4 events).",
    "book": "https://www.kartmag.fr/epreuves-kmo-des-courses-de-reference",
    "color": "#F5A623",
-   "checked": 1797487419610
+   "checked": 1798093394054
   },
   {
    "id": "fr-atlantic-trophee",
@@ -591,7 +591,7 @@
    "note": "2027 calendar: 7 events, all dated (media-kart 2027 calendar)",
    "book": "https://karting-aquitaine.fr/",
    "color": "#16C5D9",
-   "checked": 1797487419610
+   "checked": 1798093394054
   },
   {
    "id": "fr-seranne-trophy",
@@ -624,7 +624,7 @@
    "note": "2026 edition held 28-29 Nov at Salbris; 2027 date not yet published.",
    "book": "https://media-kart.com/calendrier-2026-dates",
    "color": "#FF6B6B",
-   "checked": 1797487419610
+   "checked": 1798093394054
   },
   {
    "id": "fr-nsk-3mk",
@@ -636,7 +636,7 @@
    "book": "https://www.3mkevents.com/",
    "phone": "+33 240 384 388",
    "color": "#9BD13B",
-   "checked": 1797487419610
+   "checked": 1798093394054
   },
   {
    "id": "fr-roger-gaillard-trophy",
@@ -680,7 +680,7 @@
    "note": "2027 round at MotorLand Aragon 12-13 Jun (circuit calendar); other dates not yet published",
    "book": "https://fedacv.com/karting/",
    "color": "#3BD16F",
-   "checked": 1797487419610
+   "checked": 1798093394054
   },
   {
    "id": "es-campeonato-andalucia-karting",
