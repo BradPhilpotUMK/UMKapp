@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:15:45Z",
+ "updated": "2026-12-24T06:17:02Z",
  "country": "eu",
  "series": [
   {
@@ -399,7 +399,7 @@
    "note": "2027 calendar not published yet.",
    "book": "https://www.nkiame.nl/",
    "color": "#E3342F",
-   "checked": 1797487486283
+   "checked": 1798093022263
   },
   {
    "id": "iame-series-benelux",
@@ -410,7 +410,7 @@
    "note": "2027 calendar published on IAME site (7 events incl. GK4 round at Eindhoven)",
    "book": "https://www.iame-motorsport.com/iame-series-benelux",
    "color": "#3BD16F",
-   "checked": 1797487486283
+   "checked": 1798093022263
   },
   {
    "id": "dasu-dm-karting",
@@ -827,7 +827,7 @@
    "book": "https://www.chrono.nl/nk-4-takt/winter-serie-4-takt/",
    "phone": "+31 6 53 81 44 37",
    "color": "#E040C8",
-   "checked": 1797487449703
+   "checked": 1798093022263
   },
   {
    "id": "be-gk4-kart-series",
@@ -849,7 +849,7 @@
    "note": "2027 BNL calendar published; listed under BNL Karting Series.",
    "book": "https://www.bnlkartingseries.com/",
    "color": "#F5A623",
-   "checked": 1797487449704
+   "checked": 1798093022263
   },
   {
    "id": "be-karting-des-fagnes-club",
@@ -1060,7 +1060,7 @@
    "note": "KGEC 2026 closes with 100 Miles on 21 Nov; 24 Hours Endurance Race 1-2 May 2027 confirmed. Rest of 2027 KGEC calendar not yet published.",
    "book": "https://www.kartinggenkendurance.be/en/race/24-hours-endurance-race~frfdpg4xw0",
    "color": "#8B6CF0",
-   "checked": 1797487437580
+   "checked": 1798093022263
   },
   {
    "id": "kdf-24h-mariembourg",
@@ -1071,7 +1071,7 @@
    "note": "24-hour team race with Sodi RT10 390cc; 2027 edition 24-25 Apr.",
    "book": "https://kartingdesfagnes.be/en/24h",
    "color": "#E3342F",
-   "checked": 1797487437580
+   "checked": 1798093022263
   },
   {
    "id": "belgian-karting-series",
@@ -1082,7 +1082,7 @@
    "note": "2026 season ended 15 Nov (Mariembourg 6H); 2027 dates not published yet",
    "book": "https://belgiankartingseries.com/",
    "color": "#3BD16F",
-   "checked": 1797487437580
+   "checked": 1798093022263
   },
   {
    "id": "dutch-24h-lelystad",
@@ -1093,7 +1093,7 @@
    "note": "2027 April and October editions dated",
    "book": "https://www.kartcentrumlelystad.nl/en/dutch24h",
    "color": "#E040C8",
-   "checked": 1797487437580
+   "checked": 1798093022263
   },
   {
    "id": "drs-nationals",
@@ -1101,10 +1101,10 @@
    "venue": "Europe, multiple venues",
    "kind": "rental",
    "short": "DRS",
-   "note": "2026 season over; 2027 GP venues being announced on social media, dates not published yet",
+   "note": "2027: 8 GPs March-November announced, entries open; dates not listed yet",
    "book": "https://www.dutchracingseries.nl/",
    "color": "#4C8DFF",
-   "checked": 1797487437580
+   "checked": 1798093022263
   },
   {
    "id": "formula-karting-nederland",
@@ -1112,10 +1112,10 @@
    "venue": "Europe, multiple venues",
    "kind": "rental",
    "short": "FKN",
-   "note": "R10 Lelystad 13 Dec 2026 confirmed; 2027 calendar not published yet",
+   "note": "2027 calendar published: 9 races (fknederland.nl)",
    "book": "https://www.fknederland.nl/",
    "color": "#F5A623",
-   "checked": 1797487437580
+   "checked": 1798093022263
   },
   {
    "id": "formula-karting-belgium",
@@ -10393,6 +10393,96 @@
    "location": "KNA Klepp, Norway",
    "kind": "race",
    "source": "https://gokarting.no/se/series/vestlandsmesterskapet.html"
+  },
+  {
+   "id": "formula-karting-nederland-2027-02-28-race-1",
+   "seriesId": "formula-karting-nederland",
+   "title": "Race 1",
+   "start": "2027-02-28",
+   "end": "2027-02-28",
+   "location": "Karting Emmen, Emmen, Netherlands",
+   "kind": "race",
+   "source": "https://www.fknederland.nl/kalender"
+  },
+  {
+   "id": "formula-karting-nederland-2027-04-11-race-2",
+   "seriesId": "formula-karting-nederland",
+   "title": "Race 2",
+   "start": "2027-04-11",
+   "end": "2027-04-11",
+   "location": "Kartbaan Oldenzaal, Oldenzaal, Netherlands",
+   "kind": "race",
+   "source": "https://www.fknederland.nl/kalender"
+  },
+  {
+   "id": "formula-karting-nederland-2027-05-23-race-3",
+   "seriesId": "formula-karting-nederland",
+   "title": "Race 3",
+   "start": "2027-05-23",
+   "end": "2027-05-23",
+   "location": "Karting Spa-Francorchamps, Stavelot, Belgium",
+   "kind": "race",
+   "source": "https://www.fknederland.nl/kalender"
+  },
+  {
+   "id": "formula-karting-nederland-2027-06-27-race-4",
+   "seriesId": "formula-karting-nederland",
+   "title": "Race 4",
+   "start": "2027-06-27",
+   "end": "2027-06-27",
+   "location": "Circuit Park Berghem, Berghem, Netherlands",
+   "kind": "race",
+   "source": "https://www.fknederland.nl/kalender"
+  },
+  {
+   "id": "formula-karting-nederland-2027-07-11-race-5",
+   "seriesId": "formula-karting-nederland",
+   "title": "Race 5",
+   "start": "2027-07-11",
+   "end": "2027-07-11",
+   "location": "Kartfabrique, Eindhoven, Netherlands",
+   "kind": "race",
+   "source": "https://www.fknederland.nl/kalender"
+  },
+  {
+   "id": "formula-karting-nederland-2027-09-05-race-6",
+   "seriesId": "formula-karting-nederland",
+   "title": "Race 6",
+   "start": "2027-09-05",
+   "end": "2027-09-05",
+   "location": "Circuit Park Berghem, Berghem, Netherlands",
+   "kind": "race",
+   "source": "https://www.fknederland.nl/kalender"
+  },
+  {
+   "id": "formula-karting-nederland-2027-09-26-race-7",
+   "seriesId": "formula-karting-nederland",
+   "title": "Race 7",
+   "start": "2027-09-26",
+   "end": "2027-09-26",
+   "location": "Karting Emmen, Emmen, Netherlands",
+   "kind": "race",
+   "source": "https://www.fknederland.nl/kalender"
+  },
+  {
+   "id": "formula-karting-nederland-2027-10-17-race-8",
+   "seriesId": "formula-karting-nederland",
+   "title": "Race 8",
+   "start": "2027-10-17",
+   "end": "2027-10-17",
+   "location": "Kartbaan Oldenzaal, Oldenzaal, Netherlands",
+   "kind": "race",
+   "source": "https://www.fknederland.nl/kalender"
+  },
+  {
+   "id": "formula-karting-nederland-2027-11-07-race-9",
+   "seriesId": "formula-karting-nederland",
+   "title": "Race 9",
+   "start": "2027-11-07",
+   "end": "2027-11-07",
+   "location": "Karting Spa-Francorchamps, Stavelot, Belgium",
+   "kind": "race",
+   "source": "https://www.fknederland.nl/kalender"
   }
  ]
 }
