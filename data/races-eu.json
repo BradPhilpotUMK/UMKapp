@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:24:43Z",
+ "updated": "2026-12-24T06:25:26Z",
  "country": "eu",
  "series": [
   {
@@ -121,7 +121,7 @@
    "note": "2027 Grand Finals at Kartodromo Las Perdices, Melipilla, Chile (27 Nov-4 Dec), outside Europe.",
    "book": "https://grandfinals.rotax-racing.com/",
    "color": "#8B6CF0",
-   "checked": 1797487405327
+   "checked": 1798093526863
   },
   {
    "id": "rotax-max-challenge-switzerland",
@@ -267,7 +267,7 @@
    "note": "55th edition 11-14 Nov 2027 (official site)",
    "book": "https://www.trofeodelleindustrie.it/",
    "color": "#E3342F",
-   "checked": 1797487405327
+   "checked": 1798093526863
   },
   {
    "id": "trofeo-andrea-margutti",
@@ -275,10 +275,10 @@
    "venue": "Italy",
    "kind": "national",
    "short": "TAM",
-   "note": "38th edition 19-21 Mar 2027 (Lonato)",
+   "note": "38th edition 18-21 Mar 2027 (official site)",
    "book": "https://www.acisport.it/it/cik/home",
    "color": "#3BD16F",
-   "checked": 1797487405327
+   "checked": 1798093526863
   },
   {
    "id": "aci-karting-italian-championship",
@@ -8105,16 +8105,6 @@
    "source": "https://kartradar.eu/events/dual-power-series-r12-2026-12-13-lange-motokeskus"
   },
   {
-   "id": "trofeo-andrea-margutti-2027-03-19-38th-trofeo-andrea-m",
-   "seriesId": "trofeo-andrea-margutti",
-   "title": "38th Trofeo Andrea Margutti",
-   "start": "2027-03-19",
-   "end": "2027-03-21",
-   "location": "South Garda Karting, Lonato del Garda, Italy",
-   "kind": "race",
-   "source": "https://www.motorsport-xl.de/kalender/kartsport-termine-2027.html"
-  },
-  {
    "id": "iame-warriors-final-2027-10-25-iame-warriors-final-",
    "seriesId": "iame-warriors-final",
    "title": "IAME Warriors Final 2027",
@@ -10633,6 +10623,16 @@
    "location": "Franciacorta Karting Track, Castrezzato, Italy",
    "kind": "race",
    "source": "https://www.franciacortakartingtrack.com/wp-content/uploads/2026/12/CALENDARIO-RACE-2027-REV1.pdf"
+  },
+  {
+   "id": "trofeo-andrea-margutti-2027-03-18-38th-trofeo-andrea-m",
+   "seriesId": "trofeo-andrea-margutti",
+   "title": "38th Trofeo Andrea Margutti",
+   "start": "2027-03-18",
+   "end": "2027-03-21",
+   "location": "South Garda Karting, Lonato del Garda, Italy",
+   "kind": "race",
+   "source": "https://trofeomargutti.com/"
   }
  ]
 }
