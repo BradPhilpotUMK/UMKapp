@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T06:07:02Z",
+ "updated": "2026-12-24T06:01:12Z",
  "country": "eu",
  "series": [
   {
@@ -110,7 +110,7 @@
    "note": "2027 calendar published Oct 2026 (Winter Cup + 4 rounds); race day only; pending FIA/ASN.",
    "book": "https://www.rotaxmaxchallenge-eurotrophy.com/",
    "color": "#22C3B0",
-   "checked": 1797487047643
+   "checked": 1798092072324
   },
   {
    "id": "rotax-max-grand-finals",
@@ -165,7 +165,7 @@
    "note": "2027 calendar published on organiser site (7 rounds); dates may change.",
    "book": "https://pzm.pl/kalendarz",
    "color": "#4C8DFF",
-   "checked": 1797487047644
+   "checked": 1798092072324
   },
   {
    "id": "bnl-karting-series",
@@ -222,7 +222,7 @@
    "book": "https://www.championskartingacademy.com/",
    "phone": "+41 81 302 74 48",
    "color": "#FF6B6B",
-   "checked": 1797487047643
+   "checked": 1798092072324
   },
   {
    "id": "champions-of-the-future-euro-series",
@@ -234,7 +234,7 @@
    "book": "https://www.rgmmc.com/",
    "phone": "+41 81 302 74 48",
    "color": "#9BD13B",
-   "checked": 1797487047643
+   "checked": 1798092072324
   },
   {
    "id": "rok-cup-superfinal",
@@ -1269,7 +1269,7 @@
    "note": "7H Endurance Cup R4 12 Dec 2026 confirmed; 2027 not published yet",
    "book": "https://www.kartalcanede.com/",
    "color": "#F5C542",
-   "checked": 1797487058858
+   "checked": 1798092072324
   },
   {
    "id": "25h-of-greece",
@@ -1570,7 +1570,7 @@
    "book": "https://rs-kartcenter.de/",
    "phone": "+49 5194 982050",
    "color": "#9BD13B",
-   "checked": 1797487061139
+   "checked": 1798092072324
   },
   {
    "id": "kartcenter-emsburen",
@@ -1682,7 +1682,7 @@
    "book": "https://www.prokart-raceland.com/",
    "phone": "+49 9431 75520",
    "color": "#B36BFF",
-   "checked": 1797487061139
+   "checked": 1798092072324
   },
   {
    "id": "racing-kart-jpr",
@@ -1770,10 +1770,10 @@
    "venue": "Brignoles, France",
    "kind": "rtrack",
    "short": "BKL",
-   "note": "Dec races and Scuderia Varoise R5 (31 Jan 2027) dated",
+   "note": "Scuderia Varoise R5 (31 Jan 2027) and 24H Race Brignoles (22-23 May 2027) dated",
    "book": "https://brignoleskartingloisir.com/challengesloisirs/",
    "color": "#4C8DFF",
-   "checked": 1797487058858
+   "checked": 1798092072324
   },
   {
    "id": "circuit-beausoleil-laval",
@@ -9313,6 +9313,16 @@
    "location": "Speedworld, Pachfurth, Austria",
    "kind": "race",
    "source": "https://austria-motorsport.at/jart/prj3/amf/data/uploads/dokumente/2027_Meisterschaften/Kart/Karting_Reglement_2027_FINAL_04.11.2026.pdf"
+  },
+  {
+   "id": "brignoles-karting-2027-05-22-24h-race-brignoles",
+   "seriesId": "brignoles-karting",
+   "title": "24H Race Brignoles",
+   "start": "2027-05-22",
+   "end": "2027-05-23",
+   "location": "Brignoles Karting Loisir, Brignoles, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/24h-race-brignoles-2027-05-22-brignoles-karting-loisir"
   }
  ]
 }
