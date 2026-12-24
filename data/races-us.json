@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:35:50Z",
+ "updated": "2026-12-24T06:38:33Z",
  "country": "us",
  "series": [
   {
@@ -704,7 +704,7 @@
    "note": "2027 calendar published on RaceSelect (Feb-Dec).",
    "book": "https://www.endurancekarting.com/events-1",
    "color": "#3BD16F",
-   "checked": 1797487557108
+   "checked": 1798094313581
   },
   {
    "id": "amp-lo206-enduro",
@@ -716,7 +716,7 @@
    "book": "https://www.motorsportreg.com/events/2026-amp-briggs-lo206-4-hour-enduro-series-atlanta-motorsports-park-events-803709",
    "phone": "(678) 329-8051",
    "color": "#E040C8",
-   "checked": 1797487557108
+   "checked": 1798094313581
   },
   {
    "id": "lvgp-leagues-enduros",
@@ -728,7 +728,7 @@
    "book": "https://www.lehighvalleygrandprix.com/racing/leagues-and-enduro-races",
    "phone": "(610) 432-7223",
    "color": "#4C8DFF",
-   "checked": 1797487557108
+   "checked": 1798094313581
   },
   {
    "id": "k1-speed-us-championship",
@@ -736,10 +736,10 @@
    "venue": "K1 Circuit, Winchester, CA",
    "kind": "rental",
    "short": "K1WC",
-   "note": "2027 State Championships Jan 23-24; US/World E-Karting Championship dates not published yet",
+   "note": "2027 State Championships Sun 24 Jan; US/World E-Karting Championships dates TBD",
    "book": "https://www.k1speed.com/k1-world-championship.html",
    "color": "#F5A623",
-   "checked": 1797487557108
+   "checked": 1798094313581
   },
   {
    "id": "okc-endurance-championship",
@@ -751,7 +751,7 @@
    "book": "https://orlandokartcenter.com/endurance-races/",
    "phone": "(407) 480-2477",
    "color": "#16C5D9",
-   "checked": 1797487557108
+   "checked": 1798094313581
   },
   {
    "id": "sodi-world-series-usa",
@@ -762,7 +762,7 @@
    "note": "No US-specific dated SWS rounds published (2027 SWS finals all in Europe)",
    "book": "https://www.sodiwseries.com/en-gb/",
    "color": "#F5C542",
-   "checked": 1797487557108
+   "checked": 1798094313581
   },
   {
    "id": "makes-kart-enduro",
@@ -4164,16 +4164,6 @@
    "source": "https://raceselect.com/endurance-karting/2027"
   },
   {
-   "id": "k1-speed-us-championship-2027-01-23-state-championships",
-   "seriesId": "k1-speed-us-championship",
-   "title": "State Championships",
-   "start": "2027-01-23",
-   "end": "2027-01-24",
-   "location": "K1 Speed centers, multiple states, USA",
-   "kind": "race",
-   "source": "https://www.k1speed.com/state-championships.html"
-  },
-  {
    "id": "nfkc-2027-02-13-round--vka-special-g",
    "seriesId": "nfkc",
    "title": "Round (VKA special guests)",
@@ -4822,6 +4812,16 @@
    "location": "Lorain Ohio KartPlex, Lorain, OH",
    "kind": "race",
    "source": "https://www.blackriverkartclub.com/BRKC-2027-Event-Calendar.pdf"
+  },
+  {
+   "id": "k1-speed-us-championship-2027-01-24-state-championships",
+   "seriesId": "k1-speed-us-championship",
+   "title": "State Championships",
+   "start": "2027-01-24",
+   "end": "2027-01-24",
+   "location": "K1 Speed centers, multiple states, USA",
+   "kind": "race",
+   "source": "https://www.k1speed.com/state-championships.html"
   }
  ]
 }
