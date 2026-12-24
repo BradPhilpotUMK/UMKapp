@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:05:55Z",
+ "updated": "2026-12-24T06:06:24Z",
  "country": "eu",
  "series": [
   {
@@ -11,7 +11,7 @@
    "note": "2027 calendar approved by WMSC (Sep 2026); some rounds subject to circuit homologation. Silverstone round (13-16 May) omitted as UK.",
    "book": "https://www.fiakarting.com/competition-list",
    "color": "#3BD16F",
-   "checked": 1797487269625
+   "checked": 1798092384525
   },
   {
    "id": "fia-karting-world",
@@ -22,7 +22,7 @@
    "note": "2026 OK/Junior World Ch. La Conca confirmed; 2027 calendar published (Bahrain OK/Junior WCh, Nov, omitted as outside Europe).",
    "book": "https://www.fiakarting.com/competition-list",
    "color": "#E040C8",
-   "checked": 1797487269625
+   "checked": 1798092384525
   },
   {
    "id": "fia-karting-academy-trophy",
@@ -30,10 +30,10 @@
    "venue": "Europe, multiple venues",
    "kind": "national",
    "short": "FIAAT",
-   "note": "2027 calendar published (3 rounds each Junior/Senior); Senior Round 1 at Silverstone (UK) omitted.",
+   "note": "2027 calendar: 3 Junior and 3 Senior rounds; DMSB lists Senior R1 at Zuera (1-4 Apr), other sources list Silverstone (UK, omitted)",
    "book": "https://www.fiakarting.com/page/fia-karting-academy-trophy",
    "color": "#4C8DFF",
-   "checked": 1797487269625
+   "checked": 1798092384525
   },
   {
    "id": "wsk-super-master-series",
@@ -44,7 +44,7 @@
    "note": "2027 provisional calendar V3 (26 Nov 2026), Thu-Sun; dates unchanged; pending ASN.",
    "book": "https://www.wskarting.it/SERIES/WSK_SUPERMASTERSERIES",
    "color": "#F5A623",
-   "checked": 1797487269625
+   "checked": 1798092384525
   },
   {
    "id": "wsk-open-master-series",
@@ -55,7 +55,7 @@
    "note": "2027 provisional calendar V3 (26 Nov 2026), Thu-Sun; dates unchanged; pending ASN.",
    "book": "https://www.wskarting.it/",
    "color": "#16C5D9",
-   "checked": 1797487269625
+   "checked": 1798092384525
   },
   {
    "id": "wsk-final-cup",
@@ -66,7 +66,7 @@
    "note": "2027 provisional calendar V3 (26 Nov 2026), Thu-Sun; dates unchanged; pending ASN.",
    "book": "https://www.wskarting.it/SERIES/WSK_FINALCUP",
    "color": "#F5C542",
-   "checked": 1797487269625
+   "checked": 1798092384525
   },
   {
    "id": "wsk-euro-series",
@@ -77,7 +77,7 @@
    "note": "Not on the 2027 WSK calendar (V3, 26 Nov 2026).",
    "book": "https://www.wskarting.it/SERIES/WSK_EUROSERIES",
    "color": "#B36BFF",
-   "checked": 1797487269625
+   "checked": 1798092384525
   },
   {
    "id": "wsk-champions-cup",
@@ -88,7 +88,7 @@
    "note": "Not on the 2027 WSK calendar (V3, 26 Nov 2026).",
    "book": "https://www.wskarting.it/SERIES/WSK_CHAMPIONSCUP",
    "color": "#FF6B6B",
-   "checked": 1797487269625
+   "checked": 1798092384525
   },
   {
    "id": "wsk-open-cup",
@@ -99,7 +99,7 @@
    "note": "Not on the 2027 WSK calendar (V3, 26 Nov 2026).",
    "book": "https://www.wskarting.it/SERIES/WSK_OPENCUP",
    "color": "#9BD13B",
-   "checked": 1797487269625
+   "checked": 1798092384525
   },
   {
    "id": "rotax-max-euro-trophy",
@@ -10053,6 +10053,16 @@
    "location": "Kartódromo de Abrantes, Abrantes, Portugal",
    "kind": "race",
    "source": "https://kartradar.eu/events/7h-abrantes-2027-11-06-kartodromo-abrantes"
+  },
+  {
+   "id": "fia-karting-academy-trophy-2027-04-01-academy-senior---rou",
+   "seriesId": "fia-karting-academy-trophy",
+   "title": "Academy Senior - Round 1",
+   "start": "2027-04-01",
+   "end": "2027-04-04",
+   "location": "Circuito Internacional de Zuera, Zuera, Spain",
+   "kind": "race",
+   "source": "https://www.dmsb.de/de/news/fia-karting-academy-trophy-2027-dmsb-sucht-zwei-deutsche-nachwuchsfahrer"
   }
  ]
 }
