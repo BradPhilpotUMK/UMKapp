@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:41:34Z",
+ "updated": "2026-12-24T06:44:09Z",
  "country": "us",
  "series": [
   {
@@ -130,7 +130,7 @@
    "book": "https://www.worldkarting.com/series/manufacturers-cup/",
    "phone": "704-455-1606",
    "color": "#8B6CF0",
-   "checked": 1797487598567
+   "checked": 1798094649583
   },
   {
    "id": "wka-road-racing",
@@ -189,7 +189,7 @@
    "book": "https://www.cupkarts.com/schedule/",
    "phone": "812-598-6704",
    "color": "#F5A623",
-   "checked": 1797487598567
+   "checked": 1798094649583
   },
   {
    "id": "cascadia-karting-cup",
@@ -211,7 +211,7 @@
    "note": "2027 dates not published yet.",
    "book": "https://www.challengekarting.com/",
    "color": "#F5C542",
-   "checked": 1797487598567
+   "checked": 1798094649583
   },
   {
    "id": "florida-karting-championship",
@@ -689,11 +689,11 @@
    "venue": "Pat's Acres Racing Complex, Canby, OR",
    "kind": "club",
    "short": "OSKCS",
-   "note": "2026 10-round series complete (Oct 25). 2027 schedule not published yet",
+   "note": "2027 OSKCS: 10 races dated (Portland Karting Association schedule)",
    "book": "https://patsacres.com/kart-racing/2025-oskcs-kart-racing/",
    "phone": "(503) 266-7287",
    "color": "#E3342F",
-   "checked": 1798094081444
+   "checked": 1798094649583
   },
   {
    "id": "endurance-karting",
@@ -1168,7 +1168,7 @@
    "note": "Closed for the season; reopens April 2027. 2027 league/Ironman dates not published yet",
    "book": "https://kartcircuitautobahn.com/",
    "color": "#16C5D9",
-   "checked": 1797487598567
+   "checked": 1798094649583
   },
   {
    "id": "nitro-city",
@@ -1192,7 +1192,7 @@
    "book": "https://pacificgp.com/racing",
    "phone": "253-639-7223",
    "color": "#B36BFF",
-   "checked": 1797487598567
+   "checked": 1798094649583
   },
   {
    "id": "pats-acres",
@@ -1204,7 +1204,7 @@
    "book": "https://patsacres.com/rental-kart-league-night",
    "phone": "503-266-7287",
    "color": "#FF6B6B",
-   "checked": 1797487598567
+   "checked": 1798094649583
   },
   {
    "id": "kart-idaho",
@@ -4852,6 +4852,106 @@
    "location": "Orlando Kart Center, Orlando, FL",
    "kind": "race",
    "source": "https://tillotson.ie/t4-series-usa/"
+  },
+  {
+   "id": "oskcs-2027-03-21-race-1",
+   "seriesId": "oskcs",
+   "title": "Race 1",
+   "start": "2027-03-21",
+   "end": "2027-03-21",
+   "location": "The MAC Track, McMinnville, OR",
+   "kind": "race",
+   "source": "https://www.portlandkarting.com/schedule?show=kart"
+  },
+  {
+   "id": "oskcs-2027-04-04-race-2",
+   "seriesId": "oskcs",
+   "title": "Race 2",
+   "start": "2027-04-04",
+   "end": "2027-04-04",
+   "location": "Pat's Acres Racing Complex, Canby, OR",
+   "kind": "race",
+   "source": "https://www.portlandkarting.com/schedule?show=kart"
+  },
+  {
+   "id": "oskcs-2027-04-25-race-3",
+   "seriesId": "oskcs",
+   "title": "Race 3",
+   "start": "2027-04-25",
+   "end": "2027-04-25",
+   "location": "The MAC Track, McMinnville, OR",
+   "kind": "race",
+   "source": "https://www.portlandkarting.com/schedule?show=kart"
+  },
+  {
+   "id": "oskcs-2027-05-30-race-4",
+   "seriesId": "oskcs",
+   "title": "Race 4",
+   "start": "2027-05-30",
+   "end": "2027-05-30",
+   "location": "The MAC Track, McMinnville, OR",
+   "kind": "race",
+   "source": "https://www.portlandkarting.com/schedule?show=kart"
+  },
+  {
+   "id": "oskcs-2027-06-05-race-5--beaver-cup",
+   "seriesId": "oskcs",
+   "title": "Race 5: Beaver Cup",
+   "start": "2027-06-05",
+   "end": "2027-06-05",
+   "location": "Pat's Acres Racing Complex, Canby, OR",
+   "kind": "race",
+   "source": "https://www.portlandkarting.com/schedule?show=kart"
+  },
+  {
+   "id": "oskcs-2027-07-11-race-6",
+   "seriesId": "oskcs",
+   "title": "Race 6",
+   "start": "2027-07-11",
+   "end": "2027-07-11",
+   "location": "The MAC Track, McMinnville, OR",
+   "kind": "race",
+   "source": "https://www.portlandkarting.com/schedule?show=kart"
+  },
+  {
+   "id": "oskcs-2027-08-29-race-7",
+   "seriesId": "oskcs",
+   "title": "Race 7",
+   "start": "2027-08-29",
+   "end": "2027-08-29",
+   "location": "The MAC Track, McMinnville, OR",
+   "kind": "race",
+   "source": "https://www.portlandkarting.com/schedule?show=kart"
+  },
+  {
+   "id": "oskcs-2027-09-04-race-8--night-race",
+   "seriesId": "oskcs",
+   "title": "Race 8: Night Race",
+   "start": "2027-09-04",
+   "end": "2027-09-04",
+   "location": "Pat's Acres Racing Complex, Canby, OR",
+   "kind": "race",
+   "source": "https://www.portlandkarting.com/schedule?show=kart"
+  },
+  {
+   "id": "oskcs-2027-09-19-race-9",
+   "seriesId": "oskcs",
+   "title": "Race 9",
+   "start": "2027-09-19",
+   "end": "2027-09-19",
+   "location": "The MAC Track, McMinnville, OR",
+   "kind": "race",
+   "source": "https://www.portlandkarting.com/schedule?show=kart"
+  },
+  {
+   "id": "oskcs-2027-10-17-race-10",
+   "seriesId": "oskcs",
+   "title": "Race 10",
+   "start": "2027-10-17",
+   "end": "2027-10-17",
+   "location": "Pat's Acres Racing Complex, Canby, OR",
+   "kind": "race",
+   "source": "https://www.portlandkarting.com/schedule?show=kart"
   }
  ]
 }
