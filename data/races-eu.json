@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:07:43Z",
+ "updated": "2026-12-24T06:09:12Z",
  "country": "eu",
  "series": [
   {
@@ -132,7 +132,7 @@
    "note": "2027 provisional V4 (Bulletin 28 Oct 2026); 6 rounds incl. Italy/France plus Wohlen cups; race day only.",
    "book": "https://www.rotaxmax.ch/",
    "color": "#E3342F",
-   "checked": 1797487405327
+   "checked": 1798092552666
   },
   {
    "id": "rotax-max-challenge-germany",
@@ -143,7 +143,7 @@
    "note": "2027 calendar complete (Oct 2026). Two-day weekends.",
    "book": "https://www.rotax-racing.com/events",
    "color": "#3BD16F",
-   "checked": 1797487405327
+   "checked": 1798092552666
   },
   {
    "id": "rmc-central-europe",
@@ -154,7 +154,7 @@
    "note": "2027 calendar published (Oct 2026): Bonus Cup, 5 rounds and Mojo Cup.",
    "book": "https://rmc-ce.com/calendar",
    "color": "#E040C8",
-   "checked": 1797487405327
+   "checked": 1798092552666
   },
   {
    "id": "rotax-max-challenge-poland",
@@ -176,7 +176,7 @@
    "note": "2027 calendar published (4 rounds), Fri-Sun weekends.",
    "book": "https://www.bnlkartingseries.com/",
    "color": "#F5A623",
-   "checked": 1797487405327
+   "checked": 1798092552666
   },
   {
    "id": "iame-euro-series",
@@ -188,7 +188,7 @@
    "book": "https://www.iameeuroseries.com/",
    "phone": "+41 81 302 74 48",
    "color": "#16C5D9",
-   "checked": 1797487405327
+   "checked": 1798092552666
   },
   {
    "id": "iame-warriors-final",
@@ -199,7 +199,7 @@
    "note": "IWF27 at Viterbo 25-30 Oct 2027 (IAME and Viterbo circuit calendars)",
    "book": "https://www.iame-motorsport.com/iwf",
    "color": "#F5C542",
-   "checked": 1797487405327
+   "checked": 1798092552666
   },
   {
    "id": "iame-final-games",
@@ -210,7 +210,7 @@
    "note": "Not on the 2027 IAME calendar yet; 2027 date not published.",
    "book": "https://www.iame-motorsport.com/iame-series-italy",
    "color": "#B36BFF",
-   "checked": 1797487405327
+   "checked": 1798092552666
   },
   {
    "id": "champions-of-the-future-academy",
@@ -245,7 +245,7 @@
    "note": "2027 edition 12-16 Oct (provisional).",
    "book": "https://superfinal.rokcup.com/",
    "color": "#22C3B0",
-   "checked": 1797487405327
+   "checked": 1798092552666
   },
   {
    "id": "rok-cup-italia",
@@ -256,7 +256,7 @@
    "note": "2027 calendar (Dec 2026 change): Winter Trophy, 8 rounds, Festival; provisional.",
    "book": "https://italy.rokcup.com/",
    "color": "#8B6CF0",
-   "checked": 1797487405327
+   "checked": 1798092552666
   },
   {
    "id": "trofeo-delle-industrie",
