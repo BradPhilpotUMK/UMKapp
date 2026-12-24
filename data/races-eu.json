@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:03:02Z",
+ "updated": "2026-12-24T06:03:39Z",
  "country": "eu",
  "series": [
   {
@@ -1258,7 +1258,7 @@
    "note": "2026-27 Winter Challenge rounds to the 13 Mar 2027 final",
    "book": "https://ouest-karting-normandie.com/les-courses/",
    "color": "#16C5D9",
-   "checked": 1797487342567
+   "checked": 1798092219150
   },
   {
    "id": "alcanede-endurance",
@@ -1702,11 +1702,11 @@
    "venue": "Boissy-l'Aillerie, France",
    "kind": "rtrack",
    "short": "RKC",
-   "note": "No dated own events besides 25H RKC (5-6 Jun 2027, own series)",
+   "note": "HDFKC, Challenge by 3 and Essec 12H/24H dated; 25H RKC under its own series",
    "book": "https://rkc-karting-paris.com/reservation-courses/",
    "phone": "+33 1 30 73 28 00",
    "color": "#9BD13B",
-   "checked": 1797487246970
+   "checked": 1798092219150
   },
   {
    "id": "rko-angerville",
@@ -1714,10 +1714,10 @@
    "venue": "Angerville, France",
    "kind": "rtrack",
    "short": "RKO",
-   "note": "Christmas GP and RKO Sprint 2027 R1-R7 dated (kartradar)",
+   "note": "RKO Sprint 2027 R1-R7, Red Kronos sprints/endurance and Kid Cup R1 dated (kartradar)",
    "book": "https://www.rko.fr/",
    "color": "#22C3B0",
-   "checked": 1797487246970
+   "checked": 1798092219150
   },
   {
    "id": "ouest-karting",
@@ -1725,11 +1725,11 @@
    "venue": "Aunay-les-Bois, France",
    "kind": "rtrack",
    "short": "OKN",
-   "note": "All Ouest Karting races are Winter Challenge rounds, listed under that series",
+   "note": "30H Ouest Karting 25-27 Jun 2027 dated; Winter Challenge rounds under their own series",
    "book": "https://ouest-karting-normandie.com/les-courses/",
    "phone": "+33 2 33 27 65 87",
    "color": "#8B6CF0",
-   "checked": 1797487246970
+   "checked": 1798092219150
   },
   {
    "id": "circuit-de-l-europe",
@@ -1740,7 +1740,7 @@
    "note": "2T Winter Series R3-R8 to Mar 2027 dated",
    "book": "https://www.circuit-europe.fr/calendrier-des-courses",
    "color": "#E3342F",
-   "checked": 1797487246970
+   "checked": 1798092219150
   },
   {
    "id": "solokart",
@@ -1748,10 +1748,10 @@
    "venue": "Plaisance-du-Touch, France",
    "kind": "rtrack",
    "short": "SOL",
-   "note": "Open Cup Vitesse/Racing rounds dated through Dec 2027",
+   "note": "Open Cup Vitesse/Racing and Solokart endurances (incl. 24H 22-23 May) dated through Dec 2027",
    "book": "https://www.solokart.com/",
    "color": "#3BD16F",
-   "checked": 1797487246971
+   "checked": 1798092219150
   },
   {
    "id": "cap-karting",
@@ -1762,7 +1762,7 @@
    "note": "2027 Cap Karting sprints, trophies and endurance (incl. 24H 9-10 Oct) dated",
    "book": "https://www.capkarting.com/evenements",
    "color": "#E040C8",
-   "checked": 1797487246971
+   "checked": 1798092219150
   },
   {
    "id": "brignoles-karting",
@@ -1803,10 +1803,10 @@
    "venue": "Belval, France",
    "kind": "rtrack",
    "short": "BEL",
-   "note": "Final Cup 13 Dec 2026; 2027 not published yet",
+   "note": "HDFKC 2027 rounds (28 Mar, 24 Oct) dated",
    "book": "https://www.karting-belval.fr",
    "color": "#F5C542",
-   "checked": 1797487246971
+   "checked": 1798092219150
   },
   {
    "id": "karting-de-rennes",
@@ -1817,7 +1817,7 @@
    "note": "Karting Cup Malo season 2 R3-R6 (Feb-May 2027) confirmed",
    "book": "https://karting-rennes.fr",
    "color": "#B36BFF",
-   "checked": 1797487246971
+   "checked": 1798092219150
   },
   {
    "id": "karting-plus-belmont",
@@ -1836,10 +1836,10 @@
    "venue": "Le Mans, France",
    "kind": "rtrack",
    "short": "LMK",
-   "note": "Open Kart sprint finals held 6 Dec; 2027 not published yet (endurances under le-mans-karting-endurance)",
+   "note": "1H Winter Race 28 Dec 2026; 2027 sprint dates not published yet (endurances under le-mans-karting-endurance)",
    "book": "https://www.lemans-karting.com/",
    "color": "#9BD13B",
-   "checked": 1797487246971
+   "checked": 1798092219150
   },
   {
    "id": "kart-are-lavelanet",
@@ -9393,6 +9393,216 @@
    "location": "Circuit Beausoleil, Laval, France",
    "kind": "race",
    "source": "https://karting-laval.fr/"
+  },
+  {
+   "id": "rko-angerville-2027-01-16-red-kronos-2027-spri",
+   "seriesId": "rko-angerville",
+   "title": "Red Kronos 2027 Sprint + Endurance",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "location": "RKO Angerville, Angerville, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/red-kronos-2027-sprint-endurance-2027-01-16-rko-angerville"
+  },
+  {
+   "id": "rko-angerville-2027-01-17-rko-kid-cup-2027---r",
+   "seriesId": "rko-angerville",
+   "title": "RKO Kid Cup 2027 - R1",
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "location": "RKO Angerville, Angerville, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/rko-kid-cup-2027-r1-2027-01-17-rko-angerville"
+  },
+  {
+   "id": "rko-angerville-2027-03-21-red-kronos-2027-spri",
+   "seriesId": "rko-angerville",
+   "title": "Red Kronos 2027 Sprint",
+   "start": "2027-03-21",
+   "end": "2027-03-21",
+   "location": "RKO Angerville, Angerville, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/red-kronos-2027-sprint-2027-03-21-rko-angerville"
+  },
+  {
+   "id": "rko-angerville-2027-05-16-red-kronos-2027-endu",
+   "seriesId": "rko-angerville",
+   "title": "Red Kronos 2027 Endurance",
+   "start": "2027-05-16",
+   "end": "2027-05-16",
+   "location": "RKO Angerville, Angerville, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/red-kronos-2027-endurance-2027-05-16-rko-angerville"
+  },
+  {
+   "id": "rko-angerville-2027-08-01-red-kronos-2027-spri",
+   "seriesId": "rko-angerville",
+   "title": "Red Kronos 2027 Sprint",
+   "start": "2027-08-01",
+   "end": "2027-08-01",
+   "location": "RKO Angerville, Angerville, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/red-kronos-2027-sprint-2027-08-01-rko-angerville"
+  },
+  {
+   "id": "rko-angerville-2027-10-31-red-kronos-2027-hall",
+   "seriesId": "rko-angerville",
+   "title": "Red Kronos 2027 Halloween Sprint",
+   "start": "2027-10-31",
+   "end": "2027-10-31",
+   "location": "RKO Angerville, Angerville, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/red-kronos-2027-halloween-sprint-2027-10-31-rko-angerville"
+  },
+  {
+   "id": "solokart-2027-03-27-solokart-endurance-6",
+   "seriesId": "solokart",
+   "title": "Solokart Endurance 6H",
+   "start": "2027-03-27",
+   "end": "2027-03-27",
+   "location": "Solokart, Plaisance-du-Touch, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/solokart-endurance-6h-2027-03-27-solokart"
+  },
+  {
+   "id": "solokart-2027-05-22-solokart-endurance-2",
+   "seriesId": "solokart",
+   "title": "Solokart Endurance 24H",
+   "start": "2027-05-22",
+   "end": "2027-05-23",
+   "location": "Solokart, Plaisance-du-Touch, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/solokart-endurance-24h-2027-05-22-solokart"
+  },
+  {
+   "id": "solokart-2027-06-26-solokart-endurance-6",
+   "seriesId": "solokart",
+   "title": "Solokart Endurance 6H",
+   "start": "2027-06-26",
+   "end": "2027-06-26",
+   "location": "Solokart, Plaisance-du-Touch, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/solokart-endurance-6h-2027-06-26-solokart"
+  },
+  {
+   "id": "solokart-2027-08-01-solokart-endurance-2",
+   "seriesId": "solokart",
+   "title": "Solokart Endurance 2H Rotax",
+   "start": "2027-08-01",
+   "end": "2027-08-01",
+   "location": "Solokart, Plaisance-du-Touch, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/solokart-endurance-2h-rotax-2027-08-01-solokart"
+  },
+  {
+   "id": "solokart-2027-10-02-solokart-endurance-5",
+   "seriesId": "solokart",
+   "title": "Solokart Endurance 500 Miles",
+   "start": "2027-10-02",
+   "end": "2027-10-02",
+   "location": "Solokart, Plaisance-du-Touch, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/solokart-endurance-500-miles-2027-10-02-solokart"
+  },
+  {
+   "id": "solokart-2027-11-13-solokart-endurance-6",
+   "seriesId": "solokart",
+   "title": "Solokart Endurance 6H",
+   "start": "2027-11-13",
+   "end": "2027-11-13",
+   "location": "Solokart, Plaisance-du-Touch, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/solokart-endurance-6h-2027-11-13-solokart"
+  },
+  {
+   "id": "solokart-2027-12-18-solokart-endurance-4",
+   "seriesId": "solokart",
+   "title": "Solokart Endurance 4H",
+   "start": "2027-12-18",
+   "end": "2027-12-18",
+   "location": "Solokart, Plaisance-du-Touch, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/solokart-endurance-4h-2027-12-18-solokart"
+  },
+  {
+   "id": "rkc-cormeilles-2027-01-23-hdfkc-2027-rkc-karti",
+   "seriesId": "rkc-cormeilles",
+   "title": "HDFKC 2027 RKC Karting Paris",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "location": "RKC Karting Paris, Boissy-l'Aillerie, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/hdfkc-2027-rkc-karting-paris-2027-01-23-rkc-karting-paris"
+  },
+  {
+   "id": "rkc-cormeilles-2027-02-27-challenge-by-3-rkc",
+   "seriesId": "rkc-cormeilles",
+   "title": "Challenge by 3 RKC",
+   "start": "2027-02-27",
+   "end": "2027-02-27",
+   "location": "RKC Karting Paris, Boissy-l'Aillerie, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/challenge-by-3-rkc-2027-02-27-rkc-karting-paris"
+  },
+  {
+   "id": "rkc-cormeilles-2027-05-08-24h-karting-essec",
+   "seriesId": "rkc-cormeilles",
+   "title": "24H Karting Essec",
+   "start": "2027-05-08",
+   "end": "2027-05-09",
+   "location": "RKC Karting Paris, Boissy-l'Aillerie, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/24h-karting-essec-2027-05-08-rkc-karting-paris"
+  },
+  {
+   "id": "rkc-cormeilles-2027-05-08-12h-karting-essec",
+   "seriesId": "rkc-cormeilles",
+   "title": "12H Karting Essec",
+   "start": "2027-05-08",
+   "end": "2027-05-08",
+   "location": "RKC Karting Paris, Boissy-l'Aillerie, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/12h-karting-essec-2027-05-08-rkc-karting-paris"
+  },
+  {
+   "id": "karting-belval-2027-03-28-hdfkc-2027-karting-d",
+   "seriesId": "karting-belval",
+   "title": "HDFKC 2027 Karting de Belval",
+   "start": "2027-03-28",
+   "end": "2027-03-28",
+   "location": "Karting Belval, Belval, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/hdfkc-2027-karting-de-belval-2027-03-28-karting-belval"
+  },
+  {
+   "id": "karting-belval-2027-10-24-hdfkc-2027-karting-d",
+   "seriesId": "karting-belval",
+   "title": "HDFKC 2027 Karting de Belval",
+   "start": "2027-10-24",
+   "end": "2027-10-24",
+   "location": "Karting Belval, Belval, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/hdfkc-2027-karting-de-belval-2027-10-24-karting-belval"
+  },
+  {
+   "id": "ouest-karting-2027-06-25-30h-ouest-karting",
+   "seriesId": "ouest-karting",
+   "title": "30H Ouest Karting",
+   "start": "2027-06-25",
+   "end": "2027-06-27",
+   "location": "Ouest Karting, Aunay-les-Bois, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/30h-ouest-karting-2027-06-25-ouest-karting"
+  },
+  {
+   "id": "karting-le-mans-2026-12-28-1h-winter-race-le-ma",
+   "seriesId": "karting-le-mans",
+   "title": "1H Winter Race Le Mans",
+   "start": "2026-12-28",
+   "end": "2026-12-28",
+   "location": "Karting Le Mans, Le Mans, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/1h-winter-race-le-mans-2026-12-28-karting-le-mans"
   }
  ]
 }
