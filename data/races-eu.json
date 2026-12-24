@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:03:39Z",
+ "updated": "2026-12-24T06:04:29Z",
  "country": "eu",
  "series": [
   {
@@ -1203,7 +1203,7 @@
    "note": "2027 Henakart 3H Endurance R1-R7, 1H Individual R1-R7, 11H and Madrid Championship dated (kartradar)",
    "book": "https://www.henakart.com",
    "color": "#E3342F",
-   "checked": 1797487255402
+   "checked": 1798092269616
   },
   {
    "id": "rkc-asi",
@@ -1313,7 +1313,7 @@
    "note": "No 2027 edition published yet",
    "book": "https://circuitosona.com",
    "color": "#22C3B0",
-   "checked": 1797487342567
+   "checked": 1798092269616
   },
   {
    "id": "6h-beausoleil-laval",
@@ -1357,7 +1357,7 @@
    "note": "2026-27 R3 13 Dec; 2027-28 season dated from 19 Sep 2027",
    "book": "https://kartingescaperoomcordoba.com/karting-villafranca/inicio.html",
    "color": "#E040C8",
-   "checked": 1797487342567
+   "checked": 1798092269616
   },
   {
    "id": "24h-la-conca",
@@ -1398,10 +1398,10 @@
    "venue": "Karting Cardedeu, Cardedeu, Spain",
    "kind": "rental",
    "short": "EKS",
-   "note": "24H Cardedeu 8-9 May 2027 (provisional organiser calendar)",
+   "note": "Sprint Race 9 Jan and 24H Cardedeu 8-9 May 2027 dated",
    "book": "https://eventskartsseries.es",
    "color": "#F5C542",
-   "checked": 1797487342567
+   "checked": 1798092269616
   },
   {
    "id": "26h-saintes",
@@ -1434,7 +1434,7 @@
    "note": "2027 edition 14 Aug confirmed",
    "book": "https://www.oriokart.com/",
    "color": "#9BD13B",
-   "checked": 1797487342567
+   "checked": 1798092269616
   },
   {
    "id": "karting-genk",
@@ -1694,7 +1694,7 @@
    "book": "https://karting-lille-jpr.fr/course-karting",
    "phone": "+33 3 27 89 90 50",
    "color": "#FF6B6B",
-   "checked": 1797487246970
+   "checked": 1798092269616
   },
   {
    "id": "rkc-cormeilles",
@@ -1795,7 +1795,7 @@
    "note": "2027 SWS sprints and endurances (6H, 24H 17-18 Apr, 4H night) dated to Jul 2027",
    "book": "https://www.kartingdubugey.com/",
    "color": "#16C5D9",
-   "checked": 1797487246971
+   "checked": 1798092269616
   },
   {
    "id": "karting-belval",
@@ -1828,7 +1828,7 @@
    "note": "2026 Grand Prix series ended 6 Dec; 2027 not published yet",
    "book": "https://www.kartingplus.com",
    "color": "#FF6B6B",
-   "checked": 1797487246971
+   "checked": 1798092269616
   },
   {
    "id": "karting-le-mans",
@@ -1851,7 +1851,7 @@
    "book": "https://karting-ariege.fr/",
    "phone": "+33 5 61 01 31 89",
    "color": "#22C3B0",
-   "checked": 1797487246971
+   "checked": 1798092269616
   },
   {
    "id": "kart-and-go",
@@ -1862,7 +1862,7 @@
    "note": "7H Christmas, Trofeo R10 and Draft Cup R12 in Dec 2026; 2027 not published yet",
    "book": "https://kartandgo.it/",
    "color": "#8B6CF0",
-   "checked": 1797487246971
+   "checked": 1798092269616
   },
   {
    "id": "pista-ronco",
@@ -1873,7 +1873,7 @@
    "note": "2026-27 Baby/Junior/Young Winter Cup rounds dated to Feb 2027",
    "book": "https://pistaronco.it/campionati/",
    "color": "#E3342F",
-   "checked": 1797487246971
+   "checked": 1798092269616
   },
   {
    "id": "misanino",
@@ -1884,7 +1884,7 @@
    "note": "No further dated races published; 2027 not published yet",
    "book": "https://www.misanino.it/",
    "color": "#3BD16F",
-   "checked": 1797487246971
+   "checked": 1798092269616
   },
   {
    "id": "lignano-circuit",
@@ -1895,7 +1895,7 @@
    "note": "24H International Cup 8-9 May 2027; Winter Cup 2026 ended 6 Dec",
    "book": "https://www.lignanocircuit.com",
    "color": "#E040C8",
-   "checked": 1797487255402
+   "checked": 1798092269616
   },
   {
    "id": "south-milano-karting",
@@ -1906,7 +1906,7 @@
    "note": "Winter Cup and IRK Race of Champions held 5-6 Dec; 2027 not published yet",
    "book": "https://www.southmilanokarting.com/campionati-rental-kart",
    "color": "#4C8DFF",
-   "checked": 1797487255402
+   "checked": 1798092269616
   },
   {
    "id": "theway-vicenza",
@@ -1917,7 +1917,7 @@
    "note": "2H Endurance Time 17 Jan 2027 published; further 2027 dates not published yet",
    "book": "https://www.thewaykart.com/",
    "color": "#F5A623",
-   "checked": 1797487255402
+   "checked": 1798092269616
   },
   {
    "id": "pista-azzurra-jesolo",
@@ -1928,7 +1928,7 @@
    "note": "No dated rental races besides 24H/25H Jesolo and KCE Cup (under KCE/WEK and own series)",
    "book": "https://pista-azzurra.com/en/noleggio",
    "color": "#16C5D9",
-   "checked": 1797487255402
+   "checked": 1798092269616
   },
   {
    "id": "kartcenter-campillos",
@@ -1940,7 +1940,7 @@
    "book": "https://kartingcampillos.com/en/",
    "phone": "+34 951 163 120",
    "color": "#F5C542",
-   "checked": 1797487255402
+   "checked": 1798092269616
   },
   {
    "id": "henakart",
@@ -1952,7 +1952,7 @@
    "book": "https://www.henakart.com",
    "phone": "+34 606 150 066",
    "color": "#B36BFF",
-   "checked": 1797487255402
+   "checked": 1798092269616
   },
   {
    "id": "karting-angel-burgueno",
@@ -1964,7 +1964,7 @@
    "book": "https://www.kartingangelburgueno.com/campeonatos/",
    "phone": "+34 918 433 571",
    "color": "#FF6B6B",
-   "checked": 1797487255402
+   "checked": 1798092269616
   },
   {
    "id": "karting-sevilla",
@@ -1975,7 +1975,7 @@
    "note": "Record Day 26 Dec and 24H Lights Off 22-24 Jan 2027",
    "book": "https://www.kartingsevilla.com/",
    "color": "#9BD13B",
-   "checked": 1797487255402
+   "checked": 1798092269616
   },
   {
    "id": "karting-villafranca",
@@ -1986,7 +1986,7 @@
    "note": "VRS Sprint Cup R1-R4 2027 dated; VRS Endurance Cup under its own series",
    "book": "https://kartingescaperoomcordoba.com/karting-villafranca/inicio.html",
    "color": "#22C3B0",
-   "checked": 1797487255402
+   "checked": 1798092269616
   },
   {
    "id": "ariza-racing",
@@ -1997,7 +1997,7 @@
    "note": "European Championship Qualifier 20-21 Feb 2027",
    "book": "https://arizaracing.com/",
    "color": "#8B6CF0",
-   "checked": 1797487255402
+   "checked": 1798092269616
   },
   {
    "id": "lucas-guerrero-chiva",
@@ -2008,7 +2008,7 @@
    "note": "6H Christmas 19 Dec; GP Piston rounds Apr and Aug 2027",
    "book": "https://kartodromovalencia.com/servicios/karts-de-alquiler/",
    "color": "#E3342F",
-   "checked": 1797487255402
+   "checked": 1798092269616
   },
   {
    "id": "kartodromo-alcanede",
@@ -9603,6 +9603,16 @@
    "location": "Karting Le Mans, Le Mans, France",
    "kind": "race",
    "source": "https://kartradar.eu/events/1h-winter-race-le-mans-2026-12-28-karting-le-mans"
+  },
+  {
+   "id": "events-karts-series-2027-01-09-events-karts-sprint-",
+   "seriesId": "events-karts-series",
+   "title": "Events Karts Sprint Race",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "location": "Karting Cardedeu, Cardedeu, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/events-karts-sprint-race-2027-01-09-karting-cardedeu"
   }
  ]
 }
