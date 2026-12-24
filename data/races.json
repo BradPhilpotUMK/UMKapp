@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T05:58:07Z",
+ "updated": "2026-12-24T05:58:50Z",
  "series": [
   {
    "id": "access-karting",
@@ -884,7 +884,7 @@
    "kind": "rtrack",
    "color": "#22C3B0",
    "short": "CRO",
-   "checked": 1797487171027,
+   "checked": 1798091930607,
    "note": "Race leagues/youth club run but no dated calendar published (only 2024 dates post)",
    "book": "https://www.karttrak.co.uk/",
    "logoUrl": "logos/karttrak-cromer.png"
@@ -896,7 +896,7 @@
    "kind": "rtrack",
    "color": "#FF5C8A",
    "short": "PFi",
-   "checked": 1797487171027,
+   "checked": 1798091930607,
    "note": "Sunday 100 2026 ended 29 Nov; 2027 dates not published yet",
    "book": "https://kartpfi.com/bookings",
    "phone": "01636 626747",
@@ -909,8 +909,8 @@
    "kind": "rtrack",
    "color": "#3BD16F",
    "short": "DUN",
-   "checked": 1797487171027,
-   "note": "Winter cups to Feb 2027; Rental/Women's Winter Cup R3 date not published",
+   "checked": 1798091930607,
+   "note": "Winter cups to Feb 2027 and 3 Hour Iron Man dated; 2027 summer championships and endurance dates announced but not yet listed",
    "book": "https://www.dunkeswellraceway.co.uk/events/list",
    "phone": "01404 891450",
    "logoUrl": "logos/dunkeswell-rental.png"
@@ -922,7 +922,7 @@
    "kind": "rtrack",
    "color": "#F26B3A",
    "short": "ASW",
-   "checked": 1797487171027,
+   "checked": 1798091930607,
    "note": "2026 Team Championship ended 29 Nov; 2027 not published",
    "book": "https://mrkarting.co.uk/teamchampionship",
    "phone": "01926 491948",
@@ -958,7 +958,7 @@
    "kind": "rtrack",
    "color": "#3BD16F",
    "short": "WIG",
-   "checked": 1797487171027,
+   "checked": 1798091930607,
    "note": "Winter Championships 2026/27 running (final Fri/Sun of month) but dates only in booking system",
    "book": "https://www.wightkarting.co.uk/race-series",
    "phone": "01983 565366",
@@ -971,7 +971,7 @@
    "kind": "rtrack",
    "color": "#3BB3E0",
    "short": "ABK",
-   "checked": 1797487171027,
+   "checked": 1798091930607,
    "note": "Championships and open races mentioned but no dated calendar published",
    "book": "https://absolutely-karting.co.uk/",
    "phone": "0300 303 3548",
@@ -1009,7 +1009,7 @@
    "kind": "rtrack",
    "color": "#22C3B0",
    "short": "FF",
-   "checked": 1797487171027,
+   "checked": 1798091930607,
    "note": "Hosts BRKC (own series); no other dated race events",
    "book": "https://formulafast.co.uk/",
    "phone": "01908 904111",
@@ -1022,7 +1022,7 @@
    "kind": "rtrack",
    "color": "#D9D23A",
    "short": "AIK",
-   "checked": 1797487171027,
+   "checked": 1798091930607,
    "note": "Cadet Karting Championship 2026 runs but no dated calendar published",
    "book": "https://angliakarting.com/",
    "phone": "01473 240087"
@@ -1045,7 +1045,7 @@
    "kind": "rtrack",
    "color": "#F2A93B",
    "short": "EIS",
-   "checked": 1797487171027,
+   "checked": 1798091930607,
    "note": "Only 2024 championship shown; no dated race events",
    "book": "https://www.eddieirvinesports.com/karting-packages",
    "phone": "028 9145 1457",
@@ -1058,7 +1058,7 @@
    "kind": "rtrack",
    "color": "#3BB3E0",
    "short": "TKR",
-   "checked": 1797487171027,
+   "checked": 1798091930607,
    "note": "2027 NWKC dates not published yet",
    "book": "https://teamkarting.co.uk/nwkc",
    "phone": "01706 310999",
@@ -8895,6 +8895,26 @@
    "location": "Brentwood Karting, Brentwood",
    "kind": "race",
    "source": "https://ingululeracing.co.uk/"
+  },
+  {
+   "id": "dunkeswell-rental-2027-01-03-rental-winter-cup-r3",
+   "seriesId": "dunkeswell-rental",
+   "title": "Rental Winter Cup R3",
+   "start": "2027-01-03",
+   "end": "2027-01-03",
+   "location": "Dunkeswell Airfield",
+   "kind": "race",
+   "source": "https://www.dunkeswellraceway.co.uk/events/list"
+  },
+  {
+   "id": "dunkeswell-rental-2027-01-16-3-hour-iron-man",
+   "seriesId": "dunkeswell-rental",
+   "title": "3 Hour Iron Man",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "location": "Dunkeswell Airfield",
+   "kind": "race",
+   "source": "https://www.dunkeswellraceway.co.uk/events/list"
   }
  ],
  "restore": [
