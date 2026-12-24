@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T05:59:49Z",
+ "updated": "2026-12-24T05:59:51Z",
  "series": [
   {
    "id": "access-karting",
@@ -674,7 +674,7 @@
    "kind": "rtrack",
    "color": "#FF5C8A",
    "short": "FE",
-   "checked": 1797487640221,
+   "checked": 1798091991528,
    "note": "No race events",
    "book": "https://fekc.co.uk/"
   },
@@ -1095,7 +1095,7 @@
    "kind": "rtrack",
    "color": "#F26B3A",
    "short": "KSB",
-   "checked": 1797487208502,
+   "checked": 1798091991528,
    "note": "Members nights only; no dated race events published"
   },
   {
@@ -1179,7 +1179,7 @@
    "kind": "rental",
    "color": "#29A8E0",
    "short": "TWE",
-   "checked": 1797487208502,
+   "checked": 1798091991528,
    "note": "Owner and hire Pro karts",
    "book": "https://teessidemotorsports.co.uk/winter-enduro-2026-27-race-all-winter-at-teesside-motorsports/",
    "phone": "01642 231117",
@@ -1275,7 +1275,7 @@
    "short": "ROC",
    "logoUrl": "logos/daytona.png",
    "note": "2026/27 invitation-only final of all finals, all-day event, awards 19:00",
-   "checked": 1798021862879
+   "checked": 1798091991528
   }
  ],
  "events": [
