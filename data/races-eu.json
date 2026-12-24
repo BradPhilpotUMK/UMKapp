@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:23:14Z",
+ "updated": "2026-12-24T06:24:43Z",
  "country": "eu",
  "series": [
   {
@@ -476,7 +476,7 @@
    "note": "2027 AMF Staatsmeisterschaft regulations (Oct/Nov 2026) list 7 events.",
    "book": "https://www.austria-motorsport.at/events",
    "color": "#B36BFF",
-   "checked": 1797487622652
+   "checked": 1798093483728
   },
   {
    "id": "swiss-kart-championship",
@@ -487,7 +487,7 @@
    "note": "2027 provisional calendar (Oct 2026), pending NSK approval; 2 rounds each in Italy and France.",
    "book": "https://motorsport.ch/de/kartsport/rennkalender",
    "color": "#FF6B6B",
-   "checked": 1797487486284
+   "checked": 1798093483728
   },
   {
    "id": "hungary-karting",
@@ -506,11 +506,11 @@
    "venue": "Franciacorta Karting Track, Castrezzato, Italy",
    "kind": "club",
    "short": "KSC",
-   "note": "Rounds 16 (8 Nov) and 17 Finalissima (22 Nov) on Franciacorta 2026 calendar; 20 Dec race on circuit site. 2027 dates not yet published.",
+   "note": "2027 KSC rounds at Franciacorta dated (circuit calendar Rev 1); rounds at other circuits not listed",
    "book": "https://www.franciacortakartingtrack.com/",
    "phone": "+39 030 7040677",
    "color": "#22C3B0",
-   "checked": 1797487486284
+   "checked": 1798093483728
   },
   {
    "id": "it-franciacorta-winter-trophies",
@@ -522,7 +522,7 @@
    "book": "https://www.franciacortakartingtrack.com/",
    "phone": "+39 030 7040677",
    "color": "#8B6CF0",
-   "checked": 1797487486284
+   "checked": 1798093483728
   },
   {
    "id": "it-trofeo-di-primavera",
@@ -803,7 +803,7 @@
    "book": "https://www.chrono.nl/",
    "phone": "+31 6 53 81 44 37",
    "color": "#E3342F",
-   "checked": 1797487449703
+   "checked": 1798093483728
   },
   {
    "id": "nl-nk-4-takt-karting",
@@ -815,7 +815,7 @@
    "book": "https://www.chrono.nl/nk-4-takt/",
    "phone": "+31 6 53 81 44 37",
    "color": "#3BD16F",
-   "checked": 1797487449703
+   "checked": 1798093483728
   },
   {
    "id": "nl-chrono-open-winter-serie",
@@ -838,7 +838,7 @@
    "note": "2027: renamed GK4 IAME, 7 rounds (Mariembourg, Kerpen, Landsard, Genk x2, Mariembourg x2); only Round 1 dated so far.",
    "book": "https://www.gk4-kartseries.com/",
    "color": "#4C8DFF",
-   "checked": 1797487449704
+   "checked": 1798093483728
   },
   {
    "id": "be-bnl-karting-series",
@@ -959,7 +959,7 @@
    "note": "2027 Pokal runs with the Staatsmeisterschaft rounds, listed under that series",
    "book": "https://austria-motorsport.at/events",
    "color": "#E040C8",
-   "checked": 1797487517479
+   "checked": 1798093483728
   },
   {
    "id": "eu-rmc-central-europe",
@@ -981,7 +981,7 @@
    "note": "2027 provisional calendar published; listed under Swiss Kart Championship.",
    "book": "https://motorsport.ch/fr/karting/championnat-suisse",
    "color": "#F5A623",
-   "checked": 1797487437580
+   "checked": 1798093483728
   },
   {
    "id": "pl-rotax-max-challenge-poland",
@@ -10573,6 +10573,66 @@
    "location": "Jamtlands MK, Ostersund, Sweden",
    "kind": "race",
    "source": "https://www.norrlandscup.se/comp/invitations.php"
+  },
+  {
+   "id": "it-kartsport-circuit-ksc-2027-03-06-ksc-champions-league",
+   "seriesId": "it-kartsport-circuit-ksc",
+   "title": "KSC Champions League GP1",
+   "start": "2027-03-06",
+   "end": "2027-03-07",
+   "location": "Franciacorta Karting Track, Castrezzato, Italy",
+   "kind": "race",
+   "source": "https://www.franciacortakartingtrack.com/wp-content/uploads/2026/12/CALENDARIO-RACE-2027-REV1.pdf"
+  },
+  {
+   "id": "it-kartsport-circuit-ksc-2027-07-03-ksc-champions-league",
+   "seriesId": "it-kartsport-circuit-ksc",
+   "title": "KSC Champions League GP9",
+   "start": "2027-07-03",
+   "end": "2027-07-04",
+   "location": "Franciacorta Karting Track, Castrezzato, Italy",
+   "kind": "race",
+   "source": "https://www.franciacortakartingtrack.com/wp-content/uploads/2026/12/CALENDARIO-RACE-2027-REV1.pdf"
+  },
+  {
+   "id": "it-kartsport-circuit-ksc-2027-08-07-ksc-coppa-italia-gp1",
+   "seriesId": "it-kartsport-circuit-ksc",
+   "title": "KSC Coppa Italia GP11",
+   "start": "2027-08-07",
+   "end": "2027-08-08",
+   "location": "Franciacorta Karting Track, Castrezzato, Italy",
+   "kind": "race",
+   "source": "https://www.franciacortakartingtrack.com/wp-content/uploads/2026/12/CALENDARIO-RACE-2027-REV1.pdf"
+  },
+  {
+   "id": "it-kartsport-circuit-ksc-2027-08-28-ksc-champions-league",
+   "seriesId": "it-kartsport-circuit-ksc",
+   "title": "KSC Champions League GP12",
+   "start": "2027-08-28",
+   "end": "2027-08-29",
+   "location": "Franciacorta Karting Track, Castrezzato, Italy",
+   "kind": "race",
+   "source": "https://www.franciacortakartingtrack.com/wp-content/uploads/2026/12/CALENDARIO-RACE-2027-REV1.pdf"
+  },
+  {
+   "id": "it-kartsport-circuit-ksc-2027-10-23-ksc-supercoppa",
+   "seriesId": "it-kartsport-circuit-ksc",
+   "title": "KSC Supercoppa",
+   "start": "2027-10-23",
+   "end": "2027-10-24",
+   "location": "Franciacorta Karting Track, Castrezzato, Italy",
+   "kind": "race",
+   "source": "https://www.franciacortakartingtrack.com/wp-content/uploads/2026/12/CALENDARIO-RACE-2027-REV1.pdf"
+  },
+  {
+   "id": "it-kartsport-circuit-ksc-2027-11-20-ksc-finalissima",
+   "seriesId": "it-kartsport-circuit-ksc",
+   "title": "KSC Finalissima",
+   "start": "2027-11-20",
+   "end": "2027-11-21",
+   "location": "Franciacorta Karting Track, Castrezzato, Italy",
+   "kind": "race",
+   "source": "https://www.franciacortakartingtrack.com/wp-content/uploads/2026/12/CALENDARIO-RACE-2027-REV1.pdf"
   }
  ]
 }
