@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:05:36Z",
+ "updated": "2026-12-24T06:05:55Z",
  "country": "eu",
  "series": [
   {
@@ -1266,10 +1266,10 @@
    "venue": "Kartódromo de Alcanede, Alcanede, Portugal",
    "kind": "rental",
    "short": "ALC",
-   "note": "7H Endurance Cup R4 12 Dec 2026 confirmed; 2027 not published yet",
+   "note": "2027: 25H (1-2 May), 7H Summer Nights (17 Jul) and 7H Christmas (18 Dec) dated",
    "book": "https://www.kartalcanede.com/",
    "color": "#F5C542",
-   "checked": 1798092072324
+   "checked": 1798092355407
   },
   {
    "id": "25h-of-greece",
@@ -2016,10 +2016,10 @@
    "venue": "Alcanede, Portugal",
    "kind": "rtrack",
    "short": "ALC",
-   "note": "Stone Soup Trophy R4 20 Dec 2026 (Endurance Cup under its own series); 2027 not published yet",
+   "note": "2027 Alcanede Trophy R1-R6, Stone Soup Trophy R1-R4 and special races dated (endurances under Alcanede Endurance)",
    "book": "https://www.kartalcanede.com/",
    "color": "#3BD16F",
-   "checked": 1797487255402
+   "checked": 1798092355407
   },
   {
    "id": "kartodromo-abrantes",
@@ -2027,10 +2027,10 @@
    "venue": "Abrantes, Portugal",
    "kind": "rtrack",
    "short": "ABR",
-   "note": "Joker Lap Trophy R2-R3 dated",
+   "note": "Joker Lap Trophy R3 (16 Jan) and 7H Abrantes (6 Nov 2027) dated",
    "book": "https://kartodromo-abrantes.com/",
    "color": "#E040C8",
-   "checked": 1797487255402
+   "checked": 1798092355407
   },
   {
    "id": "kartodromo-baltar",
@@ -2041,7 +2041,7 @@
    "note": "Baltar Trophy 2026 ended 14 Nov; 2027 not published yet",
    "book": "https://kartodromodebaltar.pt/",
    "color": "#4C8DFF",
-   "checked": 1797487255402
+   "checked": 1798092355407
   },
   {
    "id": "kartodromo-algarve",
@@ -2053,7 +2053,7 @@
    "book": "https://autodromodoalgarve.com/driving-experiences/go-kart-rental/",
    "phone": "+351 282 405 650",
    "color": "#F5A623",
-   "checked": 1797487255402
+   "checked": 1798092355407
   },
   {
    "id": "karting-vuiteboeuf",
@@ -9903,6 +9903,156 @@
    "location": "Grimma Kart Center, Grimma, Germany",
    "kind": "race",
    "source": "https://kartradar.eu/events/6h-grks-season-teaser-2027-2026-12-30-grimma-kart-center"
+  },
+  {
+   "id": "kartodromo-alcanede-2027-01-09-kings-special-race-a",
+   "seriesId": "kartodromo-alcanede",
+   "title": "Kings Special Race Alcanede",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "location": "Kartódromo de Alcanede, Alcanede, Portugal",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/kings-special-race-alcanede-2027-01-09-kartodromo-de-alcanede"
+  },
+  {
+   "id": "kartodromo-alcanede-2027-02-13-alcanede-trophy-r1",
+   "seriesId": "kartodromo-alcanede",
+   "title": "Alcanede Trophy R1",
+   "start": "2027-02-13",
+   "end": "2027-02-13",
+   "location": "Kartódromo de Alcanede, Alcanede, Portugal",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/alcanede-trophy-r1-2027-02-13-kartodromo-de-alcanede"
+  },
+  {
+   "id": "kartodromo-alcanede-2027-03-13-alcanede-trophy-r2",
+   "seriesId": "kartodromo-alcanede",
+   "title": "Alcanede Trophy R2",
+   "start": "2027-03-13",
+   "end": "2027-03-13",
+   "location": "Kartódromo de Alcanede, Alcanede, Portugal",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/alcanede-trophy-r2-2027-03-13-kartodromo-de-alcanede"
+  },
+  {
+   "id": "kartodromo-alcanede-2027-04-17-alcanede-trophy-r3",
+   "seriesId": "kartodromo-alcanede",
+   "title": "Alcanede Trophy R3",
+   "start": "2027-04-17",
+   "end": "2027-04-17",
+   "location": "Kartódromo de Alcanede, Alcanede, Portugal",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/alcanede-trophy-r3-2027-04-17-kartodromo-de-alcanede"
+  },
+  {
+   "id": "kartodromo-alcanede-2027-05-15-alcanede-trophy-r4",
+   "seriesId": "kartodromo-alcanede",
+   "title": "Alcanede Trophy R4",
+   "start": "2027-05-15",
+   "end": "2027-05-15",
+   "location": "Kartódromo de Alcanede, Alcanede, Portugal",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/alcanede-trophy-r4-2027-05-15-kartodromo-de-alcanede"
+  },
+  {
+   "id": "kartodromo-alcanede-2027-06-19-alcanede-trophy-r5",
+   "seriesId": "kartodromo-alcanede",
+   "title": "Alcanede Trophy R5",
+   "start": "2027-06-19",
+   "end": "2027-06-19",
+   "location": "Kartódromo de Alcanede, Alcanede, Portugal",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/alcanede-trophy-r5-2027-06-19-kartodromo-de-alcanede"
+  },
+  {
+   "id": "kartodromo-alcanede-2027-07-03-alcanede-trophy-r6",
+   "seriesId": "kartodromo-alcanede",
+   "title": "Alcanede Trophy R6",
+   "start": "2027-07-03",
+   "end": "2027-07-03",
+   "location": "Kartódromo de Alcanede, Alcanede, Portugal",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/alcanede-trophy-r6-2027-07-03-kartodromo-de-alcanede"
+  },
+  {
+   "id": "kartodromo-alcanede-2027-08-21-summer-special-race-",
+   "seriesId": "kartodromo-alcanede",
+   "title": "Summer Special Race Alcanede",
+   "start": "2027-08-21",
+   "end": "2027-08-21",
+   "location": "Kartódromo de Alcanede, Alcanede, Portugal",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/summer-special-race-alcanede-2027-08-21-kartodromo-de-alcanede"
+  },
+  {
+   "id": "kartodromo-alcanede-2027-09-12-stone-soup-trophy-r1",
+   "seriesId": "kartodromo-alcanede",
+   "title": "Stone Soup Trophy R1",
+   "start": "2027-09-12",
+   "end": "2027-09-12",
+   "location": "Kartódromo de Alcanede, Alcanede, Portugal",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/stone-soup-trophy-r1-2027-09-12-kartodromo-de-alcanede"
+  },
+  {
+   "id": "kartodromo-alcanede-2027-10-16-stone-soup-trophy-r2",
+   "seriesId": "kartodromo-alcanede",
+   "title": "Stone Soup Trophy R2",
+   "start": "2027-10-16",
+   "end": "2027-10-16",
+   "location": "Kartódromo de Alcanede, Alcanede, Portugal",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/stone-soup-trophy-r2-2027-10-16-kartodromo-de-alcanede"
+  },
+  {
+   "id": "kartodromo-alcanede-2027-11-28-stone-soup-trophy-r3",
+   "seriesId": "kartodromo-alcanede",
+   "title": "Stone Soup Trophy R3",
+   "start": "2027-11-28",
+   "end": "2027-11-28",
+   "location": "Kartódromo de Alcanede, Alcanede, Portugal",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/stone-soup-trophy-r3-2027-11-28-kartodromo-de-alcanede"
+  },
+  {
+   "id": "kartodromo-alcanede-2027-12-19-stone-soup-trophy-r4",
+   "seriesId": "kartodromo-alcanede",
+   "title": "Stone Soup Trophy R4",
+   "start": "2027-12-19",
+   "end": "2027-12-19",
+   "location": "Kartódromo de Alcanede, Alcanede, Portugal",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/stone-soup-trophy-r4-2027-12-19-kartodromo-de-alcanede"
+  },
+  {
+   "id": "alcanede-endurance-2027-07-17-7h-summer-nights-alc",
+   "seriesId": "alcanede-endurance",
+   "title": "7H Summer Nights Alcanede",
+   "start": "2027-07-17",
+   "end": "2027-07-17",
+   "location": "Kartódromo de Alcanede, Alcanede, Portugal",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/7h-summer-nights-alcanede-2027-07-17-kartodromo-de-alcanede"
+  },
+  {
+   "id": "alcanede-endurance-2027-12-18-7h-christmas-alcaned",
+   "seriesId": "alcanede-endurance",
+   "title": "7H Christmas Alcanede",
+   "start": "2027-12-18",
+   "end": "2027-12-18",
+   "location": "Kartódromo de Alcanede, Alcanede, Portugal",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/7h-christmas-alcanede-2027-12-18-kartodromo-de-alcanede"
+  },
+  {
+   "id": "kartodromo-abrantes-2027-11-06-7h-abrantes",
+   "seriesId": "kartodromo-abrantes",
+   "title": "7H Abrantes",
+   "start": "2027-11-06",
+   "end": "2027-11-06",
+   "location": "Kartódromo de Abrantes, Abrantes, Portugal",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/7h-abrantes-2027-11-06-kartodromo-abrantes"
   }
  ]
 }
