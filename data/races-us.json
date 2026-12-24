@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:26:34Z",
+ "updated": "2026-12-24T06:28:05Z",
  "country": "us",
  "series": [
   {
@@ -142,7 +142,7 @@
    "book": "https://www.worldkarting.com/series/road-racing/",
    "phone": "704-455-1606",
    "color": "#E3342F",
-   "checked": 1797487552244
+   "checked": 1798093685552
   },
   {
    "id": "wka-gold-cup",
@@ -154,7 +154,7 @@
    "book": "https://www.worldkarting.com/series/gold-cup/",
    "phone": "704-455-1606",
    "color": "#3BD16F",
-   "checked": 1797487552244
+   "checked": 1798093685552
   },
   {
    "id": "cotf-america",
@@ -165,7 +165,7 @@
    "note": "2027 East/West divisional calendar and National Final confirmed; separate COTF Club Series at K1 Circuits not listed here.",
    "book": "https://www.championskartingamerica.com/",
    "color": "#E040C8",
-   "checked": 1797487552244
+   "checked": 1798093685552
   },
   {
    "id": "route-66-sprint-series",
@@ -177,7 +177,7 @@
    "book": "https://www.route66kartracing.com/schedule/",
    "phone": "608-235-4761",
    "color": "#4C8DFF",
-   "checked": 1797487552244
+   "checked": 1798093685552
   },
   {
    "id": "cup-karts-north-america",
@@ -200,7 +200,7 @@
    "note": "2027 three-event schedule announced (Oct 2026); June venue still TBA.",
    "book": "https://www.challengekarting.com/",
    "color": "#16C5D9",
-   "checked": 1797487552244
+   "checked": 1798093685552
   },
   {
    "id": "challenge-of-the-americas",
@@ -244,7 +244,7 @@
    "note": "2026 held Oct 16-18 at Spring Mountain; 2027 dates not published yet.",
    "book": "https://www.ikfkarting.com/ikf-sprint-grandnationals/",
    "color": "#9BD13B",
-   "checked": 1797487552244
+   "checked": 1798093685552
   },
   {
    "id": "rock-island-grand-prix",
@@ -255,7 +255,7 @@
    "note": "RIGP organisers move the 2027 street race to East Moline as the Quad Cities Grand Prix (Sept 4-5, 2027).",
    "book": "https://rockislandgrandprix.com/",
    "color": "#22C3B0",
-   "checked": 1797487552244
+   "checked": 1798093685552
   },
   {
    "id": "pkra",
@@ -887,7 +887,7 @@
    "book": "https://www.polepositionraceway.com/",
    "phone": "702-227-7223",
    "color": "#16C5D9",
-   "checked": 1797487548935
+   "checked": 1798093638120
   },
   {
    "id": "mb2-raceway",
@@ -899,7 +899,7 @@
    "book": "https://mb2raceway.com/info",
    "phone": "818-364-8000",
    "color": "#F5C542",
-   "checked": 1797487548935
+   "checked": 1798093638120
   },
   {
    "id": "gpny",
@@ -910,7 +910,7 @@
    "note": "Now part of K1 Speed (Mount Kisco); Challenge GP covered under K1 Speed series; no own dated events",
    "book": "https://www.gpny.com/",
    "color": "#B36BFF",
-   "checked": 1797487548935
+   "checked": 1798093638120
   },
   {
    "id": "unser-karting",
@@ -922,7 +922,7 @@
    "book": "https://unserkarting.com/",
    "phone": "720-282-5000",
    "color": "#FF6B6B",
-   "checked": 1797487548935
+   "checked": 1798093638120
   },
   {
    "id": "octane-raceway",
@@ -934,7 +934,7 @@
    "book": "https://octaneraceway.com/leagues/",
    "phone": "602-302-7223",
    "color": "#9BD13B",
-   "checked": 1797487548935
+   "checked": 1798093638120
   },
   {
    "id": "speed-factory",
@@ -942,11 +942,11 @@
    "venue": "Greenville, SC",
    "kind": "rtrack",
    "short": "SFK",
-   "note": "2027 dates not published yet",
+   "note": "Spring 2027 Reverse Racing League (6 weeks) starts 22 Apr 2027",
    "book": "https://www.motorsportreg.com/orgs/speed-factory-indoor-karting",
    "phone": "864-412-3323",
    "color": "#22C3B0",
-   "checked": 1797487548935
+   "checked": 1798093638120
   },
   {
    "id": "njmp-tempest",
@@ -958,7 +958,7 @@
    "book": "https://www.motorsportreg.com/orgs/njmp/karting",
    "phone": "856-327-7223",
    "color": "#8B6CF0",
-   "checked": 1797487548935
+   "checked": 1798093638120
   },
   {
    "id": "amp-karting",
@@ -4482,6 +4482,16 @@
    "location": "K1 Speed Canton, Canton, OH",
    "kind": "race",
    "source": "https://www.motorsportreg.com/events/12-hours-of-canton-2027-k1-speed-271588"
+  },
+  {
+   "id": "speed-factory-2027-04-22-spring-reverse-racin",
+   "seriesId": "speed-factory",
+   "title": "Spring Reverse Racing League (week 1)",
+   "start": "2027-04-22",
+   "end": "2027-04-22",
+   "location": "Speed Factory Indoor Karting, Greenville, SC",
+   "kind": "race",
+   "source": "https://www.motorsportreg.com/events/speed-factory-indoor-karting-232521"
   }
  ]
 }
