@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:30:41Z",
+ "updated": "2026-12-24T06:31:20Z",
  "country": "us",
  "series": [
   {
@@ -1063,7 +1063,7 @@
    "note": "MAKES enduros listed under their own series; no other dated race events published",
    "book": "https://kartenduro.com/",
    "color": "#FF6B6B",
-   "checked": 1797487554530
+   "checked": 1798093880974
   },
   {
    "id": "rushhour-karting",
@@ -1075,7 +1075,7 @@
    "book": "https://rushhourkarting.com/rush-hour-karting-league/",
    "phone": "919-662-9101",
    "color": "#9BD13B",
-   "checked": 1797487554530
+   "checked": 1798093880974
   },
   {
    "id": "victory-lane",
@@ -1087,7 +1087,7 @@
    "book": "https://www.victorylanekarting.com/events",
    "phone": "704-377-3278",
    "color": "#22C3B0",
-   "checked": 1797487554530
+   "checked": 1798093880974
   },
   {
    "id": "allrad-karting",
@@ -1099,7 +1099,7 @@
    "book": "https://allradkarting.com/",
    "phone": "706-829-8211",
    "color": "#8B6CF0",
-   "checked": 1797487554530
+   "checked": 1798093880974
   },
   {
    "id": "monza-foxwoods",
@@ -1111,7 +1111,7 @@
    "book": "https://monzakarting.com/race-league-2",
    "phone": "860-396-7223",
    "color": "#E3342F",
-   "checked": 1797487554530
+   "checked": 1798093880974
   },
   {
    "id": "gotime-karting",
@@ -1122,7 +1122,7 @@
    "note": "Pro Karting race leagues offered; dates not published",
    "book": "https://gotime.us/on-track-karting/",
    "color": "#3BD16F",
-   "checked": 1797487554530
+   "checked": 1798093880974
   },
   {
    "id": "prokart-indoor",
@@ -1134,7 +1134,7 @@
    "book": "https://prokartindoor.com/",
    "phone": "952-808-7223",
    "color": "#E040C8",
-   "checked": 1797487554530
+   "checked": 1798093880974
   },
   {
    "id": "high-voltage",
@@ -1146,7 +1146,7 @@
    "book": "https://www.highvoltagekarting.com/",
    "phone": "330-333-9000",
    "color": "#4C8DFF",
-   "checked": 1797487554530
+   "checked": 1798093880974
   },
   {
    "id": "lorain-kartplex",
@@ -1157,7 +1157,7 @@
    "note": "Rental kart leagues; 2026 season wrapped, leagues return in 2027 (dates TBA)",
    "book": "https://www.lorainkartplex.com/outdoor-karting",
    "color": "#F5A623",
-   "checked": 1797487554530
+   "checked": 1798093880974
   },
   {
    "id": "kart-circuit-autobahn",
