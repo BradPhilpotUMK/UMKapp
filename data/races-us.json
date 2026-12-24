@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:44:09Z",
+ "updated": "2026-12-24T06:45:00Z",
  "country": "us",
  "series": [
   {
@@ -1180,7 +1180,7 @@
    "book": "https://www.nitrocityracing.com/",
    "phone": "707-800-4900",
    "color": "#F5C542",
-   "checked": 1797487598567
+   "checked": 1798094700564
   },
   {
    "id": "pgp-motorsport-park",
@@ -1216,7 +1216,7 @@
    "book": "https://kartidaho.com/arrive-and-drive-schedule-and-pricing",
    "phone": "208-991-7231",
    "color": "#9BD13B",
-   "checked": 1797487598567
+   "checked": 1798094700564
   },
   {
    "id": "sykart-tigard",
@@ -1228,7 +1228,7 @@
    "book": "https://sykart.com/tigard/endurance-racing",
    "phone": "503-684-5060",
    "color": "#22C3B0",
-   "checked": 1797487598567
+   "checked": 1798094700564
   },
   {
    "id": "eikr",
@@ -1239,7 +1239,7 @@
    "note": "Michigan's largest indoor track; leagues & special events, dates not published",
    "book": "https://eikr.net/racing-intro",
    "color": "#8B6CF0",
-   "checked": 1797487598567
+   "checked": 1798094700564
   }
  ],
  "events": [
