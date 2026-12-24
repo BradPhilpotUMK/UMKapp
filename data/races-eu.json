@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:09:12Z",
+ "updated": "2026-12-24T06:11:33Z",
  "country": "eu",
  "series": [
   {
@@ -289,7 +289,7 @@
    "note": "2027 dates and circuits approved by ACI (Nov 2026); Coppa dei Campioni circuit TBA.",
    "book": "https://www.acisport.it/en/cik/home",
    "color": "#E040C8",
-   "checked": 1797487405327
+   "checked": 1798092652192
   },
   {
    "id": "dkm",
@@ -300,7 +300,7 @@
    "note": "2027 calendar published by ADAC (Oct 2026), Germany + Czech Republic; subject to change.",
    "book": "https://www.adac-motorsport.de/en/deutsche-kart-meisterschaft/",
    "color": "#4C8DFF",
-   "checked": 1797487405327
+   "checked": 1798092693890
   },
   {
    "id": "adac-kart-masters",
@@ -311,7 +311,7 @@
    "note": "2027 dates published (Oct 2026); new ADAC Mini Academy class.",
    "book": "https://www.adac-motorsport.de/",
    "color": "#F5A623",
-   "checked": 1797487405327
+   "checked": 1798092693890
   },
   {
    "id": "sueddeutscher-adac-kart-cup",
@@ -322,7 +322,7 @@
    "note": "2027 calendar published (Oct 2026). One-day events.",
    "book": "https://www.sakc.de/",
    "color": "#16C5D9",
-   "checked": 1797487405327
+   "checked": 1798092693890
   },
   {
    "id": "german-karting-series",
@@ -333,7 +333,7 @@
    "note": "2027 calendar published (Oct 2026); Light and Pro merged into one series.",
    "book": "https://www.german-karting-series.de/",
    "color": "#F5C542",
-   "checked": 1797487405327
+   "checked": 1798092693890
   },
   {
    "id": "ffsa-championnat-de-france",
@@ -534,7 +534,7 @@
    "book": "https://racing.southgardakarting.it/calendario",
    "phone": "+39 0309919958",
    "color": "#E3342F",
-   "checked": 1797487419610
+   "checked": 1798092652192
   },
   {
    "id": "it-aci-coppa-italia-di-zona",
@@ -542,11 +542,11 @@
    "venue": "Various circuits, Italy",
    "kind": "club",
    "short": "CIZ",
-   "note": "2027 Coppa Italia di Zona draft circuit list published by ACI Sport (23 Nov 2026), no dates yet.",
+   "note": "2027 zone calendars being published by circuits; Viterbo round (Zones 2, 3, 6) 25 Jul dated",
    "book": "https://circuitointernazionalenapoli.com/event/coppa-dei-campioni-aci-sport/",
    "phone": "+39 375 697 7160",
    "color": "#3BD16F",
-   "checked": 1797487419610
+   "checked": 1798092652192
   },
   {
    "id": "it-trofeo-invernale-ayrton-senna",
@@ -558,7 +558,7 @@
    "book": "https://circuitointernazionalenapoli.com/calendario-stagione-corse-2026/",
    "phone": "+39 375 697 7160",
    "color": "#E040C8",
-   "checked": 1797487419610
+   "checked": 1798092652192
   },
   {
    "id": "it-7-laghi-club-races",
@@ -569,7 +569,7 @@
    "note": "2026 programme ended in October. 2027 calendar not yet published.",
    "book": "https://7laghikartitalia.it/calendario-gare",
    "color": "#4C8DFF",
-   "checked": 1797487419610
+   "checked": 1798092652192
   },
   {
    "id": "fr-kart-mag-organisation",
@@ -10293,6 +10293,16 @@
    "location": "Speedarena, Rechnitz, Austria",
    "kind": "race",
    "source": "https://www.alpen-racing.com/en/termine/blitz-endu-2027-finale/"
+  },
+  {
+   "id": "it-aci-coppa-italia-di-zona-2027-07-25-coppa-italia-di-zona",
+   "seriesId": "it-aci-coppa-italia-di-zona",
+   "title": "Coppa Italia di Zona Round 3 (Zones 2, 3, 6)",
+   "start": "2027-07-25",
+   "end": "2027-07-25",
+   "location": "Leopard Circuit Viterbo, Viterbo, Italy",
+   "kind": "race",
+   "source": "https://viterbocircuit.com/event/coppa-italia-di-zona-3-zone-2-3-6"
   }
  ]
 }
