@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:28:58Z",
+ "updated": "2026-12-24T06:30:41Z",
  "country": "us",
  "series": [
   {
@@ -263,10 +263,10 @@
    "venue": "PKRA, Adobe Dam Regional Park, Glendale, AZ",
    "kind": "club",
    "short": "PKRA",
-   "note": "2026-27 Winter Championship schedule confirmed on PKRA site (rain date Apr 18, 2027).",
+   "note": "2026-27 Winter Championship schedule confirmed on PKRA site; Round 1 rain make-up 18 Apr 2027",
    "book": "https://pkra.com/racing-schedule/",
    "color": "#8B6CF0",
-   "checked": 1797487552244
+   "checked": 1798093787183
   },
   {
    "id": "mhc-kart-races",
@@ -278,7 +278,7 @@
    "book": "https://mhcircuit.com/race-karting",
    "phone": "520-245-5278",
    "color": "#E3342F",
-   "checked": 1797487552244
+   "checked": 1798093787183
   },
   {
    "id": "tri-c-karters",
@@ -289,7 +289,7 @@
    "note": "2026-27 Chill Challenge (Blizzard 2-3) and 2027 Club Series (8 rounds at Adams & Apex) confirmed on club site.",
    "book": "https://www.tri-ckarters.org/",
    "color": "#3BD16F",
-   "checked": 1797487552244
+   "checked": 1798093787183
   },
   {
    "id": "smka",
@@ -312,7 +312,7 @@
    "book": "https://adamsmotorsportspark.com/calendar/791",
    "phone": "(951) 686-3826",
    "color": "#4C8DFF",
-   "checked": 1797487552244
+   "checked": 1798093787183
   },
   {
    "id": "all-star-karting",
@@ -969,7 +969,7 @@
    "note": "Owner-kart championship under its own series; 2027 rental enduros/leagues not published yet",
    "book": "https://www.atlantamotorsportspark.com/karting",
    "color": "#E3342F",
-   "checked": 1797487554530
+   "checked": 1798093787183
   },
   {
    "id": "bushnell-mp",
@@ -981,7 +981,7 @@
    "book": "https://bushnellmotorsportspark.com/leagueracing",
    "phone": "352-568-0778",
    "color": "#3BD16F",
-   "checked": 1797487554530
+   "checked": 1798093841281
   },
   {
    "id": "orlando-kart-center",
@@ -993,7 +993,7 @@
    "book": "https://orlandokartcenter.com/endurance-races",
    "phone": "407-480-2477",
    "color": "#E040C8",
-   "checked": 1797487554530
+   "checked": 1798093841281
   },
   {
    "id": "dallas-karting-complex",
@@ -1005,7 +1005,7 @@
    "book": "https://dallaskartingcomplex.com/kart-rentals",
    "phone": "903-527-5278",
    "color": "#4C8DFF",
-   "checked": 1797487554530
+   "checked": 1798093841281
   },
   {
    "id": "houston-karting-complex",
@@ -1017,7 +1017,7 @@
    "book": "https://www.houstonkartingcomplex.com/leagues",
    "phone": "936-494-1827",
    "color": "#F5A623",
-   "checked": 1797487554530
+   "checked": 1798093841281
   },
   {
    "id": "trackhouse-motorplex",
@@ -1029,7 +1029,7 @@
    "book": "https://trackhousemotorplex.com/events/",
    "phone": "704-696-2926",
    "color": "#16C5D9",
-   "checked": 1797487554530
+   "checked": 1798093841281
   },
   {
    "id": "music-city-kartplex",
@@ -1041,7 +1041,7 @@
    "book": "https://musiccitykartplex.com/series/rental-class",
    "phone": "931-437-3225",
    "color": "#F5C542",
-   "checked": 1797487554530
+   "checked": 1798093841281
   },
   {
    "id": "carolina-mp",
@@ -1049,10 +1049,10 @@
    "venue": "Kershaw, SC",
    "kind": "rtrack",
    "short": "CMP",
-   "note": "Ironman 90-Minute Enduro (rental); no upcoming dates published",
+   "note": "Winter Rental Karting League 2027: 6 Thursday rounds 14 Jan-18 Feb (backup 25 Feb)",
    "book": "https://carolinamotorsportspark.com/karting/",
    "color": "#B36BFF",
-   "checked": 1797487554530
+   "checked": 1798093841281
   },
   {
    "id": "vir-karting",
@@ -4632,6 +4632,76 @@
    "location": "Spring Mountain Karting Complex, Pahrump, NV",
    "kind": "race",
    "source": "https://www.springmountainmotorsports.com/news/newsletter/september-2026-newsletter"
+  },
+  {
+   "id": "pkra-2027-04-18-round-1-rain-make-up",
+   "seriesId": "pkra",
+   "title": "Round 1 rain make-up (Vintage CW)",
+   "start": "2027-04-18",
+   "end": "2027-04-18",
+   "location": "PKRA, Adobe Dam Regional Park, Glendale, AZ",
+   "kind": "race",
+   "source": "http://pkra.com/racing/"
+  },
+  {
+   "id": "carolina-mp-2027-01-14-winter-rental-kartin",
+   "seriesId": "carolina-mp",
+   "title": "Winter Rental Karting League Round 1",
+   "start": "2027-01-14",
+   "end": "2027-01-14",
+   "location": "Carolina Motorsports Park, Kershaw, SC",
+   "kind": "race",
+   "source": "https://carolinamotorsportspark.com/events/"
+  },
+  {
+   "id": "carolina-mp-2027-01-21-winter-rental-kartin",
+   "seriesId": "carolina-mp",
+   "title": "Winter Rental Karting League Round 2",
+   "start": "2027-01-21",
+   "end": "2027-01-21",
+   "location": "Carolina Motorsports Park, Kershaw, SC",
+   "kind": "race",
+   "source": "https://carolinamotorsportspark.com/events/"
+  },
+  {
+   "id": "carolina-mp-2027-01-28-winter-rental-kartin",
+   "seriesId": "carolina-mp",
+   "title": "Winter Rental Karting League Round 3",
+   "start": "2027-01-28",
+   "end": "2027-01-28",
+   "location": "Carolina Motorsports Park, Kershaw, SC",
+   "kind": "race",
+   "source": "https://carolinamotorsportspark.com/events/"
+  },
+  {
+   "id": "carolina-mp-2027-02-04-winter-rental-kartin",
+   "seriesId": "carolina-mp",
+   "title": "Winter Rental Karting League Round 4",
+   "start": "2027-02-04",
+   "end": "2027-02-04",
+   "location": "Carolina Motorsports Park, Kershaw, SC",
+   "kind": "race",
+   "source": "https://carolinamotorsportspark.com/events/"
+  },
+  {
+   "id": "carolina-mp-2027-02-11-winter-rental-kartin",
+   "seriesId": "carolina-mp",
+   "title": "Winter Rental Karting League Round 5",
+   "start": "2027-02-11",
+   "end": "2027-02-11",
+   "location": "Carolina Motorsports Park, Kershaw, SC",
+   "kind": "race",
+   "source": "https://carolinamotorsportspark.com/events/"
+  },
+  {
+   "id": "carolina-mp-2027-02-18-winter-rental-kartin",
+   "seriesId": "carolina-mp",
+   "title": "Winter Rental Karting League Round 6",
+   "start": "2027-02-18",
+   "end": "2027-02-18",
+   "location": "Carolina Motorsports Park, Kershaw, SC",
+   "kind": "race",
+   "source": "https://carolinamotorsportspark.com/events/"
   }
  ]
 }
