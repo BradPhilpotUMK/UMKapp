@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T05:57:35Z",
+ "updated": "2026-12-24T05:58:07Z",
  "series": [
   {
    "id": "access-karting",
@@ -685,7 +685,7 @@
    "kind": "rtrack",
    "color": "#4C7DFF",
    "short": "CP",
-   "checked": 1797487171027,
+   "checked": 1798091887891,
    "note": "2027 IKR Winter and Main Series and Turkey Trot dates published",
    "book": "https://www.claypigeonraceway.com/enter-race-meeting",
    "logoUrl": "logos/clay-pigeon-rental.png"
@@ -710,7 +710,7 @@
    "kind": "rtrack",
    "color": "#3BD16F",
    "short": "WM",
-   "checked": 1797487171027,
+   "checked": 1798091887891,
    "note": "No dated rental race events (WMKC rounds listed under the club)",
    "book": "https://www.whiltonmill.co.uk/whats-on",
    "logoUrl": "logos/whilton-mill-rental.png"
@@ -722,7 +722,7 @@
    "kind": "rtrack",
    "color": "#F2A93B",
    "short": "RH",
-   "checked": 1797487171027,
+   "checked": 1798091887891,
    "note": "2027 Junior and Adult Drivers Club cup dates and 12 Hour (26 Jun) published",
    "book": "https://www.rye-house.co.uk/",
    "phone": "01992 460895",
@@ -735,7 +735,7 @@
    "kind": "rtrack",
    "color": "#3BB3E0",
    "short": "HP",
-   "checked": 1797487171027,
+   "checked": 1798091887891,
    "note": "No upcoming race events listed; 2027 not published",
    "book": "https://chkrc.alphatiming.co.uk/register/events"
   },
@@ -746,7 +746,7 @@
    "kind": "rtrack",
    "color": "#8B6CF0",
    "short": "3S",
-   "checked": 1797487171027,
+   "checked": 1798091887891,
    "note": "2027 championship dates not published yet",
    "book": "https://threesisterscircuit.co.uk/adults/open",
    "phone": "01942 719030",
@@ -759,8 +759,8 @@
    "kind": "rtrack",
    "color": "#F26B3A",
    "short": "WL",
-   "checked": 1797487171027,
-   "note": "2027 KNE Sprint: 9 rounds, first Sunday monthly Feb-Oct; only R1 (7 Feb) dated",
+   "checked": 1798091887891,
+   "note": "2027 KNE Sprint: 9 rounds, first Sunday monthly Feb-Oct; R1-R3 dated",
    "book": "https://kartingnortheast.com/booking-start",
    "phone": "0191 521 4050"
   },
@@ -771,7 +771,7 @@
    "kind": "rtrack",
    "color": "#22C3B0",
    "short": "GYG",
-   "checked": 1797487171027,
+   "checked": 1798091887891,
    "note": "GYG Championship 2026 finished; 2027 dates not published yet",
    "book": "https://gygkarting.com/",
    "logoUrl": "logos/glan-y-gors-rental.png"
@@ -832,7 +832,7 @@
    "kind": "rtrack",
    "color": "#3BD16F",
    "short": "ANC",
-   "checked": 1797487171027,
+   "checked": 1798091887891,
    "note": "Sunday Championship dates to Dec 2027 published",
    "book": "https://flow.alphatiming.co.uk/ancasterleisure/book",
    "phone": "01400 230306",
@@ -858,7 +858,7 @@
    "kind": "rtrack",
    "color": "#3BB3E0",
    "short": "HER",
-   "checked": 1797487171027,
+   "checked": 1798091887891,
    "note": "2026/27 Junior winter and Adult Winter Endurance championships dated (to 7 Mar 2027)",
    "book": "https://www.herefordshireraceway.org.uk/championships/",
    "phone": "01544 318334",
@@ -871,8 +871,8 @@
    "kind": "rtrack",
    "color": "#F26B3A",
    "short": "BRE",
-   "checked": 1797487171027,
-   "note": "Runs weekly Sunday Race League and Essex Endurance Championship; no dates published",
+   "checked": 1798091887891,
+   "note": "Weekly Sunday Race League and Essex Endurance Championship (no 2027 dates); IRKC Winter Series round dated",
    "book": "https://brentwood-karting.co.uk/",
    "phone": "01277 260001",
    "logoUrl": "logos/brentwood-karting.png"
@@ -8865,6 +8865,36 @@
    "location": "Brighton Karting (Qleisure), Brighton",
    "kind": "race",
    "source": "https://ingululeracing.co.uk/calendar/round-04-brighton-qleisure"
+  },
+  {
+   "id": "warden-law-rental-2027-03-07-kne-sprint-champions",
+   "seriesId": "warden-law-rental",
+   "title": "KNE Sprint Championship Round 2",
+   "start": "2027-03-07",
+   "end": "2027-03-07",
+   "location": "Warden Law",
+   "kind": "race",
+   "source": "https://kartingnortheast.com/booking-start"
+  },
+  {
+   "id": "warden-law-rental-2027-04-04-kne-sprint-champions",
+   "seriesId": "warden-law-rental",
+   "title": "KNE Sprint Championship Round 3",
+   "start": "2027-04-04",
+   "end": "2027-04-04",
+   "location": "Warden Law, Sunderland",
+   "kind": "race",
+   "source": "https://kartingnortheast.com/booking-start"
+  },
+  {
+   "id": "brentwood-karting-2027-01-15-irkc-winter-series-r",
+   "seriesId": "brentwood-karting",
+   "title": "IRKC Winter Series Round 5",
+   "start": "2027-01-15",
+   "end": "2027-01-15",
+   "location": "Brentwood Karting, Brentwood",
+   "kind": "race",
+   "source": "https://ingululeracing.co.uk/"
   }
  ],
  "restore": [
