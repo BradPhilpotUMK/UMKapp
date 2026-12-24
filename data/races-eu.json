@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:06:24Z",
+ "updated": "2026-12-24T06:06:57Z",
  "country": "eu",
  "series": [
   {
@@ -1049,7 +1049,7 @@
    "book": "https://app.karting-events.com/season-reservations",
    "phone": "+359 877 919 914",
    "color": "#22C3B0",
-   "checked": 1797487437580
+   "checked": 1798092417830
   },
   {
    "id": "karting-genk-endurance",
@@ -1181,7 +1181,7 @@
    "note": "2026-27 season R4-R6 dated (R5 moved to 6 Feb 2027)",
    "book": "https://www.instagram.com/msr_rentalkarting/",
    "color": "#22C3B0",
-   "checked": 1797487342567
+   "checked": 1798092417830
   },
   {
    "id": "superpole-campillos",
@@ -1214,7 +1214,7 @@
    "note": "2027 regional calendars and national final not published yet",
    "book": "https://www.rkcasikarting.it/",
    "color": "#3BD16F",
-   "checked": 1797487342567
+   "checked": 1798092417830
   },
   {
    "id": "irk-the-finals",
@@ -1236,7 +1236,7 @@
    "note": "13 Dec 2026 round confirmed (kartradar); 2027 not published yet",
    "book": "https://kartradar.eu/events/romagna-rental-karting-championship-2026-11-15-circuito-di-siena",
    "color": "#4C8DFF",
-   "checked": 1797487342567
+   "checked": 1798092417830
   },
   {
    "id": "grimma-rental-karting-series",
@@ -1280,7 +1280,7 @@
    "note": "No 2027 edition published yet",
    "book": "https://kartvolan.gr/",
    "color": "#B36BFF",
-   "checked": 1797487342567
+   "checked": 1798092417830
   },
   {
    "id": "12h-kartbaan-oldenzaal",
@@ -1346,7 +1346,7 @@
    "note": "12 Dec 2026 edition confirmed; 2027 not published yet",
    "book": "https://chorzow.e1gokart.pl/kup-bilet/",
    "color": "#3BD16F",
-   "checked": 1797487342567
+   "checked": 1798092417830
   },
   {
    "id": "vrs-endurance-cup",
@@ -1390,7 +1390,7 @@
    "note": "2027 edition 1-4 Apr confirmed",
    "book": "https://www.kartingroussillon.com",
    "color": "#16C5D9",
-   "checked": 1797487342567
+   "checked": 1798092417830
   },
   {
    "id": "events-karts-series",
@@ -1412,7 +1412,7 @@
    "note": "Two 2027 editions: 15-16 May and Chapter II 12-13 Jun",
    "book": "https://kartingdesaintes.com/",
    "color": "#B36BFF",
-   "checked": 1797487342567
+   "checked": 1798092417830
   },
   {
    "id": "25h-rkc-paris",
@@ -1423,7 +1423,7 @@
    "note": "2027 edition 5-6 Jun confirmed",
    "book": "https://rkc-karting-paris.com/",
    "color": "#FF6B6B",
-   "checked": 1797487342567
+   "checked": 1798092417830
   },
   {
    "id": "13h-oriokart",
@@ -2064,7 +2064,7 @@
    "note": "Junior Cup R12 13 Dec and Iron Championship R6 19 Dec 2026; 2027 not published yet",
    "book": "https://www.kartingvuiteboeuf.ch",
    "color": "#16C5D9",
-   "checked": 1797487269625
+   "checked": 1798092417830
   },
   {
    "id": "kartbahn-lyss",
@@ -2075,7 +2075,7 @@
    "note": "No race events",
    "book": "https://kartbahnlyss.ch/",
    "color": "#F5C542",
-   "checked": 1797487269625
+   "checked": 1798092417830
   },
   {
    "id": "kartplanet-prague",
@@ -2097,7 +2097,7 @@
    "note": "Slaska Liga autumn finals 15-16 Dec (13H Reverse under own series); 2027 not published yet",
    "book": "https://chorzow.e1gokart.pl/",
    "color": "#FF6B6B",
-   "checked": 1797487269625
+   "checked": 1798092417830
   },
   {
    "id": "racehall-stockholm",
@@ -2108,7 +2108,7 @@
    "note": "Hosts SRKC 2027 (19-21 Mar, under srkc); no other dated races",
    "book": "https://racehall.com/en/srkc-swedish-rental-kart-championship/",
    "color": "#9BD13B",
-   "checked": 1797487269625
+   "checked": 1798092417830
   },
   {
    "id": "lange-motokeskus",
@@ -2119,7 +2119,7 @@
    "note": "Dual Power Series 2026 final round 13 Dec; 2027 not published yet",
    "book": "https://langemotokeskus.com/",
    "color": "#22C3B0",
-   "checked": 1797487269625
+   "checked": 1798092417830
   },
   {
    "id": "racehall-copenhagen",
