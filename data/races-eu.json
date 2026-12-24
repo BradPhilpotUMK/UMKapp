@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:14:35Z",
+ "updated": "2026-12-24T06:15:45Z",
  "country": "eu",
  "series": [
   {
@@ -669,7 +669,7 @@
    "note": "2027 dates not yet published.",
    "book": "https://www.fca.cat/ca/karting",
    "color": "#E3342F",
-   "checked": 1797487419610
+   "checked": 1798092925145
   },
   {
    "id": "es-ckcv-comunitat-valenciana",
@@ -691,7 +691,7 @@
    "note": "2027 CAK calendar published by FAA (4 Dec 2026), 5 rounds",
    "book": "https://www.faa.net/karting/",
    "color": "#E040C8",
-   "checked": 1797487486283
+   "checked": 1798092925145
   },
   {
    "id": "es-campeonato-madrileno-karting",
@@ -702,7 +702,7 @@
    "note": "2027 joint CAK-CMK rounds (Recas 26 Sep, Campillos 24 Oct) listed under Campeonato de Andalucia; other dates not yet published.",
    "book": "https://fmautomovilismo.com/karting",
    "color": "#4C8DFF",
-   "checked": 1797487419610
+   "checked": 1798092925145
   },
   {
    "id": "es-campeonato-castilla-leon-karting",
@@ -713,7 +713,7 @@
    "note": "2027 dates not yet published.",
    "book": "https://facyl.com/campeonatos/karting",
    "color": "#F5A623",
-   "checked": 1797487419610
+   "checked": 1798092925145
   },
   {
    "id": "es-campionato-galego-karting",
@@ -724,7 +724,7 @@
    "note": "2027 dates not yet published.",
    "book": "https://www.fga.es/",
    "color": "#16C5D9",
-   "checked": 1797487449703
+   "checked": 1798092925145
   },
   {
    "id": "pt-trofeu-easykart-portugal",
@@ -871,7 +871,7 @@
    "note": "2027 dates not yet published.",
    "book": "https://danishkartingleague.dk",
    "color": "#F5C542",
-   "checked": 1797487449704
+   "checked": 1798092945138
   },
   {
    "id": "se-skcc",
@@ -890,10 +890,10 @@
    "venue": "Various circuits, western Sweden",
    "kind": "club",
    "short": "KCV",
-   "note": "2027 KCV 1 on 2 May at Goteborg; remaining dates not published yet.",
+   "note": "2027 KCV 1-5 dated (kcv.nu)",
    "book": "https://kcv.nu/",
    "color": "#FF6B6B",
-   "checked": 1797487449704
+   "checked": 1798092945138
   },
   {
    "id": "se-mkr",
@@ -923,10 +923,10 @@
    "venue": "Various circuits, western Norway",
    "kind": "club",
    "short": "VLM",
-   "note": "2027 dates not yet published.",
+   "note": "2027 rounds 1-4 dated (bilsport.no, gokarting.no)",
    "book": "https://gokarting.no/series/vestlandsmesterskapet.html",
    "color": "#8B6CF0",
-   "checked": 1797487437580
+   "checked": 1798092945138
   },
   {
    "id": "cz-moravsky-pohar",
@@ -10313,6 +10313,86 @@
    "location": "Val d'Argenton, Argenton-les-Vallees, France",
    "kind": "race",
    "source": "https://www.ffsa.org/actualites/calendrier-ffsa-karting-2027"
+  },
+  {
+   "id": "se-kart-cup-vast-2027-05-16-kcv-2",
+   "seriesId": "se-kart-cup-vast",
+   "title": "KCV 2",
+   "start": "2027-05-16",
+   "end": "2027-05-16",
+   "location": "Lidkoping, Sweden",
+   "kind": "race",
+   "source": "https://kcv.nu/"
+  },
+  {
+   "id": "se-kart-cup-vast-2027-06-13-kcv-3",
+   "seriesId": "se-kart-cup-vast",
+   "title": "KCV 3",
+   "start": "2027-06-13",
+   "end": "2027-06-13",
+   "location": "Uddevalla, Sweden",
+   "kind": "race",
+   "source": "https://kcv.nu/"
+  },
+  {
+   "id": "se-kart-cup-vast-2027-08-22-kcv-4",
+   "seriesId": "se-kart-cup-vast",
+   "title": "KCV 4",
+   "start": "2027-08-22",
+   "end": "2027-08-22",
+   "location": "Skovde, Sweden",
+   "kind": "race",
+   "source": "https://kcv.nu/"
+  },
+  {
+   "id": "se-kart-cup-vast-2027-09-26-kcv-5-final",
+   "seriesId": "se-kart-cup-vast",
+   "title": "KCV 5 Final",
+   "start": "2027-09-26",
+   "end": "2027-09-26",
+   "location": "Boras, Sweden",
+   "kind": "race",
+   "source": "https://kcv.nu/"
+  },
+  {
+   "id": "no-vestlandsmesterskapet-2027-04-17-round-1",
+   "seriesId": "no-vestlandsmesterskapet",
+   "title": "Round 1",
+   "start": "2027-04-17",
+   "end": "2027-04-17",
+   "location": "Eikas Motorsenter, Bergen, Norway",
+   "kind": "race",
+   "source": "https://bilsport.no/kalender/1-runde-i-vestlandsmesterskapet-2027/"
+  },
+  {
+   "id": "no-vestlandsmesterskapet-2027-05-16-round-2",
+   "seriesId": "no-vestlandsmesterskapet",
+   "title": "Round 2",
+   "start": "2027-05-16",
+   "end": "2027-05-16",
+   "location": "Krakenesmarka Motorsenter, Sunnfjord, Norway",
+   "kind": "race",
+   "source": "https://bilsport.no/kalender/2-runde-vestlandsmesterskapet-2027/"
+  },
+  {
+   "id": "no-vestlandsmesterskapet-2027-08-14-round-3",
+   "seriesId": "no-vestlandsmesterskapet",
+   "title": "Round 3",
+   "start": "2027-08-14",
+   "end": "2027-08-14",
+   "location": "NMK Haugaland, Norway",
+   "kind": "race",
+   "source": "https://gokarting.no/se/series/vestlandsmesterskapet.html"
+  },
+  {
+   "id": "no-vestlandsmesterskapet-2027-09-04-round-4",
+   "seriesId": "no-vestlandsmesterskapet",
+   "title": "Round 4",
+   "start": "2027-09-04",
+   "end": "2027-09-04",
+   "location": "KNA Klepp, Norway",
+   "kind": "race",
+   "source": "https://gokarting.no/se/series/vestlandsmesterskapet.html"
   }
  ]
 }
