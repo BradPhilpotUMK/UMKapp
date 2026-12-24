@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T05:56:37Z",
+ "updated": "2026-12-24T05:57:09Z",
  "series": [
   {
    "id": "access-karting",
@@ -393,7 +393,7 @@
    "kind": "rental",
    "color": "#4C7DFF",
    "short": "BUKC",
-   "checked": 1797487171027,
+   "checked": 1798091829150,
    "note": "2026-27 Mains, Inters and Drivers Championship dates published",
    "book": "https://bukc.co.uk/",
    "logoUrl": "logos/british-universities-karting-championship.png"
@@ -405,7 +405,7 @@
    "kind": "rental",
    "color": "#E040C8",
    "short": "SWS",
-   "checked": 1797487171027,
+   "checked": 1798091829150,
    "note": "2027 UK dates not published yet",
    "book": "https://www.sodiwseries.com/en-gb",
    "logoUrl": "logos/sodi-world-series-uk.png"
@@ -417,7 +417,7 @@
    "kind": "rental",
    "color": "#3BD16F",
    "short": "SWS",
-   "checked": 1797487171027,
+   "checked": 1798091829150,
    "note": "2027: all four International Finals dated",
    "book": "https://www.sodiwseries.com/en-gb",
    "logoUrl": "logos/sodi-world-finals.png"
@@ -452,7 +452,7 @@
    "kind": "rental",
    "color": "#F5A623",
    "short": "BG25",
-   "checked": 1797487171027,
+   "checked": 1798091829150,
    "note": "2027 edition 19-20 Jun",
    "book": "https://app.karting-events.com/season-reservations",
    "logoUrl": "logos/bulgaria-25-hours.png"
@@ -464,7 +464,7 @@
    "kind": "rental",
    "color": "#7ED321",
    "short": "GK24",
-   "checked": 1797487171027,
+   "checked": 1798091829150,
    "book": "https://www.kartinggenk.be/",
    "logoUrl": "logos/karting-genk-24-hours.png",
    "note": "2027 edition 1-2 May"
@@ -512,7 +512,7 @@
    "kind": "rental",
    "color": "#3BD16F",
    "short": "MK24",
-   "checked": 1797487171027,
+   "checked": 1798091829150,
    "logoUrl": "logos/daytona-milton-keynes-24-hours.png",
    "note": "2027 date confirmed (28-30 May)",
    "book": "https://daytona.co.uk/",
@@ -525,7 +525,7 @@
    "kind": "rental",
    "color": "#F2A93B",
    "short": "KS24",
-   "checked": 1797487171027,
+   "checked": 1798091829150,
    "note": "2027 date provisional, not confirmed yet",
    "book": "https://www.silverstone.co.uk/events/brscc-24-hour",
    "logoUrl": "logos/kart-silverstone-24-hours.png"
@@ -795,7 +795,7 @@
    "kind": "rtrack",
    "color": "#FF5C8A",
    "short": "BM",
-   "checked": 1797487168691,
+   "checked": 1798091829150,
    "note": "SuperPro Winter Cup and 2027 Summer Championship, plus 2027 open races, published",
    "book": "https://bayfordmeadows.co.uk/",
    "logoUrl": "logos/bayford-meadows-rental.png"
@@ -845,7 +845,7 @@
    "kind": "rtrack",
    "color": "#F2A93B",
    "short": "RL",
-   "checked": 1797487168691,
+   "checked": 1798091829150,
    "note": "2027 Club2000 (12 rounds) and Formula270 (10 rounds, Tue/Wed by weight class) published",
    "book": "https://www.redlodgekarting.com/racing",
    "phone": "01638 552316",
@@ -1219,7 +1219,7 @@
    "logoUrl": "logos/daytona.png",
    "note": "2027 calendar from Daytona Motorsport; Round 1 now 23 Jan per daytona.co.uk",
    "book": "https://www.daytona.co.uk",
-   "checked": 1797487168691
+   "checked": 1798091829150
   },
   {
    "id": "jamie-chadwick-series",
