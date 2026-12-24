@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T05:58:45Z",
+ "updated": "2026-12-24T05:56:37Z",
  "series": [
   {
    "id": "access-karting",
@@ -356,7 +356,7 @@
    "kind": "rental",
    "color": "#22C3B0",
    "short": "BRKC",
-   "checked": 1797486981331,
+   "checked": 1798091797478,
    "note": "BRKC 2027 26-28 Feb confirmed",
    "book": "https://brkc.co.uk/enter-brkc",
    "phone": "01908 904111",
@@ -369,7 +369,7 @@
    "kind": "rental",
    "color": "#D9D23A",
    "short": "BIKC",
-   "checked": 1797486981331,
+   "checked": 1798091797478,
    "note": "2026 finished (National Finals 14-15 Nov); 2027 dates not published yet",
    "book": "https://www.team-sport.co.uk/go-kart-racing-events/bikc",
    "logoUrl": "logos/british-indoor-karting-championship.png"
@@ -381,7 +381,7 @@
    "kind": "rental",
    "color": "#FF5C8A",
    "short": "C100",
-   "checked": 1797486981331,
+   "checked": 1798091797478,
    "note": "2027 Senior Sprint National calendar (10 rounds)",
    "book": "https://club100.co.uk/",
    "logoUrl": "logos/club100-sprint-championship.png"
@@ -429,7 +429,7 @@
    "kind": "rental",
    "color": "#3BB3E0",
    "short": "24H",
-   "checked": 1797486981331,
+   "checked": 1798091797478,
    "note": "24H Karting Championship (Teesside Motorsports)",
    "book": "https://teessidemotorsports.co.uk/karting/24hr-karting/24hr-karts/",
    "phone": "01642 231117",
@@ -442,7 +442,7 @@
    "kind": "rental",
    "color": "#E10600",
    "short": "S25",
-   "checked": 1797486981331,
+   "checked": 1798091797478,
    "note": "No dated 2027 edition found"
   },
   {
@@ -476,7 +476,7 @@
    "kind": "rental",
    "color": "#4A90E2",
    "short": "NL24",
-   "checked": 1797486981331,
+   "checked": 1798091797478,
    "note": "2027 editions: 10-11 Apr and 9-10 Oct",
    "book": "https://www.kartcentrumlelystad.nl/en/dutch24h",
    "logoUrl": "logos/dutch-24h.png"
@@ -488,7 +488,7 @@
    "kind": "rental",
    "color": "#BD10E0",
    "short": "IT24",
-   "checked": 1797486981331,
+   "checked": 1798091797478,
    "note": "10th edition 10-11 Apr 2027 at South Garda Karting, Lonato",
    "book": "https://kartcrg.com/",
    "logoUrl": "logos/crg-24-hours-karting-italy.png"
@@ -650,7 +650,7 @@
    "kind": "rtrack",
    "color": "#F26B3A",
    "short": "TS",
-   "checked": 1797487168691,
+   "checked": 1798091797478,
    "note": "2027 Grid Series: 6 monthly rounds Jan-Jun at TeamSport venues; R4-R6 booking not open yet",
    "book": "https://www.team-sport.co.uk/",
    "logoUrl": "logos/teamsport-go-karting-all-venues.png"
@@ -807,8 +807,8 @@
    "kind": "rtrack",
    "color": "#FF5C8A",
    "short": "SCK",
-   "checked": 1797487168690,
-   "note": "2027 Adult, Junior (R1-R7, R10) and Cadet championship dates published",
+   "checked": 1798091797478,
+   "note": "2027 Adult, Junior and Cadet championship dates published (10 rounds each)",
    "book": "https://www.southcoastkarting.co.uk/",
    "phone": "01202 577733",
    "logoUrl": "logos/south-coast-karting.png"
@@ -935,8 +935,8 @@
    "kind": "rtrack",
    "color": "#FF5C8A",
    "short": "CC",
-   "checked": 1797487168690,
-   "note": "2027 adult championship (10 rounds) published; 2027 junior dates not yet",
+   "checked": 1798091797478,
+   "note": "2027 adult (10 rounds) and junior spring/autumn championships published; junior autumn R8 date unclear (30 Oct)",
    "book": "https://castlecombekarting.co.uk/",
    "logoUrl": "logos/castle-combe-karting.png"
   },
@@ -8645,6 +8645,216 @@
    "end": "2027-02-07",
    "location": "Daytona Milton Keynes",
    "kind": "race"
+  },
+  {
+   "id": "south-coast-karting-2027-09-26-junior-championship-",
+   "seriesId": "south-coast-karting",
+   "title": "Junior Championship Round 8",
+   "start": "2027-09-26",
+   "end": "2027-09-26",
+   "location": "South Coast Karting, Christchurch, Dorset",
+   "kind": "race",
+   "source": "https://www.southcoastkarting.co.uk/junior-championships"
+  },
+  {
+   "id": "south-coast-karting-2027-10-17-junior-championship-",
+   "seriesId": "south-coast-karting",
+   "title": "Junior Championship Round 9",
+   "start": "2027-10-17",
+   "end": "2027-10-17",
+   "location": "South Coast Karting, Christchurch, Dorset",
+   "kind": "race",
+   "source": "https://www.southcoastkarting.co.uk/junior-championships"
+  },
+  {
+   "id": "castle-combe-karting-2027-02-07-junior-spring-champi",
+   "seriesId": "castle-combe-karting",
+   "title": "Junior Spring Championship Round 1",
+   "start": "2027-02-07",
+   "end": "2027-02-07",
+   "location": "Castle Combe Karting, Chippenham",
+   "kind": "race",
+   "source": "https://castlecombekarting.co.uk/event-dates"
+  },
+  {
+   "id": "castle-combe-karting-2027-02-21-junior-spring-champi",
+   "seriesId": "castle-combe-karting",
+   "title": "Junior Spring Championship Round 2",
+   "start": "2027-02-21",
+   "end": "2027-02-21",
+   "location": "Castle Combe Karting, Chippenham",
+   "kind": "race",
+   "source": "https://castlecombekarting.co.uk/event-dates"
+  },
+  {
+   "id": "castle-combe-karting-2027-03-07-junior-spring-champi",
+   "seriesId": "castle-combe-karting",
+   "title": "Junior Spring Championship Round 3",
+   "start": "2027-03-07",
+   "end": "2027-03-07",
+   "location": "Castle Combe Karting, Chippenham",
+   "kind": "race",
+   "source": "https://castlecombekarting.co.uk/event-dates"
+  },
+  {
+   "id": "castle-combe-karting-2027-03-21-junior-spring-champi",
+   "seriesId": "castle-combe-karting",
+   "title": "Junior Spring Championship Round 4",
+   "start": "2027-03-21",
+   "end": "2027-03-21",
+   "location": "Castle Combe Karting, Chippenham",
+   "kind": "race",
+   "source": "https://castlecombekarting.co.uk/event-dates"
+  },
+  {
+   "id": "castle-combe-karting-2027-04-04-junior-spring-champi",
+   "seriesId": "castle-combe-karting",
+   "title": "Junior Spring Championship Round 5",
+   "start": "2027-04-04",
+   "end": "2027-04-04",
+   "location": "Castle Combe Karting, Chippenham",
+   "kind": "race",
+   "source": "https://castlecombekarting.co.uk/event-dates"
+  },
+  {
+   "id": "castle-combe-karting-2027-04-18-junior-spring-champi",
+   "seriesId": "castle-combe-karting",
+   "title": "Junior Spring Championship Round 6",
+   "start": "2027-04-18",
+   "end": "2027-04-18",
+   "location": "Castle Combe Karting, Chippenham",
+   "kind": "race",
+   "source": "https://castlecombekarting.co.uk/event-dates"
+  },
+  {
+   "id": "castle-combe-karting-2027-05-02-junior-spring-champi",
+   "seriesId": "castle-combe-karting",
+   "title": "Junior Spring Championship Round 7",
+   "start": "2027-05-02",
+   "end": "2027-05-02",
+   "location": "Castle Combe Karting, Chippenham",
+   "kind": "race",
+   "source": "https://castlecombekarting.co.uk/event-dates"
+  },
+  {
+   "id": "castle-combe-karting-2027-05-16-junior-spring-champi",
+   "seriesId": "castle-combe-karting",
+   "title": "Junior Spring Championship Round 8",
+   "start": "2027-05-16",
+   "end": "2027-05-16",
+   "location": "Castle Combe Karting, Chippenham",
+   "kind": "race",
+   "source": "https://castlecombekarting.co.uk/event-dates"
+  },
+  {
+   "id": "castle-combe-karting-2027-06-06-junior-spring-champi",
+   "seriesId": "castle-combe-karting",
+   "title": "Junior Spring Championship Round 9",
+   "start": "2027-06-06",
+   "end": "2027-06-06",
+   "location": "Castle Combe Karting, Chippenham",
+   "kind": "race",
+   "source": "https://castlecombekarting.co.uk/event-dates"
+  },
+  {
+   "id": "castle-combe-karting-2027-06-20-junior-spring-champi",
+   "seriesId": "castle-combe-karting",
+   "title": "Junior Spring Championship Round 10",
+   "start": "2027-06-20",
+   "end": "2027-06-20",
+   "location": "Castle Combe Karting, Chippenham",
+   "kind": "race",
+   "source": "https://castlecombekarting.co.uk/event-dates"
+  },
+  {
+   "id": "castle-combe-karting-2027-07-18-junior-autumn-champi",
+   "seriesId": "castle-combe-karting",
+   "title": "Junior Autumn Championship Round 1",
+   "start": "2027-07-18",
+   "end": "2027-07-18",
+   "location": "Castle Combe Karting, Chippenham",
+   "kind": "race",
+   "source": "https://castlecombekarting.co.uk/event-dates"
+  },
+  {
+   "id": "castle-combe-karting-2027-08-01-junior-autumn-champi",
+   "seriesId": "castle-combe-karting",
+   "title": "Junior Autumn Championship Round 2",
+   "start": "2027-08-01",
+   "end": "2027-08-01",
+   "location": "Castle Combe Karting, Chippenham",
+   "kind": "race",
+   "source": "https://castlecombekarting.co.uk/event-dates"
+  },
+  {
+   "id": "castle-combe-karting-2027-08-15-junior-autumn-champi",
+   "seriesId": "castle-combe-karting",
+   "title": "Junior Autumn Championship Round 3",
+   "start": "2027-08-15",
+   "end": "2027-08-15",
+   "location": "Castle Combe Karting, Chippenham",
+   "kind": "race",
+   "source": "https://castlecombekarting.co.uk/event-dates"
+  },
+  {
+   "id": "castle-combe-karting-2027-09-05-junior-autumn-champi",
+   "seriesId": "castle-combe-karting",
+   "title": "Junior Autumn Championship Round 4",
+   "start": "2027-09-05",
+   "end": "2027-09-05",
+   "location": "Castle Combe Karting, Chippenham",
+   "kind": "race",
+   "source": "https://castlecombekarting.co.uk/event-dates"
+  },
+  {
+   "id": "castle-combe-karting-2027-09-19-junior-autumn-champi",
+   "seriesId": "castle-combe-karting",
+   "title": "Junior Autumn Championship Round 5",
+   "start": "2027-09-19",
+   "end": "2027-09-19",
+   "location": "Castle Combe Karting, Chippenham",
+   "kind": "race",
+   "source": "https://castlecombekarting.co.uk/event-dates"
+  },
+  {
+   "id": "castle-combe-karting-2027-10-03-junior-autumn-champi",
+   "seriesId": "castle-combe-karting",
+   "title": "Junior Autumn Championship Round 6",
+   "start": "2027-10-03",
+   "end": "2027-10-03",
+   "location": "Castle Combe Karting, Chippenham",
+   "kind": "race",
+   "source": "https://castlecombekarting.co.uk/event-dates"
+  },
+  {
+   "id": "castle-combe-karting-2027-10-17-junior-autumn-champi",
+   "seriesId": "castle-combe-karting",
+   "title": "Junior Autumn Championship Round 7",
+   "start": "2027-10-17",
+   "end": "2027-10-17",
+   "location": "Castle Combe Karting, Chippenham",
+   "kind": "race",
+   "source": "https://castlecombekarting.co.uk/event-dates"
+  },
+  {
+   "id": "castle-combe-karting-2027-11-21-junior-autumn-champi",
+   "seriesId": "castle-combe-karting",
+   "title": "Junior Autumn Championship Round 9",
+   "start": "2027-11-21",
+   "end": "2027-11-21",
+   "location": "Castle Combe Karting, Chippenham",
+   "kind": "race",
+   "source": "https://castlecombekarting.co.uk/event-dates"
+  },
+  {
+   "id": "castle-combe-karting-2027-12-12-junior-autumn-champi",
+   "seriesId": "castle-combe-karting",
+   "title": "Junior Autumn Championship Round 10",
+   "start": "2027-12-12",
+   "end": "2027-12-12",
+   "location": "Castle Combe Karting, Chippenham",
+   "kind": "race",
+   "source": "https://castlecombekarting.co.uk/event-dates"
   }
  ],
  "restore": [
