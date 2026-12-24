@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:18:16Z",
+ "updated": "2026-12-24T06:19:06Z",
  "country": "eu",
  "series": [
   {
@@ -860,7 +860,7 @@
    "note": "Track calendar shows no further club events (IAME Benelux, BNL, KCL and GK4 are under their own series). 2027 club dates not published yet.",
    "book": "https://kartingdesfagnes.be/en/calendar/",
    "color": "#16C5D9",
-   "checked": 1797487437580
+   "checked": 1798093146603
   },
   {
    "id": "dk-danish-karting-league",
@@ -970,7 +970,7 @@
    "note": "2027 calendar published; listed under Rotax MAX Challenge Central Europe.",
    "book": "https://rmc-ce.com/",
    "color": "#4C8DFF",
-   "checked": 1797487437580
+   "checked": 1798093146603
   },
   {
    "id": "ch-swiss-kart-championship",
@@ -989,10 +989,10 @@
    "venue": "Słomczyn and others, Poland",
    "kind": "club",
    "short": "RMCP",
-   "note": "2026 season over. 2027 dates not yet published.",
+   "note": "2027 calendar (7 rounds) listed under Rotax MAX Challenge Poland",
    "book": "https://pzm.pl/",
    "color": "#16C5D9",
-   "checked": 1797487437580
+   "checked": 1798093146603
   },
   {
    "id": "sws-international-finals",
@@ -1003,7 +1003,7 @@
    "note": "2027: four finals dated (E-Finals Vantaa, R-Finals Enclos, Sprint Gran Canaria, Endurance Pomposa).",
    "book": "https://www.sodiwseries.com/en-gb",
    "color": "#F5C542",
-   "checked": 1797487437580
+   "checked": 1798093146603
   },
   {
    "id": "kart-world-championship",
@@ -1014,7 +1014,7 @@
    "note": "21st edition at Kart Center Campillos, 26-31 Jul 2027; qualify via KWC qualifiers.",
    "book": "https://www.kartworldchampionship.com/",
    "color": "#B36BFF",
-   "checked": 1797487437580
+   "checked": 1798093146603
   },
   {
    "id": "24-hour-karting-championship",
@@ -1025,7 +1025,7 @@
    "note": "2027 four-round 24h hire-kart championship, max 46 teams; mainland rounds listed (British round at Teesside excluded). Spa date marked TBC by organiser.",
    "book": "https://teessidemotorsports.co.uk/karting/24hr-karting/",
    "color": "#FF6B6B",
-   "checked": 1797487437580
+   "checked": 1798093146603
   },
   {
    "id": "kce-wek-endurance",
@@ -1037,7 +1037,7 @@
    "book": "https://app.kce-racing.it/",
    "phone": "+39 335 6266636",
    "color": "#9BD13B",
-   "checked": 1797487437580
+   "checked": 1798093146603
   },
   {
    "id": "karting-events-bulgaria",
