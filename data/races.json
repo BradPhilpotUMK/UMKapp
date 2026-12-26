@@ -1142,8 +1142,8 @@
    "kind": "rental",
    "color": "#3BB3E0",
    "short": "EKS",
-   "checked": 1798091954394,
-   "note": "2027 rounds not yet published on the EKS site",
+   "checked": 1798322596061,
+   "note": "2027 National Senior calendar: 13 national rounds plus the Silverstone Showdown (from the EKS poster)",
    "book": "https://elitekartingseries.co.uk/",
    "logoUrl": "logos/elite-karting-series.png"
   },
@@ -8956,6 +8956,132 @@
    "location": "Pista Azzurra, Jesolo, Italy",
    "kind": "race",
    "source": "https://www.kce-racing.it/24h-jesolo"
+  },
+  {
+   "id": "elite-karting-series-2027-02-13-r1-rye-house--date-t",
+   "seriesId": "elite-karting-series",
+   "title": "R1 Rye House (date TBC)",
+   "start": "2027-02-13",
+   "end": "2027-02-13",
+   "location": "Rye House Kart Raceway",
+   "kind": "race"
+  },
+  {
+   "id": "elite-karting-series-2027-03-13-r2-warden-law",
+   "seriesId": "elite-karting-series",
+   "title": "R2 Warden Law",
+   "start": "2027-03-13",
+   "end": "2027-03-13",
+   "location": "Warden Law Kart Club, Sunderland",
+   "kind": "race"
+  },
+  {
+   "id": "elite-karting-series-2027-04-03-silverstone-showdown",
+   "seriesId": "elite-karting-series",
+   "title": "Silverstone Showdown",
+   "start": "2027-04-03",
+   "end": "2027-04-03",
+   "location": "Kart Silverstone",
+   "kind": "race"
+  },
+  {
+   "id": "elite-karting-series-2027-05-01-r3-buckmore-park",
+   "seriesId": "elite-karting-series",
+   "title": "R3 Buckmore Park",
+   "start": "2027-05-01",
+   "end": "2027-05-01",
+   "location": "Buckmore Park, Chatham",
+   "kind": "race"
+  },
+  {
+   "id": "elite-karting-series-2027-05-15-r4-glan-y-gors",
+   "seriesId": "elite-karting-series",
+   "title": "R4 Glan-y-Gors",
+   "start": "2027-05-15",
+   "end": "2027-05-15",
+   "location": "Glan-y-Gors Karting, Cerrigydrudion",
+   "kind": "race"
+  },
+  {
+   "id": "elite-karting-series-2027-06-06-r5-silverstone-loop",
+   "seriesId": "elite-karting-series",
+   "title": "R5 Silverstone Loop",
+   "start": "2027-06-06",
+   "end": "2027-06-06",
+   "location": "Kart Silverstone",
+   "kind": "race"
+  },
+  {
+   "id": "elite-karting-series-2027-06-26-r6-three-sisters",
+   "seriesId": "elite-karting-series",
+   "title": "R6 Three Sisters",
+   "start": "2027-06-26",
+   "end": "2027-06-26",
+   "location": "Three Sisters, Wigan",
+   "kind": "race"
+  },
+  {
+   "id": "elite-karting-series-2027-07-18-r7-pf-international-",
+   "seriesId": "elite-karting-series",
+   "title": "R7 PF International (17+)",
+   "start": "2027-07-18",
+   "end": "2027-07-18",
+   "location": "PF International, Grantham",
+   "kind": "race"
+  },
+  {
+   "id": "elite-karting-series-2027-08-14-r8-whilton-mill-inte",
+   "seriesId": "elite-karting-series",
+   "title": "R8 Whilton Mill International",
+   "start": "2027-08-14",
+   "end": "2027-08-14",
+   "location": "Whilton Mill, Northamptonshire",
+   "kind": "race"
+  },
+  {
+   "id": "elite-karting-series-2027-08-28-r9-buckmore-park",
+   "seriesId": "elite-karting-series",
+   "title": "R9 Buckmore Park",
+   "start": "2027-08-28",
+   "end": "2027-08-28",
+   "location": "Buckmore Park, Chatham",
+   "kind": "race"
+  },
+  {
+   "id": "elite-karting-series-2027-09-25-r10-warden-law",
+   "seriesId": "elite-karting-series",
+   "title": "R10 Warden Law",
+   "start": "2027-09-25",
+   "end": "2027-09-25",
+   "location": "Warden Law Kart Club, Sunderland",
+   "kind": "race"
+  },
+  {
+   "id": "elite-karting-series-2027-10-16-r11-glan-y-gors",
+   "seriesId": "elite-karting-series",
+   "title": "R11 Glan-y-Gors",
+   "start": "2027-10-16",
+   "end": "2027-10-16",
+   "location": "Glan-y-Gors Karting, Cerrigydrudion",
+   "kind": "race"
+  },
+  {
+   "id": "elite-karting-series-2027-10-17-r12-three-sisters",
+   "seriesId": "elite-karting-series",
+   "title": "R12 Three Sisters",
+   "start": "2027-10-17",
+   "end": "2027-10-17",
+   "location": "Three Sisters, Wigan",
+   "kind": "race"
+  },
+  {
+   "id": "elite-karting-series-2027-11-06-r13-silverstone-gp",
+   "seriesId": "elite-karting-series",
+   "title": "R13 Silverstone GP",
+   "start": "2027-11-06",
+   "end": "2027-11-06",
+   "location": "Kart Silverstone",
+   "kind": "race"
   }
  ],
  "restore": [
