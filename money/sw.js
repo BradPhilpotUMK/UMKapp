@@ -1,5 +1,5 @@
 // Keeps the app opening without a signal. Newest version first, saved copy if offline.
-const N='channel-money-v8',F=['./','index.html','app.js','scan.js','manifest.webmanifest','icon-180.png','icon-192.png'];
+const N='channel-money-v9',F=['./','index.html','app.js','scan.js','manifest.webmanifest','icon-180.png','icon-192.png'];
 const L=['lib/exceljs.min.js','lib/ort.wasm.min.js','lib/ort-wasm-simd-threaded.mjs','lib/ort-wasm-simd-threaded.wasm','lib/paper.onnx',...['400','500','600','700'].map(w=>`fonts/figtree-latin-${w}-normal.woff2`),...['600','700'].map(w=>`fonts/unbounded-latin-${w}-normal.woff2`)];
 self.addEventListener('install',e=>e.waitUntil(caches.open(N).then(c=>c.addAll(F)).then(()=>caches.open('channel-money-lib1')).then(c=>c.addAll(L)).then(()=>self.skipWaiting())));
 // Other apps on this address have caches too, so only this app's old ones are removed
