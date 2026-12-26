@@ -109,12 +109,12 @@ function render(){
  const sp=span(),Y=T.filter(sp.f);let k=sp.k;if(k.length>12&&!Y.some(t=>t.d.startsWith(k[12])))k=k.slice(0,12);
  if(V.m&&!k.includes(V.m))V.m='';
  const L=V.m?Y.filter(t=>t.d.startsWith(V.m)):Y,o=calc(L),nm=V.m?MN[V.m.slice(5)-1]+' '+V.m.slice(0,4):V.y=='12'?'the last 12 months':`tax year ${V.y}/${String(+V.y+1).slice(2)}`;
- $('lead').textContent='You earned in '+nm;$('total').textContent=gbp(o.inc);
+ const big={in:['You earned in ',o.inc],cost:['Your business costs in ',o.cost],wage:['You paid yourself in ',-(o.by.wage||0)]}[V.mode]||['You earned in ',o.inc];$('lead').textContent=big[0]+nm;$('total').textContent=gbp(big[1]);
  const act=k.filter(m=>Y.some(t=>t.d.startsWith(m))).length;
- $('sub').textContent=V.m?'':`About ${gbp(o.inc/Math.max(1,act))} a month`;
+ $('sub').textContent=V.m?(V.mode=='in'?'':`The channel earned ${gbp(o.inc)} that month`):`About ${gbp(big[1]/Math.max(1,act))} a month`;
  say();
  // chart
- const M=k.map(m=>calc(Y.filter(t=>t.d.startsWith(m)))),val=x=>V.mode=='in'?SRC.reduce((s,[,c])=>s+Math.max(0,c.reduce((a,i)=>a+(x.by[i]||0),0)),0):Math.max(0,V.mode=='cost'?x.cost:x.wage);
+ const M=k.map(m=>calc(Y.filter(t=>t.d.startsWith(m)))),val=x=>V.mode=='in'?SRC.reduce((s,[,c])=>s+Math.max(0,c.reduce((a,i)=>a+(x.by[i]||0),0)),0):Math.max(0,V.mode=='cost'?x.cost:-(x.by.wage||0));
  const mx=Math.max(100,...M.map(val)),st=(()=>{const r=mx/100/4,p=10**Math.floor(Math.log10(r));return[1,2,2.5,5,10].find(q=>q*p>=r)*p*100})(),top=Math.ceil(mx/st)*st;
  $('ax').innerHTML=Array.from({length:Math.round(top/st)+1},(_,i)=>{const v=i*st/100;return`<span style="bottom:${i*st/top*100}%">£${v>=1000?+(v/1000).toFixed(1)+'k':+v.toFixed(2)}</span>`}).join('');
  $('cols').innerHTML=k.map((m,i)=>{const x=M[i],b=V.mode=='in'?SRC.map(([,c])=>[c.reduce((a,j)=>a+(x.by[j]||0),0),C[c[0]][2]]):[[val(x),V.mode=='cost'?'#ff8b3d':'#38c6ff']];

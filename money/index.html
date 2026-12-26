@@ -156,6 +156,7 @@ dialog form{display:grid;gap:12px}#cats{display:grid;gap:6px}#cats h3{margin:8px
 <section class="band" id="bk" data-t="acc"><div class="in"><h2>Backup</h2><p id="bi"></p><p class="soft">Your data is only on this phone. If you lose it, a backup is the only way to get everything back. The quick backup leaves out receipt photos. The full one includes them, so it's a much bigger file.</p><div class="act"><button class="go" id="bkb">Save backup</button><button id="bkf">Save full backup with receipts</button><button id="rsb">Restore a backup</button></div></div></section>
 <section class="band" data-t="acc"><div class="in"><button id="wipe">Delete all my data</button></div></section>
 </main>
+<style>@media(display-mode:standalone){header.band{padding-top:58px!important}}</style>
 <style>.addr{grid-column:1/-1;justify-self:start;background:var(--btn);border-color:var(--btn);color:#fff}#dra{margin:10px 0}</style><input type="file" id="rf" accept="image/*,application/pdf" multiple hidden>
 <style>
 #nav{position:fixed;inset:auto 0 0;z-index:5;background:#120f17;border-top:1px solid var(--line);padding:6px 6px calc(6px + env(safe-area-inset-bottom,0px))}#nav div{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:2px;max-width:560px;margin:auto}
