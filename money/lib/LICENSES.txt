@@ -1,0 +1,4 @@
+paper.onnx: U-2-Net small model (u2netp), by Xuebin Qin and others. Apache License 2.0. https://github.com/xuebinqin/U-2-Net
+ort.*: ONNX Runtime Web 1.20.1, Microsoft. MIT License. https://github.com/microsoft/onnxruntime
+exceljs.min.js: ExcelJS 4.4.0. MIT License. https://github.com/exceljs/exceljs
+Fonts: Figtree and Unbounded. SIL Open Font License 1.1.

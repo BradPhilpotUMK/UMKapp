@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8">
+<title>Channel money</title>
+<meta name="description" content="A money tracker for a one-person channel business. Everything you add stays on your own device.">
+<meta name="robots" content="noindex">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="apple-mobile-web-app-title" content="Channel money">
+<meta name="theme-color" content="#0c0a0f">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+@font-face{font-family:Figtree;font-weight:400;font-display:swap;src:url(fonts/figtree-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:Figtree;font-weight:500;font-display:swap;src:url(fonts/figtree-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:Figtree;font-weight:600;font-display:swap;src:url(fonts/figtree-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:Figtree;font-weight:700;font-display:swap;src:url(fonts/figtree-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:Unbounded;font-weight:600;font-display:swap;src:url(fonts/unbounded-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:Unbounded;font-weight:700;font-display:swap;src:url(fonts/unbounded-latin-700-normal.woff2) format('woff2')}
+:root{color-scheme:dark;--bg:#0c0a0f;--card:#18151e;--ink:#f8f5fb;--soft:#b3abc0;--line:#322c3d;--tint:#231e2c;--pink:#ff4d9d;--btn:#e00066;--green:#2bdc2b;--red:#ff6b61}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,.big{font-family:Unbounded,Figtree,sans-serif;font-weight:700;line-height:1.15;margin:0;letter-spacing:-.02em}
+h2{font-size:21px}p{margin:0;max-width:66ch}.soft{color:var(--soft)}
+.band{padding:10px max(4vw,14px)}.in{max-width:1080px;margin:auto}
+button,select,input{font:inherit;color:inherit;min-height:44px;border-radius:12px;border:1px solid var(--line);background:var(--tint);padding:8px 14px}
+button{cursor:pointer;font-weight:600}.go{background:var(--btn);border-color:var(--btn);color:#fff}
+:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+[hidden]{display:none!important}
+.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+header.band{padding-block:26px 30px;background:radial-gradient(90% 130% at 100% 0,#8a0043 0,#3d0a2b 42%,#0c0a0f 82%)}header .in{display:grid;gap:18px}
+.top{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.top h1{font-size:19px;flex:1 1 auto}
+header select{background:#ffffff1a;border-color:#ffffff40}
+header #hs{background:#ffffff1a;border-color:#ffffff40}
+#lead,#sub{color:#e6d6e2}
+header .big{font-size:clamp(46px,12vw,92px)}
+.kerb{height:10px;margin-bottom:10px;background:repeating-linear-gradient(115deg,#ff0074 0 30px,#fff 30px 60px)}
+#msg{background:var(--card);border:1px solid var(--line);border-radius:16px;margin:10px max(4vw,14px);padding:12px 16px}#msg button{margin-left:8px}
+</style>
+<header class="band"><div class="in">
+<div class="top"><h1>Channel money</h1><select id="period" aria-label="Period" hidden></select><button class="go" id="add" disabled>Add Mettle file</button><button id="hs">Add to Home Screen</button><input type="file" id="bf" accept=".json,.zip,application/json,application/zip" hidden><input type="file" id="file" accept=".zip,.csv,application/zip,application/x-zip-compressed,text/csv,text/comma-separated-values,text/plain" hidden></div>
+<div><p id="lead">Loading your saved transactions</p><div class="big num" id="total"></div><p id="sub"></p></div>
+</div></header><div class="kerb"></div>
+<div id="msg" role="status" hidden></div>
+
+<style>
+#empty .in{display:grid;gap:16px}#empty ol{margin:0;padding-left:22px;max-width:60ch}#empty li{margin:6px 0}#empty div div{display:flex;flex-wrap:wrap;gap:10px}
+</style>
+<section class="band" id="empty" hidden><div class="in"><h2>Get your transactions in</h2>
+<ol><li>In Mettle, export your transactions as a CSV. Mettle sends you a link to a zip file.</li><li>Open the link and save the zip to your phone or computer.</li><li>Add the zip here, no need to unpack it. You'll see a summary before anything is saved.</li></ol>
+<p class="soft">Next month, add a new export the same way. Overlapping dates are fine: anything already here is skipped.</p>
+<div><button class="go" id="add2">Add Mettle file</button><button id="rsb2">Restore a backup</button><button id="demo">Look around with made-up numbers</button></div><p id="iosn" hidden><b>On an iPhone, add this to your Home Screen first,</b> then open it from the icon and add your data there. The icon and Safari keep separate data.</p></div></section>
+
+<main id="app" hidden>
+<style>
+#src{display:grid;margin-top:10px}.two>div,#empty .in,#tx .in{background:var(--card);border-radius:22px;padding:22px 18px}
+.row{display:grid;grid-template-columns:14px minmax(0,1fr) auto;gap:4px 10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.row:last-child{border:0}.row i{width:14px;height:14px;border-radius:50%}.row b{font-size:18px;font-weight:700}.row small{grid-column:2/-1;color:var(--soft);font-size:14px}
+.two{display:grid;gap:20px}@media(min-width:820px){.two{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}}
+.seg{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}.seg button{border-radius:99px}.seg button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#0c0a0f}#cols .bar div:last-child{border-radius:6px 6px 0 0}
+#chart{display:grid;grid-template-columns:44px minmax(0,1fr);height:290px}
+#ax{position:relative;margin-bottom:28px;font-size:13px;color:var(--soft)}#ax span{position:absolute;right:6px;transform:translateY(50%)}
+#cols{display:flex;gap:2px;position:relative}
+#cols button{flex:1;display:flex;flex-direction:column;padding:0;border:0;border-radius:4px;background:none;min-height:0}
+#cols .bar{flex:1;display:flex;flex-direction:column-reverse;padding:0 10%;border-bottom:2px solid var(--line)}
+#cols span{font-size:13px;line-height:28px;font-weight:500}#cols button[aria-pressed=true]{background:var(--tint)}#cols button[aria-pressed=true] span{color:var(--pink);font-weight:600}
+@media(max-width:480px){#cols span{font-size:11px;letter-spacing:-.02em}#chart{grid-template-columns:36px minmax(0,1fr)}}
+</style>
+<section class="band" data-t="home"><div class="in two">
+<div><h2 id="ch">Month by month</h2><div class="seg" id="mode"><button data-v="in">Money in</button><button data-v="cost">Costs</button><button data-v="wage">My wages</button></div>
+<div id="chart"><div id="ax"></div><div id="cols"></div></div><p class="soft" id="hint">Tap a month to see just that month.</p></div>
+<div><h2>Where it came from</h2><div id="src"></div></div>
+</div></section>
+
+<style>
+.sum{display:grid;margin-top:14px;max-width:680px}
+.sum div{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid var(--line)}.sum .num{flex:none}.sum .kw{font-weight:700;color:var(--pink)}.sum .sub{padding-left:16px}.sum .tot{border:0;font-weight:700;font-size:19px}#rec .tot span:last-child,#out .tot:last-child span:last-child{color:var(--green)}
+</style>
+<section class="band" id="why" data-t="home"><div class="in two"><div><h2>Why Mettle may show more</h2><div class="sum" id="rec"></div></div>
+<div><h2>Where it went</h2><div class="sum" id="out"></div></div></div></section>
+
+<style>
+#tax .big{margin-top:8px;font-size:clamp(42px,9vw,64px);color:var(--pink)}#tax label{display:grid;gap:4px;font-weight:500}#tax label small{color:var(--soft);font-weight:400;font-size:14px}
+#set{display:grid;gap:14px;align-content:start}
+</style>
+<section class="band" id="tax" data-t="home"><div class="in two"><div><h2 id="th"></h2><div class="big num" id="tv"></div><p id="tp"></p><div class="sum" id="tl"></div><p class="soft" id="tn" style="margin-top:14px;font-size:15px"></p></div>
+<div id="set"><h2>Your tax details</h2>
+<label>Your business is a<select id="biz"><option value="sole">Sole trader</option><option value="ltd">Limited company</option></select></label>
+<label id="salL">What you pay yourself is<select id="sal"><option value="div">Dividends or a loan (not a company cost)</option><option value="sal">Salary through payroll (a company cost)</option></select></label>
+<label>In your tax pot right now (£)<input id="pot" inputmode="decimal" placeholder="0"></label>
+<label>Still owed to HMRC for earlier years (£)<input id="owed" inputmode="decimal" placeholder="0"></label>
+<label id="othL">Other taxable income this year (£)<input id="oth" inputmode="decimal" placeholder="0"><small>A job, rent or interest, before tax</small></label>
+</div></div></section>
+
+<style>
+.flt{display:grid;gap:8px;margin:14px 0;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+#list button{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 12px;width:100%;text-align:left;margin-bottom:6px;font-weight:500}
+#list b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#list small{color:var(--soft);font-size:14px;font-weight:400}#list .un small{color:var(--pink);font-weight:600}
+dialog{border:0;border-radius:22px;background:var(--card);color:var(--ink);width:min(520px,calc(100vw - 24px));max-height:86vh;padding:20px;overflow:auto}dialog::backdrop{background:#000b}
+dialog form{display:grid;gap:12px}#cats{display:grid;gap:6px}#cats h3{margin:8px 0 0;font-size:15px;color:var(--soft)}#cats button{text-align:left}#cats small{display:block;font-weight:400;font-size:13px;opacity:.75;pointer-events:none}
+.chk{display:flex;gap:10px;align-items:center;min-height:44px}.chk input{width:22px;min-height:22px;flex:none}
+.act{display:flex;flex-wrap:wrap;gap:8px}dialog details label{display:grid;margin-top:8px}
+</style>
+<style>
+#sort .in,#acc .in{background:var(--card);border-radius:22px;padding:22px 18px}#sort .seg{margin-bottom:6px}
+.g{display:grid;grid-template-columns:32px minmax(0,1fr) auto;gap:6px 8px;padding:14px 0;border-bottom:1px solid var(--line);align-items:center}.pin2,.pout{font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}.pin2{color:var(--green)}.pout{color:var(--red)}.g>.num{font-size:19px}.gh{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center;justify-content:space-between;border-radius:14px;padding:10px 14px;margin-top:18px}.gh h3{margin:0;font-size:18px}.gh.i{background:#0f3a16}.gh.o{background:#47191a}.gh small{display:block;font-size:14px;font-weight:500;color:var(--ink)}.gh button{background:none;border-color:#ffffff59}
+.g input{width:22px;min-height:22px;margin:0;accent-color:#ff0074}.g label{display:grid;min-height:44px;align-content:center}.g small{color:var(--soft);font-size:14px}.g b{overflow-wrap:anywhere}
+.g select{grid-column:2/-1;width:100%}@media(min-width:700px){.g{grid-template-columns:32px minmax(0,1fr) auto 280px}.g select{grid-column:4}}
+#bulk{position:sticky;top:8px;z-index:4;background:var(--ink);color:#0c0a0f;border-radius:16px;padding:12px;margin:12px 0 4px;display:grid;gap:8px;grid-template-columns:minmax(0,1fr) auto}#bulk p{font-weight:700;align-self:center}#bulk select{background:#fff;color:#0c0a0f}#bulk #bs{grid-area:2/1}#bulk #bg{grid-area:2/2}#bulk p{min-height:44px;display:flex;align-items:center}#bulk #ba{background:none;border-color:#0c0a0f55}#bulk button:disabled{opacity:.45}
+#msg.pin{position:sticky;top:8px;z-index:5;border-color:var(--pink)}
+#acc .act{margin-top:14px}#acc .in{display:grid;gap:10px}
+</style>
+<section class="band" id="sort" data-t="sort"><div class="in"><h2>Sort by supplier</h2><p class="soft" id="gi"></p>
+<div class="seg" id="gd"><button data-v="">Both</button><button data-v="+">Money in</button><button data-v="-">Money out</button></div><div class="seg" id="gm"><button data-v="un">Needs sorting</button><button data-v="new">New suppliers</button><button data-v="all">All suppliers</button></div><input id="gq" type="search" placeholder="Find a supplier" aria-label="Find a supplier" style="width:100%" hidden>
+<div id="bulk"><p id="bn"></p><button id="ba">Untick all</button><select id="bs" aria-label="Category for ticked suppliers"></select><button class="go" id="bg">Apply</button></div>
+<div id="gl"></div><button id="gmore">Show more</button>
+</div></section>
+<style>#rules .in{background:var(--card);border-radius:22px;padding:22px 18px;display:grid;gap:12px}#rules form{display:grid;gap:10px}#rules label{display:grid;gap:4px;font-weight:500}#rules .bx{background:var(--tint);border-radius:14px;padding:12px 14px;display:flex;gap:10px;align-items:center;justify-content:space-between}#rules .bx p{overflow-wrap:anywhere}#rules .bx button{flex:none;background:none}#rules .chk{display:flex;flex-wrap:wrap}#trk{width:72px}#rules .tk{display:flex;gap:8px;align-items:center;margin-bottom:6px}#rules .chk input{accent-color:#ff0074}.duo{display:grid;gap:10px;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}</style>
+<section class="band" id="rules" data-t="sort"><div class="in"><h2>Automatic rules</h2><p class="soft">Rules sort payments for you, now and in every future file. If you change a payment by hand afterwards, your choice wins.</p>
+<div class="bx"><div><label class="chk"><input type="checkbox" id="trkOn"><b>Kart tracks</b></label><div class="tk"><span>£</span><input id="trk" inputmode="decimal" aria-label="Entry fee from this many pounds"><span>or over: entry fee</span></div><p>Under that: food and drink</p><p class="soft" id="trkn" style="font-size:14px"></p></div></div>
+<div id="ul" style="display:grid;gap:8px"></div>
+<form id="uf"><h2 style="font-size:17px">Add a rule</h2><label>When the supplier name contains<input id="uq" autocomplete="off" placeholder="For example, premier inn"></label>
+<div class="duo"><label>And the amount is<select id="uo"><option value="any">Anything</option><option value="min">This or over</option><option value="max">Under this</option></select></label><label id="uaL">Amount (£)<input id="ua" inputmode="decimal" placeholder="50"></label></div>
+<label>Sort it as<select id="uc"></select></label><p class="soft" id="up"></p><button class="go">Add rule</button></form></div></section>
+<section class="band" id="tx" data-t="pay"><div class="in"><h2>Transactions</h2><p class="soft">Tap one to change what it is.</p>
+<div class="seg" id="io"><button data-v="">All</button><button data-v="+">Money in</button><button data-v="-">Money out</button></div>
+<div class="flt"><input id="q" type="search" placeholder="Search" aria-label="Search transactions"><select id="fc" aria-label="Category"></select><select id="so" aria-label="Order" style="grid-column:1/-1"><option value="new">Newest first</option><option value="old">Oldest first</option><option value="big">Largest first</option><option value="small">Smallest first</option></select></div><p class="soft" id="ls" style="margin-bottom:10px"></p>
+<div id="list"></div><button id="more">Show more</button></div></section>
+<style>#recs .in{background:var(--card);border-radius:22px;padding:22px 18px;display:grid;gap:10px}
+.rr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 12px;padding:14px 0;border-bottom:1px solid var(--line)}.rr b{overflow-wrap:anywhere}.rr small{display:block;color:var(--soft);font-size:14px}
+.ths{display:flex;flex-wrap:wrap;gap:8px;grid-column:1/-1}#dr1:empty{display:none}.th{width:76px;height:96px;padding:0;overflow:hidden;font-size:13px}.th img{width:100%;height:100%;object-fit:cover;display:block}
+#dv{width:min(720px,calc(100vw - 16px));max-height:92vh}#vw{overflow:auto;max-height:62vh;border-radius:12px;background:#000}#vi{display:block;width:100%;height:auto}#vi.zoom{width:260%;max-width:none}</style>
+<section class="band" id="recs" data-t="recs"><div class="in"><h2>Receipts</h2><p id="ri"></p><p class="soft" id="td" role="status" hidden></p>
+<div class="seg" id="rm"><button data-v="have">Receipts</button><button data-v="miss">Missing receipts</button></div>
+<input id="rq" type="search" placeholder="Search supplier, note, date or amount" aria-label="Search receipts"><p class="soft" id="rmn" hidden>Business costs with no receipt, biggest first. Tap Add receipt to choose a photo or PDF.</p>
+<div id="rl"></div><button id="rmore">Show more</button>
+<button class="go" id="ap">Save audit pack</button><p class="soft">A zip for the whole tax year: a spreadsheet of every payment, plus each receipt and invoice named by date, supplier and amount. Tidied receipts come with the original photo as well.</p></div></section>
+<section class="band" id="acc" data-t="acc"><div class="in"><h2>For your accountant</h2>
+<p id="ai"></p><p class="soft">One file for the whole year, updated each time you save it. It puts your categories under HMRC's headings, adds them up by quarter and lists anything your accountant needs to decide.</p>
+<div class="act"><button class="go" id="xl">Save accountant file</button><button id="cs">Save as CSV</button></div></div></section>
+<style>#bk .in{background:var(--card);border-radius:22px;padding:22px 18px;display:grid;gap:12px}</style>
+<section class="band" id="bk" data-t="acc"><div class="in"><h2>Backup</h2><p id="bi"></p><p class="soft">Your data is only on this phone. If you lose it, a backup is the only way to get everything back. The quick backup leaves out receipt photos. The full one includes them, so it's a much bigger file.</p><div class="act"><button class="go" id="bkb">Save backup</button><button id="bkf">Save full backup with receipts</button><button id="rsb">Restore a backup</button></div></div></section>
+<section class="band" data-t="acc"><div class="in"><button id="wipe">Delete all my data</button></div></section>
+</main>
+<style>.addr{grid-column:1/-1;justify-self:start;background:var(--btn);border-color:var(--btn);color:#fff}#dra{margin:10px 0}</style><input type="file" id="rf" accept="image/*,application/pdf" multiple hidden>
+<style>
+#nav{position:fixed;inset:auto 0 0;z-index:5;background:#120f17;border-top:1px solid var(--line);padding:6px 6px calc(6px + env(safe-area-inset-bottom,0px))}#nav div{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:2px;max-width:560px;margin:auto}
+#nav button{display:grid;justify-items:center;gap:2px;padding:6px 0;min-height:52px;border:0;background:none;color:var(--soft);font-size:13px}#nav button[aria-current]{color:#fff;background:var(--btn)}#nav svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+body:has(#nav:not([hidden])){padding-bottom:96px}body:not([data-tab=home]) header .big,body:not([data-tab=home]) #lead,body:not([data-tab=home]) #sub{display:none}body:not([data-tab=home]) header.band{padding-block:16px}
+</style><nav id="nav" aria-label="Sections" hidden><div><button type="button" data-go="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20v-7M12 20V5M19 20v-10"/></svg>Overview</button><button type="button" data-go="sort"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"/></svg>Sort</button><button type="button" data-go="pay"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h14l-4-4M20 16H6l4 4"/></svg>Payments</button><button type="button" data-go="recs"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3v18l3-2 3 2 3-2 3 2V3zM9.500 8h5M9.500 12h5"/></svg>Receipts</button><button type="button" data-go="acc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM9 12h6M9 16h6"/></svg>Accounts</button></div></nav>
+
+
+<dialog id="dc"><form method="dialog"><h2 id="dn"></h2><p class="soft" id="dt"></p><div class="ths" id="dr1"></div><button type="button" id="dra">Add receipt</button><label class="chk"><input type="checkbox" id="all"><span id="allt"></span></label><div id="cats"></div><button value="x">Cancel</button></form></dialog>
+<dialog id="di"><form method="dialog"><h2>Check your file</h2><p id="is"></p><p id="iw"></p><details id="idt"><summary>Columns look wrong?</summary><div id="imap"></div></details><div class="act"><button type="button" class="go" id="iok">Add these</button><button value="x">Cancel</button></div></form></dialog>
+<dialog id="dv"><form method="dialog"><h2 id="vn"></h2><p class="soft" id="vt"></p><div id="vw"><img id="vi" alt="Receipt photo"></div><p id="vp" hidden>This one is a PDF. Tap Save or share to open it.</p><div class="act"><button type="button" class="go" id="vs">Save or share</button><button type="button" id="vo">See original photo</button><button type="button" id="vd" hidden>Remove</button><button type="button" id="vr">Turn it round</button><button value="x">Close</button></div><p class="soft" id="vh">Tap the photo to zoom in. Your original photo is always kept.</p></form></dialog>
+<dialog id="dh"><form method="dialog"><h2>Add to Home Screen</h2><ol id="hi" style="margin:0;padding-left:22px;display:grid;gap:8px"></ol><p class="soft">Then use the app from its icon. On an iPhone, the icon keeps its own data, separate from Safari.</p><button value="x">Close</button></form></dialog>
+<dialog id="dr"><form method="dialog"><h2>Restore this backup?</h2><p id="rt"></p><div class="act"><button type="button" class="go" id="rok">Restore</button><button value="x">Cancel</button></div></form></dialog>
+<dialog id="dw"><form method="dialog"><h2>Delete everything?</h2><p>This removes every transaction, your sorting and your tax details from this app. It can't be undone. Mettle and your saved backup files aren't affected.</p><div class="act"><button type="button" class="go" id="wok">Delete everything</button><button value="x">Keep it</button></div></form></dialog>
+
+<script src="scan.js"></script><script src="app.js"></script></body></html>
