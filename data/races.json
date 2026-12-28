@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T05:57:38Z",
+ "updated": "2026-12-28T05:58:47Z",
  "series": [
   {
    "id": "access-karting",
@@ -187,7 +187,7 @@
    "venue": "Hooton Park, Cheshire",
    "kind": "club",
    "color": "#F2A93B",
-   "checked": 1797832712803,
+   "checked": 1798437527941,
    "note": "No upcoming events on AlphaTiming; 2027 not published",
    "book": "https://chkrc.alphatiming.co.uk/register/events"
   },
@@ -197,7 +197,7 @@
    "venue": "Three Sisters, Wigan",
    "kind": "club",
    "color": "#3BB3E0",
-   "checked": 1797832712803,
+   "checked": 1798437527941,
    "note": "Only O/D test days listed; 3S120 Team Enduro is rental (under Three Sisters rental)",
    "book": "https://threesisterscircuit.co.uk/adults/owner-driver",
    "phone": "01942 719030",
@@ -209,7 +209,7 @@
    "venue": "Warden Law, Sunderland",
    "kind": "club",
    "color": "#8B6CF0",
-   "checked": 1797832712803,
+   "checked": 1798437527941,
    "note": "Warden Law Kart Club Winter Cup (26-28 Feb 2027) on the 2027 Warden Law calendar; other club dates not published",
    "book": "https://kartingnortheast.com/",
    "phone": "0191 521 4050"
@@ -220,8 +220,8 @@
    "venue": "Rowrah, Cumbria",
    "kind": "club",
    "color": "#F26B3A",
-   "checked": 1797832712803,
-   "note": "2026 season ended with O Plate 28-29 Nov; 2027 dates not published yet",
+   "checked": 1798437527941,
+   "note": "2027 club calendar published on cumbriakrc.co.uk",
    "book": "https://ckrc.alphatiming.co.uk/register/msa",
    "logoUrl": "logos/cumbria-kart-racing-club.png"
   },
@@ -231,7 +231,7 @@
    "venue": "Glan y Gors, Wales",
    "kind": "club",
    "color": "#22C3B0",
-   "checked": 1797832712803,
+   "checked": 1798437527941,
    "note": "Dragon KC lists only test days; no club race meetings",
    "book": "https://gygkarting.com/dragon-kart-club-dkc",
    "logoUrl": "logos/glan-y-gors-kart-club.png"
@@ -242,7 +242,7 @@
    "venue": "Llandow, Wales",
    "kind": "club",
    "color": "#D9D23A",
-   "checked": 1797832712803,
+   "checked": 1798437527941,
    "note": "Only practice days listed; no club race meetings found",
    "book": "https://llandow.alphatiming.co.uk/",
    "phone": "01446 796460"
@@ -253,8 +253,8 @@
    "venue": "Larkhall Circuit International, Larkhall",
    "kind": "club",
    "color": "#FF5C8A",
-   "checked": 1797832712803,
-   "note": "WSKC 2027 calendar announced 5 Dec (image only); dates not published in text yet",
+   "checked": 1798437527941,
+   "note": "WSKC 2027 race weekends from wskc.co.uk",
    "book": "https://members.wskc.co.uk/register/",
    "logoUrl": "logos/larkhall-kart-club-racing.png"
   },
@@ -264,7 +264,7 @@
    "venue": "Lochgelly, Fife",
    "kind": "club",
    "color": "#4C7DFF",
-   "checked": 1797832712803,
+   "checked": 1798437527941,
    "note": "Now Scottish Karting Academy; races at ESKC meetings, no own dates found",
    "book": "https://www.eskc.net/",
    "logoUrl": "logos/fife-kart-club.png"
@@ -275,7 +275,7 @@
    "venue": "Golspie, Highlands",
    "kind": "club",
    "color": "#E040C8",
-   "checked": 1797832712803,
+   "checked": 1798437527941,
    "note": "No NSKC upcoming events listed; 2027 not published",
    "book": "https://www.nskc.co.uk/"
   },
@@ -285,8 +285,8 @@
    "venue": "Nutts Corner, Northern Ireland",
    "kind": "club",
    "color": "#3BD16F",
-   "checked": 1797832712803,
-   "note": "2027 Ulster KC dates from the ANICC 2027 final fixture list",
+   "checked": 1798437527941,
+   "note": "2027 Ulster KC dates from AlphaTiming and the ANICC 2027 fixture list",
    "book": "https://www.ulsterkarting.club/"
   },
   {
@@ -8619,6 +8619,16 @@
    "source": "https://www.motorsportni.org/wp-content/uploads/2026/11/7-FINAL-2027-CALENDAR-1.pdf"
   },
   {
+   "id": "nutts-corner-kart-club-racing-2027-04-10-ukc-race-meeting",
+   "seriesId": "nutts-corner-kart-club-racing",
+   "title": "UKC race meeting",
+   "start": "2027-04-10",
+   "end": "2027-04-10",
+   "location": "Nutts Corner, Northern Ireland",
+   "kind": "race",
+   "source": "https://www.alpharacehub.com/ulster"
+  },
+  {
    "id": "nutts-corner-kart-club-racing-2027-05-22-ukc-race-meeting",
    "seriesId": "nutts-corner-kart-club-racing",
    "title": "UKC race meeting",
@@ -9152,6 +9162,176 @@
    "end": "2027-11-06",
    "location": "Kart Silverstone",
    "kind": "race"
+  },
+  {
+   "id": "cumbria-kart-racing-club-2027-02-06-get-ready-to-start-t",
+   "seriesId": "cumbria-kart-racing-club",
+   "title": "Get Ready to Start the Year",
+   "start": "2027-02-06",
+   "end": "2027-02-07",
+   "location": "Rowrah, Cumbria",
+   "kind": "race",
+   "source": "https://www.cumbriakrc.co.uk/calendar"
+  },
+  {
+   "id": "cumbria-kart-racing-club-2027-03-06-get-ready-for-the-ch",
+   "seriesId": "cumbria-kart-racing-club",
+   "title": "Get Ready for the Championships",
+   "start": "2027-03-06",
+   "end": "2027-03-07",
+   "location": "Rowrah, Cumbria",
+   "kind": "race",
+   "source": "https://www.cumbriakrc.co.uk/calendar"
+  },
+  {
+   "id": "cumbria-kart-racing-club-2027-05-01-round-1",
+   "seriesId": "cumbria-kart-racing-club",
+   "title": "Round 1",
+   "start": "2027-05-01",
+   "end": "2027-05-02",
+   "location": "Rowrah, Cumbria",
+   "kind": "race",
+   "source": "https://www.cumbriakrc.co.uk/calendar"
+  },
+  {
+   "id": "cumbria-kart-racing-club-2027-06-05-round-2",
+   "seriesId": "cumbria-kart-racing-club",
+   "title": "Round 2",
+   "start": "2027-06-05",
+   "end": "2027-06-06",
+   "location": "Rowrah, Cumbria",
+   "kind": "race",
+   "source": "https://www.cumbriakrc.co.uk/calendar"
+  },
+  {
+   "id": "cumbria-kart-racing-club-2027-07-03-round-3",
+   "seriesId": "cumbria-kart-racing-club",
+   "title": "Round 3",
+   "start": "2027-07-03",
+   "end": "2027-07-04",
+   "location": "Rowrah, Cumbria",
+   "kind": "race",
+   "source": "https://www.cumbriakrc.co.uk/calendar"
+  },
+  {
+   "id": "cumbria-kart-racing-club-2027-09-04-round-4",
+   "seriesId": "cumbria-kart-racing-club",
+   "title": "Round 4",
+   "start": "2027-09-04",
+   "end": "2027-09-05",
+   "location": "Rowrah, Cumbria",
+   "kind": "race",
+   "source": "https://www.cumbriakrc.co.uk/calendar"
+  },
+  {
+   "id": "cumbria-kart-racing-club-2027-10-02-round-5",
+   "seriesId": "cumbria-kart-racing-club",
+   "title": "Round 5",
+   "start": "2027-10-02",
+   "end": "2027-10-03",
+   "location": "Rowrah, Cumbria",
+   "kind": "race",
+   "source": "https://www.cumbriakrc.co.uk/calendar"
+  },
+  {
+   "id": "cumbria-kart-racing-club-2027-11-06-round-6",
+   "seriesId": "cumbria-kart-racing-club",
+   "title": "Round 6",
+   "start": "2027-11-06",
+   "end": "2027-11-07",
+   "location": "Rowrah, Cumbria",
+   "kind": "race",
+   "source": "https://www.cumbriakrc.co.uk/calendar"
+  },
+  {
+   "id": "cumbria-kart-racing-club-2027-11-27-ikr-o-plate",
+   "seriesId": "cumbria-kart-racing-club",
+   "title": "IKR O Plate",
+   "start": "2027-11-27",
+   "end": "2027-11-28",
+   "location": "Rowrah, Cumbria",
+   "kind": "race",
+   "source": "https://www.cumbriakrc.co.uk/calendar"
+  },
+  {
+   "id": "larkhall-kart-club-racing-2027-02-19-wskc-race-weekend",
+   "seriesId": "larkhall-kart-club-racing",
+   "title": "WSKC race weekend",
+   "start": "2027-02-19",
+   "end": "2027-02-21",
+   "location": "Larkhall Circuit International, Larkhall",
+   "kind": "race",
+   "source": "https://wskc.co.uk/2027-membership"
+  },
+  {
+   "id": "larkhall-kart-club-racing-2027-03-12-wskc-race-weekend",
+   "seriesId": "larkhall-kart-club-racing",
+   "title": "WSKC race weekend",
+   "start": "2027-03-12",
+   "end": "2027-03-14",
+   "location": "Larkhall Circuit International, Larkhall",
+   "kind": "race",
+   "source": "https://wskc.co.uk/2027-membership"
+  },
+  {
+   "id": "larkhall-kart-club-racing-2027-04-09-wskc-race-weekend",
+   "seriesId": "larkhall-kart-club-racing",
+   "title": "WSKC race weekend",
+   "start": "2027-04-09",
+   "end": "2027-04-11",
+   "location": "Larkhall Circuit International, Larkhall",
+   "kind": "race",
+   "source": "https://wskc.co.uk/2027-membership"
+  },
+  {
+   "id": "larkhall-kart-club-racing-2027-04-30-wskc-race-weekend",
+   "seriesId": "larkhall-kart-club-racing",
+   "title": "WSKC race weekend",
+   "start": "2027-04-30",
+   "end": "2027-05-02",
+   "location": "Larkhall Circuit International, Larkhall",
+   "kind": "race",
+   "source": "https://wskc.co.uk/2027-membership"
+  },
+  {
+   "id": "larkhall-kart-club-racing-2027-08-06-wskc-race-weekend",
+   "seriesId": "larkhall-kart-club-racing",
+   "title": "WSKC race weekend",
+   "start": "2027-08-06",
+   "end": "2027-08-08",
+   "location": "Larkhall Circuit International, Larkhall",
+   "kind": "race",
+   "source": "https://wskc.co.uk/2027-membership"
+  },
+  {
+   "id": "larkhall-kart-club-racing-2027-09-17-wskc-race-weekend",
+   "seriesId": "larkhall-kart-club-racing",
+   "title": "WSKC race weekend",
+   "start": "2027-09-17",
+   "end": "2027-09-19",
+   "location": "Larkhall Circuit International, Larkhall",
+   "kind": "race",
+   "source": "https://wskc.co.uk/2027-membership"
+  },
+  {
+   "id": "larkhall-kart-club-racing-2027-10-29-wskc-race-weekend",
+   "seriesId": "larkhall-kart-club-racing",
+   "title": "WSKC race weekend",
+   "start": "2027-10-29",
+   "end": "2027-10-31",
+   "location": "Larkhall Circuit International, Larkhall",
+   "kind": "race",
+   "source": "https://wskc.co.uk/2027-membership"
+  },
+  {
+   "id": "larkhall-kart-club-racing-2027-11-19-wskc-race-weekend",
+   "seriesId": "larkhall-kart-club-racing",
+   "title": "WSKC race weekend",
+   "start": "2027-11-19",
+   "end": "2027-11-21",
+   "location": "Larkhall Circuit International, Larkhall",
+   "kind": "race",
+   "source": "https://wskc.co.uk/2027-membership"
   }
  ],
  "restore": [
