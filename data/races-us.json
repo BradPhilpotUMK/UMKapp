@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T06:11:35Z",
+ "updated": "2026-12-31T06:11:52Z",
  "country": "us",
  "series": [
   {
@@ -255,7 +255,7 @@
    "note": "RIGP organisers move the 2027 street race to East Moline as the Quad Cities Grand Prix (Sept 4-5, 2027).",
    "book": "https://rockislandgrandprix.com/",
    "color": "#22C3B0",
-   "checked": 1798093685552
+   "checked": 1798697512191
   },
   {
    "id": "pkra",
@@ -266,7 +266,7 @@
    "note": "2026-27 Winter Championship schedule confirmed on PKRA site; Round 1 rain make-up 18 Apr 2027",
    "book": "https://pkra.com/racing-schedule/",
    "color": "#8B6CF0",
-   "checked": 1798093787183
+   "checked": 1798697512191
   },
   {
    "id": "mhc-kart-races",
@@ -358,7 +358,7 @@
    "book": "https://springmountainkarting.com/racing-leagues/smk-race-series/",
    "phone": "775-727-3990",
    "color": "#B36BFF",
-   "checked": 1798093738475
+   "checked": 1798697512191
   },
   {
    "id": "nnkc",
@@ -1037,11 +1037,11 @@
    "venue": "Shelbyville, TN",
    "kind": "rtrack",
    "short": "MCK",
-   "note": "Fast Track Showdown Wednesday league Dec 2026; 2027 Iron Man/enduro dates not set yet",
+   "note": "Fast Track Showdown and Junior leagues: no dates on the calendar yet",
    "book": "https://musiccitykartplex.com/series/rental-class",
    "phone": "931-437-3225",
    "color": "#F5C542",
-   "checked": 1798093841281
+   "checked": 1798697512191
   },
   {
    "id": "carolina-mp",
@@ -1052,7 +1052,7 @@
    "note": "Winter Rental Karting League 2027: 6 Thursday rounds 14 Jan-18 Feb (backup 25 Feb)",
    "book": "https://carolinamotorsportspark.com/karting/",
    "color": "#B36BFF",
-   "checked": 1798093841281
+   "checked": 1798697512191
   },
   {
    "id": "vir-karting",
@@ -1063,7 +1063,7 @@
    "note": "MAKES enduros listed under their own series; no other dated race events published",
    "book": "https://kartenduro.com/",
    "color": "#FF6B6B",
-   "checked": 1798093880974
+   "checked": 1798697512191
   },
   {
    "id": "rushhour-karting",
@@ -1083,11 +1083,11 @@
    "venue": "Charlotte, NC",
    "kind": "rtrack",
    "short": "VLK",
-   "note": "2027 league dates not published yet",
+   "note": "2027 Youth League dates published (Saturdays); adult Monday league 2027 dates not published yet",
    "book": "https://www.victorylanekarting.com/events",
    "phone": "704-377-3278",
    "color": "#22C3B0",
-   "checked": 1798093880974
+   "checked": 1798697512191
   },
   {
    "id": "allrad-karting",
@@ -1099,7 +1099,7 @@
    "book": "https://allradkarting.com/",
    "phone": "706-829-8211",
    "color": "#8B6CF0",
-   "checked": 1798093880974
+   "checked": 1798697512191
   },
   {
    "id": "monza-foxwoods",
@@ -5162,6 +5162,36 @@
    "location": "Desert Park Raceway, Reno, NV",
    "kind": "race",
    "source": "https://www.nnkcreno.com/"
+  },
+  {
+   "id": "victory-lane-2027-01-02-winter-youth-league",
+   "seriesId": "victory-lane",
+   "title": "Winter Youth League",
+   "start": "2027-01-02",
+   "end": "2027-03-13",
+   "location": "Victory Lane Karting, Charlotte, NC",
+   "kind": "race",
+   "source": "https://www.victorylanekarting.com/youth-programs"
+  },
+  {
+   "id": "victory-lane-2027-04-03-spring-youth-league",
+   "seriesId": "victory-lane",
+   "title": "Spring Youth League",
+   "start": "2027-04-03",
+   "end": "2027-06-12",
+   "location": "Victory Lane Karting, Charlotte, NC",
+   "kind": "race",
+   "source": "https://www.victorylanekarting.com/youth-programs"
+  },
+  {
+   "id": "victory-lane-2027-09-04-fall-youth-league",
+   "seriesId": "victory-lane",
+   "title": "Fall Youth League",
+   "start": "2027-09-04",
+   "end": "2027-11-13",
+   "location": "Victory Lane Karting, Charlotte, NC",
+   "kind": "race",
+   "source": "https://www.victorylanekarting.com/youth-programs"
   }
  ]
 }
