@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T06:00:18Z",
+ "updated": "2026-12-31T06:00:54Z",
  "country": "eu",
  "series": [
   {
@@ -1192,7 +1192,7 @@
    "note": "2027 Superpole SAC R1, R2, R4, R5, Spanish Cup and World Cup dated (kartradar); R3 not listed",
    "book": "https://superpole.es/",
    "color": "#8B6CF0",
-   "checked": 1798092182231
+   "checked": 1798696854102
   },
   {
    "id": "henakart-endurance",
@@ -1225,7 +1225,7 @@
    "note": "The Finals 2026 held 13-15 Nov (rescheduled); 2027 edition not dated yet",
    "book": "https://irkpromotion.com/en/subscriptions/the-finals-2026/",
    "color": "#E040C8",
-   "checked": 1798092182231
+   "checked": 1798696854102
   },
   {
    "id": "romagna-rental-karting-championship",
@@ -1258,7 +1258,7 @@
    "note": "2026-27 Winter Challenge rounds to the 13 Mar 2027 final",
    "book": "https://ouest-karting-normandie.com/les-courses/",
    "color": "#16C5D9",
-   "checked": 1798092219150
+   "checked": 1798696854102
   },
   {
    "id": "alcanede-endurance",
@@ -1302,7 +1302,7 @@
    "note": "2027 endurance dates published (2H-24H Open Kart, Mar-Dec 2027)",
    "book": "https://www.lemans-karting.com/karting/open-kart/",
    "color": "#9BD13B",
-   "checked": 1798092182231
+   "checked": 1798696854102
   },
   {
    "id": "7h-osona",
@@ -1324,7 +1324,7 @@
    "note": "6 Hours of Laval 20 Mar 2027 (French endurance round 1)",
    "book": "https://www.karting-laval.fr",
    "color": "#8B6CF0",
-   "checked": 1798092182231
+   "checked": 1798696854102
   },
   {
    "id": "25h-gran-canaria",
@@ -1335,7 +1335,7 @@
    "note": "2026 edition held 5-6 Dec; 2027 not published yet",
    "book": "https://parquedelmotor.com/producto/endurance-25h-sws-05-12-2026/",
    "color": "#E3342F",
-   "checked": 1798092182231
+   "checked": 1798696854102
   },
   {
    "id": "13h-reverse-chorzow",
@@ -1368,7 +1368,7 @@
    "note": "19-20 Dec 2026 edition confirmed; 2027 not published yet",
    "book": "https://www.kartodromotouchandgo.it/post/24h-la-conca",
    "color": "#4C8DFF",
-   "checked": 1798092182231
+   "checked": 1798696854102
   },
   {
    "id": "24h-messina",
@@ -1379,7 +1379,7 @@
    "note": "8th edition 6-7 Mar 2027 (WEK 2027 National Series)",
    "book": "https://www.kartingclubmessina.it/",
    "color": "#F5A623",
-   "checked": 1798092182231
+   "checked": 1798696854102
   },
   {
    "id": "48h-iron-kart",
@@ -1702,11 +1702,11 @@
    "venue": "Boissy-l'Aillerie, France",
    "kind": "rtrack",
    "short": "RKC",
-   "note": "HDFKC, Challenge by 3 and Essec 12H/24H dated; 25H RKC under its own series",
+   "note": "2H (2 Jan), HDFKC, Challenge by 3, Essec 12H/24H, 6H RKC x3 and Fun and Race 25H dated; 25H RKC under its own series, FRKC Outdoor under FRKC",
    "book": "https://rkc-karting-paris.com/reservation-courses/",
    "phone": "+33 1 30 73 28 00",
    "color": "#9BD13B",
-   "checked": 1798092219150
+   "checked": 1798696854102
   },
   {
    "id": "rko-angerville",
@@ -1781,10 +1781,10 @@
    "venue": "Laval, France",
    "kind": "rtrack",
    "short": "LAV",
-   "note": "First 2027 endurance (7H, 7 Mar) dated; 6H under its own series",
+   "note": "First 2027 endurance (7H, 7 Mar) dated; Beausoleil Cup 2027 dates not yet listed; 6H under its own series",
    "book": "https://www.karting-laval.fr",
    "color": "#F5A623",
-   "checked": 1798092182231
+   "checked": 1798696854102
   },
   {
    "id": "karting-du-bugey",
@@ -10663,6 +10663,56 @@
    "location": "RKC Paris, Boissy-l'Aillerie, France",
    "kind": "race",
    "source": "https://www.silverlane-events.com/en/frkcoutdoor"
+  },
+  {
+   "id": "rkc-cormeilles-2027-01-02-2h-first-race-of-the",
+   "seriesId": "rkc-cormeilles",
+   "title": "2H First Race of the Year",
+   "start": "2027-01-02",
+   "end": "2027-01-02",
+   "location": "RKC Karting Paris, Boissy-l'Aillerie, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/2h-first-race-of-the-year-rkc-2027-01-02-rkc-karting-paris"
+  },
+  {
+   "id": "rkc-cormeilles-2027-03-20-6h-rkc-race-1",
+   "seriesId": "rkc-cormeilles",
+   "title": "6H RKC Race 1",
+   "start": "2027-03-20",
+   "end": "2027-03-20",
+   "location": "RKC Karting Paris, Boissy-l'Aillerie, France",
+   "kind": "race",
+   "source": "https://rkc-karting-paris.com/2026/12/29/6hrkc2027"
+  },
+  {
+   "id": "rkc-cormeilles-2027-07-03-6h-rkc-race-2",
+   "seriesId": "rkc-cormeilles",
+   "title": "6H RKC Race 2",
+   "start": "2027-07-03",
+   "end": "2027-07-03",
+   "location": "RKC Karting Paris, Boissy-l'Aillerie, France",
+   "kind": "race",
+   "source": "https://rkc-karting-paris.com/2026/12/29/6hrkc2027"
+  },
+  {
+   "id": "rkc-cormeilles-2027-10-16-6h-rkc-race-3",
+   "seriesId": "rkc-cormeilles",
+   "title": "6H RKC Race 3",
+   "start": "2027-10-16",
+   "end": "2027-10-16",
+   "location": "RKC Karting Paris, Boissy-l'Aillerie, France",
+   "kind": "race",
+   "source": "https://rkc-karting-paris.com/2026/12/29/6hrkc2027"
+  },
+  {
+   "id": "rkc-cormeilles-2027-08-28-25h-fun-and-race",
+   "seriesId": "rkc-cormeilles",
+   "title": "25H Fun and Race",
+   "start": "2027-08-28",
+   "end": "2027-08-29",
+   "location": "RKC Karting Paris, Boissy-l'Aillerie, France",
+   "kind": "race",
+   "source": "https://www.funandrace.com/h-24h-karting.php"
   }
  ]
 }
