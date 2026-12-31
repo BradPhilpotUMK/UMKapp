@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T06:06:22Z",
+ "updated": "2026-12-31T06:06:46Z",
  "country": "eu",
  "series": [
   {
@@ -385,10 +385,10 @@
    "venue": "Portugal, multiple venues",
    "kind": "national",
    "short": "CPK",
-   "note": "2027 Campeonato de Portugal CPK1-CPK5 dated (FPAK calendar via Iberian Apex)",
+   "note": "2027 Campeonato de Portugal CPK1-CPK5 dated (FPAK calendar via Iberian Apex); CPK3 Braga now 19-20 Jun",
    "book": "https://www.fpak.pt/calendario",
    "color": "#8B6CF0",
-   "checked": 1798093096115
+   "checked": 1798697206899
   },
   {
    "id": "nk-iame-netherlands",
@@ -399,7 +399,7 @@
    "note": "2027 calendar not published yet.",
    "book": "https://www.nkiame.nl/",
    "color": "#E3342F",
-   "checked": 1798093022263
+   "checked": 1798697206899
   },
   {
    "id": "iame-series-benelux",
@@ -410,7 +410,7 @@
    "note": "2027 calendar published on IAME site (7 events incl. GK4 round at Eindhoven)",
    "book": "https://www.iame-motorsport.com/iame-series-benelux",
    "color": "#3BD16F",
-   "checked": 1798093022263
+   "checked": 1798697206899
   },
   {
    "id": "dasu-dm-karting",
@@ -827,7 +827,7 @@
    "book": "https://www.chrono.nl/nk-4-takt/winter-serie-4-takt/",
    "phone": "+31 6 53 81 44 37",
    "color": "#E040C8",
-   "checked": 1798093022263
+   "checked": 1798697206899
   },
   {
    "id": "be-gk4-kart-series",
@@ -849,7 +849,7 @@
    "note": "2027 BNL calendar published; listed under BNL Karting Series.",
    "book": "https://www.bnlkartingseries.com/",
    "color": "#F5A623",
-   "checked": 1798093022263
+   "checked": 1798697206899
   },
   {
    "id": "be-karting-des-fagnes-club",
@@ -1060,7 +1060,7 @@
    "note": "KGEC 2026 closes with 100 Miles on 21 Nov; 24 Hours Endurance Race 1-2 May 2027 confirmed. Rest of 2027 KGEC calendar not yet published.",
    "book": "https://www.kartinggenkendurance.be/en/race/24-hours-endurance-race~frfdpg4xw0",
    "color": "#8B6CF0",
-   "checked": 1798093022263
+   "checked": 1798697206899
   },
   {
    "id": "kdf-24h-mariembourg",
@@ -1082,7 +1082,7 @@
    "note": "2026 season ended 15 Nov (Mariembourg 6H); 2027 dates not published yet",
    "book": "https://belgiankartingseries.com/",
    "color": "#3BD16F",
-   "checked": 1798093022263
+   "checked": 1798697206899
   },
   {
    "id": "dutch-24h-lelystad",
@@ -1093,7 +1093,7 @@
    "note": "2027 April and October editions dated",
    "book": "https://www.kartcentrumlelystad.nl/en/dutch24h",
    "color": "#E040C8",
-   "checked": 1798093022263
+   "checked": 1798697206899
   },
   {
    "id": "drs-nationals",
@@ -1104,7 +1104,7 @@
    "note": "2027: 8 GPs March-November announced, entries open; dates not listed yet",
    "book": "https://www.dutchracingseries.nl/",
    "color": "#4C8DFF",
-   "checked": 1798093022263
+   "checked": 1798697206899
   },
   {
    "id": "formula-karting-nederland",
@@ -1112,10 +1112,10 @@
    "venue": "Europe, multiple venues",
    "kind": "rental",
    "short": "FKN",
-   "note": "2027 calendar published: 9 races (fknederland.nl)",
+   "note": "2027 calendar published: 10 races (fknederland.nl)",
    "book": "https://www.fknederland.nl/",
    "color": "#F5A623",
-   "checked": 1798093022263
+   "checked": 1798697206899
   },
   {
    "id": "formula-karting-belgium",
@@ -10395,16 +10395,6 @@
    "source": "https://iberianapex.com/en/events/2027/cpk-bombarral-2027/"
   },
   {
-   "id": "portugal-karting-2027-06-05-cpk3",
-   "seriesId": "portugal-karting",
-   "title": "CPK3",
-   "start": "2027-06-05",
-   "end": "2027-06-06",
-   "location": "Kartodromo Internacional de Braga, Braga, Portugal",
-   "kind": "race",
-   "source": "https://iberianapex.com/en/events/2027/cpk-braga-2027/"
-  },
-  {
    "id": "portugal-karting-2027-07-10-cpk4",
    "seriesId": "portugal-karting",
    "title": "CPK4",
@@ -12153,6 +12143,26 @@
    "location": "Racehall Copenhagen, Copenhagen, Denmark",
    "kind": "race",
    "source": "https://racehall.com/en/vare/racehall-karting-cup-winter-cph"
+  },
+  {
+   "id": "formula-karting-nederland-2027-11-28-race-10",
+   "seriesId": "formula-karting-nederland",
+   "title": "Race 10",
+   "start": "2027-11-28",
+   "end": "2027-11-28",
+   "location": "Adventure Eefde, Eefde, Netherlands",
+   "kind": "race",
+   "source": "https://www.fknederland.nl/kalender"
+  },
+  {
+   "id": "portugal-karting-2027-06-19-cpk3",
+   "seriesId": "portugal-karting",
+   "title": "CPK3",
+   "start": "2027-06-19",
+   "end": "2027-06-20",
+   "location": "Kartodromo Internacional de Braga, Braga, Portugal",
+   "kind": "race",
+   "source": "https://iberianapex.com/en/events/2027/cpk-braga-2027"
   }
  ]
 }
