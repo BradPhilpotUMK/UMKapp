@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T06:05:49Z",
+ "updated": "2026-12-31T06:06:07Z",
  "country": "eu",
  "series": [
   {
@@ -300,7 +300,7 @@
    "note": "2027 calendar published by ADAC (Oct 2026), Germany + Czech Republic; subject to change.",
    "book": "https://www.adac-motorsport.de/en/deutsche-kart-meisterschaft/",
    "color": "#4C8DFF",
-   "checked": 1798092693890
+   "checked": 1798697167274
   },
   {
    "id": "adac-kart-masters",
@@ -311,7 +311,7 @@
    "note": "2027 dates published (Oct 2026); new ADAC Mini Academy class.",
    "book": "https://www.adac-motorsport.de/",
    "color": "#F5A623",
-   "checked": 1798092693890
+   "checked": 1798697167274
   },
   {
    "id": "sueddeutscher-adac-kart-cup",
@@ -322,7 +322,7 @@
    "note": "2027 calendar published (Oct 2026). One-day events.",
    "book": "https://www.sakc.de/",
    "color": "#16C5D9",
-   "checked": 1798092693890
+   "checked": 1798697167274
   },
   {
    "id": "german-karting-series",
@@ -333,7 +333,7 @@
    "note": "2027 calendar published (Oct 2026); Light and Pro merged into one series.",
    "book": "https://www.german-karting-series.de/",
    "color": "#F5C542",
-   "checked": 1798092693890
+   "checked": 1798697167274
   },
   {
    "id": "ffsa-championnat-de-france",
@@ -344,7 +344,7 @@
    "note": "2027 FFSA calendar confirmed (Oct 2026); single-event titles per category group.",
    "book": "https://www.ffsakarting.org/",
    "color": "#B36BFF",
-   "checked": 1798092875914
+   "checked": 1798697167274
   },
   {
    "id": "ffsa-championnat-de-france-junior",
@@ -569,7 +569,7 @@
    "note": "2026 programme ended in October. 2027 calendar not yet published.",
    "book": "https://7laghikartitalia.it/calendario-gare",
    "color": "#4C8DFF",
-   "checked": 1798092652192
+   "checked": 1798697167274
   },
   {
    "id": "fr-kart-mag-organisation",
@@ -602,7 +602,7 @@
    "note": "2027 dates not yet published.",
    "book": "https://www.karting-sud.com/",
    "color": "#F5C542",
-   "checked": 1798092824671
+   "checked": 1798697167274
   },
   {
    "id": "fr-trophee-mathieu-ruckebusch",
@@ -613,7 +613,7 @@
    "note": "2027 dates not yet published.",
    "book": "https://media-kart.com/calendrier-2026-dates",
    "color": "#B36BFF",
-   "checked": 1798092824671
+   "checked": 1798697167274
   },
   {
    "id": "fr-endurance-relax-max-salbris",
@@ -647,7 +647,7 @@
    "note": "2027 dates not yet published.",
    "book": "https://www.ask-ancenis.fr/",
    "color": "#22C3B0",
-   "checked": 1798092824671
+   "checked": 1798697167274
   },
   {
    "id": "fr-ligue-idf-championnat",
@@ -658,7 +658,7 @@
    "note": "2027 championship: 4 rounds dated (Ligue IdF site)",
    "book": "https://www.ligue-de-karting-idf.fr/",
    "color": "#8B6CF0",
-   "checked": 1798092824671
+   "checked": 1798697167274
   },
   {
    "id": "es-campionat-catalunya-karting",
