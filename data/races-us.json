@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T06:14:03Z",
+ "updated": "2026-12-31T06:14:24Z",
  "country": "us",
  "series": [
   {
@@ -211,7 +211,7 @@
    "note": "2027 dates not published yet.",
    "book": "https://www.challengekarting.com/",
    "color": "#F5C542",
-   "checked": 1798094649583
+   "checked": 1798697664104
   },
   {
    "id": "florida-karting-championship",
@@ -531,7 +531,7 @@
    "book": "https://orevillekartclub.org/",
    "phone": "610-381-3787",
    "color": "#22C3B0",
-   "checked": 1798094445543
+   "checked": 1798697664104
   },
   {
    "id": "ovrp-kart-club",
@@ -543,7 +543,7 @@
    "book": "https://ovrp.net/kart-club-members/",
    "phone": "845-754-8500",
    "color": "#8B6CF0",
-   "checked": 1798094445543
+   "checked": 1798697664104
   },
   {
    "id": "kra-new-castle",
@@ -555,7 +555,7 @@
    "book": "https://newcastlemotorsportspark.com/schedule",
    "phone": "765-987-8090",
    "color": "#E3342F",
-   "checked": 1798094445543
+   "checked": 1798697664104
   },
   {
    "id": "road-america-karting-club",
@@ -566,7 +566,7 @@
    "note": "2026 season complete (banquet). 2027 schedule not published yet.",
    "book": "https://www.roadamerica.com/karting-club",
    "color": "#3BD16F",
-   "checked": 1798094445543
+   "checked": 1798697664104
   },
   {
    "id": "badger-kart-club",
@@ -659,7 +659,7 @@
    "book": "https://www.utahmotorsportscampus.com/ukc-at-umc/",
    "phone": "(435) 277-8575",
    "color": "#9BD13B",
-   "checked": 1798094081444
+   "checked": 1798697664104
   },
   {
    "id": "colorado-karting-tour",
@@ -1168,7 +1168,7 @@
    "note": "Closed for the season; reopens April 2027. 2027 league/Ironman dates not published yet",
    "book": "https://kartcircuitautobahn.com/",
    "color": "#16C5D9",
-   "checked": 1798094649583
+   "checked": 1798697664104
   },
   {
    "id": "nitro-city",
@@ -1192,7 +1192,7 @@
    "book": "https://pacificgp.com/racing",
    "phone": "253-639-7223",
    "color": "#B36BFF",
-   "checked": 1798094649583
+   "checked": 1798697664104
   },
   {
    "id": "pats-acres",
@@ -1204,7 +1204,7 @@
    "book": "https://patsacres.com/rental-kart-league-night",
    "phone": "503-266-7287",
    "color": "#FF6B6B",
-   "checked": 1798094649583
+   "checked": 1798697664104
   },
   {
    "id": "kart-idaho",
@@ -1239,7 +1239,7 @@
    "note": "Michigan's largest indoor track; leagues & special events, dates not published",
    "book": "https://eikr.net/racing-intro",
    "color": "#8B6CF0",
-   "checked": 1798094700564
+   "checked": 1798697664104
   }
  ],
  "events": [
@@ -5502,6 +5502,26 @@
    "location": "Orlando Kart Center, Orlando, FL",
    "kind": "race",
    "source": "https://tillotson.ie/organizer/t4-series-usa/page/3"
+  },
+  {
+   "id": "pgp-motorsport-park-2027-01-23-winter-rental-league",
+   "seriesId": "pgp-motorsport-park",
+   "title": "Winter Rental League",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "location": "PGP Motorsport Park, Kent, WA",
+   "kind": "race",
+   "source": "https://pacificgp.com/calendar"
+  },
+  {
+   "id": "pgp-motorsport-park-2027-02-06-winter-rental-league",
+   "seriesId": "pgp-motorsport-park",
+   "title": "Winter Rental League",
+   "start": "2027-02-06",
+   "end": "2027-02-06",
+   "location": "PGP Motorsport Park, Kent, WA",
+   "kind": "race",
+   "source": "https://pacificgp.com/calendar"
   }
  ]
 }
