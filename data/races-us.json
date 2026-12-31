@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T06:11:11Z",
+ "updated": "2026-12-31T06:11:35Z",
  "country": "us",
  "series": [
   {
@@ -177,7 +177,7 @@
    "book": "https://www.route66kartracing.com/schedule/",
    "phone": "608-235-4761",
    "color": "#4C8DFF",
-   "checked": 1798093685552
+   "checked": 1798697486614
   },
   {
    "id": "cup-karts-north-america",
@@ -200,7 +200,7 @@
    "note": "2027 three-event schedule announced (Oct 2026); June venue still TBA.",
    "book": "https://www.challengekarting.com/",
    "color": "#16C5D9",
-   "checked": 1798093685552
+   "checked": 1798697486614
   },
   {
    "id": "challenge-of-the-americas",
@@ -244,7 +244,7 @@
    "note": "2026 held Oct 16-18 at Spring Mountain; 2027 dates not published yet.",
    "book": "https://www.ikfkarting.com/ikf-sprint-grandnationals/",
    "color": "#9BD13B",
-   "checked": 1798093685552
+   "checked": 1798697486614
   },
   {
    "id": "rock-island-grand-prix",
@@ -274,11 +274,11 @@
    "venue": "Musselman Honda Circuit, Tucson, AZ",
    "kind": "club",
    "short": "MHC",
-   "note": "Monthly kart race days (usually 4th weekend); next on track calendar 27 Dec 2026",
+   "note": "Monthly kart race days (usually 4th weekend); no dated club race in the next month on the track calendar",
    "book": "https://mhcircuit.com/race-karting",
    "phone": "520-245-5278",
    "color": "#E3342F",
-   "checked": 1798093787183
+   "checked": 1798697495280
   },
   {
    "id": "tri-c-karters",
@@ -289,7 +289,7 @@
    "note": "2026-27 Chill Challenge (Blizzard 2-3) and 2027 Club Series (8 rounds at Adams & Apex) confirmed on club site.",
    "book": "https://www.tri-ckarters.org/",
    "color": "#3BD16F",
-   "checked": 1798093787183
+   "checked": 1798697495280
   },
   {
    "id": "smka",
@@ -300,7 +300,7 @@
    "note": "2026 season ended; club track page lists next season's round dates without a year, so none listed yet.",
    "book": "https://www.smka.org/club-schedule/",
    "color": "#E040C8",
-   "checked": 1798093738475
+   "checked": 1798697486614
   },
   {
    "id": "adams-amp-league",
@@ -324,7 +324,7 @@
    "book": "https://pckarting.com/",
    "phone": "916-355-0116",
    "color": "#F5A623",
-   "checked": 1798093738475
+   "checked": 1798697486614
   },
   {
    "id": "blue-max-kart-club",
@@ -335,7 +335,7 @@
    "note": "2027 Formula KFX Blue Max Championship (7 rounds + Circuit Slayer) dated",
    "book": "https://www.bluemaxkartclub.com/",
    "color": "#16C5D9",
-   "checked": 1798093738475
+   "checked": 1798697486614
   },
   {
    "id": "kinsmen-kart-club",
@@ -346,7 +346,7 @@
    "note": "Club site shows only old dates; 2027 schedule not published yet.",
    "book": "https://kinsmenkartclub.net/",
    "color": "#F5C542",
-   "checked": 1798093738475
+   "checked": 1798697486614
   },
   {
    "id": "smk-race-series",
@@ -366,10 +366,10 @@
    "venue": "NNKC Track, Reno, NV",
    "kind": "club",
    "short": "NNKC",
-   "note": "2026 season ended Sep 20. 2027 schedule not published yet.",
+   "note": "Tentative 2027 schedule published",
    "book": "https://www.nnkcreno.com/schedule",
    "color": "#FF6B6B",
-   "checked": 1798093738475
+   "checked": 1798697486614
   },
   {
    "id": "north-texas-karters",
@@ -2089,9 +2089,9 @@
    "title": "Chill Challenge - Blizzard 3",
    "start": "2027-01-23",
    "end": "2027-01-23",
-   "location": "Southern California (venue TBC)",
+   "location": "Adams Motorsports Park, Riverside, CA",
    "kind": "race",
-   "source": "https://www.tri-ckarters.org/"
+   "source": "https://socal-karting.com/teams/precision-karting"
   },
   {
    "id": "k1-canton-2027-01-24-endurance-championship-season-9-rd-3",
@@ -5082,6 +5082,86 @@
    "location": "Speed Factory Indoor Karting, Greenville, SC",
    "kind": "race",
    "source": "https://www.motorsportreg.com/orgs/speed-factory-indoor-karting"
+  },
+  {
+   "id": "nnkc-2027-04-25-tune-up-race",
+   "seriesId": "nnkc",
+   "title": "Tune-Up Race",
+   "start": "2027-04-25",
+   "end": "2027-04-25",
+   "location": "Desert Park Raceway, Reno, NV",
+   "kind": "race",
+   "source": "https://www.nnkcreno.com/"
+  },
+  {
+   "id": "nnkc-2027-05-09-race-1",
+   "seriesId": "nnkc",
+   "title": "Race 1",
+   "start": "2027-05-09",
+   "end": "2027-05-09",
+   "location": "Desert Park Raceway, Reno, NV",
+   "kind": "race",
+   "source": "https://www.nnkcreno.com/"
+  },
+  {
+   "id": "nnkc-2027-06-06-race-2",
+   "seriesId": "nnkc",
+   "title": "Race 2",
+   "start": "2027-06-06",
+   "end": "2027-06-06",
+   "location": "Desert Park Raceway, Reno, NV",
+   "kind": "race",
+   "source": "https://www.nnkcreno.com/"
+  },
+  {
+   "id": "nnkc-2027-06-26-races-3-4--double-he",
+   "seriesId": "nnkc",
+   "title": "Races 3-4 (double header)",
+   "start": "2027-06-26",
+   "end": "2027-06-27",
+   "location": "Desert Park Raceway, Reno, NV",
+   "kind": "race",
+   "source": "https://www.nnkcreno.com/"
+  },
+  {
+   "id": "nnkc-2027-07-18-race-5",
+   "seriesId": "nnkc",
+   "title": "Race 5",
+   "start": "2027-07-18",
+   "end": "2027-07-18",
+   "location": "Desert Park Raceway, Reno, NV",
+   "kind": "race",
+   "source": "https://www.nnkcreno.com/"
+  },
+  {
+   "id": "nnkc-2027-08-08-race-6",
+   "seriesId": "nnkc",
+   "title": "Race 6",
+   "start": "2027-08-08",
+   "end": "2027-08-08",
+   "location": "Desert Park Raceway, Reno, NV",
+   "kind": "race",
+   "source": "https://www.nnkcreno.com/"
+  },
+  {
+   "id": "nnkc-2027-08-28-race-7--rick-jerome-",
+   "seriesId": "nnkc",
+   "title": "Race 7 (Rick Jerome Memorial Night Race)",
+   "start": "2027-08-28",
+   "end": "2027-08-28",
+   "location": "Desert Park Raceway, Reno, NV",
+   "kind": "race",
+   "source": "https://www.nnkcreno.com/"
+  },
+  {
+   "id": "nnkc-2027-09-19-race-8",
+   "seriesId": "nnkc",
+   "title": "Race 8",
+   "start": "2027-09-19",
+   "end": "2027-09-19",
+   "location": "Desert Park Raceway, Reno, NV",
+   "kind": "race",
+   "source": "https://www.nnkcreno.com/"
   }
  ]
 }
