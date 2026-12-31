@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T06:14:24Z",
+ "updated": "2026-12-31T06:14:39Z",
  "country": "us",
  "series": [
   {
@@ -130,7 +130,7 @@
    "book": "https://www.worldkarting.com/series/manufacturers-cup/",
    "phone": "704-455-1606",
    "color": "#8B6CF0",
-   "checked": 1798094649583
+   "checked": 1798697679814
   },
   {
    "id": "wka-road-racing",
@@ -185,11 +185,11 @@
    "venue": "US, multiple venues",
    "kind": "national",
    "short": "CKNA",
-   "note": "2027 schedule published (US events; Canada rounds omitted).",
+   "note": "2027 schedule published (US events; Canada rounds omitted). No North/South divisional series in 2027",
    "book": "https://www.cupkarts.com/schedule/",
    "phone": "812-598-6704",
    "color": "#F5A623",
-   "checked": 1798094649583
+   "checked": 1798697679814
   },
   {
    "id": "cascadia-karting-cup",
@@ -519,7 +519,7 @@
    "book": "https://www.pittrace.com/prks",
    "phone": "724-535-1000",
    "color": "#9BD13B",
-   "checked": 1798094445543
+   "checked": 1798697679814
   },
   {
    "id": "oreville-kart-club",
@@ -693,7 +693,7 @@
    "book": "https://patsacres.com/kart-racing/2025-oskcs-kart-racing/",
    "phone": "(503) 266-7287",
    "color": "#E3342F",
-   "checked": 1798094649583
+   "checked": 1798697679814
   },
   {
    "id": "endurance-karting",
@@ -762,7 +762,7 @@
    "note": "No US-specific dated SWS rounds published (2027 SWS finals all in Europe)",
    "book": "https://www.sodiwseries.com/en-gb/",
    "color": "#F5C542",
-   "checked": 1798094313581
+   "checked": 1798697679814
   },
   {
    "id": "makes-kart-enduro",
@@ -1180,7 +1180,7 @@
    "book": "https://www.nitrocityracing.com/",
    "phone": "707-800-4900",
    "color": "#F5C542",
-   "checked": 1798094700564
+   "checked": 1798697679814
   },
   {
    "id": "pgp-motorsport-park",
@@ -1216,7 +1216,7 @@
    "book": "https://kartidaho.com/arrive-and-drive-schedule-and-pricing",
    "phone": "208-991-7231",
    "color": "#9BD13B",
-   "checked": 1798094700564
+   "checked": 1798697679814
   },
   {
    "id": "sykart-tigard",
@@ -1228,7 +1228,7 @@
    "book": "https://sykart.com/tigard/endurance-racing",
    "phone": "503-684-5060",
    "color": "#22C3B0",
-   "checked": 1798094700564
+   "checked": 1798697679814
   },
   {
    "id": "eikr",
@@ -3974,14 +3974,14 @@
    "source": "https://www.cupkarts.com/schedule"
   },
   {
-   "id": "cup-karts-north-america-2027-10-01-grand-nationals-11",
+   "id": "cup-karts-north-america-2027-09-30-grand-nationals-11",
    "seriesId": "cup-karts-north-america",
    "title": "Grand Nationals 11",
-   "start": "2027-10-01",
-   "end": "2027-10-04",
+   "start": "2027-09-30",
+   "end": "2027-10-03",
    "location": "New Castle Motorsports Park, New Castle, IN",
    "kind": "race",
-   "source": "https://www.cupkarts.com/schedule"
+   "source": "https://www.ekartingnews.com/2026/11/25/cup-karts-north-america-announces-2027-summer-nationals-to-lok"
   },
   {
    "id": "endurance-karting-2027-02-19-24-hours-of-america",
