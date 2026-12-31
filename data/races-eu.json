@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T06:00:54Z",
+ "updated": "2026-12-31T06:01:35Z",
  "country": "eu",
  "series": [
   {
@@ -1170,7 +1170,7 @@
    "note": "SRKC 2027 at Racehall Stockholm, 19-21 Mar",
    "book": "https://racehall.com/en/srkc-swedish-rental-kart-championship/",
    "color": "#9BD13B",
-   "checked": 1798092182231
+   "checked": 1798696895336
   },
   {
    "id": "slovak-rental-karting-championship",
@@ -1203,7 +1203,7 @@
    "note": "2027 Henakart 3H Endurance R1-R7, 1H Individual R1-R7, 11H and Madrid Championship dated (kartradar)",
    "book": "https://www.henakart.com",
    "color": "#E3342F",
-   "checked": 1798092269616
+   "checked": 1798696895336
   },
   {
    "id": "rkc-asi",
@@ -1717,7 +1717,7 @@
    "note": "RKO Sprint 2027 R1-R7, Red Kronos sprints/endurance and Kid Cup R1 dated (kartradar)",
    "book": "https://www.rko.fr/",
    "color": "#22C3B0",
-   "checked": 1798092219150
+   "checked": 1798696895336
   },
   {
    "id": "ouest-karting",
@@ -1729,7 +1729,7 @@
    "book": "https://ouest-karting-normandie.com/les-courses/",
    "phone": "+33 2 33 27 65 87",
    "color": "#8B6CF0",
-   "checked": 1798092219150
+   "checked": 1798696895336
   },
   {
    "id": "circuit-de-l-europe",
@@ -1740,7 +1740,7 @@
    "note": "2T Winter Series R3-R8 to Mar 2027 dated",
    "book": "https://www.circuit-europe.fr/calendrier-des-courses",
    "color": "#E3342F",
-   "checked": 1798092219150
+   "checked": 1798696895336
   },
   {
    "id": "solokart",
@@ -1751,7 +1751,7 @@
    "note": "Open Cup Vitesse/Racing and Solokart endurances (incl. 24H 22-23 May) dated through Dec 2027",
    "book": "https://www.solokart.com/",
    "color": "#3BD16F",
-   "checked": 1798092219150
+   "checked": 1798696895336
   },
   {
    "id": "cap-karting",
@@ -1762,7 +1762,7 @@
    "note": "2027 Cap Karting sprints, trophies and endurance (incl. 24H 9-10 Oct) dated",
    "book": "https://www.capkarting.com/evenements",
    "color": "#E040C8",
-   "checked": 1798092219150
+   "checked": 1798696895336
   },
   {
    "id": "brignoles-karting",
@@ -1806,7 +1806,7 @@
    "note": "HDFKC 2027 rounds (28 Mar, 24 Oct) dated",
    "book": "https://www.karting-belval.fr",
    "color": "#F5C542",
-   "checked": 1798092219150
+   "checked": 1798696895336
   },
   {
    "id": "karting-de-rennes",
@@ -1817,7 +1817,7 @@
    "note": "Karting Cup Malo season 2 R3-R6 (Feb-May 2027) confirmed",
    "book": "https://karting-rennes.fr",
    "color": "#B36BFF",
-   "checked": 1798092219150
+   "checked": 1798696895336
   },
   {
    "id": "karting-plus-belmont",
@@ -1836,10 +1836,10 @@
    "venue": "Le Mans, France",
    "kind": "rtrack",
    "short": "LMK",
-   "note": "1H Winter Race 28 Dec 2026; 2027 sprint dates not published yet (endurances under le-mans-karting-endurance)",
+   "note": "2027 Sprint Rotax J125 (27 Mar) and Sprint Senior Super Finale (27 Nov) dated; endurances under le-mans-karting-endurance",
    "book": "https://www.lemans-karting.com/",
    "color": "#9BD13B",
-   "checked": 1798092219150
+   "checked": 1798696895336
   },
   {
    "id": "kart-are-lavelanet",
@@ -10713,6 +10713,26 @@
    "location": "RKC Karting Paris, Boissy-l'Aillerie, France",
    "kind": "race",
    "source": "https://www.funandrace.com/h-24h-karting.php"
+  },
+  {
+   "id": "karting-le-mans-2027-03-27-sprint-rotax-j125",
+   "seriesId": "karting-le-mans",
+   "title": "Sprint Rotax J125",
+   "start": "2027-03-27",
+   "end": "2027-03-27",
+   "location": "Circuit Alain Prost, Karting des 24 Heures, Le Mans, France",
+   "kind": "race",
+   "source": "https://www.lemans-karting.com/karting/open-kart"
+  },
+  {
+   "id": "karting-le-mans-2027-11-27-sprint-senior-super-",
+   "seriesId": "karting-le-mans",
+   "title": "Sprint Senior Super Finale",
+   "start": "2027-11-27",
+   "end": "2027-11-27",
+   "location": "Circuit Alain Prost, Karting des 24 Heures, Le Mans, France",
+   "kind": "race",
+   "source": "https://my.weezevent.com/super-finale-sprint-senior-samedi-27-novembre-2027-prost-b"
   }
  ]
 }
