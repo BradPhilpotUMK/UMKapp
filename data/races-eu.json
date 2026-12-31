@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T06:06:07Z",
+ "updated": "2026-12-31T06:06:22Z",
  "country": "eu",
  "series": [
   {
@@ -355,7 +355,7 @@
    "note": "2027 FFSA calendar confirmed (Oct 2026); 5 rounds.",
    "book": "https://www.ffsakarting.org/",
    "color": "#FF6B6B",
-   "checked": 1798092875914
+   "checked": 1798697182592
   },
   {
    "id": "ffsa-coupe-de-france",
@@ -366,7 +366,7 @@
    "note": "2027 date 22-24 Oct per FFSA calendar (10 Dec 2026)",
    "book": "https://www.ffsakarting.org/",
    "color": "#9BD13B",
-   "checked": 1798092875914
+   "checked": 1798697182592
   },
   {
    "id": "campeonato-espana-karting",
@@ -669,7 +669,7 @@
    "note": "2027 dates not yet published.",
    "book": "https://www.fca.cat/ca/karting",
    "color": "#E3342F",
-   "checked": 1798092925145
+   "checked": 1798697182592
   },
   {
    "id": "es-ckcv-comunitat-valenciana",
@@ -691,7 +691,7 @@
    "note": "2027 CAK calendar published by FAA (4 Dec 2026), 5 rounds",
    "book": "https://www.faa.net/karting/",
    "color": "#E040C8",
-   "checked": 1798092925145
+   "checked": 1798697182592
   },
   {
    "id": "es-campeonato-madrileno-karting",
@@ -702,7 +702,7 @@
    "note": "2027 joint CAK-CMK rounds (Recas 26 Sep, Campillos 24 Oct) listed under Campeonato de Andalucia; other dates not yet published.",
    "book": "https://fmautomovilismo.com/karting",
    "color": "#4C8DFF",
-   "checked": 1798092925145
+   "checked": 1798697182592
   },
   {
    "id": "es-campeonato-castilla-leon-karting",
@@ -713,7 +713,7 @@
    "note": "2027 dates not yet published.",
    "book": "https://facyl.com/campeonatos/karting",
    "color": "#F5A623",
-   "checked": 1798092925145
+   "checked": 1798697182592
   },
   {
    "id": "es-campionato-galego-karting",
@@ -724,7 +724,7 @@
    "note": "2027 dates not yet published.",
    "book": "https://www.fga.es/",
    "color": "#16C5D9",
-   "checked": 1798092925145
+   "checked": 1798697182592
   },
   {
    "id": "pt-trofeu-easykart-portugal",
@@ -871,7 +871,7 @@
    "note": "2027 dates not yet published.",
    "book": "https://danishkartingleague.dk",
    "color": "#F5C542",
-   "checked": 1798092945138
+   "checked": 1798697182592
   },
   {
    "id": "se-skcc",
@@ -893,7 +893,7 @@
    "note": "2027 KCV 1-5 dated (kcv.nu)",
    "book": "https://kcv.nu/",
    "color": "#FF6B6B",
-   "checked": 1798092945138
+   "checked": 1798697182592
   },
   {
    "id": "se-mkr",
@@ -926,7 +926,7 @@
    "note": "2027 rounds 1-4 dated (bilsport.no, gokarting.no)",
    "book": "https://gokarting.no/series/vestlandsmesterskapet.html",
    "color": "#8B6CF0",
-   "checked": 1798092945138
+   "checked": 1798697182592
   },
   {
    "id": "cz-moravsky-pohar",
