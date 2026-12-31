@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T06:06:46Z",
+ "updated": "2026-12-31T06:07:03Z",
  "country": "eu",
  "series": [
   {
@@ -465,7 +465,7 @@
    "note": "2027 calendar not published yet.",
    "book": "https://www.autoklub.cz/",
    "color": "#F5C542",
-   "checked": 1798093096115
+   "checked": 1798697223856
   },
   {
    "id": "austria-kart-staatsmeisterschaft",
@@ -498,7 +498,7 @@
    "note": "2027 calendar not published yet.",
    "book": "https://www.mnasz.hu/",
    "color": "#9BD13B",
-   "checked": 1798093096115
+   "checked": 1798697223856
   },
   {
    "id": "it-kartsport-circuit-ksc",
@@ -735,7 +735,7 @@
    "note": "2027 dates not yet published.",
    "book": "https://www.fpak.pt/campeonatos/2026/karting/ekpt",
    "color": "#F5C542",
-   "checked": 1798093096115
+   "checked": 1798697223856
   },
   {
    "id": "pt-karting-madeira",
@@ -860,7 +860,7 @@
    "note": "Track calendar shows no further club events (IAME Benelux, BNL, KCL and GK4 are under their own series). 2027 club dates not published yet.",
    "book": "https://kartingdesfagnes.be/en/calendar/",
    "color": "#16C5D9",
-   "checked": 1798093146603
+   "checked": 1798697223856
   },
   {
    "id": "dk-danish-karting-league",
@@ -934,10 +934,10 @@
    "venue": "Třinec / Vysoké Mýto / Slovakiaring / Bruck",
    "kind": "club",
    "short": "MP",
-   "note": "2027 MP/MSR/RMC calendar released 19 Nov 2026 as an image only; dates not yet published in text.",
+   "note": "2027 Moravsky pohar 7 rounds dated (motokary.cz calendar, 16 Dec 2026)",
    "book": "https://www.autoklub.cz/serial/moravsky-pohar-4/",
    "color": "#E3342F",
-   "checked": 1798093096115
+   "checked": 1798697223856
   },
   {
    "id": "cz-pohar-acr-karting",
@@ -945,10 +945,10 @@
    "venue": "Cheb / Vysoké Mýto / Písek / Třinec, Czech Republic",
    "kind": "club",
    "short": "PACR",
-   "note": "2027 Czech Kart Open: 6 weekends (Apr Vysoké Mýto to Sep Wackersdorf, Třinec twice); only the opener is dated so far.",
+   "note": "2027 MCR/PACR (Czech Kart Open): 6 weekends dated (motokary.cz calendar)",
    "book": "https://www.autoklub.cz/serial/pohar-acr-v-kartingu-6/",
    "color": "#3BD16F",
-   "checked": 1798093096115
+   "checked": 1798697223856
   },
   {
    "id": "at-amf-karting-pokal",
@@ -970,7 +970,7 @@
    "note": "2027 calendar published; listed under Rotax MAX Challenge Central Europe.",
    "book": "https://rmc-ce.com/",
    "color": "#4C8DFF",
-   "checked": 1798093146603
+   "checked": 1798697223856
   },
   {
    "id": "ch-swiss-kart-championship",
@@ -992,7 +992,7 @@
    "note": "2027 calendar (7 rounds) listed under Rotax MAX Challenge Poland",
    "book": "https://pzm.pl/",
    "color": "#16C5D9",
-   "checked": 1798093146603
+   "checked": 1798697223856
   },
   {
    "id": "sws-international-finals",
@@ -1003,7 +1003,7 @@
    "note": "2027: four finals dated (E-Finals Vantaa, R-Finals Enclos, Sprint Gran Canaria, Endurance Pomposa).",
    "book": "https://www.sodiwseries.com/en-gb",
    "color": "#F5C542",
-   "checked": 1798093146603
+   "checked": 1798697223856
   },
   {
    "id": "kart-world-championship",
@@ -12163,6 +12163,126 @@
    "location": "Kartodromo Internacional de Braga, Braga, Portugal",
    "kind": "race",
    "source": "https://iberianapex.com/en/events/2027/cpk-braga-2027"
+  },
+  {
+   "id": "cz-moravsky-pohar-2027-04-02-round-1",
+   "seriesId": "cz-moravsky-pohar",
+   "title": "Round 1",
+   "start": "2027-04-02",
+   "end": "2027-04-04",
+   "location": "Slovakia Ring, Orechova Poton, Slovakia",
+   "kind": "race",
+   "source": "https://www.motokary.cz/kalendar"
+  },
+  {
+   "id": "cz-moravsky-pohar-2027-05-14-round-2",
+   "seriesId": "cz-moravsky-pohar",
+   "title": "Round 2",
+   "start": "2027-05-14",
+   "end": "2027-05-16",
+   "location": "Steel Ring, Trinec, Czech Republic",
+   "kind": "race",
+   "source": "https://www.motokary.cz/kalendar"
+  },
+  {
+   "id": "cz-moravsky-pohar-2027-06-11-round-3",
+   "seriesId": "cz-moravsky-pohar",
+   "title": "Round 3",
+   "start": "2027-06-11",
+   "end": "2027-06-13",
+   "location": "Speedworld Pachfurth, Bruck an der Leitha, Austria",
+   "kind": "race",
+   "source": "https://www.motokary.cz/kalendar"
+  },
+  {
+   "id": "cz-moravsky-pohar-2027-07-02-round-4",
+   "seriesId": "cz-moravsky-pohar",
+   "title": "Round 4",
+   "start": "2027-07-02",
+   "end": "2027-07-04",
+   "location": "Speedworld Pachfurth, Bruck an der Leitha, Austria",
+   "kind": "race",
+   "source": "https://www.motokary.cz/kalendar"
+  },
+  {
+   "id": "cz-moravsky-pohar-2027-08-20-round-5",
+   "seriesId": "cz-moravsky-pohar",
+   "title": "Round 5",
+   "start": "2027-08-20",
+   "end": "2027-08-22",
+   "location": "Autodrom Vysoke Myto, Vysoke Myto, Czech Republic",
+   "kind": "race",
+   "source": "https://www.motokary.cz/kalendar"
+  },
+  {
+   "id": "cz-moravsky-pohar-2027-09-10-round-6",
+   "seriesId": "cz-moravsky-pohar",
+   "title": "Round 6",
+   "start": "2027-09-10",
+   "end": "2027-09-12",
+   "location": "Steel Ring, Trinec, Czech Republic",
+   "kind": "race",
+   "source": "https://www.motokary.cz/kalendar"
+  },
+  {
+   "id": "cz-moravsky-pohar-2027-10-08-round-7",
+   "seriesId": "cz-moravsky-pohar",
+   "title": "Round 7",
+   "start": "2027-10-08",
+   "end": "2027-10-10",
+   "location": "Slovakia Ring, Orechova Poton, Slovakia",
+   "kind": "race",
+   "source": "https://www.motokary.cz/kalendar"
+  },
+  {
+   "id": "cz-pohar-acr-karting-2027-05-21-czech-kart-open-roun",
+   "seriesId": "cz-pohar-acr-karting",
+   "title": "Czech Kart Open Round 2",
+   "start": "2027-05-21",
+   "end": "2027-05-23",
+   "location": "Cheb Kart Circuit, Cheb, Czech Republic",
+   "kind": "race",
+   "source": "https://www.motokary.cz/kalendar"
+  },
+  {
+   "id": "cz-pohar-acr-karting-2027-06-25-czech-kart-open-roun",
+   "seriesId": "cz-pohar-acr-karting",
+   "title": "Czech Kart Open Round 3",
+   "start": "2027-06-25",
+   "end": "2027-06-27",
+   "location": "Steel Ring, Trinec, Czech Republic",
+   "kind": "race",
+   "source": "https://www.motokary.cz/kalendar"
+  },
+  {
+   "id": "cz-pohar-acr-karting-2027-08-06-czech-kart-open-roun",
+   "seriesId": "cz-pohar-acr-karting",
+   "title": "Czech Kart Open Round 4",
+   "start": "2027-08-06",
+   "end": "2027-08-08",
+   "location": "Pisek kart circuit, Pisek, Czech Republic",
+   "kind": "race",
+   "source": "https://www.motokary.cz/kalendar"
+  },
+  {
+   "id": "cz-pohar-acr-karting-2027-08-27-czech-kart-open-roun",
+   "seriesId": "cz-pohar-acr-karting",
+   "title": "Czech Kart Open Round 5",
+   "start": "2027-08-27",
+   "end": "2027-08-29",
+   "location": "Steel Ring, Trinec, Czech Republic",
+   "kind": "race",
+   "source": "https://www.motokary.cz/kalendar"
+  },
+  {
+   "id": "cz-pohar-acr-karting-2027-09-24-czech-kart-open-roun",
+   "seriesId": "cz-pohar-acr-karting",
+   "title": "Czech Kart Open Round 6",
+   "start": "2027-09-24",
+   "end": "2027-09-26",
+   "location": "Prokart Raceland, Wackersdorf, Germany",
+   "kind": "race",
+   "source": "https://www.motokary.cz/kalendar"
   }
  ]
 }
