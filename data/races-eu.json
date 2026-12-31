@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T06:08:17Z",
+ "updated": "2026-12-31T06:08:49Z",
  "country": "eu",
  "series": [
   {
@@ -421,7 +421,7 @@
    "note": "2027 preliminary DASU calendar (hearing ended 30 Nov 2026): DM at Grindsted 28-29 Aug.",
    "book": "https://www.dasu.dk/sportsgrene/karting/kartingkalender-2027",
    "color": "#E040C8",
-   "checked": 1798093335625
+   "checked": 1798697329787
   },
   {
    "id": "sm-karting-sweden",
@@ -429,10 +429,10 @@
    "venue": "Sweden, multiple venues",
    "kind": "national",
    "short": "SM",
-   "note": "2027 calendar not published yet.",
+   "note": "2027 SM at Helsingborg (SBF); dates not published yet",
    "book": "https://www.sbf.se/",
    "color": "#4C8DFF",
-   "checked": 1798093335625
+   "checked": 1798697329787
   },
   {
    "id": "nm-karting-norway",
@@ -443,7 +443,7 @@
    "note": "2027 NM 25-27 Jun at Andebu (gokarting.no calendar); not yet seen on NBF site.",
    "book": "https://bilsport.no/",
    "color": "#F5A623",
-   "checked": 1798093335625
+   "checked": 1798697329787
   },
   {
    "id": "sm-karting-finland",
@@ -454,7 +454,7 @@
    "note": "Preliminary 2027 SM calendar (AKK, Oct 2026): 5 weekends, venues TBA.",
    "book": "https://kartingsm.fi/",
    "color": "#16C5D9",
-   "checked": 1798093335625
+   "checked": 1798697329787
   },
   {
    "id": "mmcr-karting",
@@ -746,7 +746,7 @@
    "note": "Trofeu 2026 ended 1 Nov (Faial 5); Taca da Madeira 13 Dec 2026. 2027 not yet published.",
    "book": "https://www.fpak.pt/campeonatos/2026/karting/tfkm",
    "color": "#B36BFF",
-   "checked": 1798093096115
+   "checked": 1798697329787
   },
   {
    "id": "de-oakc",
@@ -757,7 +757,7 @@
    "note": "2027 calendar published (Nov 2026): 5 events incl. Cheb (CZ).",
    "book": "https://www.oakc.de/",
    "color": "#FF6B6B",
-   "checked": 1798093281226
+   "checked": 1798697329787
   },
   {
    "id": "de-wakc",
@@ -779,7 +779,7 @@
    "note": "2027 dates not yet published.",
    "book": "https://www.nakc.de/",
    "color": "#22C3B0",
-   "checked": 1798093281226
+   "checked": 1798697329787
   },
   {
    "id": "de-eifel-erft-cup",
@@ -882,7 +882,7 @@
    "note": "2027 calendar (7 rounds) listed on gokarting.no.",
    "book": "https://skcc.se/",
    "color": "#B36BFF",
-   "checked": 1798093335625
+   "checked": 1798697329787
   },
   {
    "id": "se-kart-cup-vast",
@@ -901,10 +901,10 @@
    "venue": "Various circuits, central Sweden",
    "kind": "club",
    "short": "MKR",
-   "note": "2027 calendar PDF lists MKR 1-8; only MKR 1 date readable so far.",
+   "note": "2027 MKR 1-2 dated (Swedish permit list); later rounds not yet",
    "book": "https://mkr-karting.se/",
    "color": "#9BD13B",
-   "checked": 1798093335625
+   "checked": 1798697329787
   },
   {
    "id": "se-norrlandscupen",
@@ -915,7 +915,7 @@
    "note": "2027: 8 rounds and final dated (norrlandscup.se)",
    "book": "https://norrlandscup.se/",
    "color": "#22C3B0",
-   "checked": 1798093335625
+   "checked": 1798697329787
   },
   {
    "id": "no-vestlandsmesterskapet",
@@ -5621,9 +5621,9 @@
    "title": "SKCC 4",
    "start": "2027-06-19",
    "end": "2027-06-20",
-   "location": "Kristianstad, Sweden",
+   "location": "Helsingborg, Sweden",
    "kind": "race",
-   "source": "https://gokarting.no/events"
+   "source": "https://gokarting.no/se/series/skcc.html"
   },
   {
    "id": "se-skcc-2027-07-03-skcc-5",
@@ -5631,9 +5631,9 @@
    "title": "SKCC 5",
    "start": "2027-07-03",
    "end": "2027-07-04",
-   "location": "Helsingborg, Sweden",
+   "location": "Kristianstad, Sweden",
    "kind": "race",
-   "source": "https://gokarting.no/events"
+   "source": "https://gokarting.no/se/series/skcc.html"
   },
   {
    "id": "se-skcc-2027-08-28-skcc-6",
@@ -12283,6 +12283,16 @@
    "location": "Layrac, France",
    "kind": "race",
    "source": "https://www.karting-sud.com/karting-occitanie-calendriers-resultats/calendrier-et-resultats-2027"
+  },
+  {
+   "id": "se-mkr-2027-05-22-mkr-2",
+   "seriesId": "se-mkr",
+   "title": "MKR 2",
+   "start": "2027-05-22",
+   "end": "2027-05-23",
+   "location": "Valla Kartingbana, Katrineholm, Sweden",
+   "kind": "race",
+   "source": "https://datapolen.se/wp-content/uploads/2026/12/tavlingsdatum26_27-lots.pdf"
   }
  ]
 }
