@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T06:03:03Z",
+ "updated": "2026-12-31T06:03:45Z",
  "country": "eu",
  "series": [
   {
@@ -1049,7 +1049,7 @@
    "book": "https://app.karting-events.com/season-reservations",
    "phone": "+359 877 919 914",
    "color": "#22C3B0",
-   "checked": 1798092417830
+   "checked": 1798697025371
   },
   {
    "id": "karting-genk-endurance",
@@ -1390,7 +1390,7 @@
    "note": "2027 edition 1-4 Apr confirmed",
    "book": "https://www.kartingroussillon.com",
    "color": "#16C5D9",
-   "checked": 1798092417830
+   "checked": 1798697025371
   },
   {
    "id": "events-karts-series",
@@ -1412,7 +1412,7 @@
    "note": "Two 2027 editions: 15-16 May and Chapter II 12-13 Jun",
    "book": "https://kartingdesaintes.com/",
    "color": "#B36BFF",
-   "checked": 1798092417830
+   "checked": 1798697025371
   },
   {
    "id": "25h-rkc-paris",
@@ -1554,11 +1554,11 @@
    "venue": "Ampfing, Germany",
    "kind": "rtrack",
    "short": "AMP",
-   "note": "SWS endurances (6h-24h) and 66 Lap Race R1 dated for 2027",
+   "note": "SWS endurances (4h-24h) and 66 Lap Race R1-R13 dated for 2027",
    "book": "https://kartshop-ampfing.de/pages/leihkart-kartbahn",
    "phone": "+49 8636 983190",
    "color": "#FF6B6B",
-   "checked": 1798092336236
+   "checked": 1798697025371
   },
   {
    "id": "rs-kartcenter-bispingen",
@@ -1581,7 +1581,7 @@
    "note": "KCE Wintercup finale 13 Dec and Oliebollen 2H 19 Dec; 2027 not published yet",
    "book": "https://www.kartcenteremsbueren.de",
    "color": "#22C3B0",
-   "checked": 1798092336236
+   "checked": 1798697025371
   },
   {
    "id": "daytona-essen",
@@ -1592,7 +1592,7 @@
    "note": "9H Race4Hospiz Charity Race 27 Feb 2027 dated",
    "book": "https://www.daytona-kartbahn.de",
    "color": "#8B6CF0",
-   "checked": 1798092336236
+   "checked": 1798697025371
   },
   {
    "id": "cockpit-kartarena-bocholt",
@@ -1603,7 +1603,7 @@
    "note": "Legends of Karting R3 26 Jun 2027 dated",
    "book": "https://www.cockpit-kartarena.de/",
    "color": "#E3342F",
-   "checked": 1798092336236
+   "checked": 1798697025371
   },
   {
    "id": "kart-center-grimma",
@@ -1633,10 +1633,10 @@
    "venue": "Hattingen, Germany",
    "kind": "rtrack",
    "short": "MSH",
-   "note": "No further dated race events published",
+   "note": "2027 Meisterschaft (12 race days) and Junior Meisterschaft (12) dated",
    "book": "https://ms-kartcenter-hattingen.de/",
    "color": "#4C8DFF",
-   "checked": 1798092336236
+   "checked": 1798697025371
   },
   {
    "id": "kartbahn-luneburg",
@@ -1647,7 +1647,7 @@
    "note": "BKR-Sprint 2027 R1-R10, Kart Masters Nord GPs and KM Endurance 6H R2 dated",
    "book": "https://www.kartbahn-lueneburg.de/",
    "color": "#F5A623",
-   "checked": 1798092336236
+   "checked": 1798697025371
   },
   {
    "id": "ms-kartcenter-kerpen",
@@ -1655,11 +1655,11 @@
    "venue": "Kerpen, Germany",
    "kind": "rtrack",
    "short": "MSK",
-   "note": "No dated public race events published",
+   "note": "Michael Schumacher Championship (2 per month Jan-Aug 2027) and 3 Hour races dated",
    "book": "https://www.ms-kartcenter.de/en",
    "phone": "+49 2273 60190",
    "color": "#16C5D9",
-   "checked": 1798092336236
+   "checked": 1798697025371
   },
   {
    "id": "erftlandring-kerpen",
@@ -11563,6 +11563,556 @@
    "location": "Kartbahn Kirchlengern, Kirchlengern, Germany",
    "kind": "race",
    "source": "https://kartradar.eu/events/sommercup-kirchlengern-r9-2027-11-09-kartbahn-kirchlengern-kart-2000"
+  },
+  {
+   "id": "kartbahn-ampfing-2027-08-29-66-lap-race-r10",
+   "seriesId": "kartbahn-ampfing",
+   "title": "66 Lap Race R10",
+   "start": "2027-08-29",
+   "end": "2027-08-29",
+   "location": "Schweppermannring, Ampfing, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/66-lap-race-ampfing-r10-2027-08-29-schweppermannring"
+  },
+  {
+   "id": "kartbahn-ampfing-2027-09-26-66-lap-race-r11",
+   "seriesId": "kartbahn-ampfing",
+   "title": "66 Lap Race R11",
+   "start": "2027-09-26",
+   "end": "2027-09-26",
+   "location": "Schweppermannring, Ampfing, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/66-lap-race-ampfing-r11-2027-09-26-schweppermannring"
+  },
+  {
+   "id": "kartbahn-ampfing-2027-10-10-66-lap-race-r12",
+   "seriesId": "kartbahn-ampfing",
+   "title": "66 Lap Race R12",
+   "start": "2027-10-10",
+   "end": "2027-10-10",
+   "location": "Schweppermannring, Ampfing, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/66-lap-race-ampfing-r12-2027-10-10-schweppermannring"
+  },
+  {
+   "id": "kartbahn-ampfing-2027-11-07-66-lap-race-r13",
+   "seriesId": "kartbahn-ampfing",
+   "title": "66 Lap Race R13",
+   "start": "2027-11-07",
+   "end": "2027-11-07",
+   "location": "Schweppermannring, Ampfing, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/66-lap-race-ampfing-r13-2027-11-07-schweppermannring"
+  },
+  {
+   "id": "kartbahn-ampfing-2027-03-21-66-lap-race-r2",
+   "seriesId": "kartbahn-ampfing",
+   "title": "66 Lap Race R2",
+   "start": "2027-03-21",
+   "end": "2027-03-21",
+   "location": "Schweppermannring, Ampfing, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/66-lap-race-ampfing-r2-2027-03-21-schweppermannring"
+  },
+  {
+   "id": "kartbahn-ampfing-2027-04-25-66-lap-race-r3",
+   "seriesId": "kartbahn-ampfing",
+   "title": "66 Lap Race R3",
+   "start": "2027-04-25",
+   "end": "2027-04-25",
+   "location": "Schweppermannring, Ampfing, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/66-lap-race-ampfing-r3-2027-04-25-schweppermannring"
+  },
+  {
+   "id": "kartbahn-ampfing-2027-05-06-66-lap-race-r4",
+   "seriesId": "kartbahn-ampfing",
+   "title": "66 Lap Race R4",
+   "start": "2027-05-06",
+   "end": "2027-05-06",
+   "location": "Schweppermannring, Ampfing, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/66-lap-race-ampfing-r4-2027-05-06-schweppermannring"
+  },
+  {
+   "id": "kartbahn-ampfing-2027-05-23-66-lap-race-r5",
+   "seriesId": "kartbahn-ampfing",
+   "title": "66 Lap Race R5",
+   "start": "2027-05-23",
+   "end": "2027-05-23",
+   "location": "Schweppermannring, Ampfing, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/66-lap-race-ampfing-r5-2027-05-23-schweppermannring"
+  },
+  {
+   "id": "kartbahn-ampfing-2027-06-06-66-lap-race-r6",
+   "seriesId": "kartbahn-ampfing",
+   "title": "66 Lap Race R6",
+   "start": "2027-06-06",
+   "end": "2027-06-06",
+   "location": "Schweppermannring, Ampfing, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/66-lap-race-ampfing-r6-2027-06-06-schweppermannring"
+  },
+  {
+   "id": "kartbahn-ampfing-2027-06-27-66-lap-race-r7",
+   "seriesId": "kartbahn-ampfing",
+   "title": "66 Lap Race R7",
+   "start": "2027-06-27",
+   "end": "2027-06-27",
+   "location": "Schweppermannring, Ampfing, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/66-lap-race-ampfing-r7-2027-06-27-schweppermannring"
+  },
+  {
+   "id": "kartbahn-ampfing-2027-07-11-66-lap-race-r8",
+   "seriesId": "kartbahn-ampfing",
+   "title": "66 Lap Race R8",
+   "start": "2027-07-11",
+   "end": "2027-07-11",
+   "location": "Schweppermannring, Ampfing, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/66-lap-race-ampfing-r8-2027-07-11-schweppermannring"
+  },
+  {
+   "id": "kartbahn-ampfing-2027-08-01-66-lap-race-r9",
+   "seriesId": "kartbahn-ampfing",
+   "title": "66 Lap Race R9",
+   "start": "2027-08-01",
+   "end": "2027-08-01",
+   "location": "Schweppermannring, Ampfing, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/66-lap-race-ampfing-r9-2027-08-01-schweppermannring"
+  },
+  {
+   "id": "kartbahn-luneburg-2027-07-02-german-rental-kart-s",
+   "seriesId": "kartbahn-luneburg",
+   "title": "German Rental Kart Summit",
+   "start": "2027-07-02",
+   "end": "2027-07-04",
+   "location": "Kartbahn Lüneburg, Embsen, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/german-rental-kart-summit-2027-07-02-kartbahn-luneburg"
+  },
+  {
+   "id": "ms-kartcenter-hattingen-2027-01-08-meisterschaft-r1",
+   "seriesId": "ms-kartcenter-hattingen",
+   "title": "Meisterschaft R1",
+   "start": "2027-01-08",
+   "end": "2027-01-08",
+   "location": "MS Kartcenter Hattingen, Hattingen, Germany",
+   "kind": "race",
+   "source": "https://ms-kartcenter-hattingen.de/meisterschaft-2027"
+  },
+  {
+   "id": "ms-kartcenter-hattingen-2027-02-05-meisterschaft-r2",
+   "seriesId": "ms-kartcenter-hattingen",
+   "title": "Meisterschaft R2",
+   "start": "2027-02-05",
+   "end": "2027-02-05",
+   "location": "MS Kartcenter Hattingen, Hattingen, Germany",
+   "kind": "race",
+   "source": "https://ms-kartcenter-hattingen.de/meisterschaft-2027"
+  },
+  {
+   "id": "ms-kartcenter-hattingen-2027-03-05-meisterschaft-r3",
+   "seriesId": "ms-kartcenter-hattingen",
+   "title": "Meisterschaft R3",
+   "start": "2027-03-05",
+   "end": "2027-03-05",
+   "location": "MS Kartcenter Hattingen, Hattingen, Germany",
+   "kind": "race",
+   "source": "https://ms-kartcenter-hattingen.de/meisterschaft-2027"
+  },
+  {
+   "id": "ms-kartcenter-hattingen-2027-04-02-meisterschaft-r4",
+   "seriesId": "ms-kartcenter-hattingen",
+   "title": "Meisterschaft R4",
+   "start": "2027-04-02",
+   "end": "2027-04-02",
+   "location": "MS Kartcenter Hattingen, Hattingen, Germany",
+   "kind": "race",
+   "source": "https://ms-kartcenter-hattingen.de/meisterschaft-2027"
+  },
+  {
+   "id": "ms-kartcenter-hattingen-2027-05-07-meisterschaft-r5",
+   "seriesId": "ms-kartcenter-hattingen",
+   "title": "Meisterschaft R5",
+   "start": "2027-05-07",
+   "end": "2027-05-07",
+   "location": "MS Kartcenter Hattingen, Hattingen, Germany",
+   "kind": "race",
+   "source": "https://ms-kartcenter-hattingen.de/meisterschaft-2027"
+  },
+  {
+   "id": "ms-kartcenter-hattingen-2027-06-04-meisterschaft-r6",
+   "seriesId": "ms-kartcenter-hattingen",
+   "title": "Meisterschaft R6",
+   "start": "2027-06-04",
+   "end": "2027-06-04",
+   "location": "MS Kartcenter Hattingen, Hattingen, Germany",
+   "kind": "race",
+   "source": "https://ms-kartcenter-hattingen.de/meisterschaft-2027"
+  },
+  {
+   "id": "ms-kartcenter-hattingen-2027-07-02-meisterschaft-r7",
+   "seriesId": "ms-kartcenter-hattingen",
+   "title": "Meisterschaft R7",
+   "start": "2027-07-02",
+   "end": "2027-07-02",
+   "location": "MS Kartcenter Hattingen, Hattingen, Germany",
+   "kind": "race",
+   "source": "https://ms-kartcenter-hattingen.de/meisterschaft-2027"
+  },
+  {
+   "id": "ms-kartcenter-hattingen-2027-08-06-meisterschaft-r8",
+   "seriesId": "ms-kartcenter-hattingen",
+   "title": "Meisterschaft R8",
+   "start": "2027-08-06",
+   "end": "2027-08-06",
+   "location": "MS Kartcenter Hattingen, Hattingen, Germany",
+   "kind": "race",
+   "source": "https://ms-kartcenter-hattingen.de/meisterschaft-2027"
+  },
+  {
+   "id": "ms-kartcenter-hattingen-2027-09-03-meisterschaft-r9",
+   "seriesId": "ms-kartcenter-hattingen",
+   "title": "Meisterschaft R9",
+   "start": "2027-09-03",
+   "end": "2027-09-03",
+   "location": "MS Kartcenter Hattingen, Hattingen, Germany",
+   "kind": "race",
+   "source": "https://ms-kartcenter-hattingen.de/meisterschaft-2027"
+  },
+  {
+   "id": "ms-kartcenter-hattingen-2027-10-01-meisterschaft-r10",
+   "seriesId": "ms-kartcenter-hattingen",
+   "title": "Meisterschaft R10",
+   "start": "2027-10-01",
+   "end": "2027-10-01",
+   "location": "MS Kartcenter Hattingen, Hattingen, Germany",
+   "kind": "race",
+   "source": "https://ms-kartcenter-hattingen.de/meisterschaft-2027"
+  },
+  {
+   "id": "ms-kartcenter-hattingen-2027-11-04-meisterschaft-r11",
+   "seriesId": "ms-kartcenter-hattingen",
+   "title": "Meisterschaft R11",
+   "start": "2027-11-04",
+   "end": "2027-11-04",
+   "location": "MS Kartcenter Hattingen, Hattingen, Germany",
+   "kind": "race",
+   "source": "https://ms-kartcenter-hattingen.de/meisterschaft-2027"
+  },
+  {
+   "id": "ms-kartcenter-hattingen-2027-12-03-meisterschaft-r12",
+   "seriesId": "ms-kartcenter-hattingen",
+   "title": "Meisterschaft R12",
+   "start": "2027-12-03",
+   "end": "2027-12-03",
+   "location": "MS Kartcenter Hattingen, Hattingen, Germany",
+   "kind": "race",
+   "source": "https://ms-kartcenter-hattingen.de/meisterschaft-2027"
+  },
+  {
+   "id": "ms-kartcenter-hattingen-2027-01-06-junior-meisterschaft",
+   "seriesId": "ms-kartcenter-hattingen",
+   "title": "Junior Meisterschaft R1",
+   "start": "2027-01-06",
+   "end": "2027-01-06",
+   "location": "MS Kartcenter Hattingen, Hattingen, Germany",
+   "kind": "race",
+   "source": "https://ms-kartcenter-hattingen.de/junior-meisterschaft-2027"
+  },
+  {
+   "id": "ms-kartcenter-hattingen-2027-02-03-junior-meisterschaft",
+   "seriesId": "ms-kartcenter-hattingen",
+   "title": "Junior Meisterschaft R2",
+   "start": "2027-02-03",
+   "end": "2027-02-03",
+   "location": "MS Kartcenter Hattingen, Hattingen, Germany",
+   "kind": "race",
+   "source": "https://ms-kartcenter-hattingen.de/junior-meisterschaft-2027"
+  },
+  {
+   "id": "ms-kartcenter-hattingen-2027-03-03-junior-meisterschaft",
+   "seriesId": "ms-kartcenter-hattingen",
+   "title": "Junior Meisterschaft R3",
+   "start": "2027-03-03",
+   "end": "2027-03-03",
+   "location": "MS Kartcenter Hattingen, Hattingen, Germany",
+   "kind": "race",
+   "source": "https://ms-kartcenter-hattingen.de/junior-meisterschaft-2027"
+  },
+  {
+   "id": "ms-kartcenter-hattingen-2027-04-07-junior-meisterschaft",
+   "seriesId": "ms-kartcenter-hattingen",
+   "title": "Junior Meisterschaft R4",
+   "start": "2027-04-07",
+   "end": "2027-04-07",
+   "location": "MS Kartcenter Hattingen, Hattingen, Germany",
+   "kind": "race",
+   "source": "https://ms-kartcenter-hattingen.de/junior-meisterschaft-2027"
+  },
+  {
+   "id": "ms-kartcenter-hattingen-2027-05-05-junior-meisterschaft",
+   "seriesId": "ms-kartcenter-hattingen",
+   "title": "Junior Meisterschaft R5",
+   "start": "2027-05-05",
+   "end": "2027-05-05",
+   "location": "MS Kartcenter Hattingen, Hattingen, Germany",
+   "kind": "race",
+   "source": "https://ms-kartcenter-hattingen.de/junior-meisterschaft-2027"
+  },
+  {
+   "id": "ms-kartcenter-hattingen-2027-06-02-junior-meisterschaft",
+   "seriesId": "ms-kartcenter-hattingen",
+   "title": "Junior Meisterschaft R6",
+   "start": "2027-06-02",
+   "end": "2027-06-02",
+   "location": "MS Kartcenter Hattingen, Hattingen, Germany",
+   "kind": "race",
+   "source": "https://ms-kartcenter-hattingen.de/junior-meisterschaft-2027"
+  },
+  {
+   "id": "ms-kartcenter-hattingen-2027-07-07-junior-meisterschaft",
+   "seriesId": "ms-kartcenter-hattingen",
+   "title": "Junior Meisterschaft R7",
+   "start": "2027-07-07",
+   "end": "2027-07-07",
+   "location": "MS Kartcenter Hattingen, Hattingen, Germany",
+   "kind": "race",
+   "source": "https://ms-kartcenter-hattingen.de/junior-meisterschaft-2027"
+  },
+  {
+   "id": "ms-kartcenter-hattingen-2027-08-04-junior-meisterschaft",
+   "seriesId": "ms-kartcenter-hattingen",
+   "title": "Junior Meisterschaft R8",
+   "start": "2027-08-04",
+   "end": "2027-08-04",
+   "location": "MS Kartcenter Hattingen, Hattingen, Germany",
+   "kind": "race",
+   "source": "https://ms-kartcenter-hattingen.de/junior-meisterschaft-2027"
+  },
+  {
+   "id": "ms-kartcenter-hattingen-2027-09-01-junior-meisterschaft",
+   "seriesId": "ms-kartcenter-hattingen",
+   "title": "Junior Meisterschaft R9",
+   "start": "2027-09-01",
+   "end": "2027-09-01",
+   "location": "MS Kartcenter Hattingen, Hattingen, Germany",
+   "kind": "race",
+   "source": "https://ms-kartcenter-hattingen.de/junior-meisterschaft-2027"
+  },
+  {
+   "id": "ms-kartcenter-hattingen-2027-10-06-junior-meisterschaft",
+   "seriesId": "ms-kartcenter-hattingen",
+   "title": "Junior Meisterschaft R10",
+   "start": "2027-10-06",
+   "end": "2027-10-06",
+   "location": "MS Kartcenter Hattingen, Hattingen, Germany",
+   "kind": "race",
+   "source": "https://ms-kartcenter-hattingen.de/junior-meisterschaft-2027"
+  },
+  {
+   "id": "ms-kartcenter-hattingen-2027-11-03-junior-meisterschaft",
+   "seriesId": "ms-kartcenter-hattingen",
+   "title": "Junior Meisterschaft R11",
+   "start": "2027-11-03",
+   "end": "2027-11-03",
+   "location": "MS Kartcenter Hattingen, Hattingen, Germany",
+   "kind": "race",
+   "source": "https://ms-kartcenter-hattingen.de/junior-meisterschaft-2027"
+  },
+  {
+   "id": "ms-kartcenter-hattingen-2027-12-01-junior-meisterschaft",
+   "seriesId": "ms-kartcenter-hattingen",
+   "title": "Junior Meisterschaft R12",
+   "start": "2027-12-01",
+   "end": "2027-12-01",
+   "location": "MS Kartcenter Hattingen, Hattingen, Germany",
+   "kind": "race",
+   "source": "https://ms-kartcenter-hattingen.de/junior-meisterschaft-2027"
+  },
+  {
+   "id": "ms-kartcenter-kerpen-2027-01-05-michael-schumacher-c",
+   "seriesId": "ms-kartcenter-kerpen",
+   "title": "Michael Schumacher Championship",
+   "start": "2027-01-05",
+   "end": "2027-01-05",
+   "location": "Michael Schumacher Kart & Event Center, Kerpen, Germany",
+   "kind": "race",
+   "source": "https://www.ms-kartcenter.de/events"
+  },
+  {
+   "id": "ms-kartcenter-kerpen-2027-01-19-michael-schumacher-c",
+   "seriesId": "ms-kartcenter-kerpen",
+   "title": "Michael Schumacher Championship",
+   "start": "2027-01-19",
+   "end": "2027-01-19",
+   "location": "Michael Schumacher Kart & Event Center, Kerpen, Germany",
+   "kind": "race",
+   "source": "https://www.ms-kartcenter.de/events"
+  },
+  {
+   "id": "ms-kartcenter-kerpen-2027-02-02-michael-schumacher-c",
+   "seriesId": "ms-kartcenter-kerpen",
+   "title": "Michael Schumacher Championship",
+   "start": "2027-02-02",
+   "end": "2027-02-02",
+   "location": "Michael Schumacher Kart & Event Center, Kerpen, Germany",
+   "kind": "race",
+   "source": "https://www.ms-kartcenter.de/events"
+  },
+  {
+   "id": "ms-kartcenter-kerpen-2027-02-16-michael-schumacher-c",
+   "seriesId": "ms-kartcenter-kerpen",
+   "title": "Michael Schumacher Championship",
+   "start": "2027-02-16",
+   "end": "2027-02-16",
+   "location": "Michael Schumacher Kart & Event Center, Kerpen, Germany",
+   "kind": "race",
+   "source": "https://www.ms-kartcenter.de/events"
+  },
+  {
+   "id": "ms-kartcenter-kerpen-2027-03-02-michael-schumacher-c",
+   "seriesId": "ms-kartcenter-kerpen",
+   "title": "Michael Schumacher Championship",
+   "start": "2027-03-02",
+   "end": "2027-03-02",
+   "location": "Michael Schumacher Kart & Event Center, Kerpen, Germany",
+   "kind": "race",
+   "source": "https://www.ms-kartcenter.de/events"
+  },
+  {
+   "id": "ms-kartcenter-kerpen-2027-03-16-michael-schumacher-c",
+   "seriesId": "ms-kartcenter-kerpen",
+   "title": "Michael Schumacher Championship",
+   "start": "2027-03-16",
+   "end": "2027-03-16",
+   "location": "Michael Schumacher Kart & Event Center, Kerpen, Germany",
+   "kind": "race",
+   "source": "https://www.ms-kartcenter.de/events"
+  },
+  {
+   "id": "ms-kartcenter-kerpen-2027-04-06-michael-schumacher-c",
+   "seriesId": "ms-kartcenter-kerpen",
+   "title": "Michael Schumacher Championship",
+   "start": "2027-04-06",
+   "end": "2027-04-06",
+   "location": "Michael Schumacher Kart & Event Center, Kerpen, Germany",
+   "kind": "race",
+   "source": "https://www.ms-kartcenter.de/events"
+  },
+  {
+   "id": "ms-kartcenter-kerpen-2027-04-20-michael-schumacher-c",
+   "seriesId": "ms-kartcenter-kerpen",
+   "title": "Michael Schumacher Championship",
+   "start": "2027-04-20",
+   "end": "2027-04-20",
+   "location": "Michael Schumacher Kart & Event Center, Kerpen, Germany",
+   "kind": "race",
+   "source": "https://www.ms-kartcenter.de/events"
+  },
+  {
+   "id": "ms-kartcenter-kerpen-2027-05-04-michael-schumacher-c",
+   "seriesId": "ms-kartcenter-kerpen",
+   "title": "Michael Schumacher Championship",
+   "start": "2027-05-04",
+   "end": "2027-05-04",
+   "location": "Michael Schumacher Kart & Event Center, Kerpen, Germany",
+   "kind": "race",
+   "source": "https://www.ms-kartcenter.de/events"
+  },
+  {
+   "id": "ms-kartcenter-kerpen-2027-05-18-michael-schumacher-c",
+   "seriesId": "ms-kartcenter-kerpen",
+   "title": "Michael Schumacher Championship",
+   "start": "2027-05-18",
+   "end": "2027-05-18",
+   "location": "Michael Schumacher Kart & Event Center, Kerpen, Germany",
+   "kind": "race",
+   "source": "https://www.ms-kartcenter.de/events"
+  },
+  {
+   "id": "ms-kartcenter-kerpen-2027-06-01-michael-schumacher-c",
+   "seriesId": "ms-kartcenter-kerpen",
+   "title": "Michael Schumacher Championship",
+   "start": "2027-06-01",
+   "end": "2027-06-01",
+   "location": "Michael Schumacher Kart & Event Center, Kerpen, Germany",
+   "kind": "race",
+   "source": "https://www.ms-kartcenter.de/events"
+  },
+  {
+   "id": "ms-kartcenter-kerpen-2027-06-15-michael-schumacher-c",
+   "seriesId": "ms-kartcenter-kerpen",
+   "title": "Michael Schumacher Championship",
+   "start": "2027-06-15",
+   "end": "2027-06-15",
+   "location": "Michael Schumacher Kart & Event Center, Kerpen, Germany",
+   "kind": "race",
+   "source": "https://www.ms-kartcenter.de/events"
+  },
+  {
+   "id": "ms-kartcenter-kerpen-2027-07-06-michael-schumacher-c",
+   "seriesId": "ms-kartcenter-kerpen",
+   "title": "Michael Schumacher Championship",
+   "start": "2027-07-06",
+   "end": "2027-07-06",
+   "location": "Michael Schumacher Kart & Event Center, Kerpen, Germany",
+   "kind": "race",
+   "source": "https://www.ms-kartcenter.de/events"
+  },
+  {
+   "id": "ms-kartcenter-kerpen-2027-07-20-michael-schumacher-c",
+   "seriesId": "ms-kartcenter-kerpen",
+   "title": "Michael Schumacher Championship",
+   "start": "2027-07-20",
+   "end": "2027-07-20",
+   "location": "Michael Schumacher Kart & Event Center, Kerpen, Germany",
+   "kind": "race",
+   "source": "https://www.ms-kartcenter.de/events"
+  },
+  {
+   "id": "ms-kartcenter-kerpen-2027-08-04-michael-schumacher-c",
+   "seriesId": "ms-kartcenter-kerpen",
+   "title": "Michael Schumacher Championship",
+   "start": "2027-08-04",
+   "end": "2027-08-04",
+   "location": "Michael Schumacher Kart & Event Center, Kerpen, Germany",
+   "kind": "race",
+   "source": "https://www.ms-kartcenter.de/events"
+  },
+  {
+   "id": "ms-kartcenter-kerpen-2027-08-17-michael-schumacher-c",
+   "seriesId": "ms-kartcenter-kerpen",
+   "title": "Michael Schumacher Championship",
+   "start": "2027-08-17",
+   "end": "2027-08-17",
+   "location": "Michael Schumacher Kart & Event Center, Kerpen, Germany",
+   "kind": "race",
+   "source": "https://www.ms-kartcenter.de/events"
+  },
+  {
+   "id": "ms-kartcenter-kerpen-2027-04-10-michael-schumacher-3",
+   "seriesId": "ms-kartcenter-kerpen",
+   "title": "Michael Schumacher 3 Hour Race",
+   "start": "2027-04-10",
+   "end": "2027-04-10",
+   "location": "Michael Schumacher Kart & Event Center, Kerpen, Germany",
+   "kind": "race",
+   "source": "https://www.ms-kartcenter.de/events"
+  },
+  {
+   "id": "ms-kartcenter-kerpen-2027-07-10-michael-schumacher-3",
+   "seriesId": "ms-kartcenter-kerpen",
+   "title": "Michael Schumacher 3 Hour Race (GP track)",
+   "start": "2027-07-10",
+   "end": "2027-07-10",
+   "location": "Michael Schumacher Kart & Event Center, Kerpen, Germany",
+   "kind": "race",
+   "source": "https://www.ms-kartcenter.de/events"
   }
  ]
 }
