@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T06:12:11Z",
+ "updated": "2026-12-31T06:12:33Z",
  "country": "us",
  "series": [
   {
@@ -380,7 +380,7 @@
    "note": "2026 Fall Series ended Nov 7; 2027 schedule not published yet (TSRS Round 2 at NTK Apr 2-4, 2027 is a separate series).",
    "book": "https://www.ntkarters.com/",
    "color": "#9BD13B",
-   "checked": 1798094150208
+   "checked": 1798697553986
   },
   {
    "id": "heart-of-texas-kart-club",
@@ -391,7 +391,7 @@
    "note": "2026 season over; 2027 schedule not published yet.",
    "book": "https://heartoftexaskartclub.com/2026-schedule",
    "color": "#22C3B0",
-   "checked": 1798094150208
+   "checked": 1798697553986
   },
   {
    "id": "hill-country-kart-club",
@@ -609,11 +609,11 @@
    "venue": "Gateway Kartplex, Madison, IL",
    "kind": "club",
    "short": "GKP",
-   "note": "No dated future events published. 2027 schedule not published yet.",
+   "note": "Series schedule PDF (Nov 2026) lists April-September dates without a year; not added until a dated 2027 schedule appears",
    "book": "https://www.gatewaykartplex.com/schedule",
    "phone": "618-219-8515",
    "color": "#16C5D9",
-   "checked": 1798094022287
+   "checked": 1798697553986
   },
   {
    "id": "black-river-kart-club",
@@ -624,7 +624,7 @@
    "note": "2027 season: 12 rounds dated (BRKC 2027 event calendar)",
    "book": "https://www.blackriverkartclub.com/",
    "color": "#F5C542",
-   "checked": 1798094022287
+   "checked": 1798697553986
   },
   {
    "id": "ignite-karting-nebraska",
@@ -635,7 +635,7 @@
    "note": "2026 season complete (Apr-Oct). 2027 schedule not published yet.",
    "book": "https://racemph.com/karting/",
    "color": "#B36BFF",
-   "checked": 1798094081444
+   "checked": 1798697553986
   },
   {
    "id": "kart-idaho-racing-series",
@@ -647,7 +647,7 @@
    "book": "https://kartidaho.com/schedule/",
    "phone": "(208) 991-7231",
    "color": "#FF6B6B",
-   "checked": 1798094081444
+   "checked": 1798697553986
   },
   {
    "id": "ukc-umc",
@@ -670,7 +670,7 @@
    "note": "2026 schedule shows no further dated rounds. 2027 schedule not published yet",
    "book": "https://www.coloradokartingtour.com/championship-schedule",
    "color": "#22C3B0",
-   "checked": 1798094081444
+   "checked": 1798697553986
   },
   {
    "id": "psgka",
@@ -681,7 +681,7 @@
    "note": "2026 club races complete. 2027 schedule not published yet",
    "book": "https://www.motorsportreg.com/orgs/puget-sound-go-kart-assoc-psgka",
    "color": "#8B6CF0",
-   "checked": 1798094081444
+   "checked": 1798697553986
   },
   {
    "id": "oskcs",
@@ -1111,7 +1111,7 @@
    "book": "https://monzakarting.com/race-league-2",
    "phone": "860-396-7223",
    "color": "#E3342F",
-   "checked": 1798093880974
+   "checked": 1798697553986
   },
   {
    "id": "gotime-karting",
@@ -1122,7 +1122,7 @@
    "note": "Pro Karting race leagues offered; dates not published",
    "book": "https://gotime.us/on-track-karting/",
    "color": "#3BD16F",
-   "checked": 1798093880974
+   "checked": 1798697553986
   },
   {
    "id": "prokart-indoor",
