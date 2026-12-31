@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T05:56:57Z",
+ "updated": "2026-12-31T05:57:35Z",
  "series": [
   {
    "id": "access-karting",
@@ -537,8 +537,8 @@
    "kind": "rtrack",
    "color": "#22C3B0",
    "short": "DMK",
-   "checked": 1798091855391,
-   "note": "Season 2 rounds to Jan 2027 + Race of Champions; 2027 Season 1 dated to 18 Jul (24 Hours under its own series)",
+   "checked": 1798696655584,
+   "note": "Season 2 rounds to Jan 2027; 2027 Season 1 dated to 18 Jul (24 Hours and Race of Champions under own series)",
    "book": "https://daytona.co.uk/locations/milton-keynes/",
    "phone": "0330 332 7870",
    "logoUrl": "logos/daytona.png"
@@ -550,7 +550,7 @@
    "kind": "rtrack",
    "color": "#D9D23A",
    "short": "DSP",
-   "checked": 1798091855391,
+   "checked": 1798696655584,
    "book": "https://daytona.co.uk/locations/sandown-park/",
    "phone": "0330 332 7870",
    "logoUrl": "logos/daytona.png",
@@ -563,7 +563,7 @@
    "kind": "rtrack",
    "color": "#4C7DFF",
    "short": "DTA",
-   "checked": 1798091855391,
+   "checked": 1798696655584,
    "note": "Season 2 rounds to Jan 2027; 2027 Season 1 dated to 18 Jul",
    "book": "https://daytona.co.uk/locations/tamworth/",
    "phone": "0330 332 7870",
@@ -576,7 +576,7 @@
    "kind": "rtrack",
    "color": "#E040C8",
    "short": "BRI",
-   "checked": 1798091855391,
+   "checked": 1798696655584,
    "note": "IRKC Winter Series round dated; Kartmaster round dates not published with a year",
    "book": "https://www.brightonkarting.co.uk/kartmaster-championship",
    "logoUrl": "logos/brighton-karting.png"
@@ -588,8 +588,8 @@
    "kind": "rtrack",
    "color": "#3BD16F",
    "short": "BP",
-   "checked": 1798091855391,
-   "note": "24 Hours 2027 date TBA; no other dated race events published",
+   "checked": 1798696655584,
+   "note": "IRKC Winter Series round dated; 24 Hours 2027 date TBA",
    "book": "https://booking.buckmore.co.uk/",
    "phone": "01634 201562",
    "logoUrl": "logos/buckmore-park-rental.png"
@@ -601,7 +601,7 @@
    "kind": "rtrack",
    "color": "#F2A93B",
    "short": "KS",
-   "checked": 1798091855391,
+   "checked": 1798696655584,
    "note": "Weekend Championship and GR63 Championship are listed as their own series",
    "book": "https://www.kart.silverstone.co.uk/championships",
    "logoUrl": "logos/kart-silverstone.png"
@@ -613,7 +613,7 @@
    "kind": "rental",
    "color": "#F2A93B",
    "short": "KSW",
-   "checked": 1798091855391,
+   "checked": 1798696655584,
    "note": "2027: 8 Sunday rounds, layouts TBC",
    "book": "https://www.kart.silverstone.co.uk/championships",
    "logoUrl": "logos/kart-silverstone.png"
@@ -625,7 +625,7 @@
    "kind": "rental",
    "color": "#E8762B",
    "short": "GR63",
-   "checked": 1798091855391,
+   "checked": 1798696655584,
    "note": "2027: Academy Shootout plus 8 rounds",
    "book": "https://www.kart.silverstone.co.uk/championships",
    "logoUrl": "logos/kart-silverstone.png"
@@ -637,7 +637,7 @@
    "kind": "rtrack",
    "color": "#3BB3E0",
    "short": "TA",
-   "checked": 1798091855391,
+   "checked": 1798696655584,
    "note": "NRG Hire 2027 (7 rounds) published (British 24H, Winter Enduro, Winter Series under own series)",
    "book": "https://teessidemotorsports.co.uk/events-activities-calendar/",
    "phone": "01642 231117",
@@ -662,7 +662,7 @@
    "kind": "rtrack",
    "color": "#22C3B0",
    "short": "THX",
-   "checked": 1798091855391,
+   "checked": 1798696655584,
    "note": "2027 endurance dates not published yet",
    "book": "https://www.thruxtonkarting.co.uk/",
    "logoUrl": "logos/thruxton-karting.png"
@@ -3312,16 +3312,6 @@
    "location": "Bayford Meadows",
    "kind": "race",
    "source": "https://bayfordmeadows.co.uk/adult-karting/superpro-summer-cup"
-  },
-  {
-   "id": "daytona-milton-keynes-2027-02-06-race-of-champions-20",
-   "seriesId": "daytona-milton-keynes",
-   "title": "Race of Champions 2026/27",
-   "start": "2027-02-06",
-   "end": "2027-02-07",
-   "location": "Daytona Milton Keynes",
-   "kind": "race",
-   "source": "https://daytona.co.uk/wp-content/uploads/Daytona-Motorsport-2026-Racing-Calendar.pdf"
   },
   {
    "id": "dunkeswell-rental-2027-02-06-junior-winter-champi",
@@ -9332,6 +9322,36 @@
    "location": "Larkhall Circuit International, Larkhall",
    "kind": "race",
    "source": "https://wskc.co.uk/2027-membership"
+  },
+  {
+   "id": "daytona-sandown-park-2027-01-07-thursday-night-leagu",
+   "seriesId": "daytona-sandown-park",
+   "title": "Thursday Night League Round 11",
+   "start": "2027-01-07",
+   "end": "2027-01-07",
+   "location": "Daytona Sandown Park",
+   "kind": "race",
+   "source": "https://daytona.co.uk/championships/thursday-night-league-sandown-park"
+  },
+  {
+   "id": "daytona-sandown-park-2027-01-21-thursday-night-leagu",
+   "seriesId": "daytona-sandown-park",
+   "title": "Thursday Night League Round 12",
+   "start": "2027-01-21",
+   "end": "2027-01-21",
+   "location": "Daytona Sandown Park",
+   "kind": "race",
+   "source": "https://daytona.co.uk/championships/thursday-night-league-sandown-park"
+  },
+  {
+   "id": "buckmore-park-rental-2027-01-29-irkc-winter-series-r",
+   "seriesId": "buckmore-park-rental",
+   "title": "IRKC Winter Series Round 6",
+   "start": "2027-01-29",
+   "end": "2027-01-29",
+   "location": "Buckmore Park, Chatham",
+   "kind": "race",
+   "source": "https://ingululeracing.co.uk/calendar/round-06-buckmore-park"
   }
  ],
  "restore": [
