@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T06:09:29Z",
+ "updated": "2026-12-31T06:09:50Z",
  "country": "eu",
  "series": [
   {
@@ -121,7 +121,7 @@
    "note": "2027 Grand Finals at Kartodromo Las Perdices, Melipilla, Chile (27 Nov-4 Dec), outside Europe.",
    "book": "https://grandfinals.rotax-racing.com/",
    "color": "#8B6CF0",
-   "checked": 1798093526863
+   "checked": 1798697390328
   },
   {
    "id": "rotax-max-challenge-switzerland",
@@ -267,7 +267,7 @@
    "note": "55th edition 11-14 Nov 2027 (official site)",
    "book": "https://www.trofeodelleindustrie.it/",
    "color": "#E3342F",
-   "checked": 1798093526863
+   "checked": 1798697390328
   },
   {
    "id": "trofeo-andrea-margutti",
@@ -278,7 +278,7 @@
    "note": "38th edition 18-21 Mar 2027 (official site)",
    "book": "https://www.acisport.it/it/cik/home",
    "color": "#3BD16F",
-   "checked": 1798093526863
+   "checked": 1798697390328
   },
   {
    "id": "aci-karting-italian-championship",
@@ -522,7 +522,7 @@
    "book": "https://www.franciacortakartingtrack.com/",
    "phone": "+39 030 7040677",
    "color": "#8B6CF0",
-   "checked": 1798093483728
+   "checked": 1798697390328
   },
   {
    "id": "it-trofeo-di-primavera",
