@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T06:10:38Z",
+ "updated": "2026-12-31T06:11:11Z",
  "country": "us",
  "series": [
   {
@@ -138,11 +138,11 @@
    "venue": "US, multiple venues",
    "kind": "national",
    "short": "WKARR",
-   "note": "Daytona KartWeek road race 28-30 Dec 2026 open on RaceSelect; rest of 2027 road-race calendar not published yet.",
+   "note": "2027 championship opened at Daytona KartWeek 28-30 Dec 2026; remaining 2027 road-race dates not published",
    "book": "https://www.worldkarting.com/series/road-racing/",
    "phone": "704-455-1606",
    "color": "#E3342F",
-   "checked": 1798093685552
+   "checked": 1798697471372
   },
   {
    "id": "wka-gold-cup",
@@ -154,7 +154,7 @@
    "book": "https://www.worldkarting.com/series/gold-cup/",
    "phone": "704-455-1606",
    "color": "#3BD16F",
-   "checked": 1798093685552
+   "checked": 1798697471372
   },
   {
    "id": "cotf-america",
@@ -165,7 +165,7 @@
    "note": "2027 East/West divisional calendar and National Final confirmed; separate COTF Club Series at K1 Circuits not listed here.",
    "book": "https://www.championskartingamerica.com/",
    "color": "#E040C8",
-   "checked": 1798093685552
+   "checked": 1798697471372
   },
   {
    "id": "route-66-sprint-series",
@@ -910,7 +910,7 @@
    "note": "Now part of K1 Speed (Mount Kisco); Challenge GP covered under K1 Speed series; no own dated events",
    "book": "https://www.gpny.com/",
    "color": "#B36BFF",
-   "checked": 1798093638120
+   "checked": 1798697460263
   },
   {
    "id": "unser-karting",
@@ -969,7 +969,7 @@
    "note": "Owner-kart championship under its own series; 2027 rental enduros/leagues not published yet",
    "book": "https://www.atlantamotorsportspark.com/karting",
    "color": "#E3342F",
-   "checked": 1798093787183
+   "checked": 1798697460263
   },
   {
    "id": "bushnell-mp",
@@ -981,7 +981,7 @@
    "book": "https://bushnellmotorsportspark.com/leagueracing",
    "phone": "352-568-0778",
    "color": "#3BD16F",
-   "checked": 1798093841281
+   "checked": 1798697460263
   },
   {
    "id": "orlando-kart-center",
@@ -993,7 +993,7 @@
    "book": "https://orlandokartcenter.com/endurance-races",
    "phone": "407-480-2477",
    "color": "#E040C8",
-   "checked": 1798093841281
+   "checked": 1798697460263
   },
   {
    "id": "dallas-karting-complex",
@@ -1005,7 +1005,7 @@
    "book": "https://dallaskartingcomplex.com/kart-rentals",
    "phone": "903-527-5278",
    "color": "#4C8DFF",
-   "checked": 1798093841281
+   "checked": 1798697460263
   },
   {
    "id": "houston-karting-complex",
@@ -1013,11 +1013,11 @@
    "venue": "Conroe, TX",
    "kind": "rtrack",
    "short": "HKC",
-   "note": "Season 4 (Fall 2026) league and endurance dates confirmed; 2027 seasons not published yet",
+   "note": "Season 4 ended Dec 2026 (endurance finale date listed without a clear year); 2027 seasons not published yet",
    "book": "https://www.houstonkartingcomplex.com/leagues",
    "phone": "936-494-1827",
    "color": "#F5A623",
-   "checked": 1798093841281
+   "checked": 1798697460263
   },
   {
    "id": "trackhouse-motorplex",
@@ -1029,7 +1029,7 @@
    "book": "https://trackhousemotorplex.com/events/",
    "phone": "704-696-2926",
    "color": "#16C5D9",
-   "checked": 1798093841281
+   "checked": 1798697460263
   },
   {
    "id": "music-city-kartplex",
