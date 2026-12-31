@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T06:01:35Z",
+ "updated": "2026-12-31T06:02:29Z",
  "country": "eu",
  "series": [
   {
@@ -1357,7 +1357,7 @@
    "note": "2026-27 R3 13 Dec; 2027-28 season dated from 19 Sep 2027",
    "book": "https://kartingescaperoomcordoba.com/karting-villafranca/inicio.html",
    "color": "#E040C8",
-   "checked": 1798092269616
+   "checked": 1798696949285
   },
   {
    "id": "24h-la-conca",
@@ -1401,7 +1401,7 @@
    "note": "Sprint Race 9 Jan and 24H Cardedeu 8-9 May 2027 dated",
    "book": "https://eventskartsseries.es",
    "color": "#F5C542",
-   "checked": 1798092269616
+   "checked": 1798696949285
   },
   {
    "id": "26h-saintes",
@@ -1434,7 +1434,7 @@
    "note": "2027 edition 14 Aug confirmed",
    "book": "https://www.oriokart.com/",
    "color": "#9BD13B",
-   "checked": 1798092269616
+   "checked": 1798696949285
   },
   {
    "id": "karting-genk",
@@ -1825,10 +1825,10 @@
    "venue": "Belmont, France",
    "kind": "rtrack",
    "short": "KPL",
-   "note": "2026 Grand Prix series ended 6 Dec; 2027 not published yet",
+   "note": "2027 Grand Prix (9 rounds) and 3H/6H endurances published",
    "book": "https://www.kartingplus.com",
    "color": "#FF6B6B",
-   "checked": 1798092269616
+   "checked": 1798696949285
   },
   {
    "id": "karting-le-mans",
@@ -1870,10 +1870,10 @@
    "venue": "Italy",
    "kind": "rtrack",
    "short": "RON",
-   "note": "2026-27 Baby/Junior/Young Winter Cup rounds dated to Feb 2027",
+   "note": "Winter Cup rounds to Feb 2027 plus Happy Family Trophy (6 Jan) and 4H SWS (10 Jan)",
    "book": "https://pistaronco.it/campionati/",
    "color": "#E3342F",
-   "checked": 1798092269616
+   "checked": 1798696949285
   },
   {
    "id": "misanino",
@@ -1881,10 +1881,10 @@
    "venue": "Misano Adriatico, Italy",
    "kind": "rtrack",
    "short": "MIS",
-   "note": "No further dated races published; 2027 not published yet",
+   "note": "2027 4H Spring Series, Misanino Cup and 6H Simoncelli Trophy dated (kartradar); 10H Misanino under KCE/WEK series",
    "book": "https://www.misanino.it/",
    "color": "#3BD16F",
-   "checked": 1798092269616
+   "checked": 1798696949285
   },
   {
    "id": "lignano-circuit",
@@ -1895,7 +1895,7 @@
    "note": "24H International Cup 8-9 May 2027; Winter Cup 2026 ended 6 Dec",
    "book": "https://www.lignanocircuit.com",
    "color": "#E040C8",
-   "checked": 1798092269616
+   "checked": 1798696949285
   },
   {
    "id": "south-milano-karting",
@@ -1940,7 +1940,7 @@
    "book": "https://kartingcampillos.com/en/",
    "phone": "+34 951 163 120",
    "color": "#F5C542",
-   "checked": 1798092269616
+   "checked": 1798696949285
   },
   {
    "id": "henakart",
@@ -1948,11 +1948,11 @@
    "venue": "San Fernando de Henares, Spain",
    "kind": "rtrack",
    "short": "HNK",
-   "note": "Henakart's own championships and endurances listed under Henakart Championships & Endurance",
+   "note": "Piston Cup and CKRC rounds; Henakart own championships under Henakart Championships & Endurance",
    "book": "https://www.henakart.com",
    "phone": "+34 606 150 066",
    "color": "#B36BFF",
-   "checked": 1798092269616
+   "checked": 1798696949285
   },
   {
    "id": "karting-angel-burgueno",
@@ -1994,10 +1994,10 @@
    "venue": "Spain",
    "kind": "rtrack",
    "short": "ARZ",
-   "note": "European Championship Qualifier 20-21 Feb 2027",
+   "note": "New Year Cup, European Championship Qualifier (20-21 Feb) and CKRC Sprint GP3/GP4 dated",
    "book": "https://arizaracing.com/",
    "color": "#8B6CF0",
-   "checked": 1798092269616
+   "checked": 1798696949285
   },
   {
    "id": "lucas-guerrero-chiva",
@@ -10733,6 +10733,276 @@
    "location": "Circuit Alain Prost, Karting des 24 Heures, Le Mans, France",
    "kind": "race",
    "source": "https://my.weezevent.com/super-finale-sprint-senior-samedi-27-novembre-2027-prost-b"
+  },
+  {
+   "id": "pista-ronco-2027-01-06-1h-happy-family-trop",
+   "seriesId": "pista-ronco",
+   "title": "1H Happy Family Trophy",
+   "start": "2027-01-06",
+   "end": "2027-01-06",
+   "location": "Pista Ronco Kart, Italy",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/1h-happy-family-trophy-ronco-2027-01-06-pista-ronco-kart"
+  },
+  {
+   "id": "pista-ronco-2027-01-10-4h-endurance-sws-ron",
+   "seriesId": "pista-ronco",
+   "title": "4H Endurance SWS Ronco",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "location": "Pista Ronco Kart, Italy",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/4h-endurance-sws-ronco-2027-01-10-pista-ronco-kart"
+  },
+  {
+   "id": "misanino-2027-03-14-4h-spring-series-r1",
+   "seriesId": "misanino",
+   "title": "4H Spring Series R1",
+   "start": "2027-03-14",
+   "end": "2027-03-14",
+   "location": "Misanino KCE World Circuit, Misano Adriatico, Italy",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/4h-spring-series-r1-2027-03-14-misanino-kce"
+  },
+  {
+   "id": "misanino-2027-04-11-4h-spring-series-r2",
+   "seriesId": "misanino",
+   "title": "4H Spring Series R2",
+   "start": "2027-04-11",
+   "end": "2027-04-11",
+   "location": "Misanino KCE World Circuit, Misano Adriatico, Italy",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/4h-spring-series-r2-2027-04-11-misanino-kce"
+  },
+  {
+   "id": "misanino-2027-05-09-4h-misanino-cup-r1",
+   "seriesId": "misanino",
+   "title": "4H Misanino Cup R1",
+   "start": "2027-05-09",
+   "end": "2027-05-09",
+   "location": "Misanino KCE World Circuit, Misano Adriatico, Italy",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/4h-misanino-cup-r1-2027-05-09-misanino-kce"
+  },
+  {
+   "id": "misanino-2027-07-18-4h-misanino-cup-r3",
+   "seriesId": "misanino",
+   "title": "4H Misanino Cup R3",
+   "start": "2027-07-18",
+   "end": "2027-07-18",
+   "location": "Misanino KCE World Circuit, Misano Adriatico, Italy",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/4h-misanino-cup-r3-2027-07-18-misanino-kce"
+  },
+  {
+   "id": "misanino-2027-09-19-4h-misanino-cup-r4",
+   "seriesId": "misanino",
+   "title": "4H Misanino Cup R4",
+   "start": "2027-09-19",
+   "end": "2027-09-19",
+   "location": "Misanino KCE World Circuit, Misano Adriatico, Italy",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/4h-misanino-cup-r4-2027-09-19-misanino-kce"
+  },
+  {
+   "id": "misanino-2027-10-10-4h-misanino-cup-r5",
+   "seriesId": "misanino",
+   "title": "4H Misanino Cup R5",
+   "start": "2027-10-10",
+   "end": "2027-10-10",
+   "location": "Misanino KCE World Circuit, Misano Adriatico, Italy",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/4h-misanino-cup-r5-2027-10-10-misanino-kce"
+  },
+  {
+   "id": "misanino-2027-11-14-6h-simoncelli-trophy",
+   "seriesId": "misanino",
+   "title": "6H Simoncelli Trophy",
+   "start": "2027-11-14",
+   "end": "2027-11-14",
+   "location": "Misanino KCE World Circuit, Misano Adriatico, Italy",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/6h-simoncelli-trophy-2027-11-14-misanino-kce"
+  },
+  {
+   "id": "karting-plus-belmont-2027-03-14-grand-prix-karting-p",
+   "seriesId": "karting-plus-belmont",
+   "title": "Grand Prix Karting Plus GP1",
+   "start": "2027-03-14",
+   "end": "2027-03-14",
+   "location": "Karting Plus Belmont, Belmont-sur-Rance, France",
+   "kind": "race",
+   "source": "https://www.kartingplus.com/ev%C3%A9nements.html"
+  },
+  {
+   "id": "karting-plus-belmont-2027-04-18-grand-prix-karting-p",
+   "seriesId": "karting-plus-belmont",
+   "title": "Grand Prix Karting Plus GP2",
+   "start": "2027-04-18",
+   "end": "2027-04-18",
+   "location": "Karting Plus Belmont, Belmont-sur-Rance, France",
+   "kind": "race",
+   "source": "https://www.kartingplus.com/ev%C3%A9nements.html"
+  },
+  {
+   "id": "karting-plus-belmont-2027-05-16-grand-prix-karting-p",
+   "seriesId": "karting-plus-belmont",
+   "title": "Grand Prix Karting Plus GP3",
+   "start": "2027-05-16",
+   "end": "2027-05-16",
+   "location": "Karting Plus Belmont, Belmont-sur-Rance, France",
+   "kind": "race",
+   "source": "https://www.kartingplus.com/ev%C3%A9nements.html"
+  },
+  {
+   "id": "karting-plus-belmont-2027-06-13-grand-prix-karting-p",
+   "seriesId": "karting-plus-belmont",
+   "title": "Grand Prix Karting Plus GP4",
+   "start": "2027-06-13",
+   "end": "2027-06-13",
+   "location": "Karting Plus Belmont, Belmont-sur-Rance, France",
+   "kind": "race",
+   "source": "https://www.kartingplus.com/ev%C3%A9nements.html"
+  },
+  {
+   "id": "karting-plus-belmont-2027-07-11-grand-prix-karting-p",
+   "seriesId": "karting-plus-belmont",
+   "title": "Grand Prix Karting Plus GP5",
+   "start": "2027-07-11",
+   "end": "2027-07-11",
+   "location": "Karting Plus Belmont, Belmont-sur-Rance, France",
+   "kind": "race",
+   "source": "https://www.kartingplus.com/ev%C3%A9nements.html"
+  },
+  {
+   "id": "karting-plus-belmont-2027-09-05-grand-prix-karting-p",
+   "seriesId": "karting-plus-belmont",
+   "title": "Grand Prix Karting Plus GP6",
+   "start": "2027-09-05",
+   "end": "2027-09-05",
+   "location": "Karting Plus Belmont, Belmont-sur-Rance, France",
+   "kind": "race",
+   "source": "https://www.kartingplus.com/ev%C3%A9nements.html"
+  },
+  {
+   "id": "karting-plus-belmont-2027-10-17-grand-prix-karting-p",
+   "seriesId": "karting-plus-belmont",
+   "title": "Grand Prix Karting Plus GP7",
+   "start": "2027-10-17",
+   "end": "2027-10-17",
+   "location": "Karting Plus Belmont, Belmont-sur-Rance, France",
+   "kind": "race",
+   "source": "https://www.kartingplus.com/ev%C3%A9nements.html"
+  },
+  {
+   "id": "karting-plus-belmont-2027-11-07-grand-prix-karting-p",
+   "seriesId": "karting-plus-belmont",
+   "title": "Grand Prix Karting Plus GP8",
+   "start": "2027-11-07",
+   "end": "2027-11-07",
+   "location": "Karting Plus Belmont, Belmont-sur-Rance, France",
+   "kind": "race",
+   "source": "https://www.kartingplus.com/ev%C3%A9nements.html"
+  },
+  {
+   "id": "karting-plus-belmont-2027-12-05-grand-prix-karting-p",
+   "seriesId": "karting-plus-belmont",
+   "title": "Grand Prix Karting Plus GP9",
+   "start": "2027-12-05",
+   "end": "2027-12-05",
+   "location": "Karting Plus Belmont, Belmont-sur-Rance, France",
+   "kind": "race",
+   "source": "https://www.kartingplus.com/ev%C3%A9nements.html"
+  },
+  {
+   "id": "karting-plus-belmont-2027-05-30-endurance-6h",
+   "seriesId": "karting-plus-belmont",
+   "title": "Endurance 6H",
+   "start": "2027-05-30",
+   "end": "2027-05-30",
+   "location": "Karting Plus Belmont, Belmont-sur-Rance, France",
+   "kind": "race",
+   "source": "https://www.kartingplus.com/ev%C3%A9nements.html"
+  },
+  {
+   "id": "karting-plus-belmont-2027-10-10-endurance-6h",
+   "seriesId": "karting-plus-belmont",
+   "title": "Endurance 6H",
+   "start": "2027-10-10",
+   "end": "2027-10-10",
+   "location": "Karting Plus Belmont, Belmont-sur-Rance, France",
+   "kind": "race",
+   "source": "https://www.kartingplus.com/ev%C3%A9nements.html"
+  },
+  {
+   "id": "karting-plus-belmont-2027-07-04-endurance-3h",
+   "seriesId": "karting-plus-belmont",
+   "title": "Endurance 3H",
+   "start": "2027-07-04",
+   "end": "2027-07-04",
+   "location": "Karting Plus Belmont, Belmont-sur-Rance, France",
+   "kind": "race",
+   "source": "https://www.kartingplus.com/"
+  },
+  {
+   "id": "karting-plus-belmont-2027-08-29-endurance-3h",
+   "seriesId": "karting-plus-belmont",
+   "title": "Endurance 3H",
+   "start": "2027-08-29",
+   "end": "2027-08-29",
+   "location": "Karting Plus Belmont, Belmont-sur-Rance, France",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/3h-karting-plus-endurance-2027-08-29-karting-plus-belmont"
+  },
+  {
+   "id": "ariza-racing-2027-01-03-ariza-new-year-cup",
+   "seriesId": "ariza-racing",
+   "title": "Ariza New Year Cup",
+   "start": "2027-01-03",
+   "end": "2027-01-03",
+   "location": "Ariza Racing Circuit, Ariza, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/ariza-new-year-cup-2027-01-03-ariza-racing-circuit"
+  },
+  {
+   "id": "ariza-racing-2027-03-07-ckrc-sprint-gp3",
+   "seriesId": "ariza-racing",
+   "title": "CKRC Sprint GP3",
+   "start": "2027-03-07",
+   "end": "2027-03-07",
+   "location": "Ariza Racing Circuit, Ariza, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/ckrc-sprint-gp3-2027-03-07-ariza-racing-circuit"
+  },
+  {
+   "id": "ariza-racing-2027-05-23-ckrc-sprint-gp4",
+   "seriesId": "ariza-racing",
+   "title": "CKRC Sprint GP4",
+   "start": "2027-05-23",
+   "end": "2027-05-23",
+   "location": "Ariza Racing Circuit, Ariza, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/ckrc-sprint-gp4-2027-05-23-ariza-racing-circuit"
+  },
+  {
+   "id": "henakart-2027-06-27-ckrc-endurance-serie",
+   "seriesId": "henakart",
+   "title": "CKRC Endurance Series GP2",
+   "start": "2027-06-27",
+   "end": "2027-06-27",
+   "location": "Circuito Henakart, San Fernando de Henares, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/ckrc-endurance-series-gp2-2027-06-27-circuito-henakart"
+  },
+  {
+   "id": "henakart-2027-09-12-ckrc-sprint-gp5",
+   "seriesId": "henakart",
+   "title": "CKRC Sprint GP5",
+   "start": "2027-09-12",
+   "end": "2027-09-12",
+   "location": "Circuito Henakart, San Fernando de Henares, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/ckrc-sprint-gp5-2027-09-12-circuito-henakart"
   }
  ]
 }
