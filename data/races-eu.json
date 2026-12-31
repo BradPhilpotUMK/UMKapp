@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:25:26Z",
+ "updated": "2026-12-31T06:00:18Z",
  "country": "eu",
  "series": [
   {
@@ -107,10 +107,10 @@
    "venue": "Europe, multiple venues",
    "kind": "national",
    "short": "RMCET",
-   "note": "2027 calendar published Oct 2026 (Winter Cup + 4 rounds); race day only; pending FIA/ASN.",
+   "note": "2027 calendar: Winter Cup + 4 rounds, events now Thursday to Sunday (Dec 2026 update)",
    "book": "https://www.rotaxmaxchallenge-eurotrophy.com/",
    "color": "#22C3B0",
-   "checked": 1798092072324
+   "checked": 1798696818822
   },
   {
    "id": "rotax-max-grand-finals",
@@ -165,7 +165,7 @@
    "note": "2027 calendar published on organiser site (7 rounds); dates may change.",
    "book": "https://pzm.pl/kalendarz",
    "color": "#4C8DFF",
-   "checked": 1798092072324
+   "checked": 1798696818822
   },
   {
    "id": "bnl-karting-series",
@@ -222,7 +222,7 @@
    "book": "https://www.championskartingacademy.com/",
    "phone": "+41 81 302 74 48",
    "color": "#FF6B6B",
-   "checked": 1798092072324
+   "checked": 1798696818822
   },
   {
    "id": "champions-of-the-future-euro-series",
@@ -234,7 +234,7 @@
    "book": "https://www.rgmmc.com/",
    "phone": "+41 81 302 74 48",
    "color": "#9BD13B",
-   "checked": 1798092072324
+   "checked": 1798696818822
   },
   {
    "id": "rok-cup-superfinal",
@@ -1137,7 +1137,7 @@
    "note": "BNKC 2027 set for 18-19 Sep at Goodwill Karting",
    "book": "https://www.bnkc-official.be/register/",
    "color": "#F5C542",
-   "checked": 1798092182231
+   "checked": 1798696818822
   },
   {
    "id": "nikc",
@@ -1148,7 +1148,7 @@
    "note": "2026 edition held 5 Dec; 2027 date not published yet",
    "book": "https://nikc.nl/",
    "color": "#B36BFF",
-   "checked": 1798092182231
+   "checked": 1798696818822
   },
   {
    "id": "frkc",
@@ -1156,10 +1156,10 @@
    "venue": "Europe, multiple venues",
    "kind": "rental",
    "short": "FRKC",
-   "note": "FRKC Indoor 5-7 Feb 2027 (Metz); Outdoor 2027 date TBA",
+   "note": "2027: Indoor 5-7 Feb (Metz), Mission FRKC qualifiers 4 and 25 Apr, Outdoor 20-21 Aug (RKC Paris)",
    "book": "https://docs.google.com/forms/d/e/1FAIpQLScVU0KiImPS5QY01NS0LFQV4knQF2JSY9Y1dn7dnT8LZW_ezA/viewform",
    "color": "#FF6B6B",
-   "checked": 1798092182231
+   "checked": 1798696818822
   },
   {
    "id": "srkc",
@@ -1570,7 +1570,7 @@
    "book": "https://rs-kartcenter.de/",
    "phone": "+49 5194 982050",
    "color": "#9BD13B",
-   "checked": 1798092072324
+   "checked": 1798696818822
   },
   {
    "id": "kartcenter-emsburen",
@@ -1682,7 +1682,7 @@
    "book": "https://www.prokart-raceland.com/",
    "phone": "+49 9431 75520",
    "color": "#B36BFF",
-   "checked": 1798092072324
+   "checked": 1798696818822
   },
   {
    "id": "racing-kart-jpr",
@@ -1773,7 +1773,7 @@
    "note": "Scuderia Varoise R5 (31 Jan 2027) and 24H Race Brignoles (22-23 May 2027) dated",
    "book": "https://brignoleskartingloisir.com/challengesloisirs/",
    "color": "#4C8DFF",
-   "checked": 1798092072324
+   "checked": 1798696818822
   },
   {
    "id": "circuit-beausoleil-laval",
@@ -3806,16 +3806,6 @@
    "source": "https://kartradar.eu/events/frkc-indoor-2027-2027-02-05-metz-kart-indoor"
   },
   {
-   "id": "rotax-max-euro-trophy-2027-02-07-south-garda-karting",
-   "seriesId": "rotax-max-euro-trophy",
-   "title": "RMC Winter Cup",
-   "start": "2027-02-07",
-   "end": "2027-02-07",
-   "location": "South Garda Karting, Lonato del Garda, Italy",
-   "kind": "race",
-   "source": "https://www.rotaxmaxchallenge-eurotrophy.com/news/the-2027-rmc-euro-trophy-calendar-is-out"
-  },
-  {
    "id": "karting-de-rennes-2027-02-14-karting-cup-malo-season-2-r3",
    "seriesId": "karting-de-rennes",
    "title": "Karting Cup Malo Season 2 / R3",
@@ -4036,16 +4026,6 @@
    "source": "https://kartradar.eu/events/24h-kdf-2027-04-24-karting-des-fagnes"
   },
   {
-   "id": "rotax-max-euro-trophy-2027-04-25-prokart-raceland",
-   "seriesId": "rotax-max-euro-trophy",
-   "title": "Round 1",
-   "start": "2027-04-25",
-   "end": "2027-04-25",
-   "location": "Prokart Raceland, Wackersdorf, Germany",
-   "kind": "race",
-   "source": "https://www.rotaxmaxchallenge-eurotrophy.com/news/the-2027-rmc-euro-trophy-calendar-is-out"
-  },
-  {
    "id": "fr-nsk-3mk-2027-04-29-rd2",
    "seriesId": "fr-nsk-3mk",
    "title": "Round 2",
@@ -4174,16 +4154,6 @@
    "location": "Karting de Rennes, Rennes, France",
    "kind": "race",
    "source": "https://kartradar.eu/events/karting-cup-malo-season-2-r6-2027-05-23-karting-de-rennes"
-  },
-  {
-   "id": "rotax-max-euro-trophy-2027-05-23-karting-genk",
-   "seriesId": "rotax-max-euro-trophy",
-   "title": "Round 2",
-   "start": "2027-05-23",
-   "end": "2027-05-23",
-   "location": "Karting Genk, Genk, Belgium",
-   "kind": "race",
-   "source": "https://www.rotaxmaxchallenge-eurotrophy.com/news/the-2027-rmc-euro-trophy-calendar-is-out"
   },
   {
    "id": "fr-nsk-3mk-2027-05-27-rd3",
@@ -4334,16 +4304,6 @@
    "location": "Prokart Raceland, Wackersdorf, Germany",
    "kind": "race",
    "source": "https://www.vroomkart.com/calendar"
-  },
-  {
-   "id": "rotax-max-euro-trophy-2027-07-04-circuito-internacional-de-zuer",
-   "seriesId": "rotax-max-euro-trophy",
-   "title": "Round 3",
-   "start": "2027-07-04",
-   "end": "2027-07-04",
-   "location": "Circuito Internacional de Zuera, Zuera, Spain",
-   "kind": "race",
-   "source": "https://www.rotaxmaxchallenge-eurotrophy.com/news/the-2027-rmc-euro-trophy-calendar-is-out"
   },
   {
    "id": "24-hour-karting-championship-2027-07-09-le-mans-24-hours-karting",
@@ -4584,16 +4544,6 @@
    "location": "Spa-Francorchamps, Belgium",
    "kind": "race",
    "source": "https://teessidemotorsports.co.uk/karting/24hr-karting/"
-  },
-  {
-   "id": "rotax-max-euro-trophy-2027-09-05-cremona-circuit",
-   "seriesId": "rotax-max-euro-trophy",
-   "title": "Round 4",
-   "start": "2027-09-05",
-   "end": "2027-09-05",
-   "location": "Cremona Circuit, Cremona, Italy",
-   "kind": "race",
-   "source": "https://www.rotaxmaxchallenge-eurotrophy.com/news/the-2027-rmc-euro-trophy-calendar-is-out"
   },
   {
    "id": "adac-kart-masters-2027-09-11-motorsportarena-mulsen",
@@ -10633,6 +10583,86 @@
    "location": "South Garda Karting, Lonato del Garda, Italy",
    "kind": "race",
    "source": "https://trofeomargutti.com/"
+  },
+  {
+   "id": "rotax-max-euro-trophy-2027-02-04-rmc-winter-cup",
+   "seriesId": "rotax-max-euro-trophy",
+   "title": "RMC Winter Cup",
+   "start": "2027-02-04",
+   "end": "2027-02-07",
+   "location": "South Garda Karting, Lonato del Garda, Italy",
+   "kind": "race",
+   "source": "https://www.rotaxmaxchallenge-eurotrophy.com/news/rmc-euro-trophy-2027-events-will-begin-on-thursdays"
+  },
+  {
+   "id": "rotax-max-euro-trophy-2027-04-22-round-1",
+   "seriesId": "rotax-max-euro-trophy",
+   "title": "Round 1",
+   "start": "2027-04-22",
+   "end": "2027-04-25",
+   "location": "Prokart Raceland, Wackersdorf, Germany",
+   "kind": "race",
+   "source": "https://www.rotaxmaxchallenge-eurotrophy.com/news/rmc-euro-trophy-2027-events-will-begin-on-thursdays"
+  },
+  {
+   "id": "rotax-max-euro-trophy-2027-05-20-round-2",
+   "seriesId": "rotax-max-euro-trophy",
+   "title": "Round 2",
+   "start": "2027-05-20",
+   "end": "2027-05-23",
+   "location": "Karting Genk, Genk, Belgium",
+   "kind": "race",
+   "source": "https://www.rotaxmaxchallenge-eurotrophy.com/news/rmc-euro-trophy-2027-events-will-begin-on-thursdays"
+  },
+  {
+   "id": "rotax-max-euro-trophy-2027-07-01-round-3",
+   "seriesId": "rotax-max-euro-trophy",
+   "title": "Round 3",
+   "start": "2027-07-01",
+   "end": "2027-07-04",
+   "location": "Circuito Internacional de Zuera, Zuera, Spain",
+   "kind": "race",
+   "source": "https://www.rotaxmaxchallenge-eurotrophy.com/news/rmc-euro-trophy-2027-events-will-begin-on-thursdays"
+  },
+  {
+   "id": "rotax-max-euro-trophy-2027-09-02-round-4",
+   "seriesId": "rotax-max-euro-trophy",
+   "title": "Round 4",
+   "start": "2027-09-02",
+   "end": "2027-09-05",
+   "location": "Cremona Circuit, Cremona, Italy",
+   "kind": "race",
+   "source": "https://www.rotaxmaxchallenge-eurotrophy.com/news/rmc-euro-trophy-2027-events-will-begin-on-thursdays"
+  },
+  {
+   "id": "frkc-2027-04-04-mission-frkc-solokar",
+   "seriesId": "frkc",
+   "title": "Mission FRKC Solokart",
+   "start": "2027-04-04",
+   "end": "2027-04-04",
+   "location": "Solokart, Plaisance-du-Touch, France",
+   "kind": "race",
+   "source": "https://www.silverlane-events.com/en/missionfrkc"
+  },
+  {
+   "id": "frkc-2027-04-25-mission-frkc-brignol",
+   "seriesId": "frkc",
+   "title": "Mission FRKC Brignoles",
+   "start": "2027-04-25",
+   "end": "2027-04-25",
+   "location": "Brignoles Karting Loisir, Brignoles, France",
+   "kind": "race",
+   "source": "https://www.silverlane-events.com/en/missionfrkc"
+  },
+  {
+   "id": "frkc-2027-08-20-frkc-outdoor-2027",
+   "seriesId": "frkc",
+   "title": "FRKC Outdoor 2027",
+   "start": "2027-08-20",
+   "end": "2027-08-21",
+   "location": "RKC Paris, Boissy-l'Aillerie, France",
+   "kind": "race",
+   "source": "https://www.silverlane-events.com/en/frkcoutdoor"
   }
  ]
 }
