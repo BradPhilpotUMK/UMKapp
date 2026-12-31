@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T06:07:03Z",
+ "updated": "2026-12-31T06:08:17Z",
  "country": "eu",
  "series": [
   {
@@ -374,10 +374,10 @@
    "venue": "Spain, multiple venues",
    "kind": "national",
    "short": "CEK",
-   "note": "2027 provisional calendar (RFEDA, 15 Dec 2026): 4 rounds, pending General Assembly approval.",
+   "note": "2027 calendar provisional",
    "book": "https://cek.rfeda.es/",
    "color": "#22C3B0",
-   "checked": 1798093394054
+   "checked": 1798697297764
   },
   {
    "id": "portugal-karting",
@@ -580,7 +580,7 @@
    "note": "2027 Kart Mag calendar published (4 events).",
    "book": "https://www.kartmag.fr/epreuves-kmo-des-courses-de-reference",
    "color": "#F5A623",
-   "checked": 1798093394054
+   "checked": 1798697297764
   },
   {
    "id": "fr-atlantic-trophee",
@@ -588,10 +588,10 @@
    "venue": "Various circuits, Nouvelle-Aquitaine, France",
    "kind": "club",
    "short": "ATK",
-   "note": "2027 calendar: 7 events, all dated (media-kart 2027 calendar)",
+   "note": "2027 calendar (7 rounds)",
    "book": "https://karting-aquitaine.fr/",
    "color": "#16C5D9",
-   "checked": 1798093394054
+   "checked": 1798697297764
   },
   {
    "id": "fr-seranne-trophy",
@@ -636,7 +636,7 @@
    "book": "https://www.3mkevents.com/",
    "phone": "+33 240 384 388",
    "color": "#9BD13B",
-   "checked": 1798093394054
+   "checked": 1798697297764
   },
   {
    "id": "fr-roger-gaillard-trophy",
@@ -768,7 +768,7 @@
    "note": "2027 calendar published (Nov 2026): 5 rounds.",
    "book": "https://www.adac-motorsport.de/adac-kart-clubsport",
    "color": "#9BD13B",
-   "checked": 1798093281226
+   "checked": 1798697297764
   },
   {
    "id": "de-nakc",
@@ -791,7 +791,7 @@
    "book": "https://www.kcbb.de/index.php/meisterschaften/eifel-erft-cup-info",
    "phone": "+49 2275 913214",
    "color": "#8B6CF0",
-   "checked": 1798093281226
+   "checked": 1798697297764
   },
   {
    "id": "nl-united-karting-series",
@@ -1011,10 +1011,10 @@
    "venue": "Kart Center Campillos, Campillos, Spain",
    "kind": "rental",
    "short": "KWC",
-   "note": "21st edition at Kart Center Campillos, 26-31 Jul 2027; qualify via KWC qualifiers.",
+   "note": "KWC 2027 Campillos 26-31 Jul",
    "book": "https://www.kartworldchampionship.com/",
    "color": "#B36BFF",
-   "checked": 1798093146603
+   "checked": 1798697297764
   },
   {
    "id": "24-hour-karting-championship",
@@ -1025,7 +1025,7 @@
    "note": "2027 four-round 24h hire-kart championship, max 46 teams; mainland rounds listed (British round at Teesside excluded). Spa date marked TBC by organiser.",
    "book": "https://teessidemotorsports.co.uk/karting/24hr-karting/",
    "color": "#FF6B6B",
-   "checked": 1798093146603
+   "checked": 1798697297764
   },
   {
    "id": "kce-wek-endurance",
@@ -1037,7 +1037,7 @@
    "book": "https://app.kce-racing.it/",
    "phone": "+39 335 6266636",
    "color": "#9BD13B",
-   "checked": 1798093146603
+   "checked": 1798697297764
   },
   {
    "id": "karting-events-bulgaria",
@@ -5436,56 +5436,6 @@
    "source": "https://www.kartmag.fr/courses"
   },
   {
-   "id": "fr-atlantic-trophee-2027-05-22-atlantic-trophee-rou",
-   "seriesId": "fr-atlantic-trophee",
-   "title": "Atlantic Trophee Round 3",
-   "start": "2027-05-22",
-   "end": "2027-05-23",
-   "location": "Lescar, France",
-   "kind": "race",
-   "source": "https://www.karting-sud.com/karting-occitanie-calendriers-resultats/calendrier-et-resultats-2027"
-  },
-  {
-   "id": "fr-atlantic-trophee-2027-07-03-atlantic-trophee-rou",
-   "seriesId": "fr-atlantic-trophee",
-   "title": "Atlantic Trophee Round 4",
-   "start": "2027-07-03",
-   "end": "2027-07-04",
-   "location": "Saint-Genis, France",
-   "kind": "race",
-   "source": "https://www.karting-sud.com/karting-occitanie-calendriers-resultats/calendrier-et-resultats-2027"
-  },
-  {
-   "id": "fr-atlantic-trophee-2027-09-25-atlantic-trophee-rou",
-   "seriesId": "fr-atlantic-trophee",
-   "title": "Atlantic Trophee Round 5",
-   "start": "2027-09-25",
-   "end": "2027-09-26",
-   "location": "Teyjat, France",
-   "kind": "race",
-   "source": "https://www.karting-sud.com/karting-occitanie-calendriers-resultats/calendrier-et-resultats-2027"
-  },
-  {
-   "id": "fr-atlantic-trophee-2027-10-23-atlantic-trophee--sa",
-   "seriesId": "fr-atlantic-trophee",
-   "title": "Atlantic Trophee (Saint-Genis)",
-   "start": "2027-10-23",
-   "end": "2027-10-24",
-   "location": "Saint-Genis, France",
-   "kind": "race",
-   "source": "https://www.karting-sud.com/karting-occitanie-calendriers-resultats/calendrier-et-resultats-2027"
-  },
-  {
-   "id": "fr-atlantic-trophee-2027-11-20-atlantic-trophee--la",
-   "seriesId": "fr-atlantic-trophee",
-   "title": "Atlantic Trophee (Layrac)",
-   "start": "2027-11-20",
-   "end": "2027-11-21",
-   "location": "Layrac, France",
-   "kind": "race",
-   "source": "https://www.karting-sud.com/karting-occitanie-calendriers-resultats/calendrier-et-resultats-2027"
-  },
-  {
    "id": "de-oakc-2027-04-10-round-1",
    "seriesId": "de-oakc",
    "title": "Round 1",
@@ -8173,26 +8123,6 @@
    "location": "Karting Cartaya, Cartaya, Spain",
    "kind": "race",
    "source": "https://www.faa.net/2026/12/calendario-cak-2027-cinco-citas-para-seguir-impulsando-la-cantera-andaluza-del-karting"
-  },
-  {
-   "id": "fr-atlantic-trophee-2027-03-20-atlantic-trophee-rou",
-   "seriesId": "fr-atlantic-trophee",
-   "title": "Atlantic Trophee Round 1",
-   "start": "2027-03-20",
-   "end": "2027-03-21",
-   "location": "Layrac, France",
-   "kind": "race",
-   "source": "https://media-kart.com/calendrier-2027-mois/"
-  },
-  {
-   "id": "fr-atlantic-trophee-2027-04-24-atlantic-trophee-rou",
-   "seriesId": "fr-atlantic-trophee",
-   "title": "Atlantic Trophee Round 2",
-   "start": "2027-04-24",
-   "end": "2027-04-25",
-   "location": "Teyjat, France",
-   "kind": "race",
-   "source": "https://media-kart.com/calendrier-2027-mois/"
   },
   {
    "id": "es-ckcv-comunitat-valenciana-2027-06-12-ckcv-motorland-arago",
@@ -12283,6 +12213,76 @@
    "location": "Prokart Raceland, Wackersdorf, Germany",
    "kind": "race",
    "source": "https://www.motokary.cz/kalendar"
+  },
+  {
+   "id": "fr-atlantic-trophee-2027-03-20-atlantic-trophee-rou",
+   "seriesId": "fr-atlantic-trophee",
+   "title": "Atlantic Trophee Round 1",
+   "start": "2027-03-20",
+   "end": "2027-03-21",
+   "location": "Layrac, France",
+   "kind": "race",
+   "source": "https://media-kart.com/calendrier-2027-mois/"
+  },
+  {
+   "id": "fr-atlantic-trophee-2027-04-24-atlantic-trophee-rou",
+   "seriesId": "fr-atlantic-trophee",
+   "title": "Atlantic Trophee Round 2",
+   "start": "2027-04-24",
+   "end": "2027-04-25",
+   "location": "Teyjat, France",
+   "kind": "race",
+   "source": "https://media-kart.com/calendrier-2027-mois/"
+  },
+  {
+   "id": "fr-atlantic-trophee-2027-05-22-atlantic-trophee-rou",
+   "seriesId": "fr-atlantic-trophee",
+   "title": "Atlantic Trophee Round 3",
+   "start": "2027-05-22",
+   "end": "2027-05-23",
+   "location": "Lescar, France",
+   "kind": "race",
+   "source": "https://www.karting-sud.com/karting-occitanie-calendriers-resultats/calendrier-et-resultats-2027"
+  },
+  {
+   "id": "fr-atlantic-trophee-2027-07-03-atlantic-trophee-rou",
+   "seriesId": "fr-atlantic-trophee",
+   "title": "Atlantic Trophee Round 4",
+   "start": "2027-07-03",
+   "end": "2027-07-04",
+   "location": "Saint-Genis, France",
+   "kind": "race",
+   "source": "https://www.karting-sud.com/karting-occitanie-calendriers-resultats/calendrier-et-resultats-2027"
+  },
+  {
+   "id": "fr-atlantic-trophee-2027-09-25-atlantic-trophee-rou",
+   "seriesId": "fr-atlantic-trophee",
+   "title": "Atlantic Trophee Round 5",
+   "start": "2027-09-25",
+   "end": "2027-09-26",
+   "location": "Teyjat, France",
+   "kind": "race",
+   "source": "https://www.karting-sud.com/karting-occitanie-calendriers-resultats/calendrier-et-resultats-2027"
+  },
+  {
+   "id": "fr-atlantic-trophee-2027-10-30-atlantic-trophee-rou",
+   "seriesId": "fr-atlantic-trophee",
+   "title": "Atlantic Trophee Round 6",
+   "start": "2027-10-30",
+   "end": "2027-10-31",
+   "location": "Saint-Genis, France",
+   "kind": "race",
+   "source": "https://media-kart.com/calendrier-2027-mois/"
+  },
+  {
+   "id": "fr-atlantic-trophee-2027-11-20-atlantic-trophee--la",
+   "seriesId": "fr-atlantic-trophee",
+   "title": "Atlantic Trophee (Layrac)",
+   "start": "2027-11-20",
+   "end": "2027-11-21",
+   "location": "Layrac, France",
+   "kind": "race",
+   "source": "https://www.karting-sud.com/karting-occitanie-calendriers-resultats/calendrier-et-resultats-2027"
   }
  ]
 }
