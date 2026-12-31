@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:45:00Z",
+ "updated": "2026-12-31T06:10:10Z",
  "country": "us",
  "series": [
   {
@@ -773,7 +773,7 @@
    "note": "2026 races complete (Oct 17). 2027 dates not published yet",
    "book": "https://kartenduro.com/",
    "color": "#B36BFF",
-   "checked": 1798093546892
+   "checked": 1798697410175
   },
   {
    "id": "k1-speed",
@@ -784,7 +784,7 @@
    "note": "2027 Adult (Sundays) and Teen (Tuesdays) Challenge GP dates published; Junior dates not listed",
    "book": "https://www.k1speed.com/racing-leagues.html",
    "color": "#FF6B6B",
-   "checked": 1798093546892
+   "checked": 1798697410175
   },
   {
    "id": "k1-canton",
@@ -795,7 +795,7 @@
    "note": "Endurance Championship Season Nine (to Feb 2027) and 12 Hours of Canton (12 Mar 2027) dated",
    "book": "https://www.k1speed.com/canton-location/canton-leagues.html",
    "color": "#9BD13B",
-   "checked": 1798093546892
+   "checked": 1798697410175
   },
   {
    "id": "k1-concord",
@@ -803,10 +803,10 @@
    "venue": "Concord, NC",
    "kind": "rtrack",
    "short": "K1CON",
-   "note": "No upcoming endurance race dates published",
+   "note": "Last endurance race 20 Oct 2026; no upcoming dates published",
    "book": "https://www.k1speed.com/endurance-race.html",
    "color": "#22C3B0",
-   "checked": 1798093546892
+   "checked": 1798697410175
   },
   {
    "id": "k1-circuit",
@@ -817,7 +817,7 @@
    "note": "2027 Semi-Pro Senior (L/H class) and Semi-Pro Mini calendars published; K1 US/World Champs dates TBD",
    "book": "https://www.k1circuit.com/",
    "color": "#8B6CF0",
-   "checked": 1798093594391
+   "checked": 1798697410175
   },
   {
    "id": "andretti",
@@ -840,7 +840,7 @@
    "book": "https://www.superchargednj.com/racing-league",
    "phone": "908-624-8242",
    "color": "#3BD16F",
-   "checked": 1798093594391
+   "checked": 1798697410175
   },
   {
    "id": "supercharged-ct",
@@ -852,7 +852,7 @@
    "book": "https://superchargedracing.com/",
    "phone": "860-444-7700",
    "color": "#E040C8",
-   "checked": 1798093594391
+   "checked": 1798697410175
   },
   {
    "id": "supercharged-ma",
@@ -864,7 +864,7 @@
    "book": "https://superchargedma.com/",
    "phone": "774-847-9010",
    "color": "#4C8DFF",
-   "checked": 1798093594391
+   "checked": 1798697410175
   },
   {
    "id": "rpm-raceway",
@@ -872,10 +872,10 @@
    "venue": "Farmingdale NY, Stamford CT & other locations",
    "kind": "rtrack",
    "short": "RPM",
-   "note": "Leagues offered per location; no dated league schedule published",
+   "note": "Long Island Winter 2027 Adult League dated; other locations not published",
    "book": "https://www.rpmraceway.com/leagues-lessons-and-camps",
    "color": "#F5A623",
-   "checked": 1798093594391
+   "checked": 1798697410175
   },
   {
    "id": "pole-position",
@@ -4952,6 +4952,16 @@
    "location": "Pat's Acres Racing Complex, Canby, OR",
    "kind": "race",
    "source": "https://www.portlandkarting.com/schedule?show=kart"
+  },
+  {
+   "id": "rpm-raceway-2027-01-05-winter-2027-adult-le",
+   "seriesId": "rpm-raceway",
+   "title": "Winter 2027 Adult League (Long Island, Tuesdays)",
+   "start": "2027-01-05",
+   "end": "2027-03-16",
+   "location": "RPM Raceway Long Island, Farmingdale, NY",
+   "kind": "race",
+   "source": "https://rpmlongisland.leagueapps.com/leagues"
   }
  ]
 }
