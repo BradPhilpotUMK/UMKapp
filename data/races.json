@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T05:57:35Z",
+ "updated": "2026-12-31T05:58:11Z",
  "series": [
   {
    "id": "access-karting",
@@ -685,7 +685,7 @@
    "kind": "rtrack",
    "color": "#4C7DFF",
    "short": "CP",
-   "checked": 1798091887891,
+   "checked": 1798696691706,
    "note": "2027 IKR Winter and Main Series and Turkey Trot dates published",
    "book": "https://www.claypigeonraceway.com/enter-race-meeting",
    "logoUrl": "logos/clay-pigeon-rental.png"
@@ -710,7 +710,7 @@
    "kind": "rtrack",
    "color": "#3BD16F",
    "short": "WM",
-   "checked": 1798091887891,
+   "checked": 1798696691706,
    "note": "No dated rental race events (WMKC rounds listed under the club)",
    "book": "https://www.whiltonmill.co.uk/whats-on",
    "logoUrl": "logos/whilton-mill-rental.png"
@@ -722,8 +722,8 @@
    "kind": "rtrack",
    "color": "#F2A93B",
    "short": "RH",
-   "checked": 1798091887891,
-   "note": "2027 Junior and Adult Drivers Club cup dates and 12 Hour (26 Jun) published",
+   "checked": 1798696691706,
+   "note": "2027 Junior (incl. Sutton Cup) and Adult Drivers Club cup dates and 12 Hour (26 Jun) published",
    "book": "https://www.rye-house.co.uk/",
    "phone": "01992 460895",
    "logoUrl": "logos/rye-house-rental.png"
@@ -735,7 +735,7 @@
    "kind": "rtrack",
    "color": "#3BB3E0",
    "short": "HP",
-   "checked": 1798091887891,
+   "checked": 1798696691706,
    "note": "No upcoming race events listed; 2027 not published",
    "book": "https://chkrc.alphatiming.co.uk/register/events"
   },
@@ -746,7 +746,7 @@
    "kind": "rtrack",
    "color": "#8B6CF0",
    "short": "3S",
-   "checked": 1798091887891,
+   "checked": 1798696691706,
    "note": "2027 championship dates not published yet",
    "book": "https://threesisterscircuit.co.uk/adults/open",
    "phone": "01942 719030",
@@ -759,7 +759,7 @@
    "kind": "rtrack",
    "color": "#F26B3A",
    "short": "WL",
-   "checked": 1798091887891,
+   "checked": 1798696691706,
    "note": "2027 KNE Sprint: 9 rounds, first Sunday monthly Feb-Oct; R1-R3 dated",
    "book": "https://kartingnortheast.com/booking-start",
    "phone": "0191 521 4050"
@@ -771,8 +771,8 @@
    "kind": "rtrack",
    "color": "#22C3B0",
    "short": "GYG",
-   "checked": 1798091887891,
-   "note": "GYG Championship 2026 finished; 2027 dates not published yet",
+   "checked": 1798696691706,
+   "note": "2027 GYG Championship: 7 Sunday rounds 28 Mar to 19 Sep",
    "book": "https://gygkarting.com/",
    "logoUrl": "logos/glan-y-gors-rental.png"
   },
@@ -832,7 +832,7 @@
    "kind": "rtrack",
    "color": "#3BD16F",
    "short": "ANC",
-   "checked": 1798091887891,
+   "checked": 1798696691706,
    "note": "Sunday Championship dates to Dec 2027 published",
    "book": "https://flow.alphatiming.co.uk/ancasterleisure/book",
    "phone": "01400 230306",
@@ -858,7 +858,7 @@
    "kind": "rtrack",
    "color": "#3BB3E0",
    "short": "HER",
-   "checked": 1798091887891,
+   "checked": 1798696691706,
    "note": "2026/27 Junior winter and Adult Winter Endurance championships dated (to 7 Mar 2027)",
    "book": "https://www.herefordshireraceway.org.uk/championships/",
    "phone": "01544 318334",
@@ -871,7 +871,7 @@
    "kind": "rtrack",
    "color": "#F26B3A",
    "short": "BRE",
-   "checked": 1798091887891,
+   "checked": 1798696691706,
    "note": "Weekly Sunday Race League and Essex Endurance Championship (no 2027 dates); IRKC Winter Series round dated",
    "book": "https://brentwood-karting.co.uk/",
    "phone": "01277 260001",
@@ -9352,6 +9352,176 @@
    "location": "Buckmore Park, Chatham",
    "kind": "race",
    "source": "https://ingululeracing.co.uk/calendar/round-06-buckmore-park"
+  },
+  {
+   "id": "rye-house-rental-2027-02-25-sutton-cup-winter-cu",
+   "seriesId": "rye-house-rental",
+   "title": "Sutton Cup Winter Cup",
+   "start": "2027-02-25",
+   "end": "2027-02-25",
+   "location": "Rye House Kart Raceway",
+   "kind": "race",
+   "source": "https://www.rye-house.co.uk/pages/junior-rye-house-drivers-club-2027"
+  },
+  {
+   "id": "rye-house-rental-2027-03-25-sutton-cup-r1",
+   "seriesId": "rye-house-rental",
+   "title": "Sutton Cup R1",
+   "start": "2027-03-25",
+   "end": "2027-03-25",
+   "location": "Rye House Kart Raceway",
+   "kind": "race",
+   "source": "https://www.rye-house.co.uk/pages/junior-rye-house-drivers-club-2027"
+  },
+  {
+   "id": "rye-house-rental-2027-04-29-sutton-cup-r2",
+   "seriesId": "rye-house-rental",
+   "title": "Sutton Cup R2",
+   "start": "2027-04-29",
+   "end": "2027-04-29",
+   "location": "Rye House Kart Raceway",
+   "kind": "race",
+   "source": "https://www.rye-house.co.uk/pages/junior-rye-house-drivers-club-2027"
+  },
+  {
+   "id": "rye-house-rental-2027-05-27-sutton-cup-r3",
+   "seriesId": "rye-house-rental",
+   "title": "Sutton Cup R3",
+   "start": "2027-05-27",
+   "end": "2027-05-27",
+   "location": "Rye House Kart Raceway",
+   "kind": "race",
+   "source": "https://www.rye-house.co.uk/pages/junior-rye-house-drivers-club-2027"
+  },
+  {
+   "id": "rye-house-rental-2027-06-24-sutton-cup-r4",
+   "seriesId": "rye-house-rental",
+   "title": "Sutton Cup R4",
+   "start": "2027-06-24",
+   "end": "2027-06-24",
+   "location": "Rye House Kart Raceway",
+   "kind": "race",
+   "source": "https://www.rye-house.co.uk/pages/junior-rye-house-drivers-club-2027"
+  },
+  {
+   "id": "rye-house-rental-2027-07-22-sutton-cup-r5",
+   "seriesId": "rye-house-rental",
+   "title": "Sutton Cup R5",
+   "start": "2027-07-22",
+   "end": "2027-07-22",
+   "location": "Rye House Kart Raceway",
+   "kind": "race",
+   "source": "https://www.rye-house.co.uk/pages/junior-rye-house-drivers-club-2027"
+  },
+  {
+   "id": "rye-house-rental-2027-08-26-sutton-cup-r6",
+   "seriesId": "rye-house-rental",
+   "title": "Sutton Cup R6",
+   "start": "2027-08-26",
+   "end": "2027-08-26",
+   "location": "Rye House Kart Raceway",
+   "kind": "race",
+   "source": "https://www.rye-house.co.uk/pages/junior-rye-house-drivers-club-2027"
+  },
+  {
+   "id": "rye-house-rental-2027-09-23-sutton-cup-r7",
+   "seriesId": "rye-house-rental",
+   "title": "Sutton Cup R7",
+   "start": "2027-09-23",
+   "end": "2027-09-23",
+   "location": "Rye House Kart Raceway",
+   "kind": "race",
+   "source": "https://www.rye-house.co.uk/pages/junior-rye-house-drivers-club-2027"
+  },
+  {
+   "id": "rye-house-rental-2027-10-28-sutton-cup-r8",
+   "seriesId": "rye-house-rental",
+   "title": "Sutton Cup R8",
+   "start": "2027-10-28",
+   "end": "2027-10-28",
+   "location": "Rye House Kart Raceway",
+   "kind": "race",
+   "source": "https://www.rye-house.co.uk/pages/junior-rye-house-drivers-club-2027"
+  },
+  {
+   "id": "rye-house-rental-2027-11-25-sutton-cup-r9",
+   "seriesId": "rye-house-rental",
+   "title": "Sutton Cup R9",
+   "start": "2027-11-25",
+   "end": "2027-11-25",
+   "location": "Rye House Kart Raceway",
+   "kind": "race",
+   "source": "https://www.rye-house.co.uk/pages/junior-rye-house-drivers-club-2027"
+  },
+  {
+   "id": "glan-y-gors-rental-2027-03-28-gyg-championship-rou",
+   "seriesId": "glan-y-gors-rental",
+   "title": "GYG Championship Round 1",
+   "start": "2027-03-28",
+   "end": "2027-03-28",
+   "location": "Glan y Gors",
+   "kind": "race",
+   "source": "https://gygkarting.com/gyg-championship"
+  },
+  {
+   "id": "glan-y-gors-rental-2027-04-25-gyg-championship-rou",
+   "seriesId": "glan-y-gors-rental",
+   "title": "GYG Championship Round 2",
+   "start": "2027-04-25",
+   "end": "2027-04-25",
+   "location": "Glan y Gors",
+   "kind": "race",
+   "source": "https://gygkarting.com/gyg-championship"
+  },
+  {
+   "id": "glan-y-gors-rental-2027-05-30-gyg-championship-rou",
+   "seriesId": "glan-y-gors-rental",
+   "title": "GYG Championship Round 3",
+   "start": "2027-05-30",
+   "end": "2027-05-30",
+   "location": "Glan y Gors",
+   "kind": "race",
+   "source": "https://gygkarting.com/gyg-championship"
+  },
+  {
+   "id": "glan-y-gors-rental-2027-06-27-gyg-championship-rou",
+   "seriesId": "glan-y-gors-rental",
+   "title": "GYG Championship Round 4",
+   "start": "2027-06-27",
+   "end": "2027-06-27",
+   "location": "Glan y Gors",
+   "kind": "race",
+   "source": "https://gygkarting.com/gyg-championship"
+  },
+  {
+   "id": "glan-y-gors-rental-2027-07-25-gyg-championship-rou",
+   "seriesId": "glan-y-gors-rental",
+   "title": "GYG Championship Round 5",
+   "start": "2027-07-25",
+   "end": "2027-07-25",
+   "location": "Glan y Gors",
+   "kind": "race",
+   "source": "https://gygkarting.com/gyg-championship"
+  },
+  {
+   "id": "glan-y-gors-rental-2027-08-29-gyg-championship-rou",
+   "seriesId": "glan-y-gors-rental",
+   "title": "GYG Championship Round 6",
+   "start": "2027-08-29",
+   "end": "2027-08-29",
+   "location": "Glan y Gors",
+   "kind": "race",
+   "source": "https://www.allkart.co.uk/clubs/dragon-kart-club-gyg-karting"
+  },
+  {
+   "id": "glan-y-gors-rental-2027-09-19-gyg-championship-rou",
+   "seriesId": "glan-y-gors-rental",
+   "title": "GYG Championship Round 7",
+   "start": "2027-09-19",
+   "end": "2027-09-19",
+   "location": "Glan y Gors",
+   "kind": "race",
+   "source": "https://www.allkart.co.uk/clubs/dragon-kart-club-gyg-karting"
   }
  ],
  "restore": [
