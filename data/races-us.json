@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T06:11:52Z",
+ "updated": "2026-12-31T06:12:11Z",
  "country": "us",
  "series": [
   {
@@ -312,7 +312,7 @@
    "book": "https://adamsmotorsportspark.com/calendar/791",
    "phone": "(951) 686-3826",
    "color": "#4C8DFF",
-   "checked": 1798093787183
+   "checked": 1798697531793
   },
   {
    "id": "all-star-karting",
@@ -577,7 +577,7 @@
    "note": "Tentative 2027 schedule posted as an image on Facebook only; dates not published in text yet.",
    "book": "https://www.badgerkartclub.com/",
    "color": "#E040C8",
-   "checked": 1798094022287
+   "checked": 1798697531793
   },
   {
    "id": "kca-karting-challenge",
@@ -589,7 +589,7 @@
    "book": "https://kartcircuitautobahn.com/karting-challenge/",
    "phone": "(833) 527-8222",
    "color": "#4C8DFF",
-   "checked": 1798094022287
+   "checked": 1798697531793
   },
   {
    "id": "mid-state-kart-club",
@@ -601,7 +601,7 @@
    "book": "https://www.midstatekartclub.com/",
    "phone": "(309) 241-0504",
    "color": "#F5A623",
-   "checked": 1798094022287
+   "checked": 1798697531793
   },
   {
    "id": "gateway-kartplex",
@@ -1071,11 +1071,11 @@
    "venue": "Garner & Morrisville, NC",
    "kind": "rtrack",
    "short": "RHK",
-   "note": "2026 Champions League finished Oct 5; 2027 schedule not published yet",
+   "note": "THSCC Karting GP H1 Series 2027 (rounds 1-5) at Garner dated; RushHour Champions League 2027 not published yet",
    "book": "https://rushhourkarting.com/rush-hour-karting-league/",
    "phone": "919-662-9101",
    "color": "#9BD13B",
-   "checked": 1798093880974
+   "checked": 1798697531793
   },
   {
    "id": "victory-lane",
@@ -1134,7 +1134,7 @@
    "book": "https://prokartindoor.com/",
    "phone": "952-808-7223",
    "color": "#E040C8",
-   "checked": 1798093880974
+   "checked": 1798697531793
   },
   {
    "id": "high-voltage",
@@ -1142,11 +1142,11 @@
    "venue": "Medina, OH",
    "kind": "rtrack",
    "short": "HVK",
-   "note": "League plans offered; dates not published",
+   "note": "Seasonal Sunday leagues (winter mid-Jan to Mar); exact dates posted only on Facebook",
    "book": "https://www.highvoltagekarting.com/",
    "phone": "330-333-9000",
    "color": "#4C8DFF",
-   "checked": 1798093880974
+   "checked": 1798697531793
   },
   {
    "id": "lorain-kartplex",
@@ -1157,7 +1157,7 @@
    "note": "Rental kart leagues; 2026 season wrapped, leagues return in 2027 (dates TBA)",
    "book": "https://www.lorainkartplex.com/outdoor-karting",
    "color": "#F5A623",
-   "checked": 1798093880974
+   "checked": 1798697531793
   },
   {
    "id": "kart-circuit-autobahn",
@@ -5192,6 +5192,56 @@
    "location": "Victory Lane Karting, Charlotte, NC",
    "kind": "race",
    "source": "https://www.victorylanekarting.com/youth-programs"
+  },
+  {
+   "id": "rushhour-karting-2027-01-17-thscc-karting-gp--1",
+   "seriesId": "rushhour-karting",
+   "title": "THSCC Karting GP #1",
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "location": "RushHour Karting, Garner, NC",
+   "kind": "race",
+   "source": "https://thscc.com/programs/karting"
+  },
+  {
+   "id": "rushhour-karting-2027-02-07-thscc-karting-gp--2",
+   "seriesId": "rushhour-karting",
+   "title": "THSCC Karting GP #2",
+   "start": "2027-02-07",
+   "end": "2027-02-07",
+   "location": "RushHour Karting, Garner, NC",
+   "kind": "race",
+   "source": "https://thscc.com/programs/karting"
+  },
+  {
+   "id": "rushhour-karting-2027-03-14-thscc-karting-gp--3",
+   "seriesId": "rushhour-karting",
+   "title": "THSCC Karting GP #3",
+   "start": "2027-03-14",
+   "end": "2027-03-14",
+   "location": "RushHour Karting, Garner, NC",
+   "kind": "race",
+   "source": "https://thscc.com/programs/karting"
+  },
+  {
+   "id": "rushhour-karting-2027-04-18-thscc-karting-gp--4",
+   "seriesId": "rushhour-karting",
+   "title": "THSCC Karting GP #4",
+   "start": "2027-04-18",
+   "end": "2027-04-18",
+   "location": "RushHour Karting, Garner, NC",
+   "kind": "race",
+   "source": "https://thscc.com/programs/karting"
+  },
+  {
+   "id": "rushhour-karting-2027-05-16-thscc-karting-gp--5",
+   "seriesId": "rushhour-karting",
+   "title": "THSCC Karting GP #5",
+   "start": "2027-05-16",
+   "end": "2027-05-16",
+   "location": "RushHour Karting, Garner, NC",
+   "kind": "race",
+   "source": "https://thscc.com/programs/karting"
   }
  ]
 }
