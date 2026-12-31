@@ -16,7 +16,7 @@
   };
   var KEY = "umk-pass", D = document, H = D.documentElement, S = D.currentScript;
   try { var IJ = D.createElement("script"); IJ.src = S.src.replace(/gate\.js(\?.*)?$/, "install.js"); IJ.async = true; D.head.appendChild(IJ); } catch (e) {}
-  try { var XJ = D.createElement("script"); XJ.src = S.src.replace(/gate\.js(\?.*)?$/, "xmas.js"); XJ.async = true; D.head.appendChild(XJ); } catch (e) {}
+  try { var XJ = D.createElement("script"); var XD = new Date(); XJ.src = S.src.replace(/gate\.js(\?.*)?$/, "xmas.js") + "?d=" + XD.getFullYear() + (XD.getMonth() + 1) + XD.getDate();  /* new file each day, so a theme change is never stuck in a cache */ XJ.async = true; D.head.appendChild(XJ); } catch (e) {}
   /* page header: no dark box at the top; a full-width frosted bar fades in only once the page is scrolled */
   try {
     var HS = D.createElement("style");
