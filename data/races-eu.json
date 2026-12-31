@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T06:02:29Z",
+ "updated": "2026-12-31T06:03:03Z",
  "country": "eu",
  "series": [
   {
@@ -1247,7 +1247,7 @@
    "note": "2027 GRKS Singlesprint, Amateursprint and endurance rounds published (kartradar); GIKC and 25H Grimma under the track",
    "book": "https://linktr.ee/kartcentergrimma",
    "color": "#F5A623",
-   "checked": 1798092336236
+   "checked": 1798696983808
   },
   {
    "id": "ouest-karting-winter-challenge",
@@ -1614,7 +1614,7 @@
    "note": "GIKC 24-25 Apr and 25H 4-5 Sep 2027; GRKS rounds under their own series",
    "book": "https://linktr.ee/kartcentergrimma",
    "color": "#3BD16F",
-   "checked": 1798092336236
+   "checked": 1798696983808
   },
   {
    "id": "kartbahn-kirchlengern",
@@ -1622,10 +1622,10 @@
    "venue": "Kirchlengern, Germany",
    "kind": "rtrack",
    "short": "K2K",
-   "note": "Winter Cup 12 Dec; Kart Masters Nord GP 11 Apr 2027",
+   "note": "2027 7H endurances, Sommercup R1-R9, Funrace R1-R8 and Kart Masters Nord GP dated (kartradar)",
    "book": "https://www.kart2000-online.de/",
    "color": "#E040C8",
-   "checked": 1798092336236
+   "checked": 1798696983808
   },
   {
    "id": "ms-kartcenter-hattingen",
@@ -1903,10 +1903,10 @@
    "venue": "Ottobiano, Italy",
    "kind": "rtrack",
    "short": "SMK",
-   "note": "Winter Cup and IRK Race of Champions held 5-6 Dec; 2027 not published yet",
+   "note": "2027 Motorola Iron K33 and GP Series, IRK R-ONE/R-MAX rounds and The 24 (11-12 Sep) dated (kartradar)",
    "book": "https://www.southmilanokarting.com/campionati-rental-kart",
    "color": "#4C8DFF",
-   "checked": 1798092269616
+   "checked": 1798696983808
   },
   {
    "id": "theway-vicenza",
@@ -1914,10 +1914,10 @@
    "venue": "Vicenza, Italy",
    "kind": "rtrack",
    "short": "TWV",
-   "note": "2H Endurance Time 17 Jan 2027 published; further 2027 dates not published yet",
+   "note": "Endurance Time 2H monthly rounds dated through Dec 2027",
    "book": "https://www.thewaykart.com/",
    "color": "#F5A623",
-   "checked": 1798092269616
+   "checked": 1798696983808
   },
   {
    "id": "pista-azzurra-jesolo",
@@ -1928,7 +1928,7 @@
    "note": "No dated rental races besides 24H/25H Jesolo and KCE Cup (under KCE/WEK and own series)",
    "book": "https://pista-azzurra.com/en/noleggio",
    "color": "#16C5D9",
-   "checked": 1798092269616
+   "checked": 1798696983808
   },
   {
    "id": "kartcenter-campillos",
@@ -1964,7 +1964,7 @@
    "book": "https://www.kartingangelburgueno.com/campeonatos/",
    "phone": "+34 918 433 571",
    "color": "#FF6B6B",
-   "checked": 1798092269616
+   "checked": 1798696983808
   },
   {
    "id": "karting-sevilla",
@@ -1972,10 +1972,10 @@
    "venue": "Seville, Spain",
    "kind": "rtrack",
    "short": "SEV",
-   "note": "Record Day 26 Dec and 24H Lights Off 22-24 Jan 2027",
+   "note": "24H Lights Off 22-24 Jan, IRC Sprint Championship R1-R5 and CCK Espana Qualifier 2027 dated",
    "book": "https://www.kartingsevilla.com/",
    "color": "#9BD13B",
-   "checked": 1798092269616
+   "checked": 1798696983808
   },
   {
    "id": "karting-villafranca",
@@ -1986,7 +1986,7 @@
    "note": "VRS Sprint Cup R1-R4 2027 dated; VRS Endurance Cup under its own series",
    "book": "https://kartingescaperoomcordoba.com/karting-villafranca/inicio.html",
    "color": "#22C3B0",
-   "checked": 1798092269616
+   "checked": 1798696983808
   },
   {
    "id": "ariza-racing",
@@ -2008,7 +2008,7 @@
    "note": "6H Christmas 19 Dec; GP Piston rounds Apr and Aug 2027",
    "book": "https://kartodromovalencia.com/servicios/karts-de-alquiler/",
    "color": "#E3342F",
-   "checked": 1798092269616
+   "checked": 1798696983808
   },
   {
    "id": "kartodromo-alcanede",
@@ -11003,6 +11003,566 @@
    "location": "Circuito Henakart, San Fernando de Henares, Spain",
    "kind": "race",
    "source": "https://kartradar.eu/events/ckrc-sprint-gp5-2027-09-12-circuito-henakart"
+  },
+  {
+   "id": "karting-sevilla-2027-04-03-cck-espana-qualifier",
+   "seriesId": "karting-sevilla",
+   "title": "CCK Espana Qualifier",
+   "start": "2027-04-03",
+   "end": "2027-04-04",
+   "location": "Karting Sevilla, Seville, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/cck-espana-qualifier-2027-04-03-karting-sevilla"
+  },
+  {
+   "id": "karting-sevilla-2027-02-07-irc-sprint-champions",
+   "seriesId": "karting-sevilla",
+   "title": "IRC Sprint Championship R1",
+   "start": "2027-02-07",
+   "end": "2027-02-07",
+   "location": "Karting Sevilla, Seville, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/irc-sprint-championship-r1-2027-02-07-karting-sevilla"
+  },
+  {
+   "id": "karting-sevilla-2027-03-07-irc-sprint-champions",
+   "seriesId": "karting-sevilla",
+   "title": "IRC Sprint Championship R2",
+   "start": "2027-03-07",
+   "end": "2027-03-07",
+   "location": "Karting Sevilla, Seville, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/irc-sprint-championship-r2-2027-03-07-karting-sevilla"
+  },
+  {
+   "id": "karting-sevilla-2027-04-18-irc-sprint-champions",
+   "seriesId": "karting-sevilla",
+   "title": "IRC Sprint Championship R3",
+   "start": "2027-04-18",
+   "end": "2027-04-18",
+   "location": "Karting Sevilla, Seville, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/irc-sprint-championship-r3-2027-04-18-karting-sevilla"
+  },
+  {
+   "id": "karting-sevilla-2027-05-09-irc-sprint-champions",
+   "seriesId": "karting-sevilla",
+   "title": "IRC Sprint Championship R4",
+   "start": "2027-05-09",
+   "end": "2027-05-09",
+   "location": "Karting Sevilla, Seville, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/irc-sprint-championship-r4-2027-05-09-karting-sevilla"
+  },
+  {
+   "id": "karting-sevilla-2027-06-19-irc-sprint-champions",
+   "seriesId": "karting-sevilla",
+   "title": "IRC Sprint Championship R5",
+   "start": "2027-06-19",
+   "end": "2027-06-19",
+   "location": "Karting Sevilla, Seville, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/irc-sprint-championship-r5-2027-06-19-karting-sevilla"
+  },
+  {
+   "id": "karting-angel-burgueno-2027-02-07-ckrc-sprint-gp2",
+   "seriesId": "karting-angel-burgueno",
+   "title": "CKRC Sprint GP2",
+   "start": "2027-02-07",
+   "end": "2027-02-07",
+   "location": "Karting Angel Burgueno, Pedrezuela, Spain",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/ckrc-sprint-gp2-2027-02-07-karting-angel-burgueno"
+  },
+  {
+   "id": "south-milano-karting-2027-03-13-10h-r-one-championsh",
+   "seriesId": "south-milano-karting",
+   "title": "10H R-ONE Championship R1",
+   "start": "2027-03-13",
+   "end": "2027-03-13",
+   "location": "South Milano Karting, Ottobiano, Italy",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/10h-r-one-championship-r1-2027-03-13-lenovo-south-milano-circuit"
+  },
+  {
+   "id": "south-milano-karting-2027-02-21-motorola-gp-series-r",
+   "seriesId": "south-milano-karting",
+   "title": "Motorola GP Series R1",
+   "start": "2027-02-21",
+   "end": "2027-02-21",
+   "location": "South Milano Karting, Ottobiano, Italy",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/motorola-gp-series-r1-2027-02-21-lenovo-south-milano-circuit"
+  },
+  {
+   "id": "south-milano-karting-2027-03-21-motorola-gp-series-r",
+   "seriesId": "south-milano-karting",
+   "title": "Motorola GP Series R2",
+   "start": "2027-03-21",
+   "end": "2027-03-21",
+   "location": "South Milano Karting, Ottobiano, Italy",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/motorola-gp-series-r2-2027-03-21-lenovo-south-milano-circuit"
+  },
+  {
+   "id": "south-milano-karting-2027-04-18-motorola-gp-series-r",
+   "seriesId": "south-milano-karting",
+   "title": "Motorola GP Series R3",
+   "start": "2027-04-18",
+   "end": "2027-04-18",
+   "location": "South Milano Karting, Ottobiano, Italy",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/motorola-gp-series-r3-2027-04-18-lenovo-south-milano-circuit"
+  },
+  {
+   "id": "south-milano-karting-2027-05-23-motorola-gp-series-r",
+   "seriesId": "south-milano-karting",
+   "title": "Motorola GP Series R4",
+   "start": "2027-05-23",
+   "end": "2027-05-23",
+   "location": "South Milano Karting, Ottobiano, Italy",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/motorola-gp-series-r4-2027-05-23-lenovo-south-milano-circuit"
+  },
+  {
+   "id": "south-milano-karting-2027-06-20-motorola-gp-series-r",
+   "seriesId": "south-milano-karting",
+   "title": "Motorola GP Series R5",
+   "start": "2027-06-20",
+   "end": "2027-06-20",
+   "location": "South Milano Karting, Ottobiano, Italy",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/motorola-gp-series-r5-2027-06-20-lenovo-south-milano-circuit"
+  },
+  {
+   "id": "south-milano-karting-2027-07-18-motorola-gp-series-r",
+   "seriesId": "south-milano-karting",
+   "title": "Motorola GP Series R6",
+   "start": "2027-07-18",
+   "end": "2027-07-18",
+   "location": "South Milano Karting, Ottobiano, Italy",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/motorola-gp-series-r6-2027-07-18-lenovo-south-milano-circuit"
+  },
+  {
+   "id": "south-milano-karting-2027-09-26-motorola-gp-series-r",
+   "seriesId": "south-milano-karting",
+   "title": "Motorola GP Series R7",
+   "start": "2027-09-26",
+   "end": "2027-09-26",
+   "location": "South Milano Karting, Ottobiano, Italy",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/motorola-gp-series-r7-2027-09-26-lenovo-south-milano-circuit"
+  },
+  {
+   "id": "south-milano-karting-2027-10-24-motorola-gp-series-r",
+   "seriesId": "south-milano-karting",
+   "title": "Motorola GP Series R8",
+   "start": "2027-10-24",
+   "end": "2027-10-24",
+   "location": "South Milano Karting, Ottobiano, Italy",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/motorola-gp-series-r8-2027-10-24-lenovo-south-milano-circuit"
+  },
+  {
+   "id": "south-milano-karting-2027-02-14-motorola-iron-k33-r1",
+   "seriesId": "south-milano-karting",
+   "title": "Motorola Iron K33 R1",
+   "start": "2027-02-14",
+   "end": "2027-02-14",
+   "location": "South Milano Karting, Ottobiano, Italy",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/motorola-iron-k33-r1-2027-02-14-lenovo-south-milano-circuit"
+  },
+  {
+   "id": "south-milano-karting-2027-03-07-motorola-iron-k33-r2",
+   "seriesId": "south-milano-karting",
+   "title": "Motorola Iron K33 R2",
+   "start": "2027-03-07",
+   "end": "2027-03-07",
+   "location": "South Milano Karting, Ottobiano, Italy",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/motorola-iron-k33-r2-2027-03-07-lenovo-south-milano-circuit"
+  },
+  {
+   "id": "south-milano-karting-2027-04-11-motorola-iron-k33-r3",
+   "seriesId": "south-milano-karting",
+   "title": "Motorola Iron K33 R3",
+   "start": "2027-04-11",
+   "end": "2027-04-11",
+   "location": "South Milano Karting, Ottobiano, Italy",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/motorola-iron-k33-r3-2027-04-11-lenovo-south-milano-circuit"
+  },
+  {
+   "id": "south-milano-karting-2027-05-09-motorola-iron-k33-r4",
+   "seriesId": "south-milano-karting",
+   "title": "Motorola Iron K33 R4",
+   "start": "2027-05-09",
+   "end": "2027-05-09",
+   "location": "South Milano Karting, Ottobiano, Italy",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/motorola-iron-k33-r4-2027-05-09-lenovo-south-milano-circuit"
+  },
+  {
+   "id": "south-milano-karting-2027-05-30-motorola-iron-k33-r5",
+   "seriesId": "south-milano-karting",
+   "title": "Motorola Iron K33 R5",
+   "start": "2027-05-30",
+   "end": "2027-05-30",
+   "location": "South Milano Karting, Ottobiano, Italy",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/motorola-iron-k33-r5-2027-05-30-lenovo-south-milano-circuit"
+  },
+  {
+   "id": "south-milano-karting-2027-07-04-motorola-iron-k33-r6",
+   "seriesId": "south-milano-karting",
+   "title": "Motorola Iron K33 R6",
+   "start": "2027-07-04",
+   "end": "2027-07-04",
+   "location": "South Milano Karting, Ottobiano, Italy",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/motorola-iron-k33-r6-2027-07-04-lenovo-south-milano-circuit"
+  },
+  {
+   "id": "south-milano-karting-2027-09-05-motorola-iron-k33-r7",
+   "seriesId": "south-milano-karting",
+   "title": "Motorola Iron K33 R7",
+   "start": "2027-09-05",
+   "end": "2027-09-05",
+   "location": "South Milano Karting, Ottobiano, Italy",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/motorola-iron-k33-r7-2027-09-05-lenovo-south-milano-circuit"
+  },
+  {
+   "id": "south-milano-karting-2027-10-10-motorola-iron-k33-r8",
+   "seriesId": "south-milano-karting",
+   "title": "Motorola Iron K33 R8",
+   "start": "2027-10-10",
+   "end": "2027-10-10",
+   "location": "South Milano Karting, Ottobiano, Italy",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/motorola-iron-k33-r8-2027-10-10-lenovo-south-milano-circuit"
+  },
+  {
+   "id": "south-milano-karting-2027-03-14-r-max-championship-n",
+   "seriesId": "south-milano-karting",
+   "title": "R-MAX Championship North R1",
+   "start": "2027-03-14",
+   "end": "2027-03-14",
+   "location": "South Milano Karting, Ottobiano, Italy",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/r-max-championship-north-r1-2027-03-14-lenovo-south-milano-circuit"
+  },
+  {
+   "id": "south-milano-karting-2027-01-02-rookie-kart-cup-otto",
+   "seriesId": "south-milano-karting",
+   "title": "Rookie Kart Cup Ottobiano",
+   "start": "2027-01-02",
+   "end": "2027-01-02",
+   "location": "South Milano Karting, Ottobiano, Italy",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/rookie-kart-cup-ottobiano-2027-01-02-lenovo-south-milano-circuit"
+  },
+  {
+   "id": "south-milano-karting-2027-09-11-the-24-2027",
+   "seriesId": "south-milano-karting",
+   "title": "The 24 2027",
+   "start": "2027-09-11",
+   "end": "2027-09-12",
+   "location": "South Milano Karting, Ottobiano, Italy",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/the-24-2027-2027-09-11-lenovo-south-milano-circuit"
+  },
+  {
+   "id": "theway-vicenza-2027-02-07-endurance-time-thewa",
+   "seriesId": "theway-vicenza",
+   "title": "Endurance Time Theway 2H",
+   "start": "2027-02-07",
+   "end": "2027-02-07",
+   "location": "Theway Vicenza, Vicenza, Italy",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/endurance-time-theway-2h-2027-02-07-theway-vicenza"
+  },
+  {
+   "id": "theway-vicenza-2027-03-07-endurance-time-thewa",
+   "seriesId": "theway-vicenza",
+   "title": "Endurance Time Theway 2H",
+   "start": "2027-03-07",
+   "end": "2027-03-07",
+   "location": "Theway Vicenza, Vicenza, Italy",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/endurance-time-theway-2h-2027-03-07-theway-vicenza"
+  },
+  {
+   "id": "theway-vicenza-2027-05-09-endurance-time-thewa",
+   "seriesId": "theway-vicenza",
+   "title": "Endurance Time Theway 2H",
+   "start": "2027-05-09",
+   "end": "2027-05-09",
+   "location": "Theway Vicenza, Vicenza, Italy",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/endurance-time-theway-2h-2027-05-09-theway-vicenza"
+  },
+  {
+   "id": "theway-vicenza-2027-06-13-endurance-time-thewa",
+   "seriesId": "theway-vicenza",
+   "title": "Endurance Time Theway 2H",
+   "start": "2027-06-13",
+   "end": "2027-06-13",
+   "location": "Theway Vicenza, Vicenza, Italy",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/endurance-time-theway-2h-2027-06-13-theway-vicenza"
+  },
+  {
+   "id": "theway-vicenza-2027-07-11-endurance-time-thewa",
+   "seriesId": "theway-vicenza",
+   "title": "Endurance Time Theway 2H",
+   "start": "2027-07-11",
+   "end": "2027-07-11",
+   "location": "Theway Vicenza, Vicenza, Italy",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/endurance-time-theway-2h-2027-07-11-theway-vicenza"
+  },
+  {
+   "id": "theway-vicenza-2027-09-12-endurance-time-thewa",
+   "seriesId": "theway-vicenza",
+   "title": "Endurance Time Theway 2H",
+   "start": "2027-09-12",
+   "end": "2027-09-12",
+   "location": "Theway Vicenza, Vicenza, Italy",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/endurance-time-theway-2h-2027-09-12-theway-vicenza"
+  },
+  {
+   "id": "theway-vicenza-2027-10-10-endurance-time-thewa",
+   "seriesId": "theway-vicenza",
+   "title": "Endurance Time Theway 2H",
+   "start": "2027-10-10",
+   "end": "2027-10-10",
+   "location": "Theway Vicenza, Vicenza, Italy",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/endurance-time-theway-2h-2027-10-10-theway-vicenza"
+  },
+  {
+   "id": "theway-vicenza-2027-11-14-endurance-time-thewa",
+   "seriesId": "theway-vicenza",
+   "title": "Endurance Time Theway 2H",
+   "start": "2027-11-14",
+   "end": "2027-11-14",
+   "location": "Theway Vicenza, Vicenza, Italy",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/endurance-time-theway-2h-2027-11-14-theway-vicenza"
+  },
+  {
+   "id": "theway-vicenza-2027-12-12-endurance-time-thewa",
+   "seriesId": "theway-vicenza",
+   "title": "Endurance Time Theway 2H Vicenza",
+   "start": "2027-12-12",
+   "end": "2027-12-12",
+   "location": "Theway Vicenza, Vicenza, Italy",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/endurance-time-theway-2h-vicenza-2027-12-12-theway-vicenza"
+  },
+  {
+   "id": "kartbahn-kirchlengern-2027-03-06-7h-kirchlengern-r1",
+   "seriesId": "kartbahn-kirchlengern",
+   "title": "7H Kirchlengern R1",
+   "start": "2027-03-06",
+   "end": "2027-03-06",
+   "location": "Kartbahn Kirchlengern, Kirchlengern, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/7h-kirchlengern-r1-2027-03-06-kartbahn-kirchlengern-kart-2000"
+  },
+  {
+   "id": "kartbahn-kirchlengern-2027-07-03-7h-kirchlengern-r2",
+   "seriesId": "kartbahn-kirchlengern",
+   "title": "7H Kirchlengern R2",
+   "start": "2027-07-03",
+   "end": "2027-07-03",
+   "location": "Kartbahn Kirchlengern, Kirchlengern, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/7h-kirchlengern-r2-2027-07-03-kartbahn-kirchlengern-kart-2000"
+  },
+  {
+   "id": "kartbahn-kirchlengern-2027-11-13-7h-kirchlengern-r3",
+   "seriesId": "kartbahn-kirchlengern",
+   "title": "7H Kirchlengern R3",
+   "start": "2027-11-13",
+   "end": "2027-11-13",
+   "location": "Kartbahn Kirchlengern, Kirchlengern, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/7h-kirchlengern-r3-2027-11-13-kartbahn-kirchlengern-kart-2000"
+  },
+  {
+   "id": "kartbahn-kirchlengern-2027-03-09-funrace-kirchlengern",
+   "seriesId": "kartbahn-kirchlengern",
+   "title": "Funrace Kirchlengern R1",
+   "start": "2027-03-09",
+   "end": "2027-03-09",
+   "location": "Kartbahn Kirchlengern, Kirchlengern, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/funrace-kirchlengern-r1-2027-03-09-kartbahn-kirchlengern-kart-2000"
+  },
+  {
+   "id": "kartbahn-kirchlengern-2027-04-06-funrace-kirchlengern",
+   "seriesId": "kartbahn-kirchlengern",
+   "title": "Funrace Kirchlengern R2",
+   "start": "2027-04-06",
+   "end": "2027-04-06",
+   "location": "Kartbahn Kirchlengern, Kirchlengern, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/funrace-kirchlengern-r2-2027-04-06-kartbahn-kirchlengern-kart-2000"
+  },
+  {
+   "id": "kartbahn-kirchlengern-2027-05-04-funrace-kirchlengern",
+   "seriesId": "kartbahn-kirchlengern",
+   "title": "Funrace Kirchlengern R3",
+   "start": "2027-05-04",
+   "end": "2027-05-04",
+   "location": "Kartbahn Kirchlengern, Kirchlengern, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/funrace-kirchlengern-r3-2027-05-04-kartbahn-kirchlengern-kart-2000"
+  },
+  {
+   "id": "kartbahn-kirchlengern-2027-06-01-funrace-kirchlengern",
+   "seriesId": "kartbahn-kirchlengern",
+   "title": "Funrace Kirchlengern R4",
+   "start": "2027-06-01",
+   "end": "2027-06-01",
+   "location": "Kartbahn Kirchlengern, Kirchlengern, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/funrace-kirchlengern-r4-2027-06-01-kartbahn-kirchlengern-kart-2000"
+  },
+  {
+   "id": "kartbahn-kirchlengern-2027-07-13-funrace-kirchlengern",
+   "seriesId": "kartbahn-kirchlengern",
+   "title": "Funrace Kirchlengern R5",
+   "start": "2027-07-13",
+   "end": "2027-07-13",
+   "location": "Kartbahn Kirchlengern, Kirchlengern, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/funrace-kirchlengern-r5-2027-07-13-kartbahn-kirchlengern-kart-2000"
+  },
+  {
+   "id": "kartbahn-kirchlengern-2027-08-10-funrace-kirchlengern",
+   "seriesId": "kartbahn-kirchlengern",
+   "title": "Funrace Kirchlengern R6",
+   "start": "2027-08-10",
+   "end": "2027-08-10",
+   "location": "Kartbahn Kirchlengern, Kirchlengern, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/funrace-kirchlengern-r6-2027-08-10-kartbahn-kirchlengern-kart-2000"
+  },
+  {
+   "id": "kartbahn-kirchlengern-2027-09-07-funrace-kirchlengern",
+   "seriesId": "kartbahn-kirchlengern",
+   "title": "Funrace Kirchlengern R7",
+   "start": "2027-09-07",
+   "end": "2027-09-07",
+   "location": "Kartbahn Kirchlengern, Kirchlengern, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/funrace-kirchlengern-r7-2027-09-07-kartbahn-kirchlengern-kart-2000"
+  },
+  {
+   "id": "kartbahn-kirchlengern-2027-10-05-funrace-kirchlengern",
+   "seriesId": "kartbahn-kirchlengern",
+   "title": "Funrace Kirchlengern R8",
+   "start": "2027-10-05",
+   "end": "2027-10-05",
+   "location": "Kartbahn Kirchlengern, Kirchlengern, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/funrace-kirchlengern-r8-2027-10-05-kartbahn-kirchlengern-kart-2000"
+  },
+  {
+   "id": "kartbahn-kirchlengern-2027-03-16-sommercup-kirchlenge",
+   "seriesId": "kartbahn-kirchlengern",
+   "title": "Sommercup Kirchlengern R1",
+   "start": "2027-03-16",
+   "end": "2027-03-17",
+   "location": "Kartbahn Kirchlengern, Kirchlengern, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/sommercup-kirchlengern-r1-2027-03-16-kartbahn-kirchlengern-kart-2000"
+  },
+  {
+   "id": "kartbahn-kirchlengern-2027-04-13-sommercup-kirchlenge",
+   "seriesId": "kartbahn-kirchlengern",
+   "title": "Sommercup Kirchlengern R2",
+   "start": "2027-04-13",
+   "end": "2027-04-14",
+   "location": "Kartbahn Kirchlengern, Kirchlengern, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/sommercup-kirchlengern-r2-2027-04-13-kartbahn-kirchlengern-kart-2000"
+  },
+  {
+   "id": "kartbahn-kirchlengern-2027-05-11-sommercup-kirchlenge",
+   "seriesId": "kartbahn-kirchlengern",
+   "title": "Sommercup Kirchlengern R3",
+   "start": "2027-05-11",
+   "end": "2027-05-12",
+   "location": "Kartbahn Kirchlengern, Kirchlengern, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/sommercup-kirchlengern-r3-2027-05-11-kartbahn-kirchlengern-kart-2000"
+  },
+  {
+   "id": "kartbahn-kirchlengern-2027-06-08-sommercup-kirchlenge",
+   "seriesId": "kartbahn-kirchlengern",
+   "title": "Sommercup Kirchlengern R4",
+   "start": "2027-06-08",
+   "end": "2027-06-09",
+   "location": "Kartbahn Kirchlengern, Kirchlengern, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/sommercup-kirchlengern-r4-2027-06-08-kartbahn-kirchlengern-kart-2000"
+  },
+  {
+   "id": "kartbahn-kirchlengern-2027-07-06-sommercup-kirchlenge",
+   "seriesId": "kartbahn-kirchlengern",
+   "title": "Sommercup Kirchlengern R5",
+   "start": "2027-07-06",
+   "end": "2027-07-07",
+   "location": "Kartbahn Kirchlengern, Kirchlengern, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/sommercup-kirchlengern-r5-2027-07-06-kartbahn-kirchlengern-kart-2000"
+  },
+  {
+   "id": "kartbahn-kirchlengern-2027-08-17-sommercup-kirchlenge",
+   "seriesId": "kartbahn-kirchlengern",
+   "title": "Sommercup Kirchlengern R6",
+   "start": "2027-08-17",
+   "end": "2027-08-18",
+   "location": "Kartbahn Kirchlengern, Kirchlengern, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/sommercup-kirchlengern-r6-2027-08-17-kartbahn-kirchlengern-kart-2000"
+  },
+  {
+   "id": "kartbahn-kirchlengern-2027-09-14-sommercup-kirchlenge",
+   "seriesId": "kartbahn-kirchlengern",
+   "title": "Sommercup Kirchlengern R7",
+   "start": "2027-09-14",
+   "end": "2027-09-15",
+   "location": "Kartbahn Kirchlengern, Kirchlengern, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/sommercup-kirchlengern-r7-2027-09-14-kartbahn-kirchlengern-kart-2000"
+  },
+  {
+   "id": "kartbahn-kirchlengern-2027-10-12-sommercup-kirchlenge",
+   "seriesId": "kartbahn-kirchlengern",
+   "title": "Sommercup Kirchlengern R8",
+   "start": "2027-10-12",
+   "end": "2027-10-13",
+   "location": "Kartbahn Kirchlengern, Kirchlengern, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/sommercup-kirchlengern-r8-2027-10-12-kartbahn-kirchlengern-kart-2000"
+  },
+  {
+   "id": "kartbahn-kirchlengern-2027-11-09-sommercup-kirchlenge",
+   "seriesId": "kartbahn-kirchlengern",
+   "title": "Sommercup Kirchlengern R9",
+   "start": "2027-11-09",
+   "end": "2027-11-10",
+   "location": "Kartbahn Kirchlengern, Kirchlengern, Germany",
+   "kind": "race",
+   "source": "https://kartradar.eu/events/sommercup-kirchlengern-r9-2027-11-09-kartbahn-kirchlengern-kart-2000"
   }
  ]
 }
