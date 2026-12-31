@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T06:04:16Z",
+ "updated": "2026-12-31T06:04:30Z",
  "country": "eu",
  "series": [
   {
@@ -1126,7 +1126,7 @@
    "note": "FK Belgium 2027 rounds R1, R3-R6, R8-R12 and FK Wallonie/Vlaanderen dates (kartradar); R2 and R7 not listed",
    "book": "https://www.formulakarting.be/formula-karting-belgium/",
    "color": "#16C5D9",
-   "checked": 1798092298427
+   "checked": 1798697070777
   },
   {
    "id": "benelux-national-kart-championship",
@@ -1269,7 +1269,7 @@
    "note": "2027: 25H (1-2 May), 7H Summer Nights (17 Jul) and 7H Christmas (18 Dec) dated",
    "book": "https://www.kartalcanede.com/",
    "color": "#F5C542",
-   "checked": 1798092355407
+   "checked": 1798697070777
   },
   {
    "id": "25h-of-greece",
@@ -1313,7 +1313,7 @@
    "note": "No 2027 edition published yet",
    "book": "https://circuitosona.com",
    "color": "#22C3B0",
-   "checked": 1798092269616
+   "checked": 1798697070777
   },
   {
    "id": "6h-beausoleil-laval",
@@ -1490,7 +1490,7 @@
    "note": "JMK Liège Challenge 2027: 10 sprint dates plus 1H By Night endurance 29 Jan published",
    "book": "https://www.jmkarting.com/",
    "color": "#E040C8",
-   "checked": 1798092298427
+   "checked": 1798697070777
   },
   {
    "id": "goodwill-karting",
@@ -1690,11 +1690,11 @@
    "venue": "Ostricourt, France",
    "kind": "rtrack",
    "short": "JPR",
-   "note": "Sprint Cup 20 Dec 2026; 2027 not published yet (BNL/IAME rounds under own series)",
+   "note": "2027 calendar announced (10 Sprint, 2 Sprint Series, 5 Endurance) but dates not yet published (BNL/IAME rounds under own series)",
    "book": "https://karting-lille-jpr.fr/course-karting",
    "phone": "+33 3 27 89 90 50",
    "color": "#FF6B6B",
-   "checked": 1798092269616
+   "checked": 1798697070777
   },
   {
    "id": "rkc-cormeilles",
@@ -1795,7 +1795,7 @@
    "note": "2027 SWS sprints and endurances (6H, 24H 17-18 Apr, 4H night) dated to Jul 2027",
    "book": "https://www.kartingdubugey.com/",
    "color": "#16C5D9",
-   "checked": 1798092269616
+   "checked": 1798697070777
   },
   {
    "id": "karting-belval",
@@ -1851,7 +1851,7 @@
    "book": "https://karting-ariege.fr/",
    "phone": "+33 5 61 01 31 89",
    "color": "#22C3B0",
-   "checked": 1798092269616
+   "checked": 1798697070777
   },
   {
    "id": "kart-and-go",
@@ -1862,7 +1862,7 @@
    "note": "7H Christmas, Trofeo R10 and Draft Cup R12 in Dec 2026; 2027 not published yet",
    "book": "https://kartandgo.it/",
    "color": "#8B6CF0",
-   "checked": 1798092269616
+   "checked": 1798697070777
   },
   {
    "id": "pista-ronco",
@@ -2019,7 +2019,7 @@
    "note": "2027 Alcanede Trophy R1-R6, Stone Soup Trophy R1-R4 and special races dated (endurances under Alcanede Endurance)",
    "book": "https://www.kartalcanede.com/",
    "color": "#3BD16F",
-   "checked": 1798092355407
+   "checked": 1798697070777
   },
   {
    "id": "kartodromo-abrantes",
@@ -2030,7 +2030,7 @@
    "note": "Joker Lap Trophy R3 (16 Jan) and 7H Abrantes (6 Nov 2027) dated",
    "book": "https://kartodromo-abrantes.com/",
    "color": "#E040C8",
-   "checked": 1798092355407
+   "checked": 1798697070777
   },
   {
    "id": "kartodromo-baltar",
