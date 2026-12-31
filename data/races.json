@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T05:58:29Z",
+ "updated": "2026-12-31T05:59:05Z",
  "series": [
   {
    "id": "access-karting",
@@ -500,7 +500,7 @@
    "kind": "rental",
    "color": "#50E3C2",
    "short": "JE25",
-   "checked": 1798091954394,
+   "checked": 1798696745759,
    "note": "2027 edition 11-12 Sep",
    "book": "https://pista-azzurra.com/en/eventi",
    "logoUrl": "logos/wek-25-hours-jesolo.png"
@@ -697,8 +697,8 @@
    "kind": "rtrack",
    "color": "#E040C8",
    "short": "EP",
-   "checked": 1798091989122,
-   "note": "League nights to Dec 2026; 2027 league dates not published yet",
+   "checked": 1798696745759,
+   "note": "2027 junior and adult league dates published (Kids Club, Rookie, Junior Pro, Open, Pro, Iron)",
    "book": "https://flow.alphatiming.co.uk/elloughpark",
    "phone": "01502 717718",
    "logoUrl": "logos/ellough-park-rental.png"
@@ -1071,7 +1071,7 @@
    "kind": "rtrack",
    "color": "#8B6CF0",
    "short": "RVK",
-   "checked": 1798091954394,
+   "checked": 1798696745759,
    "note": "Grid League 6 rounds, no dates published",
    "phone": "028 2565 1000",
    "logoUrl": "logos/raceview-karting.png"
@@ -1083,7 +1083,7 @@
    "kind": "rtrack",
    "color": "#3BB3E0",
    "short": "GTK",
-   "checked": 1798091954394,
+   "checked": 1798696745759,
    "note": "No race events",
    "book": "http://gtkarting.co.uk/book-now/",
    "logoUrl": "logos/gt-karting-leeds.png"
@@ -1105,7 +1105,7 @@
    "kind": "rtrack",
    "color": "#FF5C8A",
    "short": "WWK",
-   "checked": 1798091954394,
+   "checked": 1798696745759,
    "note": "Hosts Pembrokeshire Karting Championship (8 rounds) and weekly competitions; no dated calendar published",
    "book": "https://westwaleskarting.com/booking/competitions/",
    "phone": "01437 769555",
@@ -1130,7 +1130,7 @@
    "kind": "rental",
    "color": "#E040C8",
    "short": "FAT",
-   "checked": 1798091954394,
+   "checked": 1798696745759,
    "note": "2027 Regional Championship (9 rounds) published",
    "book": "https://fat-kartingleague.com/hubs",
    "logoUrl": "logos/fat-karting-league-uk.png"
@@ -1154,7 +1154,7 @@
    "kind": "rental",
    "color": "#FF5C8A",
    "short": "SRK",
-   "checked": 1798091954394,
+   "checked": 1798696745759,
    "note": "Round dates not published on site; 2027 not published",
    "book": "https://www.srkchampionship.com/",
    "logoUrl": "logos/southern-rental-kart-championship.png"
@@ -1166,8 +1166,8 @@
    "kind": "rental",
    "color": "#F5A623",
    "short": "DRS",
-   "checked": 1798091954394,
-   "note": "2027 DRS40 R1, R2 and R4-R7 dated; R3 (Clay Pigeon, May) and R8 (Silverstone, Oct) DRS40 days not yet listed",
+   "checked": 1798696745759,
+   "note": "2027 DRS40 arrive-and-drive Rounds 1-8 dated",
    "book": "https://drs.alphatiming.co.uk/register/events",
    "phone": "01527 889595",
    "logoUrl": "logos/daniel-ricciardo-series.png"
@@ -1231,7 +1231,7 @@
    "logoUrl": "logos/daytona.png",
    "note": "2027 calendar from Daytona Motorsport",
    "book": "https://www.daytona.co.uk",
-   "checked": 1798091954394
+   "checked": 1798696745759
   },
   {
    "id": "daytona-dmax-tour",
@@ -1243,7 +1243,7 @@
    "logoUrl": "logos/daytona.png",
    "note": "2027 calendar from Daytona Motorsport",
    "book": "https://www.daytona.co.uk",
-   "checked": 1798091954394
+   "checked": 1798696745759
   },
   {
    "id": "jesolo-supercup",
@@ -9522,6 +9522,786 @@
    "location": "Glan y Gors",
    "kind": "race",
    "source": "https://www.allkart.co.uk/clubs/dragon-kart-club-gyg-karting"
+  },
+  {
+   "id": "daniel-ricciardo-series-2027-05-23-drs40-round-3",
+   "seriesId": "daniel-ricciardo-series",
+   "title": "DRS40 Round 3",
+   "start": "2027-05-23",
+   "end": "2027-05-23",
+   "location": "Clay Pigeon",
+   "kind": "race",
+   "source": "https://danielricciardoseries.com/arrive-n-drive/product/drs40-rd3-clay-pigeon-sunday-23rd-may-2027-deposit/"
+  },
+  {
+   "id": "daniel-ricciardo-series-2027-10-23-drs40-round-8",
+   "seriesId": "daniel-ricciardo-series",
+   "title": "DRS40 Round 8",
+   "start": "2027-10-23",
+   "end": "2027-10-23",
+   "location": "Kart Silverstone",
+   "kind": "race",
+   "source": "https://danielricciardoseries.com/arrive-n-drive/product/drs40-rd8-silverstone-saturday-23rd-october-2027-50-deposit/"
+  },
+  {
+   "id": "ellough-park-rental-2027-02-05-kids-club-cadet---ju",
+   "seriesId": "ellough-park-rental",
+   "title": "Kids Club Cadet & Junior",
+   "start": "2027-02-05",
+   "end": "2027-02-05",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-02-19-kids-club-cadet---ju",
+   "seriesId": "ellough-park-rental",
+   "title": "Kids Club Cadet & Junior",
+   "start": "2027-02-19",
+   "end": "2027-02-19",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-03-05-kids-club-cadet---ju",
+   "seriesId": "ellough-park-rental",
+   "title": "Kids Club Cadet & Junior",
+   "start": "2027-03-05",
+   "end": "2027-03-05",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-03-19-kids-club-cadet---ju",
+   "seriesId": "ellough-park-rental",
+   "title": "Kids Club Cadet & Junior",
+   "start": "2027-03-19",
+   "end": "2027-03-19",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-04-02-kids-club-cadet---ju",
+   "seriesId": "ellough-park-rental",
+   "title": "Kids Club Cadet & Junior",
+   "start": "2027-04-02",
+   "end": "2027-04-02",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-04-16-kids-club-cadet---ju",
+   "seriesId": "ellough-park-rental",
+   "title": "Kids Club Cadet & Junior",
+   "start": "2027-04-16",
+   "end": "2027-04-16",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-05-07-kids-club-cadet---ju",
+   "seriesId": "ellough-park-rental",
+   "title": "Kids Club Cadet & Junior",
+   "start": "2027-05-07",
+   "end": "2027-05-07",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-05-21-kids-club-cadet---ju",
+   "seriesId": "ellough-park-rental",
+   "title": "Kids Club Cadet & Junior",
+   "start": "2027-05-21",
+   "end": "2027-05-21",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-06-04-kids-club-cadet---ju",
+   "seriesId": "ellough-park-rental",
+   "title": "Kids Club Cadet & Junior",
+   "start": "2027-06-04",
+   "end": "2027-06-04",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-06-18-kids-club-cadet---ju",
+   "seriesId": "ellough-park-rental",
+   "title": "Kids Club Cadet & Junior",
+   "start": "2027-06-18",
+   "end": "2027-06-18",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-07-02-kids-club-cadet---ju",
+   "seriesId": "ellough-park-rental",
+   "title": "Kids Club Cadet & Junior",
+   "start": "2027-07-02",
+   "end": "2027-07-02",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-07-23-kids-club-cadet---ju",
+   "seriesId": "ellough-park-rental",
+   "title": "Kids Club Cadet & Junior",
+   "start": "2027-07-23",
+   "end": "2027-07-23",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-08-06-kids-club-cadet---ju",
+   "seriesId": "ellough-park-rental",
+   "title": "Kids Club Cadet & Junior",
+   "start": "2027-08-06",
+   "end": "2027-08-06",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-08-20-kids-club-cadet---ju",
+   "seriesId": "ellough-park-rental",
+   "title": "Kids Club Cadet & Junior",
+   "start": "2027-08-20",
+   "end": "2027-08-20",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-09-03-kids-club-cadet---ju",
+   "seriesId": "ellough-park-rental",
+   "title": "Kids Club Cadet & Junior",
+   "start": "2027-09-03",
+   "end": "2027-09-03",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-09-18-kids-club-cadet---ju",
+   "seriesId": "ellough-park-rental",
+   "title": "Kids Club Cadet & Junior",
+   "start": "2027-09-18",
+   "end": "2027-09-18",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-10-01-kids-club-cadet---ju",
+   "seriesId": "ellough-park-rental",
+   "title": "Kids Club Cadet & Junior",
+   "start": "2027-10-01",
+   "end": "2027-10-01",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-10-22-kids-club-cadet---ju",
+   "seriesId": "ellough-park-rental",
+   "title": "Kids Club Cadet & Junior",
+   "start": "2027-10-22",
+   "end": "2027-10-22",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-11-05-kids-club-cadet---ju",
+   "seriesId": "ellough-park-rental",
+   "title": "Kids Club Cadet & Junior",
+   "start": "2027-11-05",
+   "end": "2027-11-05",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-11-19-kids-club-cadet---ju",
+   "seriesId": "ellough-park-rental",
+   "title": "Kids Club Cadet & Junior",
+   "start": "2027-11-19",
+   "end": "2027-11-19",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-02-16-junior-rookie-league",
+   "seriesId": "ellough-park-rental",
+   "title": "Junior Rookie League",
+   "start": "2027-02-16",
+   "end": "2027-02-16",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-03-16-junior-rookie-league",
+   "seriesId": "ellough-park-rental",
+   "title": "Junior Rookie League",
+   "start": "2027-03-16",
+   "end": "2027-03-16",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-04-20-junior-rookie-league",
+   "seriesId": "ellough-park-rental",
+   "title": "Junior Rookie League",
+   "start": "2027-04-20",
+   "end": "2027-04-20",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-05-18-junior-rookie-league",
+   "seriesId": "ellough-park-rental",
+   "title": "Junior Rookie League",
+   "start": "2027-05-18",
+   "end": "2027-05-18",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-06-15-junior-rookie-league",
+   "seriesId": "ellough-park-rental",
+   "title": "Junior Rookie League",
+   "start": "2027-06-15",
+   "end": "2027-06-15",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-07-20-junior-rookie-league",
+   "seriesId": "ellough-park-rental",
+   "title": "Junior Rookie League",
+   "start": "2027-07-20",
+   "end": "2027-07-20",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-08-17-junior-rookie-league",
+   "seriesId": "ellough-park-rental",
+   "title": "Junior Rookie League",
+   "start": "2027-08-17",
+   "end": "2027-08-17",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-09-21-junior-rookie-league",
+   "seriesId": "ellough-park-rental",
+   "title": "Junior Rookie League",
+   "start": "2027-09-21",
+   "end": "2027-09-21",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-10-19-junior-rookie-league",
+   "seriesId": "ellough-park-rental",
+   "title": "Junior Rookie League",
+   "start": "2027-10-19",
+   "end": "2027-10-19",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-11-16-junior-rookie-league",
+   "seriesId": "ellough-park-rental",
+   "title": "Junior Rookie League",
+   "start": "2027-11-16",
+   "end": "2027-11-16",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-02-23-junior-pro-league",
+   "seriesId": "ellough-park-rental",
+   "title": "Junior Pro League",
+   "start": "2027-02-23",
+   "end": "2027-02-23",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-03-23-junior-pro-league",
+   "seriesId": "ellough-park-rental",
+   "title": "Junior Pro League",
+   "start": "2027-03-23",
+   "end": "2027-03-23",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-04-27-junior-pro-league",
+   "seriesId": "ellough-park-rental",
+   "title": "Junior Pro League",
+   "start": "2027-04-27",
+   "end": "2027-04-27",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-05-25-junior-pro-league",
+   "seriesId": "ellough-park-rental",
+   "title": "Junior Pro League",
+   "start": "2027-05-25",
+   "end": "2027-05-25",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-06-22-junior-pro-league",
+   "seriesId": "ellough-park-rental",
+   "title": "Junior Pro League",
+   "start": "2027-06-22",
+   "end": "2027-06-22",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-07-27-junior-pro-league",
+   "seriesId": "ellough-park-rental",
+   "title": "Junior Pro League",
+   "start": "2027-07-27",
+   "end": "2027-07-27",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-08-24-junior-pro-league",
+   "seriesId": "ellough-park-rental",
+   "title": "Junior Pro League",
+   "start": "2027-08-24",
+   "end": "2027-08-24",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-09-28-junior-pro-league",
+   "seriesId": "ellough-park-rental",
+   "title": "Junior Pro League",
+   "start": "2027-09-28",
+   "end": "2027-09-28",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-10-26-junior-pro-league",
+   "seriesId": "ellough-park-rental",
+   "title": "Junior Pro League",
+   "start": "2027-10-26",
+   "end": "2027-10-26",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-11-23-junior-pro-league",
+   "seriesId": "ellough-park-rental",
+   "title": "Junior Pro League",
+   "start": "2027-11-23",
+   "end": "2027-11-23",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-01-25-open-league",
+   "seriesId": "ellough-park-rental",
+   "title": "Open League",
+   "start": "2027-01-25",
+   "end": "2027-01-25",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-02-22-open-league",
+   "seriesId": "ellough-park-rental",
+   "title": "Open League",
+   "start": "2027-02-22",
+   "end": "2027-02-22",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-03-29-open-league",
+   "seriesId": "ellough-park-rental",
+   "title": "Open League",
+   "start": "2027-03-29",
+   "end": "2027-03-29",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-04-26-open-league",
+   "seriesId": "ellough-park-rental",
+   "title": "Open League",
+   "start": "2027-04-26",
+   "end": "2027-04-26",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-05-21-open-league",
+   "seriesId": "ellough-park-rental",
+   "title": "Open League",
+   "start": "2027-05-21",
+   "end": "2027-05-21",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-06-28-open-league",
+   "seriesId": "ellough-park-rental",
+   "title": "Open League",
+   "start": "2027-06-28",
+   "end": "2027-06-28",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-07-26-open-league",
+   "seriesId": "ellough-park-rental",
+   "title": "Open League",
+   "start": "2027-07-26",
+   "end": "2027-07-26",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-08-30-open-league",
+   "seriesId": "ellough-park-rental",
+   "title": "Open League",
+   "start": "2027-08-30",
+   "end": "2027-08-30",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-09-27-open-league",
+   "seriesId": "ellough-park-rental",
+   "title": "Open League",
+   "start": "2027-09-27",
+   "end": "2027-09-27",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-10-25-open-league",
+   "seriesId": "ellough-park-rental",
+   "title": "Open League",
+   "start": "2027-10-25",
+   "end": "2027-10-25",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-11-29-open-league",
+   "seriesId": "ellough-park-rental",
+   "title": "Open League",
+   "start": "2027-11-29",
+   "end": "2027-11-29",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-12-13-open-league",
+   "seriesId": "ellough-park-rental",
+   "title": "Open League",
+   "start": "2027-12-13",
+   "end": "2027-12-13",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-01-12-pro-league",
+   "seriesId": "ellough-park-rental",
+   "title": "Pro League",
+   "start": "2027-01-12",
+   "end": "2027-01-12",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-02-09-pro-league",
+   "seriesId": "ellough-park-rental",
+   "title": "Pro League",
+   "start": "2027-02-09",
+   "end": "2027-02-09",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-03-09-pro-league",
+   "seriesId": "ellough-park-rental",
+   "title": "Pro League",
+   "start": "2027-03-09",
+   "end": "2027-03-09",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-04-13-pro-league",
+   "seriesId": "ellough-park-rental",
+   "title": "Pro League",
+   "start": "2027-04-13",
+   "end": "2027-04-13",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-05-11-pro-league",
+   "seriesId": "ellough-park-rental",
+   "title": "Pro League",
+   "start": "2027-05-11",
+   "end": "2027-05-11",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-06-08-pro-league",
+   "seriesId": "ellough-park-rental",
+   "title": "Pro League",
+   "start": "2027-06-08",
+   "end": "2027-06-08",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-07-13-pro-league",
+   "seriesId": "ellough-park-rental",
+   "title": "Pro League",
+   "start": "2027-07-13",
+   "end": "2027-07-13",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-08-10-pro-league",
+   "seriesId": "ellough-park-rental",
+   "title": "Pro League",
+   "start": "2027-08-10",
+   "end": "2027-08-10",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-09-14-pro-league",
+   "seriesId": "ellough-park-rental",
+   "title": "Pro League",
+   "start": "2027-09-14",
+   "end": "2027-09-14",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-10-12-pro-league",
+   "seriesId": "ellough-park-rental",
+   "title": "Pro League",
+   "start": "2027-10-12",
+   "end": "2027-10-12",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-11-09-pro-league",
+   "seriesId": "ellough-park-rental",
+   "title": "Pro League",
+   "start": "2027-11-09",
+   "end": "2027-11-09",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-12-14-pro-league",
+   "seriesId": "ellough-park-rental",
+   "title": "Pro League",
+   "start": "2027-12-14",
+   "end": "2027-12-14",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-01-29-iron-league",
+   "seriesId": "ellough-park-rental",
+   "title": "Iron League",
+   "start": "2027-01-29",
+   "end": "2027-01-29",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-02-26-iron-league",
+   "seriesId": "ellough-park-rental",
+   "title": "Iron League",
+   "start": "2027-02-26",
+   "end": "2027-02-26",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-03-26-iron-league",
+   "seriesId": "ellough-park-rental",
+   "title": "Iron League",
+   "start": "2027-03-26",
+   "end": "2027-03-26",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-04-30-iron-league",
+   "seriesId": "ellough-park-rental",
+   "title": "Iron League",
+   "start": "2027-04-30",
+   "end": "2027-04-30",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-05-28-iron-league",
+   "seriesId": "ellough-park-rental",
+   "title": "Iron League",
+   "start": "2027-05-28",
+   "end": "2027-05-28",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-06-25-iron-league",
+   "seriesId": "ellough-park-rental",
+   "title": "Iron League",
+   "start": "2027-06-25",
+   "end": "2027-06-25",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-07-30-iron-league",
+   "seriesId": "ellough-park-rental",
+   "title": "Iron League",
+   "start": "2027-07-30",
+   "end": "2027-07-30",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-08-27-iron-league",
+   "seriesId": "ellough-park-rental",
+   "title": "Iron League",
+   "start": "2027-08-27",
+   "end": "2027-08-27",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-09-24-iron-league",
+   "seriesId": "ellough-park-rental",
+   "title": "Iron League",
+   "start": "2027-09-24",
+   "end": "2027-09-24",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-10-29-iron-league",
+   "seriesId": "ellough-park-rental",
+   "title": "Iron League",
+   "start": "2027-10-29",
+   "end": "2027-10-29",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-11-26-iron-league",
+   "seriesId": "ellough-park-rental",
+   "title": "Iron League",
+   "start": "2027-11-26",
+   "end": "2027-11-26",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
+  },
+  {
+   "id": "ellough-park-rental-2027-12-17-iron-league",
+   "seriesId": "ellough-park-rental",
+   "title": "Iron League",
+   "start": "2027-12-17",
+   "end": "2027-12-17",
+   "location": "Ellough Park",
+   "kind": "race",
+   "source": "https://www.elloughpark.co.uk/leagues"
   }
  ],
  "restore": [
