@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T06:12:51Z",
+ "updated": "2026-12-31T06:13:39Z",
  "country": "us",
  "series": [
   {
@@ -222,7 +222,7 @@
    "note": "2027: five race weekends published on FLKC schedule (Orlando Kart Center opener Feb 5-7).",
    "book": "https://floridakarting.com/",
    "color": "#B36BFF",
-   "checked": 1798094391406
+   "checked": 1798697619443
   },
   {
    "id": "t4-series-usa",
@@ -233,7 +233,7 @@
    "note": "2027 T4 classes run within host championships (AMR Karting Challenge, TSRS, FLKC, Orlando Cup and others), listed under those series",
    "book": "https://t4seriesusa.com/",
    "color": "#FF6B6B",
-   "checked": 1798094391406
+   "checked": 1798697619443
   },
   {
    "id": "ikf-sprint-grand-nationals",
@@ -422,10 +422,10 @@
    "venue": "GCKI, Katy, TX",
    "kind": "club",
    "short": "GCKI",
-   "note": "No GCKI club dates published (track hosts GHRS and TKL series). 2027 schedule not published yet.",
+   "note": "2027 Greater Houston Race Series (GHRS, run jointly by GCKI and Speedsportz) dated",
    "book": "https://www.racekarts.com/",
    "color": "#3BD16F",
-   "checked": 1798094150208
+   "checked": 1798697619443
   },
   {
    "id": "nfkc",
@@ -436,7 +436,7 @@
    "note": "2027 season (60th anniversary): 13 rounds announced; dates beyond the highlights not yet seen in full.",
    "book": "https://www.northflkarting.com/club-schedule/",
    "color": "#E040C8",
-   "checked": 1798094391406
+   "checked": 1798697619443
   },
   {
    "id": "amr-karting-challenge",
@@ -444,10 +444,10 @@
    "venue": "AMR Homestead-Miami Motorplex, Homestead, FL",
    "kind": "club",
    "short": "AMRKC",
-   "note": "2027 Rounds 1 (10 Jan) and 2 (21 Feb) dated via T4 Series USA calendar (provisional)",
+   "note": "2027 Rounds 1, 2, 4 and 5 dated via T4 Series USA calendar (provisional)",
    "book": "https://www.amrmotorplex.com/race-events/kart-owner-events/amr-motorplex-karting-challenge-2026",
    "color": "#4C8DFF",
-   "checked": 1798094391406
+   "checked": 1798697619443
   },
   {
    "id": "bushnell-cks",
@@ -459,7 +459,7 @@
    "book": "https://bushnellmotorsportspark.com/championship-kart-series-2",
    "phone": "352-568-0778",
    "color": "#F5A623",
-   "checked": 1798094391406
+   "checked": 1798697619443
   },
   {
    "id": "orlando-cup",
@@ -467,11 +467,11 @@
    "venue": "Orlando Kart Center, Orlando, FL",
    "kind": "club",
    "short": "OKC",
-   "note": "2027 Round 1 (4 Apr) dated via T4 Series USA calendar (provisional)",
+   "note": "2027 Rounds 1 (4 Apr) and 4 (26 Jun, night race) dated via T4 Series USA calendar (provisional)",
    "book": "https://orlandokartcenter.com/orlando-cup",
    "phone": "(407) 480-2477",
    "color": "#16C5D9",
-   "checked": 1798094391406
+   "checked": 1798697619443
   },
   {
    "id": "trackhouse-karting-challenge",
@@ -483,7 +483,7 @@
    "book": "https://trackhousemotorplex.com/events/2026-karting-challenge",
    "phone": "704-696-2926",
    "color": "#F5C542",
-   "checked": 1798094391406
+   "checked": 1798697619443
   },
   {
    "id": "amp-kart-championship",
@@ -491,11 +491,11 @@
    "venue": "Atlanta Motorsports Park, Dawsonville, GA",
    "kind": "club",
    "short": "AMPK",
-   "note": "2026 complete; 2027 schedule not published yet.",
+   "note": "2027 Winter Series (3 rounds) and Championship Series (8 rounds) published",
    "book": "https://www.atlantamotorsportspark.com/race-series",
    "phone": "(678) 941-1679",
    "color": "#B36BFF",
-   "checked": 1798094391406
+   "checked": 1798697619443
   },
   {
    "id": "sandy-hook-club-kart",
@@ -507,7 +507,7 @@
    "book": "https://www.sandyhookspeedway.com/",
    "phone": "717-615-1820",
    "color": "#FF6B6B",
-   "checked": 1798094445543
+   "checked": 1798697619443
   },
   {
    "id": "pittrace-prks",
@@ -5242,6 +5242,266 @@
    "location": "K1 Speed centers, multiple states, USA",
    "kind": "race",
    "source": "http://www.k1speed.com/state-championships.html"
+  },
+  {
+   "id": "gulf-coast-karters-2027-01-31-ghrs-spring-race-1",
+   "seriesId": "gulf-coast-karters",
+   "title": "GHRS Spring Race 1",
+   "start": "2027-01-31",
+   "end": "2027-01-31",
+   "location": "Gulf Coast Karters (GCKI), Katy, TX",
+   "kind": "race",
+   "source": "http://racekarts.com/"
+  },
+  {
+   "id": "gulf-coast-karters-2027-02-21-ghrs-spring-race-2",
+   "seriesId": "gulf-coast-karters",
+   "title": "GHRS Spring Race 2",
+   "start": "2027-02-21",
+   "end": "2027-02-21",
+   "location": "Speedsportz Racing Park, New Caney, TX",
+   "kind": "race",
+   "source": "http://racekarts.com/"
+  },
+  {
+   "id": "gulf-coast-karters-2027-03-14-ghrs-spring-race-3",
+   "seriesId": "gulf-coast-karters",
+   "title": "GHRS Spring Race 3",
+   "start": "2027-03-14",
+   "end": "2027-03-14",
+   "location": "Gulf Coast Karters (GCKI), Katy, TX",
+   "kind": "race",
+   "source": "http://racekarts.com/"
+  },
+  {
+   "id": "gulf-coast-karters-2027-04-18-ghrs-spring-race-4",
+   "seriesId": "gulf-coast-karters",
+   "title": "GHRS Spring Race 4",
+   "start": "2027-04-18",
+   "end": "2027-04-18",
+   "location": "Speedsportz Racing Park, New Caney, TX",
+   "kind": "race",
+   "source": "http://racekarts.com/"
+  },
+  {
+   "id": "gulf-coast-karters-2027-05-15-ghrs-spring-races-5-",
+   "seriesId": "gulf-coast-karters",
+   "title": "GHRS Spring Races 5-6",
+   "start": "2027-05-15",
+   "end": "2027-05-16",
+   "location": "Gulf Coast Karters (GCKI), Katy, TX",
+   "kind": "race",
+   "source": "http://racekarts.com/"
+  },
+  {
+   "id": "gulf-coast-karters-2027-06-06-ghrs-spring-race-7",
+   "seriesId": "gulf-coast-karters",
+   "title": "GHRS Spring Race 7",
+   "start": "2027-06-06",
+   "end": "2027-06-06",
+   "location": "Speedsportz Racing Park, New Caney, TX",
+   "kind": "race",
+   "source": "http://racekarts.com/"
+  },
+  {
+   "id": "gulf-coast-karters-2027-07-25-ghrs-fall-race-1",
+   "seriesId": "gulf-coast-karters",
+   "title": "GHRS Fall Race 1",
+   "start": "2027-07-25",
+   "end": "2027-07-25",
+   "location": "Gulf Coast Karters (GCKI), Katy, TX",
+   "kind": "race",
+   "source": "http://racekarts.com/"
+  },
+  {
+   "id": "gulf-coast-karters-2027-08-15-ghrs-fall-race-2",
+   "seriesId": "gulf-coast-karters",
+   "title": "GHRS Fall Race 2",
+   "start": "2027-08-15",
+   "end": "2027-08-15",
+   "location": "Speedsportz Racing Park, New Caney, TX",
+   "kind": "race",
+   "source": "http://racekarts.com/"
+  },
+  {
+   "id": "gulf-coast-karters-2027-09-12-ghrs-fall-race-3",
+   "seriesId": "gulf-coast-karters",
+   "title": "GHRS Fall Race 3",
+   "start": "2027-09-12",
+   "end": "2027-09-12",
+   "location": "Gulf Coast Karters (GCKI), Katy, TX",
+   "kind": "race",
+   "source": "http://racekarts.com/"
+  },
+  {
+   "id": "gulf-coast-karters-2027-10-16-ghrs-fall-races-4-5",
+   "seriesId": "gulf-coast-karters",
+   "title": "GHRS Fall Races 4-5",
+   "start": "2027-10-16",
+   "end": "2027-10-17",
+   "location": "Speedsportz Racing Park, New Caney, TX",
+   "kind": "race",
+   "source": "http://racekarts.com/"
+  },
+  {
+   "id": "gulf-coast-karters-2027-11-06-ghrs-fall-race-6",
+   "seriesId": "gulf-coast-karters",
+   "title": "GHRS Fall Race 6",
+   "start": "2027-11-06",
+   "end": "2027-11-06",
+   "location": "Gulf Coast Karters (GCKI), Katy, TX",
+   "kind": "race",
+   "source": "http://racekarts.com/"
+  },
+  {
+   "id": "gulf-coast-karters-2027-12-12-ghrs-fall-race-7",
+   "seriesId": "gulf-coast-karters",
+   "title": "GHRS Fall Race 7",
+   "start": "2027-12-12",
+   "end": "2027-12-12",
+   "location": "Speedsportz Racing Park, New Caney, TX",
+   "kind": "race",
+   "source": "http://racekarts.com/"
+  },
+  {
+   "id": "amp-kart-championship-2027-01-16-winter-series-round-",
+   "seriesId": "amp-kart-championship",
+   "title": "Winter Series Round 1",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "location": "Atlanta Motorsports Park, Dawsonville, GA",
+   "kind": "race",
+   "source": "https://www.linkedin.com/organization-guest/company/atlanta-motorsports-park"
+  },
+  {
+   "id": "amp-kart-championship-2027-02-06-winter-series-round-",
+   "seriesId": "amp-kart-championship",
+   "title": "Winter Series Round 2",
+   "start": "2027-02-06",
+   "end": "2027-02-06",
+   "location": "Atlanta Motorsports Park, Dawsonville, GA",
+   "kind": "race",
+   "source": "https://www.linkedin.com/organization-guest/company/atlanta-motorsports-park"
+  },
+  {
+   "id": "amp-kart-championship-2027-02-07-winter-series-round-",
+   "seriesId": "amp-kart-championship",
+   "title": "Winter Series Round 3",
+   "start": "2027-02-07",
+   "end": "2027-02-07",
+   "location": "Atlanta Motorsports Park, Dawsonville, GA",
+   "kind": "race",
+   "source": "https://www.linkedin.com/organization-guest/company/atlanta-motorsports-park"
+  },
+  {
+   "id": "amp-kart-championship-2027-03-20-championship-series-",
+   "seriesId": "amp-kart-championship",
+   "title": "Championship Series Round 1",
+   "start": "2027-03-20",
+   "end": "2027-03-20",
+   "location": "Atlanta Motorsports Park, Dawsonville, GA",
+   "kind": "race",
+   "source": "https://www.linkedin.com/organization-guest/company/atlanta-motorsports-park"
+  },
+  {
+   "id": "amp-kart-championship-2027-04-24-championship-series-",
+   "seriesId": "amp-kart-championship",
+   "title": "Championship Series Round 2",
+   "start": "2027-04-24",
+   "end": "2027-04-24",
+   "location": "Atlanta Motorsports Park, Dawsonville, GA",
+   "kind": "race",
+   "source": "https://www.linkedin.com/organization-guest/company/atlanta-motorsports-park"
+  },
+  {
+   "id": "amp-kart-championship-2027-05-22-championship-series-",
+   "seriesId": "amp-kart-championship",
+   "title": "Championship Series Round 3",
+   "start": "2027-05-22",
+   "end": "2027-05-22",
+   "location": "Atlanta Motorsports Park, Dawsonville, GA",
+   "kind": "race",
+   "source": "https://www.linkedin.com/organization-guest/company/atlanta-motorsports-park"
+  },
+  {
+   "id": "amp-kart-championship-2027-06-26-championship-series-",
+   "seriesId": "amp-kart-championship",
+   "title": "Championship Series Round 4",
+   "start": "2027-06-26",
+   "end": "2027-06-26",
+   "location": "Atlanta Motorsports Park, Dawsonville, GA",
+   "kind": "race",
+   "source": "https://www.linkedin.com/organization-guest/company/atlanta-motorsports-park"
+  },
+  {
+   "id": "amp-kart-championship-2027-07-17-championship-series-",
+   "seriesId": "amp-kart-championship",
+   "title": "Championship Series Round 5",
+   "start": "2027-07-17",
+   "end": "2027-07-17",
+   "location": "Atlanta Motorsports Park, Dawsonville, GA",
+   "kind": "race",
+   "source": "https://www.linkedin.com/organization-guest/company/atlanta-motorsports-park"
+  },
+  {
+   "id": "amp-kart-championship-2027-08-21-championship-series-",
+   "seriesId": "amp-kart-championship",
+   "title": "Championship Series Round 6",
+   "start": "2027-08-21",
+   "end": "2027-08-21",
+   "location": "Atlanta Motorsports Park, Dawsonville, GA",
+   "kind": "race",
+   "source": "https://www.linkedin.com/organization-guest/company/atlanta-motorsports-park"
+  },
+  {
+   "id": "amp-kart-championship-2027-09-25-championship-series-",
+   "seriesId": "amp-kart-championship",
+   "title": "Championship Series Round 7",
+   "start": "2027-09-25",
+   "end": "2027-09-25",
+   "location": "Atlanta Motorsports Park, Dawsonville, GA",
+   "kind": "race",
+   "source": "https://www.linkedin.com/organization-guest/company/atlanta-motorsports-park"
+  },
+  {
+   "id": "amp-kart-championship-2027-10-30-championship-series-",
+   "seriesId": "amp-kart-championship",
+   "title": "Championship Series Round 8",
+   "start": "2027-10-30",
+   "end": "2027-10-30",
+   "location": "Atlanta Motorsports Park, Dawsonville, GA",
+   "kind": "race",
+   "source": "https://www.linkedin.com/organization-guest/company/atlanta-motorsports-park"
+  },
+  {
+   "id": "amr-karting-challenge-2027-05-23-round-4",
+   "seriesId": "amr-karting-challenge",
+   "title": "Round 4",
+   "start": "2027-05-23",
+   "end": "2027-05-23",
+   "location": "AMR Homestead-Miami Motorplex, Homestead, FL",
+   "kind": "race",
+   "source": "https://tillotson.ie/organizer/t4-series-usa/page/3"
+  },
+  {
+   "id": "amr-karting-challenge-2027-06-20-round-5",
+   "seriesId": "amr-karting-challenge",
+   "title": "Round 5",
+   "start": "2027-06-20",
+   "end": "2027-06-20",
+   "location": "AMR Homestead-Miami Motorplex, Homestead, FL",
+   "kind": "race",
+   "source": "https://tillotson.ie/organizer/t4-series-usa/page/3"
+  },
+  {
+   "id": "orlando-cup-2027-06-26-round-4--night-race-",
+   "seriesId": "orlando-cup",
+   "title": "Round 4 (night race)",
+   "start": "2027-06-26",
+   "end": "2027-06-26",
+   "location": "Orlando Kart Center, Orlando, FL",
+   "kind": "race",
+   "source": "https://tillotson.ie/organizer/t4-series-usa/page/3"
   }
  ]
 }
